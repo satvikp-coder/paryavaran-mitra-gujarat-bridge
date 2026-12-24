@@ -55,7 +55,7 @@ export function deleteStaleReport(id: string): StaleContactReport[] {
   return next;
 }
 
-function escapeCsvCell(value: string): string {
+export function escapeCsvCell(value: string): string {
   // A leading = + - @ makes spreadsheets run the cell as a formula; an apostrophe keeps it text.
   const text = /^\s*[=+\-@]|^[\t\r]/.test(value) ? `'${value}` : value;
   const needsQuotes = /[",\r\n]/.test(text);

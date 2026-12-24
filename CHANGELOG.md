@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-25 — Phase 2.4: data audit, offline app, volunteer sync
+
+- Audited all 34 districts; withheld contacts that failed verification (wrong STD code, truncated, or repeated across talukas or districts).
+- Legal text: SWM Rules 2026 replace the 2016 rules; the Section 19 notice is offered only on named letters to GPCB and states the Rule 11 requirements (Form IV, registered post).
+- No taluka is pre-selected; a letter never asserts a place the citizen did not choose.
+- Offline-first PWA with an offline indicator; 48px controls on phones.
+- Volunteer gap CSV export, Google Sheets sync scaffold, Vercel and GitHub Pages configuration.
+- Playwright end-to-end suite (`npm run test:e2e`).
+
 ## Unreleased
 
 ### Batch 3: all 34 districts

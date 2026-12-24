@@ -13,3 +13,5 @@ coverage/
 
 scripts/collectors/.cache/
 __pycache__/
+test-results/
+playwright-report/

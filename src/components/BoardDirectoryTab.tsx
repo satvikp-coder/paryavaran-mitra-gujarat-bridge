@@ -30,6 +30,8 @@ import {
   formatStaleReportsForSheetsCsv,
   readStaleReports,
 } from '../utils/staleReports';
+import { getCore, getDistrictData } from '../utils/dataLoader';
+import { buildGapRows, formatGapListCsv } from '../utils/gapReport';
 import { FlagOutdatedModal } from './FlagOutdatedModal';
 
 type DirectoryFilter =
@@ -84,6 +86,7 @@ const COPY = {
     triageHeading: 'Citizen Stale-Contact Triage Queue',
     triageSub: 'Flags submitted from Find Authority or this board, ready for Google Sheets sync.',
     exportCsvBtn: 'Export Flags (CSV)',
+    gapCsvBtn: 'Export Verification Gap List (CSV)',
     emptyTriage: 'No outdated contact flags recorded on this device yet.',
     dismissBtn: 'Dismiss / Mark Synced',
     issueTypeLabels: {
@@ -146,6 +149,7 @@ const COPY = {
     triageHeading: 'જૂની માહિતીના ફ્લેગ કતાર',
     triageSub: 'આ ઉપકરણમાં નોંધાયેલા સુધારા સૂચનો — માસ્ટર શીટ માટે CSV ડાઉનલોડ કરો.',
     exportCsvBtn: 'ફ્લેગ CSV નિકાસ',
+    gapCsvBtn: 'ચકાસણી બાકી યાદી નિકાસ (CSV)',
     emptyTriage: 'હજુ સુધી કોઈ જૂની માહિતીનો ફ્લેગ નોંધાયો નથી.',
     dismissBtn: 'દૂર કરો / સિંક થયું',
     issueTypeLabels: {
@@ -208,6 +212,7 @@ const COPY = {
     triageHeading: 'पुरानी जानकारी फ़्लैग कतार',
     triageSub: 'नागरिकों द्वारा भेजे गए सुधार सुझाव — मास्टर शीट हेतु CSV डाउनलोड करें।',
     exportCsvBtn: 'फ़्लैग CSV निर्यात',
+    gapCsvBtn: 'सत्यापन बाकी सूची निर्यात (CSV)',
     emptyTriage: 'इस डिवाइस पर अभी कोई फ़्लैग दर्ज नहीं है।',
     dismissBtn: 'हटाएँ / सिंक पूर्ण',
     issueTypeLabels: {
@@ -329,6 +334,11 @@ export function BoardDirectoryTab({ onFlagsChange }: BoardDirectoryTabProps) {
     const next = deleteStaleReport(id);
     setStaleReports(next);
     onFlagsChange?.(next.length);
+  };
+
+  const handleExportGaps = () => {
+    const loaded = districts.flatMap((d) => getDistrictData(d.id) ?? []);
+    triggerTextDownload('paryavaran-mitra-verification-gaps.csv', formatGapListCsv(buildGapRows(getCore()!, loaded)), 'text/csv;charset=utf-8');
   };
 
   const handleExportCsv = () => {
@@ -454,6 +464,17 @@ export function BoardDirectoryTab({ onFlagsChange }: BoardDirectoryTabProps) {
             );
           })}
         </div>
+      </div>
+
+      <div className="flex justify-end">
+        <button
+          type="button"
+          onClick={handleExportGaps}
+          className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-full border border-[#3a5a40]/35 bg-[#faf9f6] px-5 text-xs font-medium text-[#243b28] transition-colors hover:bg-[#f0ebe1] sm:w-auto cursor-pointer"
+        >
+          <Download className="h-4 w-4 shrink-0" aria-hidden="true" />
+          <span>{copy.gapCsvBtn}</span>
+        </button>
       </div>
 
       {/* 3. Authority Verification Ledger */}
