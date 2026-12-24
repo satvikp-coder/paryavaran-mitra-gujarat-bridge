@@ -44,3 +44,31 @@ test('a status row must cover every contact the record keeps', async () => {
   const status = { ...good, field: 'verificationStatus', value: 'verified' };
   await assert.rejects(confirmSources([status], process.cwd(), async () => '<p>02672-242800</p>'), /does not print/);
 });
+
+test('a source address cannot carry the value in another spelling', () => {
+  const base = 'https://panchmahals.nic.in/';
+  for (const [field, value, path] of [
+    ['emails', 'a-b_c@gujarat.gov.in', 'a-b_c@gujarat.gov.in'],
+    ['address', 'Seva-Sadan, Block 1/2, Godhra', 'seva-sadan-block-1-2-godhra'],
+  ]) {
+    assert.notEqual(rowError({ ...good, field, value, source_url: base + path }), null, path);
+  }
+  assert.notEqual(rowError({ ...good, source_url: `${base}02672-\n242800` }), null);
+  assert.notEqual(rowError({ ...good, field: 'address', value: 'Seva Sadan\n## Approved' }), null);
+});
+
+test('a phone label must be a whole word beside the number', () => {
+  assert.equal(printedOn('<p>Hotel Sayaji 1926</p>', 'phones', '1926'), false);
+  assert.equal(printedOn('<p>Call us about our history since 1926</p>', 'phones', '1926'), false);
+  assert.equal(printedOn('<a href="tel:1926">1926</a>', 'phones', '1926'), true);
+  assert.equal(printedOn('<p>Helpline No.: 1926</p>', 'phones', '1926'), true);
+});
+
+test('a status row cannot verify against a page that shows none of the contacts', async () => {
+  const rows = [
+    { ...good, value: '02672-242800' }, { ...good, field: 'emails', value: 'collector-pan@gujarat.gov.in' },
+    { ...good, field: 'verificationStatus', value: 'verified', source_url: 'https://panchmahals.nic.in/other/' },
+  ];
+  const load = async (url: string) => (url.endsWith('/other/') ? '<p>nothing</p>' : '<p>02672-242800 collector-pan@gujarat.gov.in</p>');
+  await assert.rejects(confirmSources(rows, process.cwd(), load), /row 4/);
+});

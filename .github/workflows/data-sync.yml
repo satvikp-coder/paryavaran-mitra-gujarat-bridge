@@ -34,10 +34,12 @@ jobs:
         run: |
           if git diff --quiet; then echo "Nothing to change."; exit 0; fi
           branch="data-sync/${GITHUB_RUN_ID}"
+          # Sheet text is shown as code, so it cannot add links, mentions or formatting.
+          { echo '~~~~'; cat "$RUNNER_TEMP/sync.log"; echo '~~~~'; } > "$RUNNER_TEMP/body.md"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -c "$branch"
           git add public/data src/utils/volunteerSources.json
           git commit -m "data: sync volunteer-verified contacts"
           git push -u origin "$branch"
-          gh pr create --title "data: sync volunteer-verified contacts" --body-file "$RUNNER_TEMP/sync.log" --head "$branch"
+          gh pr create --title "data: sync volunteer-verified contacts" --body-file "$RUNNER_TEMP/body.md" --head "$branch"

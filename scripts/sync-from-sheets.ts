@@ -53,16 +53,19 @@ export function parseCsv(text: string): SheetRow[] {
 
 const squash = (s: string) => s.toLowerCase().replace(/[\s,.|]+/g, ' ').trim();
 
-function echoes(row: SheetRow): boolean {
-  let url = row.source_url;
-  try { url = decodeURIComponent(url); } catch { return true; }
-  return row.field === 'phones'
-    ? url.replace(/\D/g, '').includes(row.value.replace(/\D/g, ''))
-    : squash(url.replace(/[-_+/]/g, ' ')).includes(squash(row.value));
+/** Whether the address itself carries the value, so a "not found" page could echo it back. */
+function echoes(source: string, value: string): boolean {
+  const bare = (s: string) => s.toLowerCase().replace(/[^\p{L}\p{M}\p{N}]+/gu, '');
+  try {
+    return bare(value) !== '' && bare(decodeURIComponent(new URL(source).href)).includes(bare(value));
+  } catch {
+    return true;
+  }
 }
 
 /** Why a row cannot be applied, or null. */
 export function rowError(row: SheetRow, today = new Date().toISOString().slice(0, 10)): string | null {
+  if (Object.values(row).some((v) => /[\p{Cc}\p{Cf}\u2028\u2029]/u.test(v.replace(/[\u200c\u200d]/g, '')))) return 'a cell contains a line break or hidden character';
   if (!(FIELDS as readonly string[]).includes(row.field)) return `unknown field "${row.field}"`;
   if (!/^[A-Z]{1,4}-?\d{1,4}$/.test(row.verified_by)) return 'verified_by must be a volunteer code such as PM-07, not a name';
   if (!/^\d{4}-\d{2}-\d{2}$/.test(row.verified_on) || row.verified_on > today) return 'verified_on must be a past YYYY-MM-DD';
@@ -70,8 +73,9 @@ export function rowError(row: SheetRow, today = new Date().toISOString().slice(0
   try { url = new URL(row.source_url); } catch { return 'source_url is not a URL'; }
   if (url.protocol !== 'https:' || !OFFICIAL.test(url.hostname)) return 'source_url must be an official https page';
   // Search pages echo whatever the address asks for, which would "confirm" any value.
+  if (url.href !== row.source_url || url.username) return 'source_url must be copied exactly from the address bar';
   if (url.search || url.hash) return 'source_url must not contain "?" or "#"';
-  if (row.field !== 'verificationStatus' && echoes(row)) return 'source_url must not contain the value itself';
+  if (row.field !== 'verificationStatus' && echoes(row.source_url, row.value)) return 'source_url must not contain the value itself';
   if (row.field === 'phones' && (!PHONE.test(row.value) || !phoneShape(row.value))) return `"${row.value}" is not a complete phone number`;
   if (row.field === 'emails' && !/^[a-z0-9._+-]+@[a-z0-9-]+(\.[a-z0-9-]+)+$/i.test(row.value)) return `"${row.value}" is not an email address`;
   if (row.field === 'address' && (squash(row.value).length < 10 || !/\p{L}/u.test(row.value))) return 'address is too short';
@@ -96,8 +100,9 @@ export function printedOn(page: string, field: string, value: string): boolean {
     if (!bare) return false;
     const digits = bare.split('').join('[ ()-]*');
     // 3-5 digit helplines also match years and counts, so a phone label must be next to them.
-    const label = bare.length <= 5 ? '(?:phone|tel|helpline|toll[ -]?free|call|dial|ફોન|हेल्पलाइन|फोन)[^0-9]{0,30}' : '';
-    return new RegExp(`${label}(?<!\\d)${digits}(?!\\d)`).test(text);
+    const word = '(?<![\\p{L}\\p{M}])(?:phone|tel|helpline|toll[ -]?free|call|dial|ફોન|हेल्पलाइन|फोन)(?![\\p{L}\\p{M}])';
+    const label = bare.length <= 5 ? `${word}(?: ?(?:number|no|નંબર|नंबर)(?![\\p{L}\\p{M}]))?[ .:|()–-]{0,12}` : '';
+    return new RegExp(`${label}(?<!\\d)${digits}(?!\\d)`, 'u').test(text);
   }
   if (field === 'emails') {
     const plain = text.replace(/\s*[[({]\s*at\s*[\])}]\s*/g, '@').replace(/\s*[[({]\s*dot\s*[\])}]\s*/g, '.');
@@ -140,13 +145,15 @@ export async function confirmSources(rows: SheetRow[], root: string, load = fetc
       const page = pages.get(row.source_url)!;
       const record = records.get(row.record_id);
       // A status row has no value of its own, so the page must show a contact the record already has.
-      // Contacts replaced by this sheet are checked on their own rows; the rest must be on this page.
+      // The record's contacts once this sheet is applied: replaced fields come from the sheet.
+      const sheet = rows.filter((r) => r.record_id === row.record_id && (r.field === 'phones' || r.field === 'emails'));
       const kept: [string, string][] = (['phones', 'emails'] as const)
-        .filter((field) => !rows.some((r) => r.record_id === row.record_id && r.field === field))
+        .filter((field) => !sheet.some((r) => r.field === field))
         .flatMap((field) => record[field].map((v: string): [string, string] => [field, v]));
-      const replaced = rows.some((r) => r.record_id === row.record_id && (r.field === 'phones' || r.field === 'emails'));
+      const final: [string, string][] = [...kept, ...sheet.map((r): [string, string] => [r.field, r.value])];
+      const shows = ([field, value]: [string, string]) => !echoes(row.source_url, value) && printedOn(page, field, value);
       const found = row.field === 'verificationStatus'
-        ? row.value !== 'verified' || ((kept.length > 0 || replaced) && kept.every(([field, value]) => printedOn(page, field, value)))
+        ? row.value !== 'verified' || (final.some(shows) && kept.every(shows))
         : printedOn(page, row.field, row.value);
       if (!found) problems.push(`row ${i + 2}: the source page does not print this ${row.field === 'verificationStatus' ? "record's contacts" : row.field}`);
     } catch (error) {
@@ -189,14 +196,17 @@ export function applyRows(rows: SheetRow[], root: string, dryRun = false): strin
     } else {
       record[row.field] = row.value;
     }
-    const entry = (registry[row.record_id] ??= { values: [], sourceUrl: row.source_url });
-    entry.sourceUrl = row.source_url;
+    // A "needs_review" row confirms nothing, so it leaves the recorded source alone.
+    const confirms = !(row.field === 'verificationStatus' && row.value !== 'verified');
+    const entry = confirms ? (registry[row.record_id] ??= { values: [], sourceUrl: row.source_url }) : { values: [] as string[] };
+    if (confirms) entry.sourceUrl = row.source_url;
     if (row.field !== 'verificationStatus' && !entry.values.includes(row.value)) entry.values.push(row.value);
     // The old "please confirm" note no longer applies once a volunteer has verified the record.
     if (row.field === 'verificationStatus' && row.value === 'verified') delete record.verificationNote;
     record.lastVerifiedDate = row.verified_on;
     changed.add(file);
-    log.push(`${row.record_id} ${row.field} = ${row.value} (${row.source_url})${known.includes(`"${row.source_url}"`) ? '' : ' — NEW SOURCE, please open it'}`);
+    const marker = known.includes(JSON.stringify(row.source_url)) ? '' : 'NEW SOURCE, please open it: ';
+    log.push(`${marker}${row.record_id} ${row.field} = ${row.value} (${row.source_url})`);
   }
 
   const all = [...loaded.values()].flatMap((c) => c.authorities);
