@@ -1,18 +1,37 @@
 """Fetch official pages into ../web and print links or tables. Run with python -I."""
 import hashlib, html, os, re, subprocess, sys
 from html.parser import HTMLParser
+from urllib.parse import quote, urljoin, urlsplit
 
 WEB = os.path.join(os.path.dirname(os.path.abspath(__file__)), '.cache')
 os.makedirs(WEB, exist_ok=True)
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/130 Safari/537.36'
 
 
+# Links come from scraped pages, so only HTTPS on government hosts ever reaches curl.
+OFFICIAL_SUFFIXES = ('.gov.in', '.nic.in', '.gipl.in')
+OFFICIAL_HOSTS = {'www.amccrs.com'}
+
+
+def safe_url(url, base=''):
+    url = quote(urljoin(base, url.strip()), safe=":/?#[]@!$&'()*+,;=%~")
+    parts = urlsplit(url)
+    host = parts.hostname or ''
+    if parts.scheme != 'https' or parts.username or not (host.endswith(OFFICIAL_SUFFIXES) or host in OFFICIAL_HOSTS):
+        raise ValueError(f'not an official HTTPS address: {url!r}')
+    return url
+
+
+def download(url, path, timeout='40'):
+    return subprocess.run(['curl', '-sS', '-L', '--proto', '=https', '--proto-redir', '=https', '-m', timeout, '-A', UA,
+                           '-o', path, '-w', '%{http_code}', '--url', safe_url(url)], capture_output=True, text=True)
+
+
 def fetch(url):
     path = os.path.join(WEB, hashlib.md5(url.encode()).hexdigest()[:12] + '.html')
     meta = path + '.code'
     if not os.path.exists(meta):
-        r = subprocess.run(['curl', '-sS', '-L', '-m', '40', '-A', UA, '-o', path, '-w', '%{http_code}', url],
-                           capture_output=True, text=True)
+        r = download(url, path)
         open(meta, 'w').write(r.stdout.strip() or '000')
     code = open(meta).read()
     body = open(path, encoding='utf-8', errors='replace').read() if os.path.exists(path) else ''

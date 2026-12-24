@@ -2,7 +2,7 @@
 import io, json, os, re, subprocess, sys, unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from web import parse, WEB  # noqa: E402
+from web import parse, download, safe_url, WEB  # noqa: E402
 
 sys.stdout.reconfigure(encoding='utf-8')
 REPO = sys.argv[1]
@@ -81,14 +81,14 @@ def pdf_text(url, name):
     pdf = os.path.join(WEB, 'pdf', name + '.pdf')
     if not os.path.exists(pdf):
         os.makedirs(os.path.dirname(pdf), exist_ok=True)
-        subprocess.run(['curl', '-sS', '-L', '-m', '90', '-o', pdf, url], check=True)
+        download(url, pdf, '90').check_returncode()
     assert open(pdf, 'rb').read(4) == b'%PDF', url
     return subprocess.run(['pdftotext', '-layout', '-enc', 'UTF-8', pdf, '-'], capture_output=True, check=True).stdout.decode('utf-8')
 
 
 def pdf_links(url):
     _, page = parse(url)
-    return [h for h, _t in page.links if h.endswith('.pdf')]
+    return [safe_url(h, url) for h, _t in page.links if h.endswith('.pdf')]
 
 
 VILLAGES, VSOURCE = {}, {}

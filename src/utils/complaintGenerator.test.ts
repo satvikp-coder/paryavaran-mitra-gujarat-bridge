@@ -145,8 +145,8 @@ test('buildMailtoUrl and buildWhatsAppShareUrl safely encode and cap length', ()
   assert.ok(mailto.startsWith('mailto:ro-gpcb-godh@gujarat.gov.in?'));
   assert.ok(decodeURIComponent(mailto).includes('Letter shortened for email link'));
 
-  const wa = buildWhatsAppShareUrl(longLetter, '+91 97148 39280');
-  assert.ok(wa.startsWith('https://wa.me/919714839280?text='));
+  const wa = buildWhatsAppShareUrl(longLetter, '+91 83200 02000');
+  assert.ok(wa.startsWith('https://wa.me/918320002000?text='));
   assert.ok(getSampleDescription('water-body-damage', 'gu').length > 20);
 });
 
