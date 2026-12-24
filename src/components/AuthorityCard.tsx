@@ -161,7 +161,9 @@ export function AuthorityCard({
         {authority.phones.length === 0 && authority.emails.length === 0 && (
           <p className="text-xs italic text-[#4a5c4a]">{copy.noPhoneNote}</p>
         )}
-        <p className="text-xs leading-relaxed text-[#4a5c4a]">{authority.address}</p>
+        {authority.address && (
+          <p className="text-xs leading-relaxed text-[#4a5c4a]">{authority.address}</p>
+        )}
 
         {authority.filingWindowNote && (
           <p className="mt-2 rounded-xl bg-[#f0ebe1]/80 px-3 py-2 text-xs leading-relaxed text-[#2c362c]">
@@ -253,9 +255,11 @@ export function AuthorityCard({
         </button>
       </div>
 
-      <p className="mt-3 text-[11px] text-[#4a5c4a] tabular-nums">
-        {copy.lastChecked}: {authority.lastVerifiedDate}
-      </p>
+      {authority.lastVerifiedDate && (
+        <p className="mt-3 text-[11px] text-[#4a5c4a] tabular-nums">
+          {copy.lastChecked}: {authority.lastVerifiedDate}
+        </p>
+      )}
     </article>
   );
 }

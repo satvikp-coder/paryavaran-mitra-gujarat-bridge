@@ -64,18 +64,63 @@ export interface TalukaRecord {
   name: LocalizedText;
   type: 'rural' | 'urban' | 'prant';
   pincodes: string[];
-  sampleVillagesOrWards?: string[];
+  villagesOrWards: VillageRecord[];
 }
 
-export interface DistrictRecord {
+export type VerificationStatus = 'verified' | 'needs_review';
+
+export interface VillageRecord {
+  id: string;
+  name: LocalizedText;
+  type: 'village' | 'ward' | 'locality';
+  pincode: string | null;
+  verificationStatus: VerificationStatus;
+}
+
+export interface DistrictMeta {
   id: string;
   code: string;
   name: LocalizedText;
   hq: string;
-  portalUrl: string;
+  /** null when the district has no confirmed portal of its own. */
+  portalUrl: string | null;
+  portalStatus: VerificationStatus;
   isPilot: boolean;
   isNewlyFormed?: boolean;
+  /** True when the district file carries authority records. */
+  hasAuthorities: boolean;
+  dataFile: string;
+}
+
+export interface DistrictRecord extends DistrictMeta {
   talukas: TalukaRecord[];
+}
+
+export interface DirectoryMeta {
+  schemaVersion: string;
+  lastSyncedAt: string;
+  igodPortalUrl: string;
+  directoryStats: { verified: number; needsReview: number };
+  districts: DistrictMeta[];
+}
+
+export interface DistrictData {
+  id: string;
+  talukas: TalukaRecord[];
+  authorities: AuthorityRecord[];
+}
+
+export interface PincodeEntry {
+  districtId: string;
+  talukaId: string;
+  verificationStatus: VerificationStatus;
+}
+
+export interface CoreData {
+  meta: DirectoryMeta;
+  stateAuthorities: AuthorityRecord[];
+  issues: IssueCategoryRecord[];
+  pincodes: Record<string, PincodeEntry>;
 }
 
 export interface AuthorityRecord {
@@ -89,13 +134,15 @@ export interface AuthorityRecord {
   phones: string[];
   whatsapp?: string;
   emails: string[];
-  address: string;
+  address: string | null;
   portalUrl?: string;
   filingWindowNote?: LocalizedText;
   acceptsAnonymous: boolean;
-  lastVerifiedDate: string;
-  verificationStatus: 'verified' | 'needs_review';
+  /** null only for synthesized fallback cards, which nobody has checked. */
+  lastVerifiedDate: string | null;
+  verificationStatus: VerificationStatus;
   verificationNote?: string;
+  sourceRef?: string;
 }
 
 export interface IssueTierRecord {
@@ -113,6 +160,8 @@ export interface IssueCategoryRecord {
   title: LocalizedText;
   shortDesc: LocalizedText;
   acts: string[];
+  /** Phone helplines for the category; kept apart from statutes so letters never cite them. */
+  helplines: string[];
   evidenceChecklist: LocalizedText[];
   anonymityAdvice: LocalizedText;
   tiers: IssueTierRecord[];

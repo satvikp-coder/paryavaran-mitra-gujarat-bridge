@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowRight,
   BookmarkCheck,
@@ -12,9 +12,10 @@ import {
   ShieldCheck,
   Sparkles,
 } from 'lucide-react';
+import { DataGate, DataPending } from '../components/DataStates';
 import { WorkspaceBanner } from '../components/WorkspaceBanner';
 import { useLanguage } from '../context/LanguageContext';
-import { ISSUE_CATEGORIES } from '../data/issues';
+import { useData } from '../hooks/useData';
 import type {
   AppRoute,
   AuthorityRecord,
@@ -36,6 +37,7 @@ import {
   supportsEpaSec19Notice,
 } from '../utils/complaintGenerator';
 import {
+  getIssueCategories,
   getOrderedDistricts,
   resolveEscalationLadder,
 } from '../utils/routingEngine';
@@ -259,16 +261,31 @@ const STUDIO_COPY = {
   },
 };
 
-export function ComplaintStudioView({ draftContext, onNavigate }: ComplaintStudioViewProps) {
+export function ComplaintStudioView(props: ComplaintStudioViewProps) {
+  // The form's initial state needs the starting district's talukas, so wait for that file.
+  const [initialId] = useState(() => props.draftContext?.districtId || 'gj-panchmahal');
+  const initial = useData([initialId]);
+
+  if (!initial.ready) {
+    return (
+      <div className="mx-auto min-h-[60vh] max-w-7xl px-5 py-8 sm:px-8 sm:py-12 lg:px-10">
+        <DataGate state={initial}>{null}</DataGate>
+      </div>
+    );
+  }
+  return <StudioWorkspace {...props} />;
+}
+
+function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps) {
   const { language, t } = useLanguage();
   const copy = STUDIO_COPY[language];
-  const orderedDistricts = useMemo(() => getOrderedDistricts(), []);
+  const ISSUE_CATEGORIES = getIssueCategories();
 
   const initialDistrictId = draftContext?.districtId || 'gj-panchmahal';
   const initialIssueId = draftContext?.issueCategoryId || 'industrial-pollution';
   const initialTalukaId =
     draftContext?.talukaId ??
-    orderedDistricts.find((d) => d.id === initialDistrictId)?.talukas[0]?.id ??
+    getOrderedDistricts().find((d) => d.id === initialDistrictId)?.talukas[0]?.id ??
     '';
 
   const [values, setValues] = useState<ComplaintFormValues>(() => {
@@ -296,10 +313,23 @@ export function ComplaintStudioView({ draftContext, onNavigate }: ComplaintStudi
   const [copied, setCopied] = useState(false);
   const [savedCase, setSavedCase] = useState<TrackedCaseRecord | null>(null);
 
+  // An imported backup may carry an unknown id; the view then falls back to the first district.
+  const known = getOrderedDistricts();
+  const data = useData([known.some((d) => d.id === values.districtId) ? values.districtId : known[0].id]);
+  const awaitingTalukaFor = useRef<string | null>(null);
+  const orderedDistricts = useMemo(() => getOrderedDistricts(), [data.revision]);
+
   const activeDistrict = useMemo(
     () => orderedDistricts.find((d) => d.id === values.districtId) ?? orderedDistricts[0],
     [orderedDistricts, values.districtId]
   );
+
+  useEffect(() => {
+    if (!data.ready || awaitingTalukaFor.current !== values.districtId) return;
+    awaitingTalukaFor.current = null;
+    const first = activeDistrict.talukas[0]?.id ?? '';
+    setValues((prev) => ({ ...prev, talukaId: prev.talukaId || first }));
+  }, [data.ready, values.districtId, activeDistrict]);
 
   const activeIssue = useMemo(
     () => ISSUE_CATEGORIES.find((i) => i.id === values.issueCategoryId) ?? ISSUE_CATEGORIES[0],
@@ -325,7 +355,7 @@ export function ComplaintStudioView({ draftContext, onNavigate }: ComplaintStudi
       }
     }
     return list;
-  }, [activeDistrict.id, activeIssue.id, values.talukaId]);
+  }, [activeDistrict.id, activeIssue.id, values.talukaId, data.revision]);
 
   const activeAuthority = useMemo<AuthorityRecord>(() => {
     return (
@@ -390,6 +420,8 @@ export function ComplaintStudioView({ draftContext, onNavigate }: ComplaintStudi
       talukaId: dist?.talukas[0]?.id ?? '',
       authorityId: '',
     }));
+    // Not loaded yet: pick the first taluka once it arrives.
+    awaitingTalukaFor.current = dist && dist.talukas.length === 0 ? nextDistrictId : null;
   };
 
   const handleIssueChange = (nextIssueId: string) => {
@@ -979,6 +1011,7 @@ export function ComplaintStudioView({ draftContext, onNavigate }: ComplaintStudi
           </div>
 
           {/* Stationery-Grade Printable White Paper Document floating on warm khadi desk */}
+          {!data.ready && <DataPending state={data} />}
           {generatedLetter && (
             <article
               lang={values.letterLanguage === 'en' ? 'en' : 'gu'}

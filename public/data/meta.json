@@ -1,0 +1,555 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastSyncedAt": "2026-12-23T00:00:00Z",
+  "igodPortalUrl": "https://igod.gov.in/sg/GJ/E042/organizations",
+  "directoryStats": {
+    "verified": 28,
+    "needsReview": 8
+  },
+  "districts": [
+    {
+      "id": "gj-panchmahal",
+      "code": "PM",
+      "name": {
+        "en": "Panchmahal",
+        "gu": "પંચમહાલ",
+        "hi": "पंचमहल"
+      },
+      "hq": "Godhra",
+      "portalUrl": "https://panchmahals.nic.in/",
+      "portalStatus": "verified",
+      "isPilot": true,
+      "isNewlyFormed": false,
+      "hasAuthorities": true,
+      "dataFile": "districts/gj-panchmahal.json"
+    },
+    {
+      "id": "gj-ahmedabad",
+      "code": "AH",
+      "name": {
+        "en": "Ahmedabad",
+        "gu": "અમદાવાદ",
+        "hi": "अहमदाबाद"
+      },
+      "hq": "Ahmedabad",
+      "portalUrl": "https://ahmedabad.nic.in/",
+      "portalStatus": "verified",
+      "isPilot": true,
+      "isNewlyFormed": false,
+      "hasAuthorities": true,
+      "dataFile": "districts/gj-ahmedabad.json"
+    },
+    {
+      "id": "gj-vav-tharad",
+      "code": "VT",
+      "name": {
+        "en": "Vav-Tharad",
+        "gu": "વાવ-થરાદ",
+        "hi": "वाव-थराद"
+      },
+      "hq": "Tharad",
+      "portalUrl": null,
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": true,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-vav-tharad.json"
+    },
+    {
+      "id": "gj-amreli",
+      "code": "AM",
+      "name": {
+        "en": "Amreli",
+        "gu": "અમરેલી",
+        "hi": "अमरेली"
+      },
+      "hq": "Amreli",
+      "portalUrl": "https://amreli.nic.in/",
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-amreli.json"
+    },
+    {
+      "id": "gj-anand",
+      "code": "AN",
+      "name": {
+        "en": "Anand",
+        "gu": "આણંદ",
+        "hi": "आणंद"
+      },
+      "hq": "Anand",
+      "portalUrl": "https://anand.nic.in/",
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-anand.json"
+    },
+    {
+      "id": "gj-aravalli",
+      "code": "AR",
+      "name": {
+        "en": "Aravalli",
+        "gu": "અરવલ્લી",
+        "hi": "अरवल्ली"
+      },
+      "hq": "Modasa",
+      "portalUrl": "https://arvalli.nic.in/",
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-aravalli.json"
+    },
+    {
+      "id": "gj-banaskantha",
+      "code": "BK",
+      "name": {
+        "en": "Banaskantha",
+        "gu": "બનાસકાંઠા",
+        "hi": "बनासकांठा"
+      },
+      "hq": "Palanpur",
+      "portalUrl": "https://banaskantha.nic.in/",
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-banaskantha.json"
+    },
+    {
+      "id": "gj-bharuch",
+      "code": "BR",
+      "name": {
+        "en": "Bharuch",
+        "gu": "ભરૂચ",
+        "hi": "भरूच"
+      },
+      "hq": "Bharuch",
+      "portalUrl": "https://bharuch.nic.in/",
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-bharuch.json"
+    },
+    {
+      "id": "gj-bhavnagar",
+      "code": "BV",
+      "name": {
+        "en": "Bhavnagar",
+        "gu": "ભાવનગર",
+        "hi": "भावनगर"
+      },
+      "hq": "Bhavnagar",
+      "portalUrl": "https://bhavnagar.nic.in/",
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-bhavnagar.json"
+    },
+    {
+      "id": "gj-botad",
+      "code": "BT",
+      "name": {
+        "en": "Botad",
+        "gu": "બોટાદ",
+        "hi": "बोटाद"
+      },
+      "hq": "Botad",
+      "portalUrl": "https://botad.nic.in/",
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-botad.json"
+    },
+    {
+      "id": "gj-chhota-udepur",
+      "code": "CU",
+      "name": {
+        "en": "Chhota Udepur",
+        "gu": "છોટા ઉદેપુર",
+        "hi": "छोटा उदयपुर"
+      },
+      "hq": "Chhota Udepur",
+      "portalUrl": "https://chhotaudepur.nic.in/",
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-chhota-udepur.json"
+    },
+    {
+      "id": "gj-dahod",
+      "code": "DH",
+      "name": {
+        "en": "Dahod",
+        "gu": "દાહોદ",
+        "hi": "दाहोद"
+      },
+      "hq": "Dahod",
+      "portalUrl": "https://dahod.nic.in/",
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-dahod.json"
+    },
+    {
+      "id": "gj-dang",
+      "code": "DG",
+      "name": {
+        "en": "Dang",
+        "gu": "ડાંગ",
+        "hi": "डांग"
+      },
+      "hq": "Ahwa",
+      "portalUrl": "https://dangs.nic.in/",
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-dang.json"
+    },
+    {
+      "id": "gj-devbhoomi-dwarka",
+      "code": "DD",
+      "name": {
+        "en": "Devbhoomi Dwarka",
+        "gu": "દેવભૂમિ દ્વારકા",
+        "hi": "देवभूमि द्वारका"
+      },
+      "hq": "Khambhalia",
+      "portalUrl": "https://devbhumidwarka.nic.in/",
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-devbhoomi-dwarka.json"
+    },
+    {
+      "id": "gj-gandhinagar",
+      "code": "GN",
+      "name": {
+        "en": "Gandhinagar",
+        "gu": "ગાંધીનગર",
+        "hi": "गांधीनगर"
+      },
+      "hq": "Gandhinagar",
+      "portalUrl": "https://gandhinagar.nic.in/",
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-gandhinagar.json"
+    },
+    {
+      "id": "gj-gir-somnath",
+      "code": "GS",
+      "name": {
+        "en": "Gir Somnath",
+        "gu": "ગીર સોમનાથ",
+        "hi": "गिर सोमनाथ"
+      },
+      "hq": "Veraval",
+      "portalUrl": "https://girsomnath.gujarat.gov.in/",
+      "portalStatus": "verified",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-gir-somnath.json"
+    },
+    {
+      "id": "gj-jamnagar",
+      "code": "JA",
+      "name": {
+        "en": "Jamnagar",
+        "gu": "જામનગર",
+        "hi": "जामनगर"
+      },
+      "hq": "Jamnagar",
+      "portalUrl": "https://jamnagar.nic.in/",
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-jamnagar.json"
+    },
+    {
+      "id": "gj-junagadh",
+      "code": "JU",
+      "name": {
+        "en": "Junagadh",
+        "gu": "જૂનાગઢ",
+        "hi": "जूनागढ़"
+      },
+      "hq": "Junagadh",
+      "portalUrl": "https://junagadh.nic.in/",
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-junagadh.json"
+    },
+    {
+      "id": "gj-kheda",
+      "code": "KH",
+      "name": {
+        "en": "Kheda",
+        "gu": "ખેડા",
+        "hi": "खेड़ा"
+      },
+      "hq": "Nadiad",
+      "portalUrl": "https://kheda.nic.in/",
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-kheda.json"
+    },
+    {
+      "id": "gj-kutch",
+      "code": "KT",
+      "name": {
+        "en": "Kutch",
+        "gu": "કચ્છ",
+        "hi": "कच्छ"
+      },
+      "hq": "Bhuj",
+      "portalUrl": "https://kachchh.nic.in/",
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-kutch.json"
+    },
+    {
+      "id": "gj-mahisagar",
+      "code": "MH",
+      "name": {
+        "en": "Mahisagar",
+        "gu": "મહીસાગર",
+        "hi": "महीसागर"
+      },
+      "hq": "Lunawada",
+      "portalUrl": "https://mahisagar.nic.in/",
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-mahisagar.json"
+    },
+    {
+      "id": "gj-mehsana",
+      "code": "MA",
+      "name": {
+        "en": "Mehsana",
+        "gu": "મહેસાણા",
+        "hi": "मेहसाणा"
+      },
+      "hq": "Mehsana",
+      "portalUrl": "https://mahesana.nic.in/",
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-mehsana.json"
+    },
+    {
+      "id": "gj-morbi",
+      "code": "MB",
+      "name": {
+        "en": "Morbi",
+        "gu": "મોરબી",
+        "hi": "मोरबी"
+      },
+      "hq": "Morbi",
+      "portalUrl": "https://morbi.nic.in/",
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-morbi.json"
+    },
+    {
+      "id": "gj-narmada",
+      "code": "NR",
+      "name": {
+        "en": "Narmada",
+        "gu": "નર્મદા",
+        "hi": "नर्मदा"
+      },
+      "hq": "Rajpipla",
+      "portalUrl": "https://narmada.nic.in/",
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-narmada.json"
+    },
+    {
+      "id": "gj-navsari",
+      "code": "NV",
+      "name": {
+        "en": "Navsari",
+        "gu": "નવસારી",
+        "hi": "नवसारी"
+      },
+      "hq": "Navsari",
+      "portalUrl": "https://navsari.nic.in/",
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-navsari.json"
+    },
+    {
+      "id": "gj-patan",
+      "code": "PA",
+      "name": {
+        "en": "Patan",
+        "gu": "પાટણ",
+        "hi": "पाटण"
+      },
+      "hq": "Patan",
+      "portalUrl": "https://patan.nic.in/",
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-patan.json"
+    },
+    {
+      "id": "gj-porbandar",
+      "code": "PO",
+      "name": {
+        "en": "Porbandar",
+        "gu": "પોરબંદર",
+        "hi": "पोरबंदर"
+      },
+      "hq": "Porbandar",
+      "portalUrl": "https://porbandar.nic.in/",
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-porbandar.json"
+    },
+    {
+      "id": "gj-rajkot",
+      "code": "RA",
+      "name": {
+        "en": "Rajkot",
+        "gu": "રાજકોટ",
+        "hi": "राजकोट"
+      },
+      "hq": "Rajkot",
+      "portalUrl": "https://rajkot.nic.in/",
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-rajkot.json"
+    },
+    {
+      "id": "gj-sabarkantha",
+      "code": "SK",
+      "name": {
+        "en": "Sabarkantha",
+        "gu": "સાબરકાંઠા",
+        "hi": "साबरकांठा"
+      },
+      "hq": "Himatnagar",
+      "portalUrl": "https://sabarkantha.nic.in/",
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-sabarkantha.json"
+    },
+    {
+      "id": "gj-surat",
+      "code": "ST",
+      "name": {
+        "en": "Surat",
+        "gu": "સુરત",
+        "hi": "सूरत"
+      },
+      "hq": "Surat",
+      "portalUrl": "https://surat.nic.in/",
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-surat.json"
+    },
+    {
+      "id": "gj-surendranagar",
+      "code": "SR",
+      "name": {
+        "en": "Surendranagar",
+        "gu": "સુરેન્દ્રનગર",
+        "hi": "सुरेंद्रनगर"
+      },
+      "hq": "Surendranagar",
+      "portalUrl": "https://surendranagar.nic.in/",
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-surendranagar.json"
+    },
+    {
+      "id": "gj-tapi",
+      "code": "TA",
+      "name": {
+        "en": "Tapi",
+        "gu": "તાપી",
+        "hi": "तापी"
+      },
+      "hq": "Vyara",
+      "portalUrl": "https://tapi.nic.in/",
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-tapi.json"
+    },
+    {
+      "id": "gj-vadodara",
+      "code": "VD",
+      "name": {
+        "en": "Vadodara",
+        "gu": "વડોદરા",
+        "hi": "वडोदरा"
+      },
+      "hq": "Vadodara",
+      "portalUrl": "https://vadodara.nic.in/",
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-vadodara.json"
+    },
+    {
+      "id": "gj-valsad",
+      "code": "VL",
+      "name": {
+        "en": "Valsad",
+        "gu": "વલસાડ",
+        "hi": "वलसाड"
+      },
+      "hq": "Valsad",
+      "portalUrl": "https://valsad.nic.in/",
+      "portalStatus": "needs_review",
+      "isPilot": false,
+      "isNewlyFormed": false,
+      "hasAuthorities": false,
+      "dataFile": "districts/gj-valsad.json"
+    }
+  ]
+}

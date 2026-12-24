@@ -3,7 +3,8 @@ import { ArrowRight, Compass, FileText, NotebookPen, Users } from 'lucide-react'
 import { AdaptiveHero } from '../components/AdaptiveHero';
 import { EmergencyStrip } from '../components/EmergencyStrip';
 import { useLanguage } from '../context/LanguageContext';
-import { AUTHORITIES } from '../data/authorities';
+import { useData } from '../hooks/useData';
+import { getCore } from '../utils/dataLoader';
 import type { AppRoute, BoardsSubTab, HeroRenderMode } from '../types/app';
 import { readTrackedCases } from '../utils/caseTracker';
 import { readStaleReports } from '../utils/staleReports';
@@ -58,9 +59,8 @@ export function HomeView({
     setStaleFlagCount(readStaleReports().length);
   }, []);
 
-  const needsVerificationCount = AUTHORITIES.filter(
-    (a) => a.verificationStatus === 'needs_review'
-  ).length;
+  useData();
+  const needsVerificationCount = getCore()?.meta.directoryStats.needsReview ?? '…';
 
   const steps = [
     { index: '01', title: t.step1Title, desc: t.step1Desc },

@@ -1,0 +1,731 @@
+{
+  "id": "gj-ahmedabad",
+  "talukas": [
+    {
+      "id": "amc-urban",
+      "name": {
+        "en": "AMC Urban (City)",
+        "gu": "અમદાવાદ શહેર (AMC)",
+        "hi": "अहमदाबाद शहर (AMC)"
+      },
+      "type": "urban",
+      "pincodes": [
+        "380001",
+        "380009",
+        "380015",
+        "380027",
+        "380059",
+        "382445"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "khadia",
+          "name": {
+            "en": "Khadia",
+            "gu": "ખાડિયા",
+            "hi": "खाड़िया"
+          },
+          "type": "ward",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "navrangpura",
+          "name": {
+            "en": "Navrangpura",
+            "gu": "નવરંગપુરા",
+            "hi": "नवरंगपुरा"
+          },
+          "type": "ward",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "satellite",
+          "name": {
+            "en": "Satellite",
+            "gu": "સેટેલાઇટ",
+            "hi": "सैटेलाइट"
+          },
+          "type": "ward",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "old-wadaj",
+          "name": {
+            "en": "Old Wadaj",
+            "gu": "જૂના વાડજ",
+            "hi": "पुराना वाडज"
+          },
+          "type": "ward",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thaltej",
+          "name": {
+            "en": "Thaltej",
+            "gu": "થલતેજ",
+            "hi": "थलतेज"
+          },
+          "type": "ward",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "vatva-gidc",
+          "name": {
+            "en": "Vatva GIDC",
+            "gu": "વટવા GIDC",
+            "hi": "वटवा GIDC"
+          },
+          "type": "ward",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "ahd-east",
+      "name": {
+        "en": "Ahmedabad East (Prant)",
+        "gu": "અમદાવાદ પૂર્વ (પ્રાંત)",
+        "hi": "अहमदाबाद पूर्व (प्रांत)"
+      },
+      "type": "prant",
+      "pincodes": [
+        "382445"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "vatva",
+          "name": {
+            "en": "Vatva",
+            "gu": "વટવા",
+            "hi": "वटवा"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "odhav",
+          "name": {
+            "en": "Odhav",
+            "gu": "ઓઢવ",
+            "hi": "ओढव"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "narol",
+          "name": {
+            "en": "Narol",
+            "gu": "નારોલ",
+            "hi": "नारोल"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "vastral",
+          "name": {
+            "en": "Vastral",
+            "gu": "વસ્ત્રાલ",
+            "hi": "वस्त्राल"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "ahd-west",
+      "name": {
+        "en": "Ahmedabad West (Prant)",
+        "gu": "અમદાવાદ પશ્ચિમ (પ્રાંત)",
+        "hi": "अहमदाबाद पश्चिम (प्रांत)"
+      },
+      "type": "prant",
+      "pincodes": [
+        "380009",
+        "380015",
+        "380059"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "thaltej",
+          "name": {
+            "en": "Thaltej",
+            "gu": "થલતેજ",
+            "hi": "थलतेज"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bodakdev",
+          "name": {
+            "en": "Bodakdev",
+            "gu": "બોડકદેવ",
+            "hi": "बोडकदेव"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sola",
+          "name": {
+            "en": "Sola",
+            "gu": "સોલા",
+            "hi": "सोला"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "gota",
+          "name": {
+            "en": "Gota",
+            "gu": "ગોતા",
+            "hi": "गोता"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "daskroi",
+      "name": {
+        "en": "Daskroi",
+        "gu": "દસ્ક્રોઈ",
+        "hi": "दस्क्रोई"
+      },
+      "type": "rural",
+      "pincodes": [
+        "382430",
+        "382435"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "bareja",
+          "name": {
+            "en": "Bareja",
+            "gu": "બારેજા",
+            "hi": "बारेजा"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jetalpur",
+          "name": {
+            "en": "Jetalpur",
+            "gu": "જેતલપુર",
+            "hi": "जेतलपुर"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kuha",
+          "name": {
+            "en": "Kuha",
+            "gu": "કુહા",
+            "hi": "कुहा"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kanbha",
+          "name": {
+            "en": "Kanbha",
+            "gu": "કણભા",
+            "hi": "कणभा"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "sanand",
+      "name": {
+        "en": "Sanand",
+        "gu": "સાણંદ",
+        "hi": "साणंद"
+      },
+      "type": "prant",
+      "pincodes": [
+        "382110",
+        "382213"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "moraiya",
+          "name": {
+            "en": "Moraiya",
+            "gu": "મોરૈયા",
+            "hi": "मोरैया"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "changodar",
+          "name": {
+            "en": "Changodar",
+            "gu": "ચાંગોદર",
+            "hi": "चांगोदर"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bol",
+          "name": {
+            "en": "Bol",
+            "gu": "બોળ",
+            "hi": "बोल"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "chekhla",
+          "name": {
+            "en": "Chekhla",
+            "gu": "ચેખલા",
+            "hi": "चेखला"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "dhandhuka",
+      "name": {
+        "en": "Dhandhuka",
+        "gu": "ધંધુકા",
+        "hi": "धंधुका"
+      },
+      "type": "prant",
+      "pincodes": [
+        "382460"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "fedra",
+          "name": {
+            "en": "Fedra",
+            "gu": "ફેદરા",
+            "hi": "फेदरा"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tagdi",
+          "name": {
+            "en": "Tagdi",
+            "gu": "તગડી",
+            "hi": "तगड़ी"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhimnath",
+          "name": {
+            "en": "Bhimnath",
+            "gu": "ભીમનાથ",
+            "hi": "भीमनाथ"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "dholka",
+      "name": {
+        "en": "Dholka",
+        "gu": "ધોળકા",
+        "hi": "धोलका"
+      },
+      "type": "prant",
+      "pincodes": [
+        "382225"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "koth",
+          "name": {
+            "en": "Koth",
+            "gu": "કોઠ",
+            "hi": "कोठ"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "vautha",
+          "name": {
+            "en": "Vautha",
+            "gu": "વૌઠા",
+            "hi": "वौठा"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "chaloda",
+          "name": {
+            "en": "Chaloda",
+            "gu": "ચલોડા",
+            "hi": "चलोडा"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "viramgam",
+      "name": {
+        "en": "Viramgam",
+        "gu": "વિરમગામ",
+        "hi": "विरमगाम"
+      },
+      "type": "prant",
+      "pincodes": [
+        "382150"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "mandal-road",
+          "name": {
+            "en": "Mandal Road",
+            "gu": "માંડલ રોડ",
+            "hi": "मांडल रोड"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "zezra",
+          "name": {
+            "en": "Zezra",
+            "gu": "ઝેઝરા",
+            "hi": "झेझरा"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "karakthal",
+          "name": {
+            "en": "Karakthal",
+            "gu": "કરકથલ",
+            "hi": "करकथल"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    }
+  ],
+  "authorities": [
+    {
+      "id": "ahd-collector",
+      "level": "district",
+      "department": "collector",
+      "districtId": "gj-ahmedabad",
+      "designation": {
+        "en": "District Collector & District Magistrate",
+        "gu": "જિલ્લા કલેક્ટર અને જિલ્લા મેજિસ્ટ્રેટ",
+        "hi": "ज़िला कलेक्टर एवं ज़िला मजिस्ट्रेट"
+      },
+      "officeName": "Ahmedabad Collectorate",
+      "phones": [
+        "079-27551681",
+        "1077"
+      ],
+      "emails": [
+        "collector-ahd@gujarat.gov.in",
+        "Addl-collector-ahd@gujarat.gov.in"
+      ],
+      "address": "Near Subhash Bridge Circle, RTO, Ashram Rd, Old Wadaj - 380027",
+      "portalUrl": "https://ahmedabad.nic.in/about-district/whos-who/",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceRef": "Blueprint p8"
+    },
+    {
+      "id": "ahd-amc-ccrs",
+      "level": "taluka",
+      "department": "municipal",
+      "districtId": "gj-ahmedabad",
+      "talukaId": "amc-urban",
+      "designation": {
+        "en": "AMC CCRS 2.0 Civic Grievance Desk",
+        "gu": "AMC CCRS 2.0 નાગરિક ફરિયાદ કેન્દ્ર",
+        "hi": "AMC CCRS 2.0 नागरिक शिकायत केंद्र"
+      },
+      "officeName": "Ahmedabad Municipal Corporation",
+      "phones": [
+        "155303"
+      ],
+      "whatsapp": "+91 7567855303",
+      "emails": [
+        "ccrs@ahmedabadcity.gov.in"
+      ],
+      "address": "Danapith Rd, Khadia, Ahmedabad - 380001",
+      "portalUrl": "https://www.amccrs.com/Home/News",
+      "acceptsAnonymous": true,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceRef": "Blueprint p8"
+    },
+    {
+      "id": "ahd-gpcb-city",
+      "level": "district",
+      "department": "gpcb-ro",
+      "districtId": "gj-ahmedabad",
+      "talukaId": "amc-urban",
+      "designation": {
+        "en": "GPCB Regional Office (Ahmedabad City)",
+        "gu": "GPCB પ્રાદેશિક કચેરી (અમદાવાદ શહેર)",
+        "hi": "GPCB क्षेत्रीय कार्यालय (अहमदाबाद शहर)"
+      },
+      "officeName": "GPCB — Ahmedabad City Division",
+      "phones": [
+        "079-27556631"
+      ],
+      "emails": [
+        "ro-gpcb-ahmc@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": true,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceRef": "Blueprint p8"
+    },
+    {
+      "id": "ahd-gpcb-east",
+      "level": "district",
+      "department": "gpcb-ro",
+      "districtId": "gj-ahmedabad",
+      "talukaId": "ahd-east",
+      "designation": {
+        "en": "GPCB Regional Office (Ahmedabad East — Vatva)",
+        "gu": "GPCB પ્રાદેશિક કચેરી (અમદાવાદ પૂર્વ — વટવા)",
+        "hi": "GPCB क्षेत्रीय कार्यालय (अहमदाबाद पूर्व — वटवा)"
+      },
+      "officeName": "GPCB — RO Vatva GIDC",
+      "phones": [
+        "079-29295880"
+      ],
+      "emails": [
+        "ro-gpcb-ahme@gujarat.gov.in"
+      ],
+      "address": "Plot 3501, Ph-IV, GIDC Vatva, Ahmedabad - 382445",
+      "acceptsAnonymous": true,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceRef": "Blueprint p8"
+    },
+    {
+      "id": "ahd-gpcb-rural",
+      "level": "district",
+      "department": "gpcb-ro",
+      "districtId": "gj-ahmedabad",
+      "talukaId": "sanand",
+      "designation": {
+        "en": "GPCB Regional Office (Ahmedabad Rural — Sanand)",
+        "gu": "GPCB પ્રાદેશિક કચેરી (અમદાવાદ ગ્રામ્ય — સાણંદ)",
+        "hi": "GPCB क्षेत्रीय कार्यालय (अहमदाबाद ग्रामीण — साणंद)"
+      },
+      "officeName": "GPCB — RO Moraiya, Sanand",
+      "phones": [],
+      "emails": [
+        "ro-gpcb-ahmr@gujarat.gov.in"
+      ],
+      "address": "Moraiya, Sanand - 382213",
+      "acceptsAnonymous": true,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "needs_review",
+      "verificationNote": "Confirm current phone number for Moraiya rural office.",
+      "sourceRef": "Blueprint p8"
+    },
+    {
+      "id": "ahd-noise-nodal",
+      "level": "taluka",
+      "department": "noise-police",
+      "districtId": "gj-ahmedabad",
+      "designation": {
+        "en": "Police Noise Nodal Officer (ACP A Div. Traffic)",
+        "gu": "ધ્વનિ પ્રદૂષણ નોડલ અધિકારી (ACP A ડિવિઝન ટ્રાફિક)",
+        "hi": "ध्वनि प्रदूषण नोडल अधिकारी (ACP A डिवीज़न ट्रैफ़िक)"
+      },
+      "officeName": "Ahmedabad City Traffic Police",
+      "phones": [
+        "9825105886"
+      ],
+      "emails": [
+        "acp-da-ahd@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": true,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceRef": "Blueprint p8"
+    },
+    {
+      "id": "ahd-ddo",
+      "level": "district",
+      "department": "ddo",
+      "districtId": "gj-ahmedabad",
+      "designation": {
+        "en": "District Development Officer (DDO Ahmedabad)",
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO અમદાવાદ)",
+        "hi": "ज़िला विकास अधिकारी (DDO अहमदाबाद)"
+      },
+      "officeName": "Ahmedabad District Panchayat",
+      "phones": [
+        "079-25506487"
+      ],
+      "emails": [
+        "ddo-ahd@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "needs_review",
+      "verificationNote": "Verify active direct extension at the District Panchayat.",
+      "sourceRef": "Blueprint p8"
+    },
+    {
+      "phones": [
+        "7567008965"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "verified",
+      "id": "ahd-sdm-east",
+      "level": "taluka",
+      "department": "sdm",
+      "districtId": "gj-ahmedabad",
+      "talukaId": "ahd-east",
+      "designation": {
+        "en": "Sub-Divisional Magistrate (Prant), Ahmedabad East",
+        "gu": "પ્રાંત અધિકારી (SDM), અમદાવાદ પૂર્વ",
+        "hi": "उप-विभागीय मजिस्ट्रेट (SDM), अहमदाबाद पूर्व"
+      },
+      "officeName": "Prant Office, Ahmedabad East",
+      "sourceRef": "Blueprint p8"
+    },
+    {
+      "phones": [
+        "9978405200"
+      ],
+      "emails": [
+        "dycoll-west-ahd@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "verified",
+      "id": "ahd-sdm-west",
+      "level": "taluka",
+      "department": "sdm",
+      "districtId": "gj-ahmedabad",
+      "talukaId": "ahd-west",
+      "designation": {
+        "en": "Sub-Divisional Magistrate (Prant), Ahmedabad West",
+        "gu": "પ્રાંત અધિકારી (SDM), અમદાવાદ પશ્ચિમ",
+        "hi": "उप-विभागीय मजिस्ट्रेट (SDM), अहमदाबाद पश्चिम"
+      },
+      "officeName": "Prant Office, Ahmedabad West",
+      "sourceRef": "Blueprint p8"
+    },
+    {
+      "phones": [
+        "7567009038"
+      ],
+      "emails": [
+        "sdm-daskroi-ahd@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "verified",
+      "id": "ahd-sdm-daskroi",
+      "level": "taluka",
+      "department": "sdm",
+      "districtId": "gj-ahmedabad",
+      "talukaId": "daskroi",
+      "designation": {
+        "en": "Sub-Divisional Magistrate (Prant), Daskroi",
+        "gu": "પ્રાંત અધિકારી (SDM), દસ્ક્રોઈ",
+        "hi": "उप-विभागीय मजिस्ट्रेट (SDM), दस्क्रोई"
+      },
+      "officeName": "Prant Office, Daskroi",
+      "sourceRef": "Blueprint p8"
+    },
+    {
+      "phones": [],
+      "emails": [
+        "sdm-sanand-ahd@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "verified",
+      "id": "ahd-sdm-sanand",
+      "level": "taluka",
+      "department": "sdm",
+      "districtId": "gj-ahmedabad",
+      "talukaId": "sanand",
+      "designation": {
+        "en": "Sub-Divisional Magistrate (Prant), Sanand",
+        "gu": "પ્રાંત અધિકારી (SDM), સાણંદ",
+        "hi": "उप-विभागीय मजिस्ट्रेट (SDM), साणंद"
+      },
+      "officeName": "Prant Office, Sanand",
+      "sourceRef": "Blueprint p8"
+    }
+  ]
+}

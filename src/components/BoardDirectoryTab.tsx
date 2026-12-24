@@ -14,14 +14,17 @@ import {
   X,
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
-import { AUTHORITIES } from '../data/authorities';
-import { GUJARAT_DISTRICTS } from '../data/districts';
 import type {
   AuthorityRecord,
   StaleContactReport,
   StaleReportIssueType,
 } from '../types/app';
-import { formatAuthorityForClipboard } from '../utils/routingEngine';
+import {
+  formatAuthorityForClipboard,
+  getAllAuthorities,
+  getDistricts,
+  getIgodPortalUrl,
+} from '../utils/routingEngine';
 import {
   deleteStaleReport,
   formatStaleReportsForSheetsCsv,
@@ -254,26 +257,23 @@ export function BoardDirectoryTab({ onFlagsChange }: BoardDirectoryTabProps) {
   const [toastMsg, setToastMsg] = useState<string | null>(null);
   const [districtsExpanded, setDistrictsExpanded] = useState(false);
 
-  const verifiedCount = useMemo(
-    () => AUTHORITIES.filter((a) => a.verificationStatus === 'verified').length,
-    []
-  );
-  const needsReviewCount = useMemo(
-    () => AUTHORITIES.filter((a) => a.verificationStatus === 'needs_review').length,
-    []
-  );
+  // Mounted only after DataGate has loaded every directory district.
+  const authorities = useMemo(() => getAllAuthorities(), []);
+  const districts = useMemo(() => getDistricts(), []);
+  const verifiedCount = authorities.filter((a) => a.verificationStatus === 'verified').length;
+  const needsReviewCount = authorities.length - verifiedCount;
 
   const districtNameMap = useMemo(() => {
     const map = new Map<string, string>();
-    for (const d of GUJARAT_DISTRICTS) {
+    for (const d of districts) {
       map.set(d.id, d.name[language]);
     }
     return map;
-  }, [language]);
+  }, [language, districts]);
 
   const filteredAuthorities = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return AUTHORITIES.filter((a) => {
+    return authorities.filter((a) => {
       if (filter === 'verified' && a.verificationStatus !== 'verified') return false;
       if (filter === 'needs_review' && a.verificationStatus !== 'needs_review') return false;
       if (filter === 'gj-panchmahal' && a.districtId !== 'gj-panchmahal') return false;
@@ -288,7 +288,7 @@ export function BoardDirectoryTab({ onFlagsChange }: BoardDirectoryTabProps) {
         a.designation.gu,
         a.designation.hi,
         a.department,
-        a.address,
+        a.address ?? '',
         distName,
         ...a.phones,
         ...a.emails,
@@ -297,7 +297,7 @@ export function BoardDirectoryTab({ onFlagsChange }: BoardDirectoryTabProps) {
         .toLowerCase();
       return haystack.includes(q);
     });
-  }, [filter, query, districtNameMap]);
+  }, [authorities, filter, query, districtNameMap]);
 
   const showToast = (msg: string) => {
     setToastMsg(msg);
@@ -368,7 +368,7 @@ export function BoardDirectoryTab({ onFlagsChange }: BoardDirectoryTabProps) {
             {copy.kpiDistrictsTitle}
           </p>
           <p className="font-editorial mt-2 text-3xl font-medium tabular-nums text-[#243b28] sm:text-4xl">
-            {GUJARAT_DISTRICTS.length}
+            {districts.length}
           </p>
           <p className="mt-1.5 text-xs text-[#4a5c4a]">{copy.kpiDistrictsSub}</p>
         </div>
@@ -463,7 +463,7 @@ export function BoardDirectoryTab({ onFlagsChange }: BoardDirectoryTabProps) {
             {copy.ledgerHeading}
           </h3>
           <p className="text-xs tabular-nums text-[#4a5c4a]">
-            {copy.ledgerSub} {filteredAuthorities.length} {copy.ledgerOf} {AUTHORITIES.length}{' '}
+            {copy.ledgerSub} {filteredAuthorities.length} {copy.ledgerOf} {authorities.length}{' '}
             {copy.ledgerRecords}
           </p>
         </div>
@@ -692,7 +692,7 @@ export function BoardDirectoryTab({ onFlagsChange }: BoardDirectoryTabProps) {
         {districtsExpanded && (
           <div className="border-t border-[#e2e8dd] p-5 sm:p-6">
             <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
-              {GUJARAT_DISTRICTS.map((d) => (
+              {districts.map((d) => (
                 <div
                   key={d.id}
                   className={`flex items-center justify-between gap-3 rounded-xl border px-3.5 py-3 text-xs ${
@@ -717,7 +717,7 @@ export function BoardDirectoryTab({ onFlagsChange }: BoardDirectoryTabProps) {
                     </div>
                   </div>
                   <a
-                    href={d.portalUrl}
+                    href={d.portalUrl ?? getIgodPortalUrl()}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex shrink-0 items-center gap-1 rounded-full border border-[#d6ddd0] bg-white px-2.5 py-1 text-[11px] font-medium text-[#3a5a40] hover:bg-[#f0ebe1]"

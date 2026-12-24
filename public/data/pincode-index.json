@@ -1,0 +1,107 @@
+{
+  "380001": {
+    "districtId": "gj-ahmedabad",
+    "talukaId": "amc-urban",
+    "verificationStatus": "verified"
+  },
+  "380009": {
+    "districtId": "gj-ahmedabad",
+    "talukaId": "amc-urban",
+    "verificationStatus": "needs_review"
+  },
+  "380015": {
+    "districtId": "gj-ahmedabad",
+    "talukaId": "amc-urban",
+    "verificationStatus": "needs_review"
+  },
+  "380027": {
+    "districtId": "gj-ahmedabad",
+    "talukaId": "amc-urban",
+    "verificationStatus": "verified"
+  },
+  "380059": {
+    "districtId": "gj-ahmedabad",
+    "talukaId": "amc-urban",
+    "verificationStatus": "verified"
+  },
+  "382110": {
+    "districtId": "gj-ahmedabad",
+    "talukaId": "sanand",
+    "verificationStatus": "needs_review"
+  },
+  "382150": {
+    "districtId": "gj-ahmedabad",
+    "talukaId": "viramgam",
+    "verificationStatus": "needs_review"
+  },
+  "382213": {
+    "districtId": "gj-ahmedabad",
+    "talukaId": "sanand",
+    "verificationStatus": "verified"
+  },
+  "382225": {
+    "districtId": "gj-ahmedabad",
+    "talukaId": "dholka",
+    "verificationStatus": "needs_review"
+  },
+  "382430": {
+    "districtId": "gj-ahmedabad",
+    "talukaId": "daskroi",
+    "verificationStatus": "needs_review"
+  },
+  "382435": {
+    "districtId": "gj-ahmedabad",
+    "talukaId": "daskroi",
+    "verificationStatus": "needs_review"
+  },
+  "382445": {
+    "districtId": "gj-ahmedabad",
+    "talukaId": "amc-urban",
+    "verificationStatus": "verified"
+  },
+  "382460": {
+    "districtId": "gj-ahmedabad",
+    "talukaId": "dhandhuka",
+    "verificationStatus": "needs_review"
+  },
+  "389001": {
+    "districtId": "gj-panchmahal",
+    "talukaId": "godhra",
+    "verificationStatus": "verified"
+  },
+  "389115": {
+    "districtId": "gj-panchmahal",
+    "talukaId": "morva-hadaf",
+    "verificationStatus": "needs_review"
+  },
+  "389210": {
+    "districtId": "gj-panchmahal",
+    "talukaId": "shahera",
+    "verificationStatus": "needs_review"
+  },
+  "389330": {
+    "districtId": "gj-panchmahal",
+    "talukaId": "kalol-pan",
+    "verificationStatus": "needs_review"
+  },
+  "389350": {
+    "districtId": "gj-panchmahal",
+    "talukaId": "halol",
+    "verificationStatus": "needs_review"
+  },
+  "389360": {
+    "districtId": "gj-panchmahal",
+    "talukaId": "halol",
+    "verificationStatus": "needs_review"
+  },
+  "389365": {
+    "districtId": "gj-panchmahal",
+    "talukaId": "ghoghamba",
+    "verificationStatus": "needs_review"
+  },
+  "389390": {
+    "districtId": "gj-panchmahal",
+    "talukaId": "jambughoda",
+    "verificationStatus": "needs_review"
+  }
+}

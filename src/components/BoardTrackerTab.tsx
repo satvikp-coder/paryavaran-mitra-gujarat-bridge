@@ -16,7 +16,8 @@ import {
   Upload,
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
-import { ISSUE_CATEGORIES } from '../data/issues';
+import { getDataRevision } from '../utils/dataLoader';
+import { getIssueCategories } from '../utils/routingEngine';
 import type {
   AppRoute,
   TrackedCaseRecord,
@@ -215,11 +216,11 @@ export function BoardTrackerTab({
 
   const issueTitleMap = useMemo(() => {
     const map = new Map<string, string>();
-    for (const i of ISSUE_CATEGORIES) {
+    for (const i of getIssueCategories()) {
       map.set(i.id, i.title[language]);
     }
     return map;
-  }, [language]);
+  }, [language, getDataRevision()]);
 
   const statusCounts = useMemo(() => {
     const counts: Record<StatusFilter, number> = {

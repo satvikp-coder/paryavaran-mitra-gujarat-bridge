@@ -1,0 +1,275 @@
+{
+  "authorities": [
+    {
+      "id": "police-112",
+      "level": "state",
+      "department": "police",
+      "designation": {
+        "en": "Gujarat Police Dial 112 (Jan Rakshak ERSS)",
+        "gu": "ગુજરાત પોલીસ ડાયલ 112 (જન રક્ષક ERSS)",
+        "hi": "गुजरात पुलिस डायल 112 (जन रक्षक ERSS)"
+      },
+      "officeName": "State Emergency Response Support System",
+      "phones": [
+        "112"
+      ],
+      "emails": [],
+      "address": "Statewide 24×7 integrated emergency dispatch, Gujarat",
+      "acceptsAnonymous": true,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceRef": "Blueprint p6"
+    },
+    {
+      "id": "forest-1926",
+      "level": "state",
+      "department": "forest",
+      "designation": {
+        "en": "Gujarat Forest Dept (PCCF & Wildlife)",
+        "gu": "ગુજરાત વન વિભાગ (PCCF અને વન્યજીવ)",
+        "hi": "गुजरात वन विभाग (PCCF एवं वन्यजीव)"
+      },
+      "officeName": "Aranya Bhavan, Head Office",
+      "phones": [
+        "1926",
+        "079-232-54123"
+      ],
+      "whatsapp": "+91 8320002000",
+      "emails": [
+        "pccf-forest@gujarat.gov.in",
+        "cwlw@gujarat.gov.in"
+      ],
+      "address": "Aranya Bhavan, Block A/B, 1st Flr, Sector 10/A, Gandhinagar - 382010",
+      "portalUrl": "https://forests.gujarat.gov.in/gujarat-forest-helpline-number.htm",
+      "acceptsAnonymous": true,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceRef": "Blueprint p6"
+    },
+    {
+      "id": "gpcb-ho",
+      "level": "state",
+      "department": "gpcb-ho",
+      "designation": {
+        "en": "GPCB Head Office (Chairman & Member Secretary)",
+        "gu": "ગુજરાત પ્રદૂષણ નિયંત્રણ બોર્ડ (મુખ્ય કચેરી)",
+        "hi": "गुजरात प्रदूषण नियंत्रण बोर्ड (मुख्य कार्यालय)"
+      },
+      "officeName": "Gujarat Pollution Control Board HQ",
+      "phones": [
+        "079-23232152",
+        "079-23222425",
+        "079-23262603"
+      ],
+      "emails": [
+        "chairman-gpcb@gujarat.gov.in",
+        "ms-gpcb@gujarat.gov.in"
+      ],
+      "address": "Paryavaran Bhavan, Sector 10/A, Opp. Bij Nigam, Gandhinagar - 382010",
+      "portalUrl": "https://gpcb.gujarat.gov.in/",
+      "acceptsAnonymous": true,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceRef": "Blueprint p6"
+    },
+    {
+      "id": "swagat-cmo",
+      "level": "state",
+      "department": "swagat",
+      "designation": {
+        "en": "SWAGAT Online & CMO Gujarat",
+        "gu": "સ્વાગત ઓનલાઇન અને મુખ્યમંત્રી કાર્યાલય",
+        "hi": "स्वागत ऑनलाइन एवं मुख्यमंत्री कार्यालय"
+      },
+      "officeName": "Chief Minister Office Grievance Cell",
+      "phones": [
+        "+91 7923250073",
+        "+91 7923250074"
+      ],
+      "whatsapp": "+91 70309 30344",
+      "emails": [],
+      "address": "CMO, Sachivalaya, Gandhinagar",
+      "portalUrl": "https://swagat.gujarat.gov.in/",
+      "filingWindowNote": {
+        "en": "District/Taluka SWAGAT open 1st–10th monthly; State SWAGAT 4th Thursday.",
+        "gu": "જિલ્લા/તાલુકા સ્વાગત દર મહિનાની ૧ થી ૧૦ તારીખે; રાજ્ય સ્વાગત ચોથા ગુરુવારે.",
+        "hi": "ज़िला/तालुका स्वागत माह की 1–10 तारीख़; राज्य स्वागत चौथे गुरुवार।"
+      },
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceRef": "Blueprint p6"
+    },
+    {
+      "id": "cpgrams",
+      "level": "central",
+      "department": "cpgrams",
+      "designation": {
+        "en": "CPGRAMS (DARPG Central Escalation)",
+        "gu": "CPGRAMS (કેન્દ્રીય ફરિયાદ નિવારણ પોર્ટલ)",
+        "hi": "CPGRAMS (केंद्रीय शिकायत निवारण पोर्टल)"
+      },
+      "officeName": "Dept. of Administrative Reforms & Public Grievances",
+      "phones": [
+        "011-23386447",
+        "011-23401479"
+      ],
+      "emails": [],
+      "address": "DARPG, New Delhi",
+      "portalUrl": "https://pgportal.gov.in/",
+      "filingWindowNote": {
+        "en": "No filing fee; email complaints are not accepted on CPGRAMS.",
+        "gu": "કોઈ ફી નથી; ઈમેલ દ્વારા ફરિયાદ સ્વીકારાતી નથી.",
+        "hi": "कोई शुल्क नहीं; ईमेल द्वारा शिकायत स्वीकार नहीं की जाती।"
+      },
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceRef": "Blueprint p6"
+    },
+    {
+      "id": "ngt-wzb",
+      "level": "central",
+      "department": "ngt",
+      "designation": {
+        "en": "NGT Western Zonal Bench (covers Gujarat)",
+        "gu": "નેશનલ ગ્રીન ટ્રિબ્યુનલ (પશ્ચિમ ઝોનલ બેંચ, પુણે)",
+        "hi": "राष्ट्रीय हरित अधिकरण (पश्चिमी ज़ोनल बेंच, पुणे)"
+      },
+      "officeName": "National Green Tribunal — Western Zone",
+      "phones": [
+        "020-26056020",
+        "020-26140448"
+      ],
+      "emails": [
+        "ngt-pune@gov.in"
+      ],
+      "address": "New Admin Bldg, B-Wing, 1st Flr, Opp. Council Hall, Camp, Pune - 411001",
+      "portalUrl": "https://www.greentribunal.gov.in/",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "needs_review",
+      "verificationNote": "Confirm current registry desk extension before courier dispatch.",
+      "sourceRef": "Blueprint p7 (secondary)"
+    },
+    {
+      "id": "paryavaran-mitra",
+      "level": "ngo",
+      "department": "ngo",
+      "designation": {
+        "en": "Paryavaran Mitra Legal & Advocacy Desk",
+        "gu": "પર્યાવરણ મિત્ર કાનૂની અને માર્ગદર્શન ડેસ્ક",
+        "hi": "पर्यावरण मित्र कानूनी एवं मार्गदर्शन डेस्क"
+      },
+      "officeName": "Paryavaran Mitra HQ, Ahmedabad",
+      "phones": [
+        "+91 97148 39280",
+        "+91 94271 73787",
+        "+91 79 4895 0365"
+      ],
+      "whatsapp": "+91 97148 39280",
+      "emails": [
+        "paryavaranmitra@yahoo.com"
+      ],
+      "address": "502, Raj Avenue, Bhaikakanagar, Thaltej, Ahmedabad - 380059",
+      "portalUrl": "https://paryavaranmitra.org.in/",
+      "acceptsAnonymous": true,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceRef": "Blueprint p6"
+    },
+    {
+      "phones": [
+        "0265-2354850"
+      ],
+      "emails": [
+        "ro-gpcb-vado@gujarat.gov.in"
+      ],
+      "address": "GERI Compound, Race Course Rd - 390007",
+      "acceptsAnonymous": true,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "verified",
+      "id": "gpcb-ro-vadodara",
+      "level": "district",
+      "department": "gpcb-ro",
+      "districtId": "gj-vadodara",
+      "designation": {
+        "en": "GPCB Regional Office (Vadodara)",
+        "gu": "GPCB પ્રાદેશિક કચેરી (વડોદરા)",
+        "hi": "GPCB क्षेत्रीय कार्यालय (वडोदरा)"
+      },
+      "officeName": "Gujarat Pollution Control Board — RO Vadodara",
+      "sourceRef": "Blueprint p6"
+    },
+    {
+      "phones": [
+        "0261-2442696"
+      ],
+      "emails": [
+        "gpcb-sur@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": true,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "needs_review",
+      "id": "gpcb-ro-surat",
+      "level": "district",
+      "department": "gpcb-ro",
+      "districtId": "gj-surat",
+      "designation": {
+        "en": "GPCB Regional Office (Surat)",
+        "gu": "GPCB પ્રાદેશિક કચેરી (સુરત)",
+        "hi": "GPCB क्षेत्रीय कार्यालय (सूरत)"
+      },
+      "officeName": "Gujarat Pollution Control Board — RO Surat",
+      "sourceRef": "Blueprint p6",
+      "verificationNote": "Confirm current email before sending."
+    },
+    {
+      "phones": [
+        "0281-2474524"
+      ],
+      "emails": [
+        "ro-gpcb-rajk@gujarat.gov.in"
+      ],
+      "address": "Race Course Ring Rd, Rajkot - 360001",
+      "acceptsAnonymous": true,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "verified",
+      "id": "gpcb-ro-rajkot",
+      "level": "district",
+      "department": "gpcb-ro",
+      "districtId": "gj-rajkot",
+      "designation": {
+        "en": "GPCB Regional Office (Rajkot)",
+        "gu": "GPCB પ્રાદેશિક કચેરી (રાજકોટ)",
+        "hi": "GPCB क्षेत्रीय कार्यालय (राजकोट)"
+      },
+      "officeName": "Gujarat Pollution Control Board — RO Rajkot",
+      "sourceRef": "Blueprint p6"
+    },
+    {
+      "phones": [
+        "079-23257201"
+      ],
+      "emails": [
+        "water@gujarat.gov.in"
+      ],
+      "address": "Sardar Bhavan, Sachivalaya, Gandhinagar",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "needs_review",
+      "id": "nwrws",
+      "level": "state",
+      "department": "water-resources",
+      "designation": {
+        "en": "Narmada & Water Resources Department (NWRWS)",
+        "gu": "નર્મદા અને જળસંપત્તિ વિભાગ (NWRWS)",
+        "hi": "नर्मदा एवं जल संसाधन विभाग (NWRWS)"
+      },
+      "officeName": "Sachivalaya, Gandhinagar",
+      "verificationNote": "Secondary source; confirm phone, email and block number.",
+      "sourceRef": "Blueprint p6 (secondary)"
+    }
+  ]
+}

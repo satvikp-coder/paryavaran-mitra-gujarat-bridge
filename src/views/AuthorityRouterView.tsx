@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   Check,
   ChevronDown,
@@ -8,19 +8,22 @@ import {
   Shield,
 } from 'lucide-react';
 import { AuthorityCard } from '../components/AuthorityCard';
+import { DataGate, DataPending } from '../components/DataStates';
 import { FlagOutdatedModal } from '../components/FlagOutdatedModal';
 import { IssueIcon } from '../components/IssueIcon';
 import { WorkspaceBanner } from '../components/WorkspaceBanner';
 import { useLanguage } from '../context/LanguageContext';
-import { ISSUE_CATEGORIES } from '../data/issues';
+import { useData } from '../hooks/useData';
 import type {
   AppRoute,
   AuthorityRecord,
   CivicContextDraft,
 } from '../types/app';
 import {
+  getIssueCategories,
   getOrderedDistricts,
   lookupByPincode,
+  lookupPincode,
   resolveEscalationLadder,
 } from '../utils/routingEngine';
 
@@ -45,7 +48,7 @@ const ROUTER_COPY = {
     otherGroupLabel: 'Other Gujarat Districts (Portal Fallback)',
     talukaLabel: 'Taluka / Zone',
     talukaAllOption: 'All / District-wide',
-    talukaNotMapped: 'Local taluka directory coming soon — showing verified Collectorate & state offices.',
+    talukaNotMapped: 'Local taluka directory coming soon — showing the Collectorate portal & verified state offices.',
     villageLabel: 'Village / Ward (optional)',
     villagePlaceholder: 'e.g., Ranjitnagar, Vatva, or Thaltej',
     pinLabel: 'Enter 6-digit PIN code',
@@ -156,7 +159,19 @@ const ROUTER_COPY = {
   },
 };
 
-export function AuthorityRouterView({
+export function AuthorityRouterView(props: AuthorityRouterViewProps) {
+  const core = useData();
+  if (!core.ready) {
+    return (
+      <div className="mx-auto min-h-[60vh] max-w-6xl px-5 py-8 sm:px-8 sm:py-12 lg:px-10">
+        <DataGate state={core}>{null}</DataGate>
+      </div>
+    );
+  }
+  return <RouterWorkspace {...props} />;
+}
+
+function RouterWorkspace({
   initialContext,
   onSelectContext,
   onNavigate,
@@ -164,7 +179,20 @@ export function AuthorityRouterView({
   const { language, t } = useLanguage();
   const copy = ROUTER_COPY[language];
 
-  const orderedDistricts = useMemo(() => getOrderedDistricts(), []);
+  const [lookupMode, setLookupMode] = useState<'browse' | 'pin'>('browse');
+  const [districtId, setDistrictId] = useState<string>(
+    initialContext?.districtId || 'gj-panchmahal'
+  );
+  const [pinInput, setPinInput] = useState<string>(initialContext?.pincode || '');
+
+  // Load only the selected district (and the one a typed PIN points to).
+  const pinEntry = lookupMode === 'pin' ? lookupPincode(pinInput) : null;
+  const known = getOrderedDistricts();
+  const shownId = known.some((d) => d.id === districtId) ? districtId : known[0].id;
+  const data = useData(pinEntry ? [shownId, pinEntry.districtId] : [shownId]);
+  const awaitingTalukaFor = useRef<string | null>(null);
+
+  const orderedDistricts = useMemo(() => getOrderedDistricts(), [data.revision]);
   const pilotDistricts = useMemo(
     () => orderedDistricts.filter((d) => d.isPilot),
     [orderedDistricts]
@@ -174,17 +202,12 @@ export function AuthorityRouterView({
     [orderedDistricts]
   );
 
-  const [lookupMode, setLookupMode] = useState<'browse' | 'pin'>('browse');
-  const [districtId, setDistrictId] = useState<string>(
-    initialContext?.districtId || 'gj-panchmahal'
-  );
   const [talukaId, setTalukaId] = useState<string>(
     initialContext?.talukaId || 'halol'
   );
   const [villageName, setVillageName] = useState<string>(
     initialContext?.villageName || ''
   );
-  const [pinInput, setPinInput] = useState<string>(initialContext?.pincode || '');
   const [issueCategoryId, setIssueCategoryId] = useState<string>(
     initialContext?.issueCategoryId || 'industrial-pollution'
   );
@@ -201,19 +224,15 @@ export function AuthorityRouterView({
     [orderedDistricts, districtId]
   );
 
-  const pinLookupResult = useMemo(() => {
-    const clean = pinInput.replace(/\D/g, '');
-    if (clean.length !== 6) return null;
-    return lookupByPincode(clean);
-  }, [pinInput]);
+  const pinLookupResult = useMemo(() => lookupByPincode(pinInput), [pinInput, data.revision]);
 
   // Apply instant PIN match when a valid pilot PIN is typed
   useEffect(() => {
-    if (lookupMode === 'pin' && pinLookupResult) {
-      setDistrictId(pinLookupResult.district.id);
-      setTalukaId(pinLookupResult.taluka.id);
+    if (lookupMode === 'pin' && pinEntry) {
+      setDistrictId(pinEntry.districtId);
+      setTalukaId(pinEntry.talukaId);
     }
-  }, [lookupMode, pinLookupResult]);
+  }, [lookupMode, pinEntry]);
 
   // Reset evidence checklist ticks when switching issue category
   useEffect(() => {
@@ -222,14 +241,24 @@ export function AuthorityRouterView({
 
   const resolution = useMemo(
     () => resolveEscalationLadder(districtId, issueCategoryId, talukaId || undefined),
-    [districtId, issueCategoryId, talukaId]
+    [districtId, issueCategoryId, talukaId, data.revision]
   );
 
   const handleDistrictChange = (nextId: string) => {
     setDistrictId(nextId);
     const nextDist = orderedDistricts.find((d) => d.id === nextId);
     setTalukaId(nextDist?.talukas[0]?.id ?? '');
+    // Not loaded yet: pick the first taluka once it arrives.
+    awaitingTalukaFor.current = nextDist && nextDist.talukas.length === 0 ? nextId : null;
   };
+  const districtPending = !data.ready;
+
+  useEffect(() => {
+    if (districtPending || awaitingTalukaFor.current !== districtId) return;
+    awaitingTalukaFor.current = null;
+    const first = activeDistrict.talukas[0]?.id ?? '';
+    setTalukaId((current) => current || first);
+  }, [districtPending, districtId, activeDistrict]);
 
   const handleDraftLetter = (authority: AuthorityRecord, escalationLevel: 1 | 2 | 3) => {
     const payload: CivicContextDraft = {
@@ -375,6 +404,7 @@ export function AuthorityRouterView({
                 id="router-taluka-select"
                 value={talukaId}
                 disabled={activeDistrict.talukas.length === 0}
+                aria-busy={districtPending}
                 onChange={(e) => setTalukaId(e.target.value)}
                 className="mt-1.5 w-full min-h-[48px] rounded-xl border border-[#d6ddd0] bg-[#faf9f6] px-3.5 text-sm text-[#2c362c] disabled:cursor-not-allowed disabled:bg-[#f0ebe1] disabled:text-[#4a5c4a] focus:border-[#3a5a40] focus:outline-none"
               >
@@ -385,7 +415,7 @@ export function AuthorityRouterView({
                   </option>
                 ))}
               </select>
-              {activeDistrict.talukas.length === 0 && (
+              {!districtPending && activeDistrict.talukas.length === 0 && (
                 <p className="mt-1.5 text-[11px] leading-snug text-[#4a5c4a]">
                   {copy.talukaNotMapped}
                 </p>
@@ -464,7 +494,7 @@ export function AuthorityRouterView({
               </div>
             )}
 
-            {cleanPin.length === 6 && !pinLookupResult && (
+            {cleanPin.length === 6 && !pinEntry && (
               <p className="text-xs font-medium text-[#8c4332]">{copy.pinNotFound}</p>
             )}
           </div>
@@ -512,9 +542,9 @@ export function AuthorityRouterView({
         <p className="mt-1 text-sm text-[#4a5c4a]">{copy.step2Desc}</p>
 
         <div className="mt-6 grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
-          {ISSUE_CATEGORIES.map((issue, idx) => {
+          {getIssueCategories().map((issue, idx, all) => {
             const isSelected = issue.id === issueCategoryId;
-            const isTrailing = idx === ISSUE_CATEGORIES.length - 1;
+            const isTrailing = idx === all.length - 1;
             return (
               <button
                 key={issue.id}
@@ -572,6 +602,7 @@ export function AuthorityRouterView({
       </section>
 
       {/* ── STEP 03: 3-Tier Escalation Ladder & Authority Cards ────────── */}
+      {districtPending && <DataPending state={data} className="mt-14" />}
       {resolution && (
         <section aria-labelledby="router-step3-heading" className="mt-14 border-t border-[#e2e8dd] pt-11">
           <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">

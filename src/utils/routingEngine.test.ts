@@ -1,14 +1,21 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { GUJARAT_DISTRICTS, IGOD_GUJARAT_PORTAL_URL } from '../data/districts';
-import { ISSUE_CATEGORIES } from '../data/issues';
 import {
   formatAuthorityForClipboard,
   getDistrictById,
+  getDistricts,
+  getIgodPortalUrl,
+  getIssueCategories,
   getOrderedDistricts,
   lookupByPincode,
   resolveEscalationLadder,
 } from './routingEngine';
+import { loadAllData } from './testData';
+
+await loadAllData();
+const GUJARAT_DISTRICTS = getDistricts();
+const ISSUE_CATEGORIES = getIssueCategories();
+const IGOD_GUJARAT_PORTAL_URL = getIgodPortalUrl();
 
 test('includes all 34 Gujarat districts with unique IDs and Vav-Tharad marked newly formed', () => {
   assert.equal(GUJARAT_DISTRICTS.length, 34);
@@ -111,6 +118,39 @@ test('all 7 issue categories define trilingual copy, 3 tiers, Acts, evidence che
       issue.tiers.map((t) => t.level),
       [1, 2, 3]
     );
+  }
+});
+
+test('Vadodara, Surat and Rajkot resolve their own GPCB regional office', () => {
+  for (const city of ['vadodara', 'surat', 'rajkot']) {
+    const res = resolveEscalationLadder(`gj-${city}`, 'industrial-pollution');
+    assert.deepEqual(
+      res?.tiers[0].authorities.filter((a) => a.department === 'gpcb-ro').map((a) => a.id),
+      [`gpcb-ro-${city}`]
+    );
+  }
+});
+
+test('Vav-Tharad has no borrowed portal; its fallback card points at IGOD', () => {
+  assert.equal(getDistrictById('gj-vav-tharad')?.portalUrl, null);
+  const res = resolveEscalationLadder('gj-vav-tharad', 'village-civic-infra');
+  const fallback = res?.tiers[1].authorities.find((a) => a.id === 'gj-vav-tharad-collector-fallback');
+  assert.equal(fallback?.portalUrl, IGOD_GUJARAT_PORTAL_URL);
+  assert.equal(fallback?.lastVerifiedDate, null);
+});
+
+test('Ahmedabad never offers another zone’s SDM', () => {
+  for (const taluka of getDistrictById('gj-ahmedabad')!.talukas) {
+    const res = resolveEscalationLadder('gj-ahmedabad', 'gauchar-encroachment', taluka.id);
+    for (const a of res!.tiers.flatMap((t) => t.authorities)) {
+      if (a.department === 'sdm') assert.equal(a.talukaId, taluka.id);
+    }
+  }
+});
+
+test('helplines are never cited as Acts', () => {
+  for (const issue of ISSUE_CATEGORIES) {
+    assert.ok(issue.acts.every((act) => !/helpline|CCRS/i.test(act)), issue.id);
   }
 });
 

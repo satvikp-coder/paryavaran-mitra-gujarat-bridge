@@ -104,7 +104,7 @@ function buildEnglishSection(
     'To,',
     authority.designation.en,
     authority.officeName,
-    authority.address,
+    ...(authority.address ? [authority.address] : []),
   ];
   if (authority.emails.length > 0) {
     toLines.push(`Email: ${authority.emails.join(', ')}`);
@@ -215,7 +215,7 @@ function buildGujaratiSection(
     'પ્રતિ,',
     authority.designation.gu,
     authority.officeName,
-    authority.address,
+    ...(authority.address ? [authority.address] : []),
   ];
   if (authority.emails.length > 0) {
     toLines.push(`ઈમેલ: ${authority.emails.join(', ')}`);

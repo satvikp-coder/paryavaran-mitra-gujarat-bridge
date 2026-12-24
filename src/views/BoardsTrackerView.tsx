@@ -2,11 +2,13 @@ import { useEffect, useState } from 'react';
 import { NotebookPen, Users } from 'lucide-react';
 import { BoardDirectoryTab } from '../components/BoardDirectoryTab';
 import { BoardTrackerTab } from '../components/BoardTrackerTab';
+import { DataGate } from '../components/DataStates';
 import { WorkspaceBanner } from '../components/WorkspaceBanner';
 import { useLanguage } from '../context/LanguageContext';
-import { AUTHORITIES } from '../data/authorities';
+import { useData } from '../hooks/useData';
 import type { AppRoute, BoardsSubTab, TrackedCaseRecord } from '../types/app';
 import { readTrackedCases } from '../utils/caseTracker';
+import { getCore } from '../utils/dataLoader';
 import { readStaleReports } from '../utils/staleReports';
 
 export interface BoardsTrackerViewProps {
@@ -33,9 +35,13 @@ export function BoardsTrackerView({
     setCaseCount(readTrackedCases().length);
   }, [activeSubTab]);
 
-  const needsReviewCount = AUTHORITIES.filter(
-    (a) => a.verificationStatus === 'needs_review'
-  ).length;
+  // The directory lists every record, so it also needs the district files that hold some.
+  const data = useData(
+    isDirectory
+      ? (getCore()?.meta.districts.filter((d) => d.hasAuthorities).map((d) => d.id) ?? [])
+      : []
+  );
+  const needsReviewCount = getCore()?.meta.directoryStats.needsReview ?? 0;
 
   return (
     <div className="bg-[#faf8f3]">
@@ -121,8 +127,11 @@ export function BoardsTrackerView({
             </span>
           </div>
 
+          {/* The tracker is on-device data: never hide it behind a directory download. */}
           {isDirectory ? (
-            <BoardDirectoryTab onFlagsChange={setFlagCount} />
+            <DataGate state={data}>
+              <BoardDirectoryTab onFlagsChange={setFlagCount} />
+            </DataGate>
           ) : (
             <BoardTrackerTab
               onNavigate={onNavigate}

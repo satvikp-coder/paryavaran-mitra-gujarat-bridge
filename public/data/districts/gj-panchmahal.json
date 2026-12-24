@@ -1,0 +1,763 @@
+{
+  "id": "gj-panchmahal",
+  "talukas": [
+    {
+      "id": "godhra",
+      "name": {
+        "en": "Godhra (Rural & City)",
+        "gu": "ગોધરા (ગ્રામ્ય અને શહેર)",
+        "hi": "गोधरा (ग्रामीण और शहर)"
+      },
+      "type": "prant",
+      "pincodes": [
+        "389001"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "civil-lines",
+          "name": {
+            "en": "Civil Lines",
+            "gu": "સિવિલ લાઇન્સ",
+            "hi": "सिविल लाइन्स"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kankanpur",
+          "name": {
+            "en": "Kankanpur",
+            "gu": "કાંકણપુર",
+            "hi": "कांकणपुर"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "vavdi-buzarg",
+          "name": {
+            "en": "Vavdi Buzarg",
+            "gu": "વાવડી બુઝર્ગ",
+            "hi": "वावडी बुज़र्ग"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhamaiya",
+          "name": {
+            "en": "Bhamaiya",
+            "gu": "ભામૈયા",
+            "hi": "भामैया"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "halol",
+      "name": {
+        "en": "Halol",
+        "gu": "હાલોલ",
+        "hi": "हालोल"
+      },
+      "type": "prant",
+      "pincodes": [
+        "389350",
+        "389360"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "ranjitnagar",
+          "name": {
+            "en": "Ranjitnagar",
+            "gu": "રણજીતનગર",
+            "hi": "रंजीत नगर"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "gidc-halol",
+          "name": {
+            "en": "GIDC Halol",
+            "gu": "GIDC હાલોલ",
+            "hi": "GIDC हालोल"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "champaner",
+          "name": {
+            "en": "Champaner",
+            "gu": "ચાંપાનેર",
+            "hi": "चांपानेर"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kanjari",
+          "name": {
+            "en": "Kanjari",
+            "gu": "કંજરી",
+            "hi": "कंजरी"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "pavagadh",
+          "name": {
+            "en": "Pavagadh",
+            "gu": "પાવાગઢ",
+            "hi": "पावागढ़"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "kalol-pan",
+      "name": {
+        "en": "Kalol",
+        "gu": "કાલોલ",
+        "hi": "कालोल"
+      },
+      "type": "rural",
+      "pincodes": [
+        "389330"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "derol",
+          "name": {
+            "en": "Derol",
+            "gu": "ડેરોલ",
+            "hi": "डेरोल"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "vejalpur",
+          "name": {
+            "en": "Vejalpur",
+            "gu": "વેજલપુર",
+            "hi": "वेजलपुर"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "delol",
+          "name": {
+            "en": "Delol",
+            "gu": "દેલોલ",
+            "hi": "देलोल"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "adadra",
+          "name": {
+            "en": "Adadra",
+            "gu": "અડાદરા",
+            "hi": "अडादरा"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "jambughoda",
+      "name": {
+        "en": "Jambughoda",
+        "gu": "જાંબુઘોડા",
+        "hi": "जांबुघोडा"
+      },
+      "type": "rural",
+      "pincodes": [
+        "389390"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "shivrajpur",
+          "name": {
+            "en": "Shivrajpur",
+            "gu": "શિવરાજપુર",
+            "hi": "शिवराजपुर"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotvad",
+          "name": {
+            "en": "Jotvad",
+            "gu": "જોટવડ",
+            "hi": "जोटवड"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "chalet",
+          "name": {
+            "en": "Chalet",
+            "gu": "ચલેટ",
+            "hi": "चलेट"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhat",
+          "name": {
+            "en": "Bhat",
+            "gu": "ભાટ",
+            "hi": "भाट"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "shahera",
+      "name": {
+        "en": "Shahera (Shehra)",
+        "gu": "શહેરા",
+        "hi": "शहरा"
+      },
+      "type": "prant",
+      "pincodes": [
+        "389210"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "morangar",
+          "name": {
+            "en": "Morangar",
+            "gu": "મોરંગર",
+            "hi": "मोरंगर"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "morva-rena",
+          "name": {
+            "en": "Morva Rena",
+            "gu": "મોરવા રેણા",
+            "hi": "मोरवा रेणा"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tadva",
+          "name": {
+            "en": "Tadva",
+            "gu": "તાડવા",
+            "hi": "ताडवा"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "boriavi",
+          "name": {
+            "en": "Boriavi",
+            "gu": "બોરીઆવી",
+            "hi": "बोरीआवी"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "morva-hadaf",
+      "name": {
+        "en": "Morva Hadaf",
+        "gu": "મોરવા હડફ",
+        "hi": "मोरवा हडफ"
+      },
+      "type": "rural",
+      "pincodes": [
+        "389115"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "saliya",
+          "name": {
+            "en": "Saliya",
+            "gu": "સાલીયા",
+            "hi": "सालिया"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khadpa",
+          "name": {
+            "en": "Khadpa",
+            "gu": "ખાડપા",
+            "hi": "खाडपा"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "santrod",
+          "name": {
+            "en": "Santrod",
+            "gu": "સંતરોડ",
+            "hi": "संतरोड"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "rasulpur",
+          "name": {
+            "en": "Rasulpur",
+            "gu": "રસુલપુર",
+            "hi": "रसूलपुर"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "ghoghamba",
+      "name": {
+        "en": "Ghoghamba",
+        "gu": "ઘોઘંબા",
+        "hi": "घोघंबा"
+      },
+      "type": "rural",
+      "pincodes": [
+        "389365"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "rajgadh",
+          "name": {
+            "en": "Rajgadh",
+            "gu": "રાજગઢ",
+            "hi": "राजगढ़"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "damavav",
+          "name": {
+            "en": "Damavav",
+            "gu": "દામાવાવ",
+            "hi": "दामावाव"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dudhpur",
+          "name": {
+            "en": "Dudhpur",
+            "gu": "દૂધપુર",
+            "hi": "दूधपुर"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "golvav",
+          "name": {
+            "en": "Golvav",
+            "gu": "ગોલવાવ",
+            "hi": "गोलवाव"
+          },
+          "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    }
+  ],
+  "authorities": [
+    {
+      "id": "pan-collector",
+      "level": "district",
+      "department": "collector",
+      "districtId": "gj-panchmahal",
+      "designation": {
+        "en": "District Collector & District Magistrate",
+        "gu": "જિલ્લા કલેક્ટર અને જિલ્લા મેજિસ્ટ્રેટ",
+        "hi": "ज़िला कलेक्टर एवं ज़िला मजिस्ट्रेट"
+      },
+      "officeName": "Panchmahal Collectorate, Godhra",
+      "phones": [
+        "02672-242800",
+        "02672-242450"
+      ],
+      "emails": [
+        "collector-pan@gujarat.gov.in",
+        "rdc-pan@gujarat.gov.in"
+      ],
+      "address": "Jilla Seva Sadan-1, Civil Lines Rd, Godhra - 389001",
+      "portalUrl": "https://panchmahals.nic.in/about-district/whos-who/",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceRef": "Blueprint p7"
+    },
+    {
+      "id": "pan-ddo",
+      "level": "district",
+      "department": "ddo",
+      "districtId": "gj-panchmahal",
+      "designation": {
+        "en": "District Development Officer (DDO)",
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO)",
+        "hi": "ज़िला विकास अधिकारी (DDO)"
+      },
+      "officeName": "Panchmahal District Panchayat",
+      "phones": [
+        "02672-253377"
+      ],
+      "emails": [
+        "ddo-pan@gujarat.gov.in"
+      ],
+      "address": "District Panchayat & SP Office, Godhra",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "needs_review",
+      "verificationNote": "Confirm landline after recent district panchayat directory update.",
+      "sourceRef": "Blueprint p7"
+    },
+    {
+      "id": "pan-sp",
+      "level": "district",
+      "department": "sp-police",
+      "districtId": "gj-panchmahal",
+      "designation": {
+        "en": "Superintendent of Police (SP Panchmahal)",
+        "gu": "જિલ્લા પોલીસ અધિક્ષક (SP પંચમહાલ)",
+        "hi": "पुलिस अधीक्षक (SP पंचमहल)"
+      },
+      "officeName": "SP Office, Panchmahal",
+      "phones": [
+        "02672-242504"
+      ],
+      "emails": [
+        "sp-pan@gujarat.gov.in"
+      ],
+      "address": "District Panchayat & SP Office, Godhra",
+      "portalUrl": "https://sppanchmahal.gipl.in/address",
+      "acceptsAnonymous": true,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceRef": "Blueprint p7"
+    },
+    {
+      "id": "pan-gpcb-ro",
+      "level": "district",
+      "department": "gpcb-ro",
+      "districtId": "gj-panchmahal",
+      "designation": {
+        "en": "GPCB Regional Office (Godhra)",
+        "gu": "GPCB પ્રાદેશિક કચેરી (ગોધરા)",
+        "hi": "GPCB क्षेत्रीय कार्यालय (गोधरा)"
+      },
+      "officeName": "Gujarat Pollution Control Board — RO Godhra",
+      "phones": [
+        "02672-245869",
+        "02672-245996"
+      ],
+      "emails": [
+        "ro-gpcb-godh@gujarat.gov.in"
+      ],
+      "address": "20 Haideri Soc., Civil Lines, Godhra",
+      "acceptsAnonymous": true,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "needs_review",
+      "verificationNote": "Confirm active office: Civil Lines Godhra vs Plot 1403 GIDC Halol",
+      "sourceRef": "Blueprint p7"
+    },
+    {
+      "id": "pan-mam-godhra",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "districtId": "gj-panchmahal",
+      "talukaId": "godhra",
+      "designation": {
+        "en": "Mamlatdar, Godhra",
+        "gu": "મામલતદાર, ગોધરા",
+        "hi": "मामलातदार, गोधरा"
+      },
+      "officeName": "Mamlatdar Office, Godhra Taluka",
+      "phones": [
+        "02672-242942"
+      ],
+      "emails": [
+        "mam-godhra@gujarat.gov.in"
+      ],
+      "address": "Taluka Seva Sadan, Opp. District Court, Godhra",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceRef": "Blueprint p7"
+    },
+    {
+      "id": "pan-sdm-godhra",
+      "level": "taluka",
+      "department": "sdm",
+      "districtId": "gj-panchmahal",
+      "talukaId": "godhra",
+      "designation": {
+        "en": "Sub-Divisional Magistrate (Prant), Godhra",
+        "gu": "પ્રાંત અધિકારી (SDM), ગોધરા",
+        "hi": "उप-विभागीय मजिस्ट्रेट (SDM), गोधरा"
+      },
+      "officeName": "Prant Office, Godhra",
+      "phones": [
+        "02672-242939"
+      ],
+      "emails": [
+        "po-pan@gujarat.gov.in"
+      ],
+      "address": "Taluka Seva Sadan, Opp. District Court, Godhra",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceRef": "Blueprint p7"
+    },
+    {
+      "id": "pan-mam-halol",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "districtId": "gj-panchmahal",
+      "talukaId": "halol",
+      "designation": {
+        "en": "Mamlatdar, Halol",
+        "gu": "મામલતદાર, હાલોલ",
+        "hi": "मामलातदार, हालोल"
+      },
+      "officeName": "Mamlatdar Office, Halol Taluka",
+      "phones": [
+        "02672-221066"
+      ],
+      "emails": [
+        "mam-halol@gujarat.gov.in"
+      ],
+      "address": "Prant & Mamlatdar Office, Halol",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceRef": "Blueprint p7"
+    },
+    {
+      "id": "pan-sdm-halol",
+      "level": "taluka",
+      "department": "sdm",
+      "districtId": "gj-panchmahal",
+      "talukaId": "halol",
+      "designation": {
+        "en": "Sub-Divisional Magistrate (Prant), Halol",
+        "gu": "પ્રાંત અધિકારી (SDM), હાલોલ",
+        "hi": "उप-विभागीय मजिस्ट्रेट (SDM), हालोल"
+      },
+      "officeName": "Prant Office, Halol",
+      "phones": [
+        "02676-220277"
+      ],
+      "emails": [
+        "go-hal-pan@gujarat.gov.in"
+      ],
+      "address": "Prant & Mamlatdar Office, Halol",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceRef": "Blueprint p7"
+    },
+    {
+      "id": "pan-mam-kalol",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "districtId": "gj-panchmahal",
+      "talukaId": "kalol-pan",
+      "designation": {
+        "en": "Mamlatdar, Kalol",
+        "gu": "મામલતદાર, કાલોલ",
+        "hi": "मामलातदार, कालोल"
+      },
+      "officeName": "Mamlatdar Office, Kalol (Panchmahal)",
+      "phones": [
+        "02672-235339"
+      ],
+      "emails": [
+        "mam-kaalol@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar Office, Kalol",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceRef": "Blueprint p7"
+    },
+    {
+      "id": "pan-mam-jambughoda",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "districtId": "gj-panchmahal",
+      "talukaId": "jambughoda",
+      "designation": {
+        "en": "Mamlatdar, Jambughoda",
+        "gu": "મામલતદાર, જાંબુઘોડા",
+        "hi": "मामलातदार, जांबुघोडा"
+      },
+      "officeName": "Mamlatdar Office, Jambughoda Taluka",
+      "phones": [
+        "02676-241231"
+      ],
+      "emails": [
+        "mam-jambughoda@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar Office, Jambughoda",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceRef": "Blueprint p7"
+    },
+    {
+      "id": "pan-mam-shahera",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "districtId": "gj-panchmahal",
+      "talukaId": "shahera",
+      "designation": {
+        "en": "Mamlatdar, Shahera",
+        "gu": "મામલતદાર, શહેરા",
+        "hi": "मामलातदार, शहरा"
+      },
+      "officeName": "Mamlatdar Office, Shahera Taluka",
+      "phones": [
+        "02670-226228"
+      ],
+      "emails": [
+        "mam-shahera@gujarat.gov.in"
+      ],
+      "address": "Prant & Mamlatdar Office, Shehra",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceRef": "Blueprint p7"
+    },
+    {
+      "id": "pan-sdm-shahera",
+      "level": "taluka",
+      "department": "sdm",
+      "districtId": "gj-panchmahal",
+      "talukaId": "shahera",
+      "designation": {
+        "en": "Sub-Divisional Magistrate (Prant), Shahera",
+        "gu": "પ્રાંત અધિકારી (SDM), શહેરા",
+        "hi": "उप-विभागीय मजिस्ट्रेट (SDM), शहरा"
+      },
+      "officeName": "Prant Office, Shahera",
+      "phones": [
+        "02670-226028"
+      ],
+      "emails": [
+        "sdm-shr-pan@gujarat.gov.in"
+      ],
+      "address": "Prant & Mamlatdar Office, Shehra",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceRef": "Blueprint p7"
+    },
+    {
+      "id": "pan-mam-morva-hadaf",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "districtId": "gj-panchmahal",
+      "talukaId": "morva-hadaf",
+      "designation": {
+        "en": "Mamlatdar, Morva Hadaf",
+        "gu": "મામલતદાર, મોરવા હડફ",
+        "hi": "मामलातदार, मोरवा हडफ"
+      },
+      "officeName": "Mamlatdar Office, Morva Hadaf Taluka",
+      "phones": [],
+      "emails": [
+        "mam-morva@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar Office, Morva Hadaf",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "needs_review",
+      "verificationNote": "Direct landline not yet verified — email or visit the Mamlatdar office.",
+      "sourceRef": "Blueprint p7"
+    },
+    {
+      "id": "pan-mam-ghoghamba",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "districtId": "gj-panchmahal",
+      "talukaId": "ghoghamba",
+      "designation": {
+        "en": "Mamlatdar, Ghoghamba",
+        "gu": "મામલતદાર, ઘોઘંબા",
+        "hi": "मामलातदार, घोघंबा"
+      },
+      "officeName": "Mamlatdar Office, Ghoghamba Taluka",
+      "phones": [
+        "02678-244617"
+      ],
+      "emails": [
+        "mam-ghoghamba@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar Office, Ghoghamba",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceRef": "Blueprint p7"
+    }
+  ]
+}

@@ -15,7 +15,10 @@ import {
   saveTrackedCase,
   TRACKED_CASES_STORAGE_KEY,
 } from './caseTracker';
+import { loadAllData } from './testData';
 import type { ComplaintFormValues } from '../types/app';
+
+await loadAllData();
 
 const BASE_VALUES: ComplaintFormValues = {
   applicantName: 'Rameshbhai Patel',

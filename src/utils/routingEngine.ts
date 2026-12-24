@@ -1,13 +1,40 @@
-import { AUTHORITIES } from '../data/authorities';
-import { GUJARAT_DISTRICTS, IGOD_GUJARAT_PORTAL_URL } from '../data/districts';
-import { ISSUE_CATEGORIES } from '../data/issues';
+import { getCore, getDistrictData } from './dataLoader';
 import type {
   AuthorityRecord,
   DistrictRecord,
   IssueCategoryRecord,
   IssueTierRecord,
+  PincodeEntry,
   TalukaRecord,
 } from '../types/app';
+
+// All getters read the dataLoader cache; callers load it first (see hooks/useData).
+
+export function getIgodPortalUrl(): string {
+  return getCore()?.meta.igodPortalUrl ?? '';
+}
+
+/** Every district in index order. `talukas` is empty until that district is loaded. */
+export function getDistricts(): DistrictRecord[] {
+  return (getCore()?.meta.districts ?? []).map((meta) => ({
+    ...meta,
+    talukas: getDistrictData(meta.id)?.talukas ?? [],
+  }));
+}
+
+export function getIssueCategories(): IssueCategoryRecord[] {
+  return getCore()?.issues ?? [];
+}
+
+/** State records plus the records of every district loaded so far. */
+export function getAllAuthorities(): AuthorityRecord[] {
+  const core = getCore();
+  if (!core) return [];
+  return [
+    ...core.stateAuthorities,
+    ...core.meta.districts.flatMap((d) => getDistrictData(d.id)?.authorities ?? []),
+  ];
+}
 
 export interface PincodeLookupResult {
   district: DistrictRecord;
@@ -33,8 +60,9 @@ export interface EscalationResolution {
  * followed by remaining districts sorted alphabetically by English name.
  */
 export function getOrderedDistricts(): DistrictRecord[] {
-  const pilots = GUJARAT_DISTRICTS.filter((d) => d.isPilot);
-  const others = GUJARAT_DISTRICTS.filter((d) => !d.isPilot).sort((a, b) =>
+  const districts = getDistricts();
+  const pilots = districts.filter((d) => d.isPilot);
+  const others = districts.filter((d) => !d.isPilot).sort((a, b) =>
     a.name.en.localeCompare(b.name.en)
   );
   return [...pilots, ...others];
@@ -42,37 +70,39 @@ export function getOrderedDistricts(): DistrictRecord[] {
 
 export function getDistrictById(id?: string): DistrictRecord | undefined {
   if (!id) return undefined;
-  return GUJARAT_DISTRICTS.find((d) => d.id === id);
+  return getDistricts().find((d) => d.id === id);
 }
 
 export function getIssueById(id?: string): IssueCategoryRecord | undefined {
   if (!id) return undefined;
-  return ISSUE_CATEGORIES.find((i) => i.id === id);
+  return getIssueCategories().find((i) => i.id === id);
 }
 
 export function getAuthorityById(id?: string): AuthorityRecord | undefined {
   if (!id) return undefined;
-  return AUTHORITIES.find((a) => a.id === id);
+  return getAllAuthorities().find((a) => a.id === id);
 }
 
-/**
- * Looks up a 6-digit Indian PIN code against all pilot talukas/zones.
- * Returns null if invalid or not yet mapped in pilot records.
- */
-export function lookupByPincode(rawInput: string): PincodeLookupResult | null {
+/** Index-only PIN match; needs no district file. */
+export function lookupPincode(rawInput: string): PincodeEntry | null {
   const pin = rawInput.replace(/\D/g, '').trim();
   if (pin.length !== 6) {
     return null;
   }
+  return getCore()?.pincodes[pin] ?? null;
+}
 
-  for (const district of GUJARAT_DISTRICTS) {
-    for (const taluka of district.talukas) {
-      if (taluka.pincodes.includes(pin)) {
-        return { district, taluka, matchedPincode: pin };
-      }
-    }
-  }
-  return null;
+/**
+ * Full PIN match with district and taluka records.
+ * Returns null if unmapped, or if that district is not loaded yet.
+ */
+export function lookupByPincode(rawInput: string): PincodeLookupResult | null {
+  const entry = lookupPincode(rawInput);
+  if (!entry) return null;
+  const district = getDistrictById(entry.districtId);
+  const taluka = district?.talukas.find((t) => t.id === entry.talukaId);
+  if (!district || !taluka) return null;
+  return { district, taluka, matchedPincode: rawInput.replace(/\D/g, '') };
 }
 
 /**
@@ -94,14 +124,14 @@ export function buildDistrictCollectorFallback(district: DistrictRecord): Author
     phones: [],
     emails: [],
     address: `District Headquarters: ${district.hq}, Gujarat. Open official portal or IGOD directory for live contacts.`,
-    portalUrl: district.portalUrl,
+    portalUrl: district.portalUrl ?? getIgodPortalUrl(),
     filingWindowNote: {
-      en: `Also browse verified Gujarat statewide directory: ${IGOD_GUJARAT_PORTAL_URL}`,
-      gu: `ગુજરાતની ૩૪ જિલ્લાની સત્તાવાર ડિરેક્ટરી જુઓ: ${IGOD_GUJARAT_PORTAL_URL}`,
-      hi: `गुजरात की आधिकारिक 34-ज़िला डायरेक्टरी देखें: ${IGOD_GUJARAT_PORTAL_URL}`,
+      en: `Also browse verified Gujarat statewide directory: ${getIgodPortalUrl()}`,
+      gu: `ગુજરાતની ૩૪ જિલ્લાની સત્તાવાર ડિરેક્ટરી જુઓ: ${getIgodPortalUrl()}`,
+      hi: `गुजरात की आधिकारिक 34-ज़िला डायरेक्टरी देखें: ${getIgodPortalUrl()}`,
     },
     acceptsAnonymous: false,
-    lastVerifiedDate: '2026-04',
+    lastVerifiedDate: null,
     verificationStatus: 'needs_review',
     verificationNote: 'Pilot expansion district — verify local taluka phone/email on official district portal.',
   };
@@ -122,24 +152,27 @@ function matchAuthoritiesForDepartment(
     deptKey === 'ngt' ||
     deptKey === 'ngo'
   ) {
-    return AUTHORITIES.filter((a) => a.department === deptKey);
+    return (getCore()?.stateAuthorities ?? []).filter(
+      (a) => a.department === deptKey && !a.districtId
+    );
   }
 
-  // Non-pilot district fallback: map collector/revenue/municipal/regional requests to Collectorate fallback.
-  if (!district.isPilot) {
+  // The district's own records: its file, plus state-file entries scoped to it (GPCB ROs).
+  const districtPool = [
+    ...(getDistrictData(district.id)?.authorities ?? []),
+    ...(getCore()?.stateAuthorities ?? []).filter((a) => a.districtId === district.id),
+  ].filter((a) => a.department === deptKey);
+
+  // Non-pilot fallback: map collector/revenue/regional requests to official portals.
+  if (!district.isPilot && districtPool.length === 0) {
     if (deptKey === 'collector' || deptKey === 'sdm' || deptKey === 'mamlatdar' || deptKey === 'ddo') {
       return [buildDistrictCollectorFallback(district)];
     }
     if (deptKey === 'gpcb-ro') {
-      return AUTHORITIES.filter((a) => a.id === 'gpcb-ho');
+      return (getCore()?.stateAuthorities ?? []).filter((a) => a.id === 'gpcb-ho');
     }
     return [];
   }
-
-  // Pilot district matching
-  const districtPool = AUTHORITIES.filter(
-    (a) => a.districtId === district.id && a.department === deptKey
-  );
 
   if (districtPool.length === 0) {
     return [];
@@ -149,6 +182,11 @@ function matchAuthoritiesForDepartment(
     const exactTalukaMatches = districtPool.filter((a) => a.talukaId === taluka.id);
     if (exactTalukaMatches.length > 0) {
       return exactTalukaMatches;
+    }
+
+    // Ahmedabad's Prant offices are listed per zone; never offer another zone's SDM.
+    if (deptKey === 'sdm' && district.id === 'gj-ahmedabad') {
+      return [];
     }
 
     // For Ahmedabad East/West zones, reuse AMC Urban civic desk & Noise nodal officer cleanly
@@ -178,7 +216,7 @@ export function resolveEscalationLadder(
 ): EscalationResolution | null {
   const district = getDistrictById(districtId);
   const issue = getIssueById(issueCategoryId);
-  if (!district || !issue) {
+  if (!district || !issue || !getDistrictData(district.id)) {
     return null;
   }
 
@@ -237,7 +275,9 @@ export function formatAuthorityForClipboard(
   if (authority.emails.length > 0) {
     lines.push(`Email: ${authority.emails.join(', ')}`);
   }
-  lines.push(`Address: ${authority.address}`);
+  if (authority.address) {
+    lines.push(`Address: ${authority.address}`);
+  }
   if (authority.portalUrl) {
     lines.push(`Portal: ${authority.portalUrl}`);
   }
