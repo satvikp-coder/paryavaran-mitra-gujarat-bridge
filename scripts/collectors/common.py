@@ -76,13 +76,13 @@ def title(s):
     return clean(s).title()
 
 
-def pdf_text(url, name):
+def pdf_text(url, name, mode='-layout'):
     pdf = os.path.join(WEB, 'pdf', name + '.pdf')
     if not os.path.exists(pdf):
         os.makedirs(os.path.dirname(pdf), exist_ok=True)
         download(url, pdf, '90').check_returncode()
     assert open(pdf, 'rb').read(4) == b'%PDF', url
-    return subprocess.run(['pdftotext', '-layout', '-enc', 'UTF-8', pdf, '-'], capture_output=True, check=True).stdout.decode('utf-8')
+    return subprocess.run(['pdftotext', mode, '-enc', 'UTF-8', pdf, '-'], capture_output=True, check=True).stdout.decode('utf-8')
 
 
 def pdf_links(url):
@@ -98,8 +98,14 @@ def add_village(tid, src, en=None, gu=None):
         en = title(en)
     if gu:
         gu = re.sub(r'(?<=[\u0A85-\u0ACD])૫|૫(?=[\u0A85-\u0ACD])', 'પ', clean(gu))  # digit 5 typed for PA
+    if gu:
+        gu = re.sub(r'\s*\(?પં\.\s*સ\.?\)?$', '', gu)  # "taluka panchayat" suffix, not part of the name
+    if re.search('નગરપાલ', gu or '') or re.search(r'\(M\)$', en or ''):
+        return  # a municipality, not a village
     if (en or '').lower() in ('total', 'kul') or gu in ('કુલ', 'ટોટલ'):
         return  # summary row of the source table
+    if (en or '').lower() in ('mobail', 'mobile', 'name(eng.)', 'name') or gu in ('મોબાઇલ', 'મોબાઈલ'):
+        return  # column header caught as a row
     if not (en or gu) or len(en or gu) < 2 or re.fullmatch(r'[\W\d૦-૯]+', en or gu):
         return
     if en and gu:
@@ -133,7 +139,7 @@ def phone_list(*raw):
 def misspelt_domain(email):
     """A typo on the source page could deliver a citizen's letter to a stranger; drop, never correct."""
     domain = email.split('@')[-1].lower()
-    return domain == 'gmai.com' or (bool(re.fullmatch(r'gu[a-z]*\.gov\.in', domain)) and domain not in ('gujarat.gov.in', 'guj.gov.in'))
+    return domain in ('gmai.com', 'gujarat.govt.in') or (bool(re.fullmatch(r'gu[a-z]*\.gov\.in', domain)) and domain not in ('gujarat.gov.in', 'guj.gov.in'))
 
 
 def mail(*raw):
@@ -159,12 +165,20 @@ def rec(rid, dept, level, district, designation, office, source, *, taluka=None,
     return r
 
 
+# Three letters of the slug, except where two districts would share them.
+CODES = {'gj-bhavnagar': 'bhv', 'gj-surendranagar': 'snr'}
+
+
+def district_code(district):
+    return CODES.get(district, district[3:6])
+
+
 def officer(dept, district, tid, tname, source, phones, emails, address=None, status='verified'):
     names = {'mamlatdar': ('Mamlatdar', 'મામલતદાર', 'मामलतदार', 'mam'), 'sdm': ('Prant Officer & SDM', 'પ્રાંત અધિકારી અને SDM', 'प्रांत अधिकारी एवं SDM', 'sdm'),
              'tdo': ('Taluka Development Officer (TDO)', 'તાલુકા વિકાસ અધિકારી (TDO)', 'तालुका विकास अधिकारी (TDO)', 'tdo')}
     en, gu, hi, pre = names[dept]
     office = {'mamlatdar': f'Mamlatdar Office, {tname}', 'sdm': f'Prant Office, {tname}', 'tdo': f'Taluka Panchayat, {tname}'}[dept]
-    code = district[3:6]
+    code = district_code(district)
     return rec(f'{code}-{pre}-{tid}', dept, 'taluka', district, L(f'{en}, {tname}', f'{gu}, {tname}', f'{hi}, {tname}'),
                office, source, taluka=tid, phones=phones, emails=emails, address=address, status=status)
 
@@ -173,7 +187,7 @@ def head(dept, district, dname, source, phones, emails, address=None, portal=Non
     names = {'collector': ('District Collector', 'જિલ્લા કલેક્ટર', 'ज़िला कलेक्टर', 'Collector Office'),
              'ddo': ('District Development Officer (DDO)', 'જિલ્લા વિકાસ અધિકારી (DDO)', 'ज़िला विकास अधिकारी (DDO)', 'District Panchayat')}
     en, gu, hi, office = names[dept]
-    code = district[3:6]
+    code = district_code(district)
     return rec(f'{code}-{dept}', dept, 'district', district, L(f'{en}, {dname}', f'{gu}, {dname}', f'{hi}, {dname}'),
                f'{dname} {office}', source, phones=phones, emails=emails, address=address, portal=portal, status=status)
 

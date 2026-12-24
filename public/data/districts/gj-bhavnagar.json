@@ -1,5 +1,2887 @@
 {
   "id": "gj-bhavnagar",
-  "talukas": [],
-  "authorities": []
+  "talukas": [
+    {
+      "id": "bhavnagar-city",
+      "name": {
+        "gu": "ભાવનગર શહેર",
+        "en": "Bhavnagar City",
+        "hi": "भावनगर शहेर"
+      },
+      "type": "urban",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "bhavnagar",
+      "name": {
+        "gu": "ભાવનગર",
+        "en": "Bhavnagar",
+        "hi": "भावनगर"
+      },
+      "type": "rural",
+      "pincodes": [
+        "364001"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "gariadhar",
+      "name": {
+        "gu": "ગારિયાધાર",
+        "en": "Gariadhar",
+        "hi": "गारियाधार"
+      },
+      "type": "rural",
+      "pincodes": [
+        "364505"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "ghogha",
+      "name": {
+        "gu": "ઘોઘા",
+        "en": "Ghogha",
+        "hi": "घोघा"
+      },
+      "type": "rural",
+      "pincodes": [
+        "364110"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "jesar",
+      "name": {
+        "gu": "જેસર",
+        "en": "Jesar",
+        "hi": "जेसर"
+      },
+      "type": "rural",
+      "pincodes": [
+        "364510"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "mahuva",
+      "name": {
+        "gu": "મહુવા",
+        "en": "Mahuva",
+        "hi": "महुवा"
+      },
+      "type": "rural",
+      "pincodes": [
+        "364290"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "palitana",
+      "name": {
+        "gu": "પાલીતાણા",
+        "en": "Palitana",
+        "hi": "पालीताणा"
+      },
+      "type": "rural",
+      "pincodes": [
+        "364270"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "palitana-v-bhutiya",
+          "name": {
+            "gu": "ભુતિયા",
+            "en": "Bhutiya",
+            "hi": "भुतिया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-lakhavad",
+          "name": {
+            "gu": "લાખાવાડ",
+            "en": "Lakhavad",
+            "hi": "लाखावाड"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-anida-la",
+          "name": {
+            "gu": "અનિડા (લા)",
+            "en": "Anida (La)",
+            "hi": "अनिडा (ला)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-rajapara-tha",
+          "name": {
+            "gu": "રાજપરા (ઠા)",
+            "en": "Rajapara (Tha)",
+            "hi": "राजपरा (ठा)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-medha",
+          "name": {
+            "gu": "મેઢા",
+            "en": "Medha",
+            "hi": "मेढा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-chonda",
+          "name": {
+            "gu": "ચોંડા",
+            "en": "Chonda",
+            "hi": "चोंडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-khakhariya",
+          "name": {
+            "gu": "ખાખરીયા",
+            "en": "Khakhariya",
+            "hi": "खाखरीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-vadal",
+          "name": {
+            "gu": "વડાળ",
+            "en": "Vadal",
+            "hi": "वडाळ"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-bodananes",
+          "name": {
+            "gu": "બોદાનાનેસ",
+            "en": "Bodananes",
+            "hi": "बोदानानेस"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-bhandariya",
+          "name": {
+            "gu": "ભંડારીયા",
+            "en": "Bhandariya",
+            "hi": "भंडारीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-kunbhan",
+          "name": {
+            "gu": "કુંભણ",
+            "en": "Kunbhan",
+            "hi": "कुंभण"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-moti-rajasthali",
+          "name": {
+            "gu": "મોટી રાજસ્થળી",
+            "en": "Moti Rajasthali",
+            "hi": "मोटी राजस्थळी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-valukad",
+          "name": {
+            "gu": "વાળુકડ",
+            "en": "Valukad",
+            "hi": "वाळुकड"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-vadiya",
+          "name": {
+            "gu": "વડીયા",
+            "en": "Vadiya",
+            "hi": "वडीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-garajiya",
+          "name": {
+            "gu": "ગરાજીયા",
+            "en": "Garajiya",
+            "hi": "गराजीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-panchapipala",
+          "name": {
+            "gu": "પાંચપીપળા",
+            "en": "Panchapipala",
+            "hi": "पांचपीपळा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-jamavali",
+          "name": {
+            "gu": "જામવાળી",
+            "en": "Jamavali",
+            "hi": "जामवाळी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-sagapara",
+          "name": {
+            "gu": "સગાપરા",
+            "en": "Sagapara",
+            "hi": "सगापरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-mokhadaka",
+          "name": {
+            "gu": "મોખડકા",
+            "en": "Mokhadaka",
+            "hi": "मोखडका"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-jamanavav",
+          "name": {
+            "gu": "જમણવાવ",
+            "en": "Jamanavav",
+            "hi": "जमणवाव"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-randola",
+          "name": {
+            "gu": "રંડોળા",
+            "en": "Randola",
+            "hi": "रंडोळा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-bhadavav",
+          "name": {
+            "gu": "ભાદાવાવ",
+            "en": "Bhadavav",
+            "hi": "भादावाव"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-jaliya-an",
+          "name": {
+            "gu": "જાળીયા (આં)",
+            "en": "Jaliya (An)",
+            "hi": "जाळीया (आं)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-ratanapar",
+          "name": {
+            "gu": "રતનપર",
+            "en": "Ratanapar",
+            "hi": "रतनपर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-piparadi",
+          "name": {
+            "gu": "પીપરડી",
+            "en": "Piparadi",
+            "hi": "पीपरडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-lapaliya",
+          "name": {
+            "gu": "લાપાળીયા",
+            "en": "Lapaliya",
+            "hi": "लापाळीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-nonghanavadar",
+          "name": {
+            "gu": "નોંઘણવદર",
+            "en": "Nonghanavadar",
+            "hi": "नोंघणवदर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-manavad-had",
+          "name": {
+            "gu": "માનવડ (હડ)",
+            "en": "Manavad (Had)",
+            "hi": "मानवड (हड)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-samadhiyala",
+          "name": {
+            "gu": "સમઢીયાળા",
+            "en": "Samadhiyala",
+            "hi": "समढीयाळा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-gheti",
+          "name": {
+            "gu": "ઘેટી",
+            "en": "Gheti",
+            "hi": "घेटी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-lilivav",
+          "name": {
+            "gu": "લીલીવાવ",
+            "en": "Lilivav",
+            "hi": "लीलीवाव"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-thadach",
+          "name": {
+            "gu": "ઠાડચ",
+            "en": "Thadach",
+            "hi": "ठाडच"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-dungarapur",
+          "name": {
+            "gu": "ડુંગરપુર",
+            "en": "Dungarapur",
+            "hi": "डुंगरपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-dudhala",
+          "name": {
+            "gu": "દુધાળા",
+            "en": "Dudhala",
+            "hi": "दुधाळा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-navagam",
+          "name": {
+            "gu": "નવાગામ",
+            "en": "Navagam",
+            "hi": "नवागाम"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-nanimal",
+          "name": {
+            "gu": "નાનીમાળ",
+            "en": "Nanimal",
+            "hi": "नानीमाळ"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-panderiya",
+          "name": {
+            "gu": "પાંડેરીયા",
+            "en": "Panderiya",
+            "hi": "पांडेरीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-bharatinba-ovanapur",
+          "name": {
+            "gu": "ભારાટીંબા/ ઓવનપુર",
+            "en": "Bharatinba/ Ovanapur",
+            "hi": "भाराटींबा/ ओवनपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-satananes",
+          "name": {
+            "gu": "સાતાનાનેસ",
+            "en": "Satananes",
+            "hi": "सातानानेस"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-mayadhar",
+          "name": {
+            "gu": "માયધાર",
+            "en": "Mayadhar",
+            "hi": "मायधार"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-ranaparada-khara",
+          "name": {
+            "gu": "રાણપરડા (ખારા)",
+            "en": "Ranaparada (Khara)",
+            "hi": "राणपरडा (खारा)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-nava-loinchada",
+          "name": {
+            "gu": "નવા લોઇંચડા",
+            "en": "Nava Loinchada",
+            "hi": "नवा लोइंचडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-virapur-pali",
+          "name": {
+            "gu": "વિરપુર (પાલી)",
+            "en": "Virapur (Pali)",
+            "hi": "विरपुर (पाली)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-ankolali",
+          "name": {
+            "gu": "આંકોલાળી",
+            "en": "Ankolali",
+            "hi": "आंकोलाळी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-nani-rajasthali",
+          "name": {
+            "gu": "નાની રાજસ્થળી",
+            "en": "Nani Rajasthali",
+            "hi": "नानी राजस्थळी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-senjaliya",
+          "name": {
+            "gu": "સેંજળીયા",
+            "en": "Senjaliya",
+            "hi": "सेंजळीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-kanjarada",
+          "name": {
+            "gu": "કંજરડા",
+            "en": "Kanjarada",
+            "hi": "कंजरडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-jivapur",
+          "name": {
+            "gu": "જીવાપુર",
+            "en": "Jivapur",
+            "hi": "जीवापुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-bahadurapur",
+          "name": {
+            "gu": "બહાદુરપુર",
+            "en": "Bahadurapur",
+            "hi": "बहादुरपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-nesadi",
+          "name": {
+            "gu": "નેસડી",
+            "en": "Nesadi",
+            "hi": "नेसडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-badeli",
+          "name": {
+            "gu": "બડેલી",
+            "en": "Badeli",
+            "hi": "बडेली"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-juna-lonichada",
+          "name": {
+            "gu": "જુના લોંઇચડા",
+            "en": "Juna Lonichada",
+            "hi": "जुना लोंइचडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-jaliya-am",
+          "name": {
+            "gu": "જાળીયા(અમ)",
+            "en": "Jaliya(Am)",
+            "hi": "जाळीया(अम)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-nava-sarod",
+          "name": {
+            "gu": "નવા સરોડ",
+            "en": "Nava Sarod",
+            "hi": "नवा सरोड"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-hathasani",
+          "name": {
+            "gu": "હાથસણી",
+            "en": "Hathasani",
+            "hi": "हाथसणी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-khijadiya-mo",
+          "name": {
+            "gu": "ખીજડીયા(મો)",
+            "en": "Khijadiya(Mo)",
+            "hi": "खीजडीया(मो)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-hanol",
+          "name": {
+            "gu": "હણોલ",
+            "en": "Hanol",
+            "hi": "हणोल"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-bahaduragadh",
+          "name": {
+            "gu": "બહાદુરગઢ",
+            "en": "Bahaduragadh",
+            "hi": "बहादुरगढ"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-bhundarakha",
+          "name": {
+            "gu": "ભુંડરખા",
+            "en": "Bhundarakha",
+            "hi": "भुंडरखा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-dedarada",
+          "name": {
+            "gu": "દેદરડા",
+            "en": "Dedarada",
+            "hi": "देदरडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-ganadhol",
+          "name": {
+            "gu": "ગણધોળ",
+            "en": "Ganadhol",
+            "hi": "गणधोळ"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-luvaravav",
+          "name": {
+            "gu": "લુવારવાવ",
+            "en": "Luvaravav",
+            "hi": "लुवारवाव"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-malapara",
+          "name": {
+            "gu": "માલપરા",
+            "en": "Malapara",
+            "hi": "मालपरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-mandavada",
+          "name": {
+            "gu": "માંડવડા",
+            "en": "Mandavada",
+            "hi": "मांडवडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-moti-paniyali",
+          "name": {
+            "gu": "મોટી પાણીયાળી",
+            "en": "Moti Paniyali",
+            "hi": "मोटी पाणीयाळी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-nani-paniyali",
+          "name": {
+            "gu": "નાની પાણીયાળી",
+            "en": "Nani Paniyali",
+            "hi": "नानी पाणीयाळी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-rohishala",
+          "name": {
+            "gu": "રોહીશાળા",
+            "en": "Rohishala",
+            "hi": "रोहीशाळा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-sanjanasar",
+          "name": {
+            "gu": "સાંજણાસર",
+            "en": "Sanjanasar",
+            "hi": "सांजणासर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-sonapari",
+          "name": {
+            "gu": "સોનપરી",
+            "en": "Sonapari",
+            "hi": "सोनपरी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-thorali",
+          "name": {
+            "gu": "થોરાળી",
+            "en": "Thorali",
+            "hi": "थोराळी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-jaliya-mana",
+          "name": {
+            "gu": "જાળીયા (માના)",
+            "en": "Jaliya (Mana)",
+            "hi": "जाळीया (माना)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-pithalapur",
+          "name": {
+            "gu": "પીથલપુર",
+            "en": "Pithalapur",
+            "hi": "पीथलपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-juna-sarod",
+          "name": {
+            "gu": "જુના સરોડ",
+            "en": "Juna Sarod",
+            "hi": "जुना सरोड"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-fachara",
+          "name": {
+            "gu": "ફાચરા",
+            "en": "Fachara",
+            "hi": "फाचरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-adapur",
+          "name": {
+            "gu": "આદપુર",
+            "en": "Adapur",
+            "hi": "आदपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-motishri",
+          "name": {
+            "gu": "મોતીશ્રી",
+            "en": "Motishri",
+            "hi": "मोतीश्री"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-maliya-khara",
+          "name": {
+            "gu": "માળીયા(ખારા)",
+            "en": "Maliya(Khara)",
+            "hi": "माळीया(खारा)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-vijananes",
+          "name": {
+            "gu": "વિજાનાનેસ",
+            "en": "Vijananes",
+            "hi": "विजानानेस"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palitana-v-khijadiya-non",
+          "name": {
+            "gu": "ખીજડીયા(નોં)",
+            "en": "Khijadiya(Non)",
+            "hi": "खीजडीया(नों)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "sihor",
+      "name": {
+        "gu": "સિહોર",
+        "en": "Sihor",
+        "hi": "सिहोर"
+      },
+      "type": "rural",
+      "pincodes": [
+        "364240"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "sihor-v-agiyali",
+          "name": {
+            "gu": "અગીયાળી",
+            "en": "Agiyali",
+            "hi": "अगीयाळी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-amaragadh",
+          "name": {
+            "gu": "અમરગઢ",
+            "en": "Amaragadh",
+            "hi": "अमरगढ"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-anbala",
+          "name": {
+            "gu": "આંબલા",
+            "en": "Anbala",
+            "hi": "आंबला"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-ishvariya",
+          "name": {
+            "gu": "ઇશ્વરીયા",
+            "en": "Ishvariya",
+            "hi": "इश्वरीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-ukharala",
+          "name": {
+            "gu": "ઉખરલા",
+            "en": "Ukharala",
+            "hi": "उखरला"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-usarad",
+          "name": {
+            "gu": "ઉસરડ",
+            "en": "Usarad",
+            "hi": "उसरड"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-kanad",
+          "name": {
+            "gu": "કનાડ",
+            "en": "Kanad",
+            "hi": "कनाड"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-karakoliya",
+          "name": {
+            "gu": "કરકોલીયા",
+            "en": "Karakoliya",
+            "hi": "करकोलीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-karamadiya",
+          "name": {
+            "gu": "કરમદીયા",
+            "en": "Karamadiya",
+            "hi": "करमदीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-kantodiya",
+          "name": {
+            "gu": "કાંટોડીયા",
+            "en": "Kantodiya",
+            "hi": "कांटोडीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-kajavadar",
+          "name": {
+            "gu": "કાજાવદર",
+            "en": "Kajavadar",
+            "hi": "काजावदर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-krushnapara",
+          "name": {
+            "gu": "કૃષ્ણપરા",
+            "en": "Krushnapara",
+            "hi": "कृष्णपरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-khanbha",
+          "name": {
+            "gu": "ખાંભા",
+            "en": "Khanbha",
+            "hi": "खांभा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-khakhariya",
+          "name": {
+            "gu": "ખાખરીયા",
+            "en": "Khakhariya",
+            "hi": "खाखरीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-khari",
+          "name": {
+            "gu": "ખારી",
+            "en": "Khari",
+            "hi": "खारी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-gadhula",
+          "name": {
+            "gu": "ગઢુલા",
+            "en": "Gadhula",
+            "hi": "गढुला"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-gundala-tana",
+          "name": {
+            "gu": "ગુંદાળા(ટાણા)",
+            "en": "Gundala(Tana)",
+            "hi": "गुंदाळा(टाणा)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-ghanghali",
+          "name": {
+            "gu": "ઘાંઘળી",
+            "en": "Ghanghali",
+            "hi": "घांघळी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-choravadala",
+          "name": {
+            "gu": "ચોરવડલા",
+            "en": "Choravadala",
+            "hi": "चोरवडला"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-janbala",
+          "name": {
+            "gu": "જાંબાળા",
+            "en": "Janbala",
+            "hi": "जांबाळा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-juna-jaliya",
+          "name": {
+            "gu": "જુના જાળીયા",
+            "en": "Juna Jaliya",
+            "hi": "जुना जाळीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-jhariya",
+          "name": {
+            "gu": "ઝરીયા",
+            "en": "Jhariya",
+            "hi": "झरीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-tana",
+          "name": {
+            "gu": "ટાણા",
+            "en": "Tana",
+            "hi": "टाणा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-toda",
+          "name": {
+            "gu": "ટોડા",
+            "en": "Toda",
+            "hi": "टोडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-todi",
+          "name": {
+            "gu": "ટોડી",
+            "en": "Todi",
+            "hi": "टोडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-dhankanakunda",
+          "name": {
+            "gu": "ઢાંકણકુંડા",
+            "en": "Dhankanakunda",
+            "hi": "ढांकणकुंडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-dhundhsar",
+          "name": {
+            "gu": "ઢુંઢ્સર",
+            "en": "Dhundhsar",
+            "hi": "ढुंढ्सर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-tarakapaladi",
+          "name": {
+            "gu": "તરકપાલડી",
+            "en": "Tarakapaladi",
+            "hi": "तरकपालडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-thala",
+          "name": {
+            "gu": "થાળા",
+            "en": "Thala",
+            "hi": "थाळा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-thorali",
+          "name": {
+            "gu": "થોરાળી",
+            "en": "Thorali",
+            "hi": "थोराळी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-devagana",
+          "name": {
+            "gu": "દેવગાણા",
+            "en": "Devagana",
+            "hi": "देवगाणा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-dhrupaka",
+          "name": {
+            "gu": "ધ્રુપકા",
+            "en": "Dhrupaka",
+            "hi": "ध्रुपका"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-nava-jaliya",
+          "name": {
+            "gu": "નવા જાળીયા",
+            "en": "Nava Jaliya",
+            "hi": "नवा जाळीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-navagam-mota",
+          "name": {
+            "gu": "નવાગામ(મોટા)",
+            "en": "Navagam(Mota)",
+            "hi": "नवागाम(मोटा)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-nanasuraka",
+          "name": {
+            "gu": "નાનાસુરકા",
+            "en": "Nanasuraka",
+            "hi": "नानासुरका"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-nesada",
+          "name": {
+            "gu": "નેસડા",
+            "en": "Nesada",
+            "hi": "नेसडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-panch-talavada",
+          "name": {
+            "gu": "પાંચ તલાવડા",
+            "en": "Panch Talavada",
+            "hi": "पांच तलावडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-panchavada",
+          "name": {
+            "gu": "પાંચવડા",
+            "en": "Panchavada",
+            "hi": "पांचवडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-padapan",
+          "name": {
+            "gu": "પાડાપાણ",
+            "en": "Padapan",
+            "hi": "पाडापाण"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-paladi",
+          "name": {
+            "gu": "પાલડી",
+            "en": "Paladi",
+            "hi": "पालडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-piparadi",
+          "name": {
+            "gu": "પીપરડી",
+            "en": "Piparadi",
+            "hi": "पीपरडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-piparala",
+          "name": {
+            "gu": "પીપરલા",
+            "en": "Piparala",
+            "hi": "पीपरला"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-pipaliya",
+          "name": {
+            "gu": "પીપળીયા",
+            "en": "Pipaliya",
+            "hi": "पीपळीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-budhana",
+          "name": {
+            "gu": "બુઢણા",
+            "en": "Budhana",
+            "hi": "बुढणा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-bekadi",
+          "name": {
+            "gu": "બેકડી",
+            "en": "Bekadi",
+            "hi": "बेकडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-boradi",
+          "name": {
+            "gu": "બોરડી",
+            "en": "Boradi",
+            "hi": "बोरडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-bhadali",
+          "name": {
+            "gu": "ભડલી",
+            "en": "Bhadali",
+            "hi": "भडली"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-bhankhal",
+          "name": {
+            "gu": "ભાંખલ",
+            "en": "Bhankhal",
+            "hi": "भांखल"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-bhanagadh",
+          "name": {
+            "gu": "ભાણગઢ",
+            "en": "Bhanagadh",
+            "hi": "भाणगढ"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-bhutiya",
+          "name": {
+            "gu": "ભુતીયા",
+            "en": "Bhutiya",
+            "hi": "भुतीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-bholad",
+          "name": {
+            "gu": "ભોળાદ",
+            "en": "Bholad",
+            "hi": "भोळाद"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-magalana",
+          "name": {
+            "gu": "મગલાણા",
+            "en": "Magalana",
+            "hi": "मगलाणा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-madhada",
+          "name": {
+            "gu": "મઢડા",
+            "en": "Madhada",
+            "hi": "मढडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-malavan",
+          "name": {
+            "gu": "માલવણ",
+            "en": "Malavan",
+            "hi": "मालवण"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-meghavadar",
+          "name": {
+            "gu": "મેઘવદર",
+            "en": "Meghavadar",
+            "hi": "मेघवदर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-mota-suraka",
+          "name": {
+            "gu": "મોટા સુરકા",
+            "en": "Mota Suraka",
+            "hi": "मोटा सुरका"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-rabarika",
+          "name": {
+            "gu": "રબારીકા",
+            "en": "Rabarika",
+            "hi": "रबारीका"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-rajapara-kho",
+          "name": {
+            "gu": "રાજપરા(ખો)",
+            "en": "Rajapara(Kho)",
+            "hi": "राजपरा(खो)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-rajapara-tana",
+          "name": {
+            "gu": "રાજપરા(ટાણા)",
+            "en": "Rajapara(Tana)",
+            "hi": "राजपरा(टाणा)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-ramadhari",
+          "name": {
+            "gu": "રામધરી",
+            "en": "Ramadhari",
+            "hi": "रामधरी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-lavarada",
+          "name": {
+            "gu": "લવરડા",
+            "en": "Lavarada",
+            "hi": "लवरडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-linbadadhar",
+          "name": {
+            "gu": "લીંબડધાર",
+            "en": "Linbadadhar",
+            "hi": "लींबडधार"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-vadiya",
+          "name": {
+            "gu": "વડીયા",
+            "en": "Vadiya",
+            "hi": "वडीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-varal",
+          "name": {
+            "gu": "વરલ",
+            "en": "Varal",
+            "hi": "वरल"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-valavad",
+          "name": {
+            "gu": "વળાવડ",
+            "en": "Valavad",
+            "hi": "वळावड"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-vav",
+          "name": {
+            "gu": "વાવ",
+            "en": "Vav",
+            "hi": "वाव"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-vavadi-gajabhai",
+          "name": {
+            "gu": "વાવડી (ગજાભાઇ)",
+            "en": "Vavadi (Gajabhai)",
+            "hi": "वावडी (गजाभाइ)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-vavadi-va",
+          "name": {
+            "gu": "વાવડી(વા)",
+            "en": "Vavadi(Va)",
+            "hi": "वावडी(वा)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-sakhavadar",
+          "name": {
+            "gu": "સખવદર",
+            "en": "Sakhavadar",
+            "hi": "सखवदर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-sanosara",
+          "name": {
+            "gu": "સણોસરા",
+            "en": "Sanosara",
+            "hi": "सणोसरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-sar",
+          "name": {
+            "gu": "સર",
+            "en": "Sar",
+            "hi": "सर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-sarakadiya-tana",
+          "name": {
+            "gu": "સરકડીયા(ટાણા)",
+            "en": "Sarakadiya(Tana)",
+            "hi": "सरकडीया(टाणा)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-sarakadiya-son",
+          "name": {
+            "gu": "સરકડીયા(સોન)",
+            "en": "Sarakadiya(Son)",
+            "hi": "सरकडीया(सोन)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-saravedi",
+          "name": {
+            "gu": "સરવેડી",
+            "en": "Saravedi",
+            "hi": "सरवेडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-sandhida",
+          "name": {
+            "gu": "સાંઢીડા",
+            "en": "Sandhida",
+            "hi": "सांढीडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-sagavadi",
+          "name": {
+            "gu": "સાગવાડી",
+            "en": "Sagavadi",
+            "hi": "सागवाडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-sedarada",
+          "name": {
+            "gu": "સેદરડા",
+            "en": "Sedarada",
+            "hi": "सेदरडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "sihor-v-sonagadh",
+          "name": {
+            "gu": "સોનગઢ",
+            "en": "Sonagadh",
+            "hi": "सोनगढ"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "talaja",
+      "name": {
+        "gu": "તળાજા",
+        "en": "Talaja",
+        "hi": "तळाजा"
+      },
+      "type": "rural",
+      "pincodes": [
+        "364140"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "umrala",
+      "name": {
+        "gu": "ઉમરાળા",
+        "en": "Umrala",
+        "hi": "उमराळा"
+      },
+      "type": "rural",
+      "pincodes": [
+        "364330"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "umrala-v-ranghola",
+          "name": {
+            "gu": "રંઘોળા",
+            "en": "Ranghola",
+            "hi": "रंघोळा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-ratanapar",
+          "name": {
+            "gu": "રતનપર",
+            "en": "Ratanapar",
+            "hi": "रतनपर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-tinbi",
+          "name": {
+            "gu": "ટીંબી",
+            "en": "Tinbi",
+            "hi": "टींबी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-bajud",
+          "name": {
+            "gu": "બજુડ",
+            "en": "Bajud",
+            "hi": "बजुड"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-hadamatala",
+          "name": {
+            "gu": "હડમતાળા",
+            "en": "Hadamatala",
+            "hi": "हडमताळा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-bhojavadar",
+          "name": {
+            "gu": "ભોજાવદર",
+            "en": "Bhojavadar",
+            "hi": "भोजावदर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-jhanjhamer",
+          "name": {
+            "gu": "ઝાંઝમેર",
+            "en": "Jhanjhamer",
+            "hi": "झांझमेर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-bochadava",
+          "name": {
+            "gu": "બોચડવા",
+            "en": "Bochadava",
+            "hi": "बोचडवा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-reva",
+          "name": {
+            "gu": "રેવા",
+            "en": "Reva",
+            "hi": "रेवा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-tinba",
+          "name": {
+            "gu": "ટીંબા",
+            "en": "Tinba",
+            "hi": "टींबा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-umarala",
+          "name": {
+            "gu": "ઉમરાળા",
+            "en": "Umarala",
+            "hi": "उमराळा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-dadava",
+          "name": {
+            "gu": "દડવા",
+            "en": "Dadava",
+            "hi": "दडवा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-dholavishi",
+          "name": {
+            "gu": "ધોળાવીશી",
+            "en": "Dholavishi",
+            "hi": "धोळावीशी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-dholagam",
+          "name": {
+            "gu": "ધોળાગામ",
+            "en": "Dholagam",
+            "hi": "धोळागाम"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-chogath",
+          "name": {
+            "gu": "ચોગઠ",
+            "en": "Chogath",
+            "hi": "चोगठ"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-tarapala",
+          "name": {
+            "gu": "તરપાળા",
+            "en": "Tarapala",
+            "hi": "तरपाळा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-alamapar",
+          "name": {
+            "gu": "અલમપર",
+            "en": "Alamapar",
+            "hi": "अलमपर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-ingorala",
+          "name": {
+            "gu": "ઈંગોરાળા",
+            "en": "Ingorala",
+            "hi": "ईंगोराळा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-khijadiya",
+          "name": {
+            "gu": "ખીજડીયા",
+            "en": "Khijadiya",
+            "hi": "खीजडीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-golarama",
+          "name": {
+            "gu": "ગોલરામા",
+            "en": "Golarama",
+            "hi": "गोलरामा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-chitravav",
+          "name": {
+            "gu": "ચિત્રાવાવ",
+            "en": "Chitravav",
+            "hi": "चित्रावाव"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-jaliya",
+          "name": {
+            "gu": "જાળીયા",
+            "en": "Jaliya",
+            "hi": "जाळीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-thonda",
+          "name": {
+            "gu": "ઠોંડા",
+            "en": "Thonda",
+            "hi": "ठोंडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-danbhaliya",
+          "name": {
+            "gu": "ડંભાળીયા",
+            "en": "Danbhaliya",
+            "hi": "डंभाळीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-dedakadi",
+          "name": {
+            "gu": "ડેડકડી",
+            "en": "Dedakadi",
+            "hi": "डेडकडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-devaliya",
+          "name": {
+            "gu": "દેવળીયા",
+            "en": "Devaliya",
+            "hi": "देवळीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-dharavala",
+          "name": {
+            "gu": "ધરવાળા",
+            "en": "Dharavala",
+            "hi": "धरवाळा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-dhamanaka",
+          "name": {
+            "gu": "ધામણકા",
+            "en": "Dhamanaka",
+            "hi": "धामणका"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-piparali",
+          "name": {
+            "gu": "પીપરાળી",
+            "en": "Piparali",
+            "hi": "पीपराळी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-malapara",
+          "name": {
+            "gu": "માલપરા",
+            "en": "Malapara",
+            "hi": "मालपरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-ramanaka",
+          "name": {
+            "gu": "રામણકા",
+            "en": "Ramanaka",
+            "hi": "रामणका"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-langala",
+          "name": {
+            "gu": "લંગાળા",
+            "en": "Langala",
+            "hi": "लंगाळा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-lakhavad",
+          "name": {
+            "gu": "લાખાવાડ",
+            "en": "Lakhavad",
+            "hi": "लाखावाड"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-limada",
+          "name": {
+            "gu": "લીમડા",
+            "en": "Limada",
+            "hi": "लीमडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-vadod",
+          "name": {
+            "gu": "વડોદ",
+            "en": "Vadod",
+            "hi": "वडोद"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-vangadhra",
+          "name": {
+            "gu": "વાંગધ્રા",
+            "en": "Vangadhra",
+            "hi": "वांगध्रा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-samadhiyala",
+          "name": {
+            "gu": "સમઢીયાળા",
+            "en": "Samadhiyala",
+            "hi": "समढीयाळा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-hadamatiya",
+          "name": {
+            "gu": "હડમતીયા",
+            "en": "Hadamatiya",
+            "hi": "हडमतीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-ujalavav",
+          "name": {
+            "gu": "ઉજળવાવ",
+            "en": "Ujalavav",
+            "hi": "उजळवाव"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-keriya",
+          "name": {
+            "gu": "કેરીયા",
+            "en": "Keriya",
+            "hi": "केरीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-dharuka",
+          "name": {
+            "gu": "ધારૂકા",
+            "en": "Dharuka",
+            "hi": "धारूका"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-paravala",
+          "name": {
+            "gu": "પરવાળા",
+            "en": "Paravala",
+            "hi": "परवाळा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "umrala-v-dhola-go",
+          "name": {
+            "gu": "ધોળા (ગો)",
+            "en": "Dhola (Go)",
+            "hi": "धोळा (गो)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "vallabhipur",
+      "name": {
+        "gu": "વલ્લભીપુર",
+        "en": "Vallabhipur",
+        "hi": "वल्लभीपुर"
+      },
+      "type": "rural",
+      "pincodes": [
+        "364310"
+      ],
+      "villagesOrWards": []
+    }
+  ],
+  "authorities": [
+    {
+      "id": "bhv-collector",
+      "level": "district",
+      "department": "collector",
+      "designation": {
+        "gu": "જિલ્લા કલેક્ટર, Bhavnagar",
+        "en": "District Collector, Bhavnagar",
+        "hi": "ज़िला कलेक्टर, Bhavnagar"
+      },
+      "officeName": "Bhavnagar Collector Office",
+      "districtId": "gj-bhavnagar",
+      "phones": [
+        "0278-2428822"
+      ],
+      "emails": [
+        "collector-bav@gujarat.gov.in"
+      ],
+      "address": "Collector Office, Bhavnagar",
+      "portalUrl": "https://bhavnagar.nic.in/about-district/whos-who/",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://bhavnagar.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "bhv-ddo",
+      "level": "district",
+      "department": "ddo",
+      "designation": {
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Bhavnagar",
+        "en": "District Development Officer (DDO), Bhavnagar",
+        "hi": "ज़िला विकास अधिकारी (DDO), Bhavnagar"
+      },
+      "officeName": "Bhavnagar District Panchayat",
+      "districtId": "gj-bhavnagar",
+      "phones": [
+        "02782426810",
+        "9978406231"
+      ],
+      "emails": [
+        "ddo-bav@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://bhavnagardp.gujarat.gov.in/gu/About-DDO"
+    },
+    {
+      "id": "bhv-mam-bhavnagar-city",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Bhavnagar City",
+        "en": "Mamlatdar, Bhavnagar City",
+        "hi": "मामलतदार, Bhavnagar City"
+      },
+      "officeName": "Mamlatdar Office, Bhavnagar City",
+      "districtId": "gj-bhavnagar",
+      "talukaId": "bhavnagar-city",
+      "phones": [
+        "0278-2422661"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://bhavnagar.nic.in/tehsil/"
+    },
+    {
+      "id": "bhv-mam-bhavnagar",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Bhavnagar",
+        "en": "Mamlatdar, Bhavnagar",
+        "hi": "मामलतदार, Bhavnagar"
+      },
+      "officeName": "Mamlatdar Office, Bhavnagar",
+      "districtId": "gj-bhavnagar",
+      "talukaId": "bhavnagar",
+      "phones": [
+        "0278-2421885"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://bhavnagar.nic.in/tehsil/"
+    },
+    {
+      "id": "bhv-mam-gariadhar",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Gariadhar",
+        "en": "Mamlatdar, Gariadhar",
+        "hi": "मामलतदार, Gariadhar"
+      },
+      "officeName": "Mamlatdar Office, Gariadhar",
+      "districtId": "gj-bhavnagar",
+      "talukaId": "gariadhar",
+      "phones": [
+        "02843-252922"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://bhavnagar.nic.in/tehsil/"
+    },
+    {
+      "id": "bhv-mam-ghogha",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Ghogha",
+        "en": "Mamlatdar, Ghogha",
+        "hi": "मामलतदार, Ghogha"
+      },
+      "officeName": "Mamlatdar Office, Ghogha",
+      "districtId": "gj-bhavnagar",
+      "talukaId": "ghogha",
+      "phones": [
+        "0278-2882323"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://bhavnagar.nic.in/tehsil/"
+    },
+    {
+      "id": "bhv-mam-jesar",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Jesar",
+        "en": "Mamlatdar, Jesar",
+        "hi": "मामलतदार, Jesar"
+      },
+      "officeName": "Mamlatdar Office, Jesar",
+      "districtId": "gj-bhavnagar",
+      "talukaId": "jesar",
+      "phones": [
+        "02845-281400"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://bhavnagar.nic.in/tehsil/"
+    },
+    {
+      "id": "bhv-mam-mahuva",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Mahuva",
+        "en": "Mamlatdar, Mahuva",
+        "hi": "मामलतदार, Mahuva"
+      },
+      "officeName": "Mamlatdar Office, Mahuva",
+      "districtId": "gj-bhavnagar",
+      "talukaId": "mahuva",
+      "phones": [
+        "02844-223042"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://bhavnagar.nic.in/tehsil/"
+    },
+    {
+      "id": "bhv-mam-palitana",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Palitana",
+        "en": "Mamlatdar, Palitana",
+        "hi": "मामलतदार, Palitana"
+      },
+      "officeName": "Mamlatdar Office, Palitana",
+      "districtId": "gj-bhavnagar",
+      "talukaId": "palitana",
+      "phones": [
+        "02848-243326"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://bhavnagar.nic.in/tehsil/"
+    },
+    {
+      "id": "bhv-mam-sihor",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Sihor",
+        "en": "Mamlatdar, Sihor",
+        "hi": "मामलतदार, Sihor"
+      },
+      "officeName": "Mamlatdar Office, Sihor",
+      "districtId": "gj-bhavnagar",
+      "talukaId": "sihor",
+      "phones": [
+        "02846-222009"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://bhavnagar.nic.in/tehsil/"
+    },
+    {
+      "id": "bhv-mam-talaja",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Talaja",
+        "en": "Mamlatdar, Talaja",
+        "hi": "मामलतदार, Talaja"
+      },
+      "officeName": "Mamlatdar Office, Talaja",
+      "districtId": "gj-bhavnagar",
+      "talukaId": "talaja",
+      "phones": [
+        "02842-222042"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://bhavnagar.nic.in/tehsil/"
+    },
+    {
+      "id": "bhv-mam-umrala",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Umrala",
+        "en": "Mamlatdar, Umrala",
+        "hi": "मामलतदार, Umrala"
+      },
+      "officeName": "Mamlatdar Office, Umrala",
+      "districtId": "gj-bhavnagar",
+      "talukaId": "umrala",
+      "phones": [
+        "02843-235230"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://bhavnagar.nic.in/tehsil/"
+    },
+    {
+      "id": "bhv-mam-vallabhipur",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Vallabhipur",
+        "en": "Mamlatdar, Vallabhipur",
+        "hi": "मामलतदार, Vallabhipur"
+      },
+      "officeName": "Mamlatdar Office, Vallabhipur",
+      "districtId": "gj-bhavnagar",
+      "talukaId": "vallabhipur",
+      "phones": [
+        "02841-222435"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://bhavnagar.nic.in/tehsil/"
+    },
+    {
+      "id": "bhv-tdo-gariadhar",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Gariadhar",
+        "en": "Taluka Development Officer (TDO), Gariadhar",
+        "hi": "तालुका विकास अधिकारी (TDO), Gariadhar"
+      },
+      "officeName": "Taluka Panchayat, Gariadhar",
+      "districtId": "gj-bhavnagar",
+      "talukaId": "gariadhar",
+      "phones": [
+        "02843 252934",
+        "7567012743"
+      ],
+      "emails": [
+        "tdogariyadhar.dp@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://bhavnagardp.gujarat.gov.in/gu/taluka/Gariyadhar/About-TDO"
+    },
+    {
+      "id": "bhv-tdo-ghogha",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Ghogha",
+        "en": "Taluka Development Officer (TDO), Ghogha",
+        "hi": "तालुका विकास अधिकारी (TDO), Ghogha"
+      },
+      "officeName": "Taluka Panchayat, Ghogha",
+      "districtId": "gj-bhavnagar",
+      "talukaId": "ghogha",
+      "phones": [
+        "02782882339",
+        "7567019728"
+      ],
+      "emails": [
+        "tdoghogha.dp@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://bhavnagardp.gujarat.gov.in/gu/taluka/Ghogha/About-TDO"
+    },
+    {
+      "id": "bhv-tdo-jesar",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Jesar",
+        "en": "Taluka Development Officer (TDO), Jesar",
+        "hi": "तालुका विकास अधिकारी (TDO), Jesar"
+      },
+      "officeName": "Taluka Panchayat, Jesar",
+      "districtId": "gj-bhavnagar",
+      "talukaId": "jesar",
+      "phones": [
+        "7567044321"
+      ],
+      "emails": [
+        "tdo.jesar.tp@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://bhavnagardp.gujarat.gov.in/gu/taluka/Jeshar/About-TDO"
+    },
+    {
+      "id": "bhv-tdo-mahuva",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Mahuva",
+        "en": "Taluka Development Officer (TDO), Mahuva",
+        "hi": "तालुका विकास अधिकारी (TDO), Mahuva"
+      },
+      "officeName": "Taluka Panchayat, Mahuva",
+      "districtId": "gj-bhavnagar",
+      "talukaId": "mahuva",
+      "phones": [
+        "02844-223968",
+        "9265297606"
+      ],
+      "emails": [
+        "tdomahuva.dp@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://bhavnagardp.gujarat.gov.in/gu/taluka/Mahuva/About-TDO",
+      "verificationNote": "A value is left out: the source prints it in a form that cannot be this office."
+    },
+    {
+      "id": "bhv-tdo-palitana",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Palitana",
+        "en": "Taluka Development Officer (TDO), Palitana",
+        "hi": "तालुका विकास अधिकारी (TDO), Palitana"
+      },
+      "officeName": "Taluka Panchayat, Palitana",
+      "districtId": "gj-bhavnagar",
+      "talukaId": "palitana",
+      "phones": [
+        "02848242451",
+        "7567012714"
+      ],
+      "emails": [
+        "tdopalitana.dp@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://bhavnagardp.gujarat.gov.in/gu/taluka/Palitana/About-TDO"
+    },
+    {
+      "id": "bhv-tdo-sihor",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Sihor",
+        "en": "Taluka Development Officer (TDO), Sihor",
+        "hi": "तालुका विकास अधिकारी (TDO), Sihor"
+      },
+      "officeName": "Taluka Panchayat, Sihor",
+      "districtId": "gj-bhavnagar",
+      "talukaId": "sihor",
+      "phones": [
+        "7567012759"
+      ],
+      "emails": [
+        "tdosihor.dp@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://bhavnagardp.gujarat.gov.in/gu/taluka/Sihor/About-TDO"
+    },
+    {
+      "id": "bhv-tdo-talaja",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Talaja",
+        "en": "Taluka Development Officer (TDO), Talaja",
+        "hi": "तालुका विकास अधिकारी (TDO), Talaja"
+      },
+      "officeName": "Taluka Panchayat, Talaja",
+      "districtId": "gj-bhavnagar",
+      "talukaId": "talaja",
+      "phones": [
+        "7567018948"
+      ],
+      "emails": [
+        "tdotalaja.dp@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://bhavnagardp.gujarat.gov.in/gu/taluka/Talaja/About-TDO"
+    },
+    {
+      "id": "bhv-tdo-umrala",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Umrala",
+        "en": "Taluka Development Officer (TDO), Umrala",
+        "hi": "तालुका विकास अधिकारी (TDO), Umrala"
+      },
+      "officeName": "Taluka Panchayat, Umrala",
+      "districtId": "gj-bhavnagar",
+      "talukaId": "umrala",
+      "phones": [
+        "02843235596",
+        "6353112165"
+      ],
+      "emails": [
+        "tdoumarala.dp@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://bhavnagardp.gujarat.gov.in/gu/taluka/Umarana/About-TDO"
+    },
+    {
+      "id": "bhv-tdo-vallabhipur",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Vallabhipur",
+        "en": "Taluka Development Officer (TDO), Vallabhipur",
+        "hi": "तालुका विकास अधिकारी (TDO), Vallabhipur"
+      },
+      "officeName": "Taluka Panchayat, Vallabhipur",
+      "districtId": "gj-bhavnagar",
+      "talukaId": "vallabhipur",
+      "phones": [
+        "02841 222423",
+        "9825748282"
+      ],
+      "emails": [
+        "tdovallabhipur.dp@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://bhavnagardp.gujarat.gov.in/gu/taluka/Vallbhipur/About-TDO"
+    },
+    {
+      "id": "bhv-gpcb-ro",
+      "level": "district",
+      "department": "gpcb-ro",
+      "designation": {
+        "gu": "GPCB પ્રાદેશિક અધિકારી, ભાવનગર",
+        "en": "GPCB Regional Officer, Bhavnagar",
+        "hi": "GPCB क्षेत्रीय अधिकारी, भावनगर"
+      },
+      "officeName": "GPCB Regional Office (Bhavnagar)",
+      "districtId": "gj-bhavnagar",
+      "phones": [
+        "0278-2566108"
+      ],
+      "emails": [
+        "ro-gpcb-bhav@gujarat.gov.in"
+      ],
+      "address": "Swastik Complex, First Floor, Plot No. 1616/1617, Near Vir Mokhdaji Circle, Ghogha Road, Bhavnagar-364001",
+      "acceptsAnonymous": true,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://gpcb.gujarat.gov.in/Home/RegionalOfficeContactUs"
+    }
+  ]
 }

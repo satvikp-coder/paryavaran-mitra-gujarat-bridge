@@ -1,5 +1,749 @@
 {
   "id": "gj-junagadh",
-  "talukas": [],
-  "authorities": []
+  "talukas": [
+    {
+      "id": "junagadh-city",
+      "name": {
+        "gu": "જૂનાગઢ શહેર",
+        "en": "Junagadh City",
+        "hi": "जूनागढ शहेर"
+      },
+      "type": "urban",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "junagadh",
+      "name": {
+        "gu": "જૂનાગઢ",
+        "en": "Junagadh",
+        "hi": "जूनागढ"
+      },
+      "type": "rural",
+      "pincodes": [
+        "362001"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "vanthali",
+      "name": {
+        "gu": "વંથલી",
+        "en": "Vanthali",
+        "hi": "वंथली"
+      },
+      "type": "rural",
+      "pincodes": [
+        "362610"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "keshod",
+      "name": {
+        "gu": "કેશોદ",
+        "en": "Keshod",
+        "hi": "केशोद"
+      },
+      "type": "rural",
+      "pincodes": [
+        "362220"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "manavadar",
+      "name": {
+        "gu": "માણાવદર",
+        "en": "Manavadar",
+        "hi": "माणावदर"
+      },
+      "type": "rural",
+      "pincodes": [
+        "362630"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "mendarda",
+      "name": {
+        "gu": "મેંદરડા",
+        "en": "Mendarda",
+        "hi": "मेंदरडा"
+      },
+      "type": "rural",
+      "pincodes": [
+        "362260"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "visavadar",
+      "name": {
+        "gu": "વિસાવદર",
+        "en": "Visavadar",
+        "hi": "विसावदर"
+      },
+      "type": "rural",
+      "pincodes": [
+        "362130"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "mangrol",
+      "name": {
+        "gu": "માંગરોળ",
+        "en": "Mangrol",
+        "hi": "मांगरोळ"
+      },
+      "type": "rural",
+      "pincodes": [
+        "362225"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "maliya-hatina",
+      "name": {
+        "gu": "માળીયા હાટીના",
+        "en": "Maliya Hatina",
+        "hi": "माळीया हाटीना"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "bhesan",
+      "name": {
+        "gu": "ભેંસાણ",
+        "en": "Bhesan",
+        "hi": "भेंसाण"
+      },
+      "type": "rural",
+      "pincodes": [
+        "362020"
+      ],
+      "villagesOrWards": []
+    }
+  ],
+  "authorities": [
+    {
+      "id": "jun-collector",
+      "level": "district",
+      "department": "collector",
+      "designation": {
+        "gu": "જિલ્લા કલેક્ટર, Junagadh",
+        "en": "District Collector, Junagadh",
+        "hi": "ज़िला कलेक्टर, Junagadh"
+      },
+      "officeName": "Junagadh Collector Office",
+      "districtId": "gj-junagadh",
+      "phones": [
+        "02852636100"
+      ],
+      "emails": [
+        "collector-jun@gujarat.gov.in"
+      ],
+      "address": "Collector Office, Jilla Seva Sadan, Opp. Sashikunj , Junagadh",
+      "portalUrl": "https://junagadh.nic.in/about-district/whos-who/",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://junagadh.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "jun-ddo",
+      "level": "district",
+      "department": "ddo",
+      "designation": {
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Junagadh",
+        "en": "District Development Officer (DDO), Junagadh",
+        "hi": "ज़िला विकास अधिकारी (DDO), Junagadh"
+      },
+      "officeName": "Junagadh District Panchayat",
+      "districtId": "gj-junagadh",
+      "phones": [
+        "9978406236"
+      ],
+      "emails": [
+        "ddo-jun@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://junagadhdp.gujarat.gov.in/gu/About-DDO"
+    },
+    {
+      "id": "jun-mam-junagadh-city",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Junagadh City",
+        "en": "Mamlatdar, Junagadh City",
+        "hi": "मामलतदार, Junagadh City"
+      },
+      "officeName": "Mamlatdar Office, Junagadh City",
+      "districtId": "gj-junagadh",
+      "talukaId": "junagadh-city",
+      "phones": [
+        "0285-2634595"
+      ],
+      "emails": [
+        "mam-junagadhcity@gujarat.gov.in"
+      ],
+      "address": "Taluka seva sadan, Near Sardar Baugh, Junagadh City",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://junagadh.nic.in/taluka/"
+    },
+    {
+      "id": "jun-mam-junagadh",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Junagadh",
+        "en": "Mamlatdar, Junagadh",
+        "hi": "मामलतदार, Junagadh"
+      },
+      "officeName": "Mamlatdar Office, Junagadh",
+      "districtId": "gj-junagadh",
+      "talukaId": "junagadh",
+      "phones": [
+        "0285-2627453"
+      ],
+      "emails": [
+        "mam-junagadh@gujarat.gov.in"
+      ],
+      "address": "Taluka seva sadan, Near Sardar Baugh, Junagadh City",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://junagadh.nic.in/taluka/"
+    },
+    {
+      "id": "jun-mam-vanthali",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Vanthali",
+        "en": "Mamlatdar, Vanthali",
+        "hi": "मामलतदार, Vanthali"
+      },
+      "officeName": "Mamlatdar Office, Vanthali",
+      "districtId": "gj-junagadh",
+      "talukaId": "vanthali",
+      "phones": [
+        "02872-222046"
+      ],
+      "emails": [
+        "mam-vanthali@gujarat.gov.in"
+      ],
+      "address": "Near vanthali taluka police station, vanthali",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://junagadh.nic.in/taluka/"
+    },
+    {
+      "id": "jun-mam-keshod",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Keshod",
+        "en": "Mamlatdar, Keshod",
+        "hi": "मामलतदार, Keshod"
+      },
+      "officeName": "Mamlatdar Office, Keshod",
+      "districtId": "gj-junagadh",
+      "talukaId": "keshod",
+      "phones": [
+        "02871-236043"
+      ],
+      "emails": [
+        "mam-keshod@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar office, Mangrol road, Keshod",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://junagadh.nic.in/taluka/"
+    },
+    {
+      "id": "jun-mam-manavadar",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Manavadar",
+        "en": "Mamlatdar, Manavadar",
+        "hi": "मामलतदार, Manavadar"
+      },
+      "officeName": "Mamlatdar Office, Manavadar",
+      "districtId": "gj-junagadh",
+      "talukaId": "manavadar",
+      "phones": [
+        "02874-221440"
+      ],
+      "emails": [
+        "mam-manavadar@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar office, Manavadar",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://junagadh.nic.in/taluka/"
+    },
+    {
+      "id": "jun-mam-mendarda",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Mendarda",
+        "en": "Mamlatdar, Mendarda",
+        "hi": "मामलतदार, Mendarda"
+      },
+      "officeName": "Mamlatdar Office, Mendarda",
+      "districtId": "gj-junagadh",
+      "talukaId": "mendarda",
+      "phones": [
+        "02872-241329"
+      ],
+      "emails": [
+        "mam-mendarda@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar office, Alidhra road, Mendarda",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://junagadh.nic.in/taluka/"
+    },
+    {
+      "id": "jun-mam-visavadar",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Visavadar",
+        "en": "Mamlatdar, Visavadar",
+        "hi": "मामलतदार, Visavadar"
+      },
+      "officeName": "Mamlatdar Office, Visavadar",
+      "districtId": "gj-junagadh",
+      "talukaId": "visavadar",
+      "phones": [
+        "02873-222056"
+      ],
+      "emails": [
+        "mam-visavadar@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar office, Visavadar",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://junagadh.nic.in/taluka/"
+    },
+    {
+      "id": "jun-mam-mangrol",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Mangrol",
+        "en": "Mamlatdar, Mangrol",
+        "hi": "मामलतदार, Mangrol"
+      },
+      "officeName": "Mamlatdar Office, Mangrol",
+      "districtId": "gj-junagadh",
+      "talukaId": "mangrol",
+      "phones": [
+        "02878-222009"
+      ],
+      "emails": [],
+      "address": "Mamlatdar office, Mangrol",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://junagadh.nic.in/taluka/",
+      "verificationNote": "An email is left out: offices in two districts are listed with the same mailbox."
+    },
+    {
+      "id": "jun-mam-maliya-hatina",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Maliya Hatina",
+        "en": "Mamlatdar, Maliya Hatina",
+        "hi": "मामलतदार, Maliya Hatina"
+      },
+      "officeName": "Mamlatdar Office, Maliya Hatina",
+      "districtId": "gj-junagadh",
+      "talukaId": "maliya-hatina",
+      "phones": [
+        "02870-222232"
+      ],
+      "emails": [],
+      "address": "Mamlatdar office, Maliya Hatina",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://junagadh.nic.in/taluka/",
+      "verificationNote": "An email is left out: offices in two districts are listed with the same mailbox."
+    },
+    {
+      "id": "jun-mam-bhesan",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Bhesan",
+        "en": "Mamlatdar, Bhesan",
+        "hi": "मामलतदार, Bhesan"
+      },
+      "officeName": "Mamlatdar Office, Bhesan",
+      "districtId": "gj-junagadh",
+      "talukaId": "bhesan",
+      "phones": [
+        "02873-253426"
+      ],
+      "emails": [
+        "mam-bhesan@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar office, Bhesan",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://junagadh.nic.in/taluka/"
+    },
+    {
+      "id": "jun-sdm-junagadh",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Junagadh",
+        "en": "Prant Officer & SDM, Junagadh",
+        "hi": "प्रांत अधिकारी एवं SDM, Junagadh"
+      },
+      "officeName": "Prant Office, Junagadh",
+      "districtId": "gj-junagadh",
+      "talukaId": "junagadh",
+      "phones": [
+        "02852632068"
+      ],
+      "emails": [
+        "po-jun@gujarat.gov.in"
+      ],
+      "address": "Taluka Seva Sadan , Sardar Baugh, Junagadh",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://junagadh.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "jun-sdm-keshod",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Keshod",
+        "en": "Prant Officer & SDM, Keshod",
+        "hi": "प्रांत अधिकारी एवं SDM, Keshod"
+      },
+      "officeName": "Prant Office, Keshod",
+      "districtId": "gj-junagadh",
+      "talukaId": "keshod",
+      "phones": [
+        "02871234018"
+      ],
+      "emails": [
+        "sdm-kesh-jun@gujarat.gov.in"
+      ],
+      "address": "Prant office - Keshod",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://junagadh.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "jun-sdm-mendarda",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Mendarda",
+        "en": "Prant Officer & SDM, Mendarda",
+        "hi": "प्रांत अधिकारी एवं SDM, Mendarda"
+      },
+      "officeName": "Prant Office, Mendarda",
+      "districtId": "gj-junagadh",
+      "talukaId": "mendarda",
+      "phones": [
+        "02872241001"
+      ],
+      "emails": [
+        "sdm-mend-jun@gujarat.gov.in"
+      ],
+      "address": "Prant office - Mendarda",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://junagadh.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "jun-sdm-vanthali",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Vanthali",
+        "en": "Prant Officer & SDM, Vanthali",
+        "hi": "प्रांत अधिकारी एवं SDM, Vanthali"
+      },
+      "officeName": "Prant Office, Vanthali",
+      "districtId": "gj-junagadh",
+      "talukaId": "vanthali",
+      "phones": [
+        "02872223112"
+      ],
+      "emails": [
+        "sdm-vanth-jun@gujarat.gov.in"
+      ],
+      "address": "Prant office - Vanthali",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://junagadh.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "jun-sdm-visavadar",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Visavadar",
+        "en": "Prant Officer & SDM, Visavadar",
+        "hi": "प्रांत अधिकारी एवं SDM, Visavadar"
+      },
+      "officeName": "Prant Office, Visavadar",
+      "districtId": "gj-junagadh",
+      "talukaId": "visavadar",
+      "phones": [
+        "02873221031"
+      ],
+      "emails": [
+        "sdm-visa-jun@gujarat.gov.in"
+      ],
+      "address": "At - Mandavad, visavadar-junagadh Road, Prant office visavadar",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://junagadh.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "jun-tdo-junagadh",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Junagadh",
+        "en": "Taluka Development Officer (TDO), Junagadh",
+        "hi": "तालुका विकास अधिकारी (TDO), Junagadh"
+      },
+      "officeName": "Taluka Panchayat, Junagadh",
+      "districtId": "gj-junagadh",
+      "talukaId": "junagadh",
+      "phones": [
+        "7567019834"
+      ],
+      "emails": [
+        "tdo-junagadh@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://junagadhdp.gujarat.gov.in/gu/taluka/Junagadh/About-TDO"
+    },
+    {
+      "id": "jun-tdo-vanthali",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Vanthali",
+        "en": "Taluka Development Officer (TDO), Vanthali",
+        "hi": "तालुका विकास अधिकारी (TDO), Vanthali"
+      },
+      "officeName": "Taluka Panchayat, Vanthali",
+      "districtId": "gj-junagadh",
+      "talukaId": "vanthali",
+      "phones": [
+        "7567056920"
+      ],
+      "emails": [
+        "tdo-vanthali@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://junagadhdp.gujarat.gov.in/gu/taluka/Vanthali/About-TDO"
+    },
+    {
+      "id": "jun-tdo-keshod",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Keshod",
+        "en": "Taluka Development Officer (TDO), Keshod",
+        "hi": "तालुका विकास अधिकारी (TDO), Keshod"
+      },
+      "officeName": "Taluka Panchayat, Keshod",
+      "districtId": "gj-junagadh",
+      "talukaId": "keshod",
+      "phones": [
+        "02871235742",
+        "9979363034"
+      ],
+      "emails": [
+        "tdo-keshod@gujarat.gov.in",
+        "tdo.keshod@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://junagadhdp.gujarat.gov.in/gu/taluka/Keshod/About-TDO"
+    },
+    {
+      "id": "jun-tdo-manavadar",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Manavadar",
+        "en": "Taluka Development Officer (TDO), Manavadar",
+        "hi": "तालुका विकास अधिकारी (TDO), Manavadar"
+      },
+      "officeName": "Taluka Panchayat, Manavadar",
+      "districtId": "gj-junagadh",
+      "talukaId": "manavadar",
+      "phones": [
+        "7567019094"
+      ],
+      "emails": [
+        "tdo-manavadar@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://junagadhdp.gujarat.gov.in/gu/taluka/Manavadar/About-TDO"
+    },
+    {
+      "id": "jun-tdo-visavadar",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Visavadar",
+        "en": "Taluka Development Officer (TDO), Visavadar",
+        "hi": "तालुका विकास अधिकारी (TDO), Visavadar"
+      },
+      "officeName": "Taluka Panchayat, Visavadar",
+      "districtId": "gj-junagadh",
+      "talukaId": "visavadar",
+      "phones": [
+        "9904582675"
+      ],
+      "emails": [
+        "tdo-visavadar@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://junagadhdp.gujarat.gov.in/gu/taluka/Visavadar/About-TDO"
+    },
+    {
+      "id": "jun-tdo-mangrol",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Mangrol",
+        "en": "Taluka Development Officer (TDO), Mangrol",
+        "hi": "तालुका विकास अधिकारी (TDO), Mangrol"
+      },
+      "officeName": "Taluka Panchayat, Mangrol",
+      "districtId": "gj-junagadh",
+      "talukaId": "mangrol",
+      "phones": [],
+      "emails": [
+        "tdo-mangrol@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://junagadhdp.gujarat.gov.in/gu/taluka/Mangrol/About-TDO"
+    },
+    {
+      "id": "jun-tdo-maliya-hatina",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Maliya Hatina",
+        "en": "Taluka Development Officer (TDO), Maliya Hatina",
+        "hi": "तालुका विकास अधिकारी (TDO), Maliya Hatina"
+      },
+      "officeName": "Taluka Panchayat, Maliya Hatina",
+      "districtId": "gj-junagadh",
+      "talukaId": "maliya-hatina",
+      "phones": [
+        "8141730294"
+      ],
+      "emails": [
+        "tdo-maliya@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://junagadhdp.gujarat.gov.in/gu/taluka/MaliyaHatina/About-TDO"
+    },
+    {
+      "id": "jun-tdo-bhesan",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Bhesan",
+        "en": "Taluka Development Officer (TDO), Bhesan",
+        "hi": "तालुका विकास अधिकारी (TDO), Bhesan"
+      },
+      "officeName": "Taluka Panchayat, Bhesan",
+      "districtId": "gj-junagadh",
+      "talukaId": "bhesan",
+      "phones": [
+        "9429485885"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://junagadhdp.gujarat.gov.in/gu/taluka/Bhensan/About-TDO"
+    },
+    {
+      "id": "jun-gpcb-ro",
+      "level": "district",
+      "department": "gpcb-ro",
+      "designation": {
+        "gu": "GPCB પ્રાદેશિક અધિકારી, જૂનાગઢ",
+        "en": "GPCB Regional Officer, Junagadh",
+        "hi": "GPCB क्षेत्रीय अधिकारी, जूनागढ़"
+      },
+      "officeName": "GPCB Regional Office (Junagadh)",
+      "districtId": "gj-junagadh",
+      "phones": [],
+      "emails": [
+        "ro-gpcb-juna@gujarat.gov.in"
+      ],
+      "address": "Pankaj Bunglows, Opp.Saint Anne’s Church, Station Road, Junagadh",
+      "acceptsAnonymous": true,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://gpcb.gujarat.gov.in/Home/RegionalOfficeContactUs"
+    }
+  ]
 }

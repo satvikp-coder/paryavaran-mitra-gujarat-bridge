@@ -1,5 +1,1281 @@
 {
   "id": "gj-devbhoomi-dwarka",
-  "talukas": [],
-  "authorities": []
+  "talukas": [
+    {
+      "id": "khambhalia",
+      "name": {
+        "gu": "ખંભાળિયા",
+        "en": "Khambhalia",
+        "hi": "खंभाळिया"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "bhanvad",
+      "name": {
+        "gu": "ભાણવડ",
+        "en": "Bhanvad",
+        "hi": "भाणवड"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": [
+        {
+          "id": "bhanvad-v-renta-kalavad",
+          "name": {
+            "gu": "રેંટા કાલાવડ",
+            "en": "Renta Kalavad",
+            "hi": "रेंटा कालावड"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-gundala",
+          "name": {
+            "gu": "ગુંદલા",
+            "en": "Gundala",
+            "hi": "गुंदला"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-chandavad",
+          "name": {
+            "gu": "ચાંદવડ",
+            "en": "Chandavad",
+            "hi": "चांदवड"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-jamapar",
+          "name": {
+            "gu": "જામપર",
+            "en": "Jamapar",
+            "hi": "जामपर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-chokhanda",
+          "name": {
+            "gu": "ચોખંડા",
+            "en": "Chokhanda",
+            "hi": "चोखंडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-bhoriya",
+          "name": {
+            "gu": "ભોરીયા",
+            "en": "Bhoriya",
+            "hi": "भोरीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-kabaraka",
+          "name": {
+            "gu": "કબરકા",
+            "en": "Kabaraka",
+            "hi": "कबरका"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-jogara",
+          "name": {
+            "gu": "જોગરા",
+            "en": "Jogara",
+            "hi": "जोगरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-shedhakhai",
+          "name": {
+            "gu": "શેઢાખાઈ",
+            "en": "Shedhakhai",
+            "hi": "शेढाखाई"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-morajhar",
+          "name": {
+            "gu": "મોરઝર",
+            "en": "Morajhar",
+            "hi": "मोरझर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-sevak-devaliya",
+          "name": {
+            "gu": "સેવક દેવળીયા",
+            "en": "Sevak Devaliya",
+            "hi": "सेवक देवळीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-gunda",
+          "name": {
+            "gu": "ગુંદા",
+            "en": "Gunda",
+            "hi": "गुंदा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-sajadiyadi",
+          "name": {
+            "gu": "સાજડીયાડી",
+            "en": "Sajadiyadi",
+            "hi": "साजडीयाडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-kantoliya",
+          "name": {
+            "gu": "કંટોલીયા",
+            "en": "Kantoliya",
+            "hi": "कंटोलीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-sanakhala",
+          "name": {
+            "gu": "સણખલા",
+            "en": "Sanakhala",
+            "hi": "सणखला"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-rojhivada",
+          "name": {
+            "gu": "રોઝીવાડા",
+            "en": "Rojhivada",
+            "hi": "रोझीवाडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-navagam",
+          "name": {
+            "gu": "નવાગામ",
+            "en": "Navagam",
+            "hi": "नवागाम"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-sai-devaliya",
+          "name": {
+            "gu": "સઈ દેવળીયા",
+            "en": "Sai Devaliya",
+            "hi": "सई देवळीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-bodaki",
+          "name": {
+            "gu": "બોડકી",
+            "en": "Bodaki",
+            "hi": "बोडकी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-fotadi",
+          "name": {
+            "gu": "ફોટડી",
+            "en": "Fotadi",
+            "hi": "फोटडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-dharagar",
+          "name": {
+            "gu": "ધારાગર",
+            "en": "Dharagar",
+            "hi": "धारागर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-manapar",
+          "name": {
+            "gu": "માનપર",
+            "en": "Manapar",
+            "hi": "मानपर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-krushnagadh",
+          "name": {
+            "gu": "કૃષ્ણગઢ",
+            "en": "Krushnagadh",
+            "hi": "कृष्णगढ"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-verad",
+          "name": {
+            "gu": "વેરાડ",
+            "en": "Verad",
+            "hi": "वेराड"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-fatepur",
+          "name": {
+            "gu": "ફતેપુર",
+            "en": "Fatepur",
+            "hi": "फतेपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-rupamora",
+          "name": {
+            "gu": "રૂપામોરા",
+            "en": "Rupamora",
+            "hi": "रूपामोरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-jhajhera",
+          "name": {
+            "gu": "ઝાઝેરા",
+            "en": "Jhajhera",
+            "hi": "झाझेरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-bhavaneshvar",
+          "name": {
+            "gu": "ભવનેશ્વર",
+            "en": "Bhavaneshvar",
+            "hi": "भवनेश्वर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-dhebar",
+          "name": {
+            "gu": "ઢેબર",
+            "en": "Dhebar",
+            "hi": "ढेबर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-bhenakavad",
+          "name": {
+            "gu": "ભેનકવડ",
+            "en": "Bhenakavad",
+            "hi": "भेनकवड"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-anbaliyara",
+          "name": {
+            "gu": "આંબલીયારા",
+            "en": "Anbaliyara",
+            "hi": "आंबलीयारा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-ranapar",
+          "name": {
+            "gu": "રાણપર",
+            "en": "Ranapar",
+            "hi": "राणपर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-bharatapur",
+          "name": {
+            "gu": "ભરતપુર",
+            "en": "Bharatapur",
+            "hi": "भरतपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-vijayapur",
+          "name": {
+            "gu": "વિજયપુર",
+            "en": "Vijayapur",
+            "hi": "विजयपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-mevasa",
+          "name": {
+            "gu": "મેવાસા",
+            "en": "Mevasa",
+            "hi": "मेवासा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-anbaradi",
+          "name": {
+            "gu": "આંબરડી",
+            "en": "Anbaradi",
+            "hi": "आंबरडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-vanavad",
+          "name": {
+            "gu": "વાનાવડ",
+            "en": "Vanavad",
+            "hi": "वानावड"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-shiva",
+          "name": {
+            "gu": "શીવા",
+            "en": "Shiva",
+            "hi": "शीवा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-mota-kalavad",
+          "name": {
+            "gu": "મોટા કાલાવડ",
+            "en": "Mota Kalavad",
+            "hi": "मोटा कालावड"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-tinbadi",
+          "name": {
+            "gu": "ટીંબડી",
+            "en": "Tinbadi",
+            "hi": "टींबडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-ghumali",
+          "name": {
+            "gu": "ઘુમલી",
+            "en": "Ghumali",
+            "hi": "घुमली"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-mokhana",
+          "name": {
+            "gu": "મોખાણા",
+            "en": "Mokhana",
+            "hi": "मोखाणा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-pachhatar",
+          "name": {
+            "gu": "પાછતર",
+            "en": "Pachhatar",
+            "hi": "पाछतर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-dudhala",
+          "name": {
+            "gu": "દુધાળા",
+            "en": "Dudhala",
+            "hi": "दुधाळा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-hathala",
+          "name": {
+            "gu": "હાથલા",
+            "en": "Hathala",
+            "hi": "हाथला"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-gadu",
+          "name": {
+            "gu": "ગડુ",
+            "en": "Gadu",
+            "hi": "गडु"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-ranaparada",
+          "name": {
+            "gu": "રાણપરડા",
+            "en": "Ranaparada",
+            "hi": "राणपरडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-pachhataradi",
+          "name": {
+            "gu": "પાછતરડી",
+            "en": "Pachhataradi",
+            "hi": "पाछतरडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-modapar",
+          "name": {
+            "gu": "મોડપર",
+            "en": "Modapar",
+            "hi": "मोडपर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-kalyanapur",
+          "name": {
+            "gu": "કલ્યાણપુર",
+            "en": "Kalyanapur",
+            "hi": "कल्याणपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-katakola",
+          "name": {
+            "gu": "કાટકોલા",
+            "en": "Katakola",
+            "hi": "काटकोला"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-rojada",
+          "name": {
+            "gu": "રોજડા",
+            "en": "Rojada",
+            "hi": "रोजडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-janbusar",
+          "name": {
+            "gu": "જંબુસર",
+            "en": "Janbusar",
+            "hi": "जंबुसर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-jashapar",
+          "name": {
+            "gu": "જશાપર",
+            "en": "Jashapar",
+            "hi": "जशापर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-khodiyar-nesh",
+          "name": {
+            "gu": "ખોડીયાર નેશ",
+            "en": "Khodiyar Nesh",
+            "hi": "खोडीयार नेश"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-suvarado-nesh",
+          "name": {
+            "gu": "સુવરડો નેશ",
+            "en": "Suvarado Nesh",
+            "hi": "सुवरडो नेश"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-ravanonesh",
+          "name": {
+            "gu": "રાવનોનેશ",
+            "en": "Ravanonesh",
+            "hi": "रावनोनेश"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-chhapiyo-nesh",
+          "name": {
+            "gu": "છપીયો નેશ",
+            "en": "Chhapiyo Nesh",
+            "hi": "छपीयो नेश"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-moradiyo-nesh",
+          "name": {
+            "gu": "મોરડીયો નેશ",
+            "en": "Moradiyo Nesh",
+            "hi": "मोरडीयो नेश"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-gulabasagar-nesh",
+          "name": {
+            "gu": "ગુલાબસાગર નેશ",
+            "en": "Gulabasagar Nesh",
+            "hi": "गुलाबसागर नेश"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-abhapara-nesh",
+          "name": {
+            "gu": "આભાપરા નેશ",
+            "en": "Abhapara Nesh",
+            "hi": "आभापरा नेश"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-thar-nesh",
+          "name": {
+            "gu": "થર નેશ",
+            "en": "Thar Nesh",
+            "hi": "थर नेश"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-dhedhakhuna-nesh",
+          "name": {
+            "gu": "ઢેઢખુણા નેશ",
+            "en": "Dhedhakhuna Nesh",
+            "hi": "ढेढखुणा नेश"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-dholadhuna-nesh",
+          "name": {
+            "gu": "ધોળાધુના નેશ",
+            "en": "Dholadhuna Nesh",
+            "hi": "धोळाधुना नेश"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-kathiyali-nesh",
+          "name": {
+            "gu": "કાઠીયાળી નેશ",
+            "en": "Kathiyali Nesh",
+            "hi": "काठीयाळी नेश"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-vagadiyo-nesh",
+          "name": {
+            "gu": "વાગડીયો નેશ",
+            "en": "Vagadiyo Nesh",
+            "hi": "वागडीयो नेश"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-dhramani-nesh",
+          "name": {
+            "gu": "ધ્રામણી નેશ",
+            "en": "Dhramani Nesh",
+            "hi": "ध्रामणी नेश"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-vinesh",
+          "name": {
+            "gu": "વીનેશ",
+            "en": "Vinesh",
+            "hi": "वीनेश"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-galinesh",
+          "name": {
+            "gu": "ગાલીનેશ",
+            "en": "Galinesh",
+            "hi": "गालीनेश"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-kileshvar-nesh",
+          "name": {
+            "gu": "કિલેશ્વર નેશ",
+            "en": "Kileshvar Nesh",
+            "hi": "किलेश्वर नेश"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-dhedhiyo-nesh",
+          "name": {
+            "gu": "ઢેઢીયો નેશ",
+            "en": "Dhedhiyo Nesh",
+            "hi": "ढेढीयो नेश"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-tadi-nesh",
+          "name": {
+            "gu": "ટાડી નેશ",
+            "en": "Tadi Nesh",
+            "hi": "टाडी नेश"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-khatariyonesh",
+          "name": {
+            "gu": "ખટારીયોનેશ",
+            "en": "Khatariyonesh",
+            "hi": "खटारीयोनेश"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-bado-nesh",
+          "name": {
+            "gu": "બાડો નેશ",
+            "en": "Bado Nesh",
+            "hi": "बाडो नेश"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-kapuradi-nesh",
+          "name": {
+            "gu": "કપુરડી નેશ",
+            "en": "Kapuradi Nesh",
+            "hi": "कपुरडी नेश"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-ranasar-nesh",
+          "name": {
+            "gu": "રાણાસર નેશ",
+            "en": "Ranasar Nesh",
+            "hi": "राणासर नेश"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-baradi-nesh",
+          "name": {
+            "gu": "બારાડી નેશ",
+            "en": "Baradi Nesh",
+            "hi": "बाराडी नेश"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-savarakundala-nesh",
+          "name": {
+            "gu": "સાવરકુંડલા નેશ",
+            "en": "Savarakundala Nesh",
+            "hi": "सावरकुंडला नेश"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-sonakansari-nesh",
+          "name": {
+            "gu": "સોનકંસારી નેશ",
+            "en": "Sonakansari Nesh",
+            "hi": "सोनकंसारी नेश"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-baritalav-nesh",
+          "name": {
+            "gu": "બારીતળાવ નેશ",
+            "en": "Baritalav Nesh",
+            "hi": "बारीतळाव नेश"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-khunano-nesh",
+          "name": {
+            "gu": "ખુણાનો નેશ",
+            "en": "Khunano Nesh",
+            "hi": "खुणानो नेश"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-danderi-nesh",
+          "name": {
+            "gu": "ડાંડેરી નેશ",
+            "en": "Danderi Nesh",
+            "hi": "डांडेरी नेश"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-kheralu-nesh",
+          "name": {
+            "gu": "ખેરાલુ નેશ",
+            "en": "Kheralu Nesh",
+            "hi": "खेरालु नेश"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "bhanvad-v-amrachela-nesh",
+          "name": {
+            "gu": "આમ્રચેલા નેશ",
+            "en": "Amrachela Nesh",
+            "hi": "आम्रचेला नेश"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "dwarka",
+      "name": {
+        "gu": "દ્વારકા",
+        "en": "Dwarka",
+        "hi": "द्वारका"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "kalyanpur",
+      "name": {
+        "gu": "કલ્યાણપુર",
+        "en": "Kalyanpur",
+        "hi": "कल्याणपुर"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    }
+  ],
+  "authorities": [
+    {
+      "id": "dev-collector",
+      "level": "district",
+      "department": "collector",
+      "designation": {
+        "gu": "જિલ્લા કલેક્ટર, Devbhoomi Dwarka",
+        "en": "District Collector, Devbhoomi Dwarka",
+        "hi": "ज़िला कलेक्टर, Devbhoomi Dwarka"
+      },
+      "officeName": "Devbhoomi Dwarka Collector Office",
+      "districtId": "gj-devbhoomi-dwarka",
+      "phones": [
+        "02833-232804"
+      ],
+      "emails": [
+        "collector-devbdwarka@gujarat.gov.in"
+      ],
+      "address": "District Collector Office District Seva Sadan, 1st Floor, Lalpur Bypass Road, Dharampur, Khambhalia, Gujarat - 361305",
+      "portalUrl": "https://devbhumidwarka.nic.in/about-district/whos-who/",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://devbhumidwarka.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "dev-ddo",
+      "level": "district",
+      "department": "ddo",
+      "designation": {
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Devbhoomi Dwarka",
+        "en": "District Development Officer (DDO), Devbhoomi Dwarka",
+        "hi": "ज़िला विकास अधिकारी (DDO), Devbhoomi Dwarka"
+      },
+      "officeName": "Devbhoomi Dwarka District Panchayat",
+      "districtId": "gj-devbhoomi-dwarka",
+      "phones": [
+        "02833-235947"
+      ],
+      "emails": [
+        "ddo-dev@gujarat.gov.in"
+      ],
+      "address": "Jilla Panchayat Bhavan, Lalpur-Dharampur Road, Khambhaliya-361305",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://devbhumidwarka.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "dev-sp",
+      "level": "district",
+      "department": "sp-police",
+      "designation": {
+        "gu": "પોલીસ અધિક્ષક, દેવભૂમિ દ્વારકા",
+        "en": "Superintendent of Police, Devbhoomi Dwarka",
+        "hi": "पुलिस अधीक्षक, देवभूमि द्वारका"
+      },
+      "officeName": "SP Office, Devbhoomi Dwarka",
+      "districtId": "gj-devbhoomi-dwarka",
+      "phones": [
+        "02833-233223"
+      ],
+      "emails": [
+        "sp-jam-dbdwarka@gujarat.gov.in"
+      ],
+      "address": "S.P. Office, Lalpur Bypass Road, Dharampur, Khambhalia, Gujarat - 361305,",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://devbhumidwarka.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "dev-mam-khambhalia",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Khambhalia",
+        "en": "Mamlatdar, Khambhalia",
+        "hi": "मामलतदार, Khambhalia"
+      },
+      "officeName": "Mamlatdar Office, Khambhalia",
+      "districtId": "gj-devbhoomi-dwarka",
+      "talukaId": "khambhalia",
+      "phones": [
+        "02833-234788"
+      ],
+      "emails": [
+        "mam-khambhalia@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar Office, Khambhaliya",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://devbhumidwarka.nic.in/tehsil/"
+    },
+    {
+      "id": "dev-mam-bhanvad",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Bhanvad",
+        "en": "Mamlatdar, Bhanvad",
+        "hi": "मामलतदार, Bhanvad"
+      },
+      "officeName": "Mamlatdar Office, Bhanvad",
+      "districtId": "gj-devbhoomi-dwarka",
+      "talukaId": "bhanvad",
+      "phones": [
+        "02896-232113"
+      ],
+      "emails": [
+        "mam-bhanvad@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar Office, Bhanvad",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://devbhumidwarka.nic.in/tehsil/"
+    },
+    {
+      "id": "dev-mam-dwarka",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Dwarka",
+        "en": "Mamlatdar, Dwarka",
+        "hi": "मामलतदार, Dwarka"
+      },
+      "officeName": "Mamlatdar Office, Dwarka",
+      "districtId": "gj-devbhoomi-dwarka",
+      "talukaId": "dwarka",
+      "phones": [
+        "02892-234541"
+      ],
+      "emails": [
+        "mam-okhamandal@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar Office, Dwarka",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://devbhumidwarka.nic.in/tehsil/"
+    },
+    {
+      "id": "dev-mam-kalyanpur",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Kalyanpur",
+        "en": "Mamlatdar, Kalyanpur",
+        "hi": "मामलतदार, Kalyanpur"
+      },
+      "officeName": "Mamlatdar Office, Kalyanpur",
+      "districtId": "gj-devbhoomi-dwarka",
+      "talukaId": "kalyanpur",
+      "phones": [
+        "02891-286227"
+      ],
+      "emails": [],
+      "address": "Mamlatdar Office, Kalyanpur",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://devbhumidwarka.nic.in/tehsil/"
+    },
+    {
+      "id": "dev-sdm-dwarka",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Dwarka",
+        "en": "Prant Officer & SDM, Dwarka",
+        "hi": "प्रांत अधिकारी एवं SDM, Dwarka"
+      },
+      "officeName": "Prant Office, Dwarka",
+      "districtId": "gj-devbhoomi-dwarka",
+      "talukaId": "dwarka",
+      "phones": [
+        "02892235733"
+      ],
+      "emails": [
+        "po-dwarka-jam@gujarat.gov.in"
+      ],
+      "address": "Opp. Civil Hospital Nr. Circuit House, Dwarka, Dist. Devbhumi Dwarka",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://devbhumidwarka.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "dev-sdm-khambhalia",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Khambhalia",
+        "en": "Prant Officer & SDM, Khambhalia",
+        "hi": "प्रांत अधिकारी एवं SDM, Khambhalia"
+      },
+      "officeName": "Prant Office, Khambhalia",
+      "districtId": "gj-devbhoomi-dwarka",
+      "talukaId": "khambhalia",
+      "phones": [
+        "02833234577"
+      ],
+      "emails": [
+        "sdm-kham-jam@gujarat.gov.in"
+      ],
+      "address": "At. Taluka Mahesul Bhavan, Opp. S.T. Bus Station, Khambhalia, Dist. Devbhumi Dwarka",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://devbhumidwarka.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "dev-tdo-khambhalia",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Khambhalia",
+        "en": "Taluka Development Officer (TDO), Khambhalia",
+        "hi": "तालुका विकास अधिकारी (TDO), Khambhalia"
+      },
+      "officeName": "Taluka Panchayat, Khambhalia",
+      "districtId": "gj-devbhoomi-dwarka",
+      "talukaId": "khambhalia",
+      "phones": [
+        "7567013217"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://devbhumidwarkadp.gujarat.gov.in/gu/taluka/Khambhaliya/About-TDO"
+    },
+    {
+      "id": "dev-tdo-bhanvad",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Bhanvad",
+        "en": "Taluka Development Officer (TDO), Bhanvad",
+        "hi": "तालुका विकास अधिकारी (TDO), Bhanvad"
+      },
+      "officeName": "Taluka Panchayat, Bhanvad",
+      "districtId": "gj-devbhoomi-dwarka",
+      "talukaId": "bhanvad",
+      "phones": [],
+      "emails": [
+        "tdo-bhanvad@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://devbhumidwarkadp.gujarat.gov.in/gu/taluka/Bhanvad/About-TDO"
+    },
+    {
+      "id": "dev-tdo-dwarka",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Dwarka",
+        "en": "Taluka Development Officer (TDO), Dwarka",
+        "hi": "तालुका विकास अधिकारी (TDO), Dwarka"
+      },
+      "officeName": "Taluka Panchayat, Dwarka",
+      "districtId": "gj-devbhoomi-dwarka",
+      "talukaId": "dwarka",
+      "phones": [
+        "7567019789"
+      ],
+      "emails": [
+        "tdo-okhamandal@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://devbhumidwarkadp.gujarat.gov.in/gu/taluka/Dwarka/About-TDO"
+    },
+    {
+      "id": "dev-tdo-kalyanpur",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Kalyanpur",
+        "en": "Taluka Development Officer (TDO), Kalyanpur",
+        "hi": "तालुका विकास अधिकारी (TDO), Kalyanpur"
+      },
+      "officeName": "Taluka Panchayat, Kalyanpur",
+      "districtId": "gj-devbhoomi-dwarka",
+      "talukaId": "kalyanpur",
+      "phones": [
+        "02891-286223",
+        "9016844029"
+      ],
+      "emails": [
+        "tdo-kalyanpur@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://devbhumidwarkadp.gujarat.gov.in/gu/taluka/Kalyanpur/About-TDO"
+    }
+  ]
 }

@@ -1,11 +1,11 @@
 """Add Batch 2 sources to the registry in dataIntegrity.test.ts. Run after batch2.py and verify.py.
 
-Run: python -I register.py <repo>. Only sources not yet listed are added, so a changed value on a
+Run: python -I register.py <repo> <batch2|batch3>. Only sources not yet listed are added, so a changed value on a
 known page still fails the test and needs a human look.
 """
 import io, json, os, sys
 
-repo = sys.argv[1]
+repo, batch = sys.argv[1], sys.argv[2]
 here = os.path.dirname(os.path.abspath(__file__))
 path = os.path.join(repo, 'src', 'utils', 'dataIntegrity.test.ts')
 
@@ -16,7 +16,7 @@ def load(p):
 
 text = io.open(path, encoding='utf-8').read().replace('\r\n', '\n')
 meta = load(os.path.join(repo, 'public', 'data', 'meta.json'))
-src = load(os.path.join(here, '.cache', 'sources-batch2.json'))
+src = load(os.path.join(here, '.cache', f'sources-{batch}.json'))
 
 
 def append(start, lines):

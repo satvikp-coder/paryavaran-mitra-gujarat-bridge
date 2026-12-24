@@ -1,5 +1,209 @@
 {
   "id": "gj-porbandar",
-  "talukas": [],
-  "authorities": []
+  "talukas": [
+    {
+      "id": "porbandar",
+      "name": {
+        "gu": "પોરબંદર",
+        "en": "Porbandar",
+        "hi": "पोरबंदर"
+      },
+      "type": "rural",
+      "pincodes": [
+        "360575"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "ranavav",
+      "name": {
+        "gu": "રાણાવાવ",
+        "en": "Ranavav",
+        "hi": "राणावाव"
+      },
+      "type": "rural",
+      "pincodes": [
+        "360550"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "kutiyana",
+      "name": {
+        "gu": "કુતિયાણા",
+        "en": "Kutiyana",
+        "hi": "कुतियाणा"
+      },
+      "type": "rural",
+      "pincodes": [
+        "362650"
+      ],
+      "villagesOrWards": []
+    }
+  ],
+  "authorities": [
+    {
+      "id": "por-collector",
+      "level": "district",
+      "department": "collector",
+      "designation": {
+        "gu": "જિલ્લા કલેક્ટર, Porbandar",
+        "en": "District Collector, Porbandar",
+        "hi": "ज़िला कलेक्टर, Porbandar"
+      },
+      "officeName": "Porbandar Collector Office",
+      "districtId": "gj-porbandar",
+      "phones": [
+        "02862221800"
+      ],
+      "emails": [
+        "collector-por@gujarat.gov.in"
+      ],
+      "address": "Jilla Seva Sadan–1, Opp. Airport, Sandipini Road, Porbandar",
+      "portalUrl": "https://porbandar.nic.in/about-district/whos-who/",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://porbandar.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "por-ddo",
+      "level": "district",
+      "department": "ddo",
+      "designation": {
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Porbandar",
+        "en": "District Development Officer (DDO), Porbandar",
+        "hi": "ज़िला विकास अधिकारी (DDO), Porbandar"
+      },
+      "officeName": "Porbandar District Panchayat",
+      "districtId": "gj-porbandar",
+      "phones": [
+        "0286 2243803",
+        "9978406244"
+      ],
+      "emails": [
+        "ddo-por@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://porbandardp.gujarat.gov.in/gu/About-DDO"
+    },
+    {
+      "id": "por-sdm-porbandar",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Porbandar",
+        "en": "Prant Officer & SDM, Porbandar",
+        "hi": "प्रांत अधिकारी एवं SDM, Porbandar"
+      },
+      "officeName": "Prant Office, Porbandar",
+      "districtId": "gj-porbandar",
+      "talukaId": "porbandar",
+      "phones": [
+        "02862220916"
+      ],
+      "emails": [
+        "po-por@gujarat.gov.in"
+      ],
+      "address": "2nd Floor, Jilla Seva Sadan-1, Opp. Airport, Sandipini Road, Porbandar",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://porbandar.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "por-sdm-kutiyana",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Kutiyana",
+        "en": "Prant Officer & SDM, Kutiyana",
+        "hi": "प्रांत अधिकारी एवं SDM, Kutiyana"
+      },
+      "officeName": "Prant Office, Kutiyana",
+      "districtId": "gj-porbandar",
+      "talukaId": "kutiyana",
+      "phones": [
+        "02804-260999"
+      ],
+      "emails": [
+        "sdm-kut-por@gujarat.gov.in"
+      ],
+      "address": "SDM Office, Kutiyana Near S. M. Jadeja Collage Rajkot-Porbandar National Highway Kutiyana, District Porbandar",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://porbandar.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "por-tdo-porbandar",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Porbandar",
+        "en": "Taluka Development Officer (TDO), Porbandar",
+        "hi": "तालुका विकास अधिकारी (TDO), Porbandar"
+      },
+      "officeName": "Taluka Panchayat, Porbandar",
+      "districtId": "gj-porbandar",
+      "talukaId": "porbandar",
+      "phones": [
+        "7990957818"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://porbandardp.gujarat.gov.in/gu/taluka/Porbandar/About-TDO"
+    },
+    {
+      "id": "por-tdo-kutiyana",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Kutiyana",
+        "en": "Taluka Development Officer (TDO), Kutiyana",
+        "hi": "तालुका विकास अधिकारी (TDO), Kutiyana"
+      },
+      "officeName": "Taluka Panchayat, Kutiyana",
+      "districtId": "gj-porbandar",
+      "talukaId": "kutiyana",
+      "phones": [
+        "9978551614"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://porbandardp.gujarat.gov.in/gu/taluka/Kutiyana/About-TDO"
+    },
+    {
+      "id": "por-gpcb-ro",
+      "level": "district",
+      "department": "gpcb-ro",
+      "designation": {
+        "gu": "GPCB પ્રાદેશિક અધિકારી, પોરબંદર",
+        "en": "GPCB Regional Officer, Porbandar",
+        "hi": "GPCB क्षेत्रीय अधिकारी, पोरबंदर"
+      },
+      "officeName": "GPCB Regional Office (Porbandar)",
+      "districtId": "gj-porbandar",
+      "phones": [
+        "0286-2220050"
+      ],
+      "emails": [
+        "ro-gpcb-porb@gujarat.gov.in"
+      ],
+      "address": "1st floor, Sandip Complex, Narsang Tekri, Porbandar, 360577",
+      "acceptsAnonymous": true,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://gpcb.gujarat.gov.in/Home/RegionalOfficeContactUs"
+    }
+  ]
 }

@@ -1,5 +1,607 @@
 {
   "id": "gj-valsad",
-  "talukas": [],
-  "authorities": []
+  "talukas": [
+    {
+      "id": "valsad-city",
+      "name": {
+        "gu": "વલસાડ શહેર",
+        "en": "Valsad City",
+        "hi": "वलसाड शहेर"
+      },
+      "type": "urban",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "valsad",
+      "name": {
+        "gu": "વલસાડ",
+        "en": "Valsad",
+        "hi": "वलसाड"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "vapi-city",
+      "name": {
+        "gu": "વાપી શહેર",
+        "en": "Vapi City",
+        "hi": "वापी शहेर"
+      },
+      "type": "urban",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "vapi",
+      "name": {
+        "gu": "વાપી",
+        "en": "Vapi",
+        "hi": "वापी"
+      },
+      "type": "rural",
+      "pincodes": [
+        "396191"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "pardi",
+      "name": {
+        "gu": "પારડી",
+        "en": "Pardi",
+        "hi": "पारडी"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "umbergaon",
+      "name": {
+        "gu": "ઉમરગામ",
+        "en": "Umbergaon",
+        "hi": "उमरगाम"
+      },
+      "type": "rural",
+      "pincodes": [
+        "396170"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "dharampur",
+      "name": {
+        "gu": "ધરમપુર",
+        "en": "Dharampur",
+        "hi": "धरमपुर"
+      },
+      "type": "rural",
+      "pincodes": [
+        "396050"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "kaprada",
+      "name": {
+        "gu": "કપરાડા",
+        "en": "Kaprada",
+        "hi": "कपराडा"
+      },
+      "type": "rural",
+      "pincodes": [
+        "396065"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "nanapondha",
+      "name": {
+        "gu": "નાનાપોંઢા",
+        "en": "Nanapondha",
+        "hi": "नानापोंढा"
+      },
+      "type": "rural",
+      "pincodes": [
+        "396126"
+      ],
+      "villagesOrWards": []
+    }
+  ],
+  "authorities": [
+    {
+      "id": "val-collector",
+      "level": "district",
+      "department": "collector",
+      "designation": {
+        "gu": "જિલ્લા કલેક્ટર, Valsad",
+        "en": "District Collector, Valsad",
+        "hi": "ज़िला कलेक्टर, Valsad"
+      },
+      "officeName": "Valsad Collector Office",
+      "districtId": "gj-valsad",
+      "phones": [
+        "02632253613"
+      ],
+      "emails": [
+        "collector-val@gujarat.gov.in"
+      ],
+      "address": "Jilla Seva Sadan, Dharampur Road, Valsad-396001",
+      "portalUrl": "https://valsad.nic.in/about-district/whos-who/",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://valsad.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "val-ddo",
+      "level": "district",
+      "department": "ddo",
+      "designation": {
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Valsad",
+        "en": "District Development Officer (DDO), Valsad",
+        "hi": "ज़िला विकास अधिकारी (DDO), Valsad"
+      },
+      "officeName": "Valsad District Panchayat",
+      "districtId": "gj-valsad",
+      "phones": [
+        "9978406250"
+      ],
+      "emails": [
+        "ddo-val@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://valsaddp.gujarat.gov.in/gu/About-DDO"
+    },
+    {
+      "id": "val-mam-valsad-city",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Valsad City",
+        "en": "Mamlatdar, Valsad City",
+        "hi": "मामलतदार, Valsad City"
+      },
+      "officeName": "Mamlatdar Office, Valsad City",
+      "districtId": "gj-valsad",
+      "talukaId": "valsad-city",
+      "phones": [],
+      "emails": [
+        "mam-valsad@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://valsad.nic.in/about-district/whos-who/",
+      "verificationNote": "A phone number is left out: the source lists it for more than one taluka."
+    },
+    {
+      "id": "val-mam-valsad",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Valsad",
+        "en": "Mamlatdar, Valsad",
+        "hi": "मामलतदार, Valsad"
+      },
+      "officeName": "Mamlatdar Office, Valsad",
+      "districtId": "gj-valsad",
+      "talukaId": "valsad",
+      "phones": [],
+      "emails": [
+        "mam-valsad@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://valsad.nic.in/about-district/whos-who/",
+      "verificationNote": "A phone number is left out: the source lists it for more than one taluka."
+    },
+    {
+      "id": "val-mam-vapi-city",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Vapi City",
+        "en": "Mamlatdar, Vapi City",
+        "hi": "मामलतदार, Vapi City"
+      },
+      "officeName": "Mamlatdar Office, Vapi City",
+      "districtId": "gj-valsad",
+      "talukaId": "vapi-city",
+      "phones": [],
+      "emails": [
+        "mam-vapi@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://valsad.nic.in/about-district/whos-who/",
+      "verificationNote": "A phone number is left out: the source lists it for more than one taluka."
+    },
+    {
+      "id": "val-mam-pardi",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Pardi",
+        "en": "Mamlatdar, Pardi",
+        "hi": "मामलतदार, Pardi"
+      },
+      "officeName": "Mamlatdar Office, Pardi",
+      "districtId": "gj-valsad",
+      "talukaId": "pardi",
+      "phones": [
+        "02602373332"
+      ],
+      "emails": [
+        "mam-pardi@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://valsad.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "val-mam-umbergaon",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Umbergaon",
+        "en": "Mamlatdar, Umbergaon",
+        "hi": "मामलतदार, Umbergaon"
+      },
+      "officeName": "Mamlatdar Office, Umbergaon",
+      "districtId": "gj-valsad",
+      "talukaId": "umbergaon",
+      "phones": [
+        "02602562089"
+      ],
+      "emails": [
+        "mam-umargav@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://valsad.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "val-mam-dharampur",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Dharampur",
+        "en": "Mamlatdar, Dharampur",
+        "hi": "मामलतदार, Dharampur"
+      },
+      "officeName": "Mamlatdar Office, Dharampur",
+      "districtId": "gj-valsad",
+      "talukaId": "dharampur",
+      "phones": [
+        "02633242024"
+      ],
+      "emails": [
+        "mam-dharampur@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://valsad.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "val-mam-kaprada",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Kaprada",
+        "en": "Mamlatdar, Kaprada",
+        "hi": "मामलतदार, Kaprada"
+      },
+      "officeName": "Mamlatdar Office, Kaprada",
+      "districtId": "gj-valsad",
+      "talukaId": "kaprada",
+      "phones": [
+        "02633220030"
+      ],
+      "emails": [
+        "mam-kaprada@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://valsad.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "val-mam-nanapondha",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Nanapondha",
+        "en": "Mamlatdar, Nanapondha",
+        "hi": "मामलतदार, Nanapondha"
+      },
+      "officeName": "Mamlatdar Office, Nanapondha",
+      "districtId": "gj-valsad",
+      "talukaId": "nanapondha",
+      "phones": [],
+      "emails": [
+        "mam-nanapondha@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://valsad.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "val-sdm-valsad",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Valsad",
+        "en": "Prant Officer & SDM, Valsad",
+        "hi": "प्रांत अधिकारी एवं SDM, Valsad"
+      },
+      "officeName": "Prant Office, Valsad",
+      "districtId": "gj-valsad",
+      "talukaId": "valsad",
+      "phones": [
+        "02632249239"
+      ],
+      "emails": [
+        "prant-val@gujarat.gov.in"
+      ],
+      "address": "Jilla Seva Sadan, Dharampur Road Valsad, Gujarat - 396001",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://valsad.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "val-sdm-dharampur",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Dharampur",
+        "en": "Prant Officer & SDM, Dharampur",
+        "hi": "प्रांत अधिकारी एवं SDM, Dharampur"
+      },
+      "officeName": "Prant Office, Dharampur",
+      "districtId": "gj-valsad",
+      "talukaId": "dharampur",
+      "phones": [
+        "02633249239"
+      ],
+      "emails": [
+        "prant-dharampur@gujarat.gov.in"
+      ],
+      "address": "Prant Office Dharampur",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://valsad.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "val-sdm-pardi",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Pardi",
+        "en": "Prant Officer & SDM, Pardi",
+        "hi": "प्रांत अधिकारी एवं SDM, Pardi"
+      },
+      "officeName": "Prant Office, Pardi",
+      "districtId": "gj-valsad",
+      "talukaId": "pardi",
+      "phones": [],
+      "emails": [
+        "sdmpardi@gmail.com"
+      ],
+      "address": "Prant Office Pardi, Nh No,.8",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://valsad.nic.in/about-district/whos-who/",
+      "verificationNote": "A phone number is left out: the source lists it for more than one taluka."
+    },
+    {
+      "id": "val-tdo-valsad",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Valsad",
+        "en": "Taluka Development Officer (TDO), Valsad",
+        "hi": "तालुका विकास अधिकारी (TDO), Valsad"
+      },
+      "officeName": "Taluka Panchayat, Valsad",
+      "districtId": "gj-valsad",
+      "talukaId": "valsad",
+      "phones": [],
+      "emails": [
+        "tdo-valsad@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://valsaddp.gujarat.gov.in/gu/taluka/Valsad/About-TDO"
+    },
+    {
+      "id": "val-tdo-vapi",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Vapi",
+        "en": "Taluka Development Officer (TDO), Vapi",
+        "hi": "तालुका विकास अधिकारी (TDO), Vapi"
+      },
+      "officeName": "Taluka Panchayat, Vapi",
+      "districtId": "gj-valsad",
+      "talukaId": "vapi",
+      "phones": [
+        "0260 2400533",
+        "7984929221"
+      ],
+      "emails": [
+        "tdo-vapi@gujarat.gov.in",
+        "tdovapi@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://valsaddp.gujarat.gov.in/gu/taluka/Vapi/About-TDO"
+    },
+    {
+      "id": "val-tdo-pardi",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Pardi",
+        "en": "Taluka Development Officer (TDO), Pardi",
+        "hi": "तालुका विकास अधिकारी (TDO), Pardi"
+      },
+      "officeName": "Taluka Panchayat, Pardi",
+      "districtId": "gj-valsad",
+      "talukaId": "pardi",
+      "phones": [
+        "02602373342",
+        "7567018430"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://valsaddp.gujarat.gov.in/gu/taluka/Pardi/About-TDO"
+    },
+    {
+      "id": "val-tdo-umbergaon",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Umbergaon",
+        "en": "Taluka Development Officer (TDO), Umbergaon",
+        "hi": "तालुका विकास अधिकारी (TDO), Umbergaon"
+      },
+      "officeName": "Taluka Panchayat, Umbergaon",
+      "districtId": "gj-valsad",
+      "talukaId": "umbergaon",
+      "phones": [
+        "02602565115",
+        "7567016715"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://valsaddp.gujarat.gov.in/gu/taluka/Umargam/About-TDO"
+    },
+    {
+      "id": "val-tdo-dharampur",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Dharampur",
+        "en": "Taluka Development Officer (TDO), Dharampur",
+        "hi": "तालुका विकास अधिकारी (TDO), Dharampur"
+      },
+      "officeName": "Taluka Panchayat, Dharampur",
+      "districtId": "gj-valsad",
+      "talukaId": "dharampur",
+      "phones": [
+        "02633242026",
+        "7567016733"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://valsaddp.gujarat.gov.in/gu/taluka/Dhrampur/About-TDO"
+    },
+    {
+      "id": "val-tdo-kaprada",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Kaprada",
+        "en": "Taluka Development Officer (TDO), Kaprada",
+        "hi": "तालुका विकास अधिकारी (TDO), Kaprada"
+      },
+      "officeName": "Taluka Panchayat, Kaprada",
+      "districtId": "gj-valsad",
+      "talukaId": "kaprada",
+      "phones": [
+        "02633 220061",
+        "7567015253"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://valsaddp.gujarat.gov.in/gu/taluka/Kaparada/About-TDO"
+    },
+    {
+      "id": "val-gpcb-ro-vapi",
+      "level": "district",
+      "department": "gpcb-ro",
+      "designation": {
+        "gu": "GPCB પ્રાદેશિક અધિકારી, વાપી",
+        "en": "GPCB Regional Officer, Vapi",
+        "hi": "GPCB क्षेत्रीय अधिकारी, वापी"
+      },
+      "officeName": "GPCB Regional Office (Vapi)",
+      "districtId": "gj-valsad",
+      "phones": [
+        "0260-2432089"
+      ],
+      "emails": [
+        "ro-gpcb-vapi@gujarat.gov.in"
+      ],
+      "address": "Plot No. C-5/124, N. H. No. 8, G.I.D.C., Vapi-396195",
+      "acceptsAnonymous": true,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://gpcb.gujarat.gov.in/Home/RegionalOfficeContactUs"
+    },
+    {
+      "id": "val-gpcb-ro-sarigam",
+      "level": "district",
+      "department": "gpcb-ro",
+      "designation": {
+        "gu": "GPCB પ્રાદેશિક અધિકારી, સરીગામ",
+        "en": "GPCB Regional Officer, Sarigam",
+        "hi": "GPCB क्षेत्रीय अधिकारी, सरीगाम"
+      },
+      "officeName": "GPCB Regional Office (Sarigam)",
+      "districtId": "gj-valsad",
+      "phones": [
+        "0260-2786044"
+      ],
+      "emails": [
+        "ro-gpcb-sari@gujarat.gov.in"
+      ],
+      "address": "Plot No. 2114/2, Chemical Zone, GIDC – Sarigam – 396155, Taluka – Umbergaon, District – Valsad",
+      "acceptsAnonymous": true,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://gpcb.gujarat.gov.in/Home/RegionalOfficeContactUs"
+    }
+  ]
 }

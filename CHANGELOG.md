@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+### Batch 3: all 34 districts
+- The last 14 Saurashtra and South Gujarat districts populated from official pages; Rajkot gram panchayat lists added for seven talukas.
+- `npm run check:links` audits every portal link without affecting the build.
+- Print, copy, email, share and save stay off while the description is unedited sample text.
+- Where a district has two regional offices and no published boundary (Kutch, Bharuch, Valsad), the citizen picks the office; known towns are pre-selected.
+- Filling the sample no longer invents a village or time, and Ctrl+P does not print a blocked letter.
+- Statewide audit fixes: contacts on the wrong officer or shared between districts removed or corrected; village lists re-read so names stay in their own taluka.
+
 ### Village picker and Batch 2
 - Searchable village field in the Authority Router (English, Gujarati and Hindi names; free text always allowed).
 - 13 Central, North Gujarat and Kutch districts populated from official pages.

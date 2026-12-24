@@ -3,7 +3,7 @@
   "lastSyncedAt": "2026-12-24T00:00:00Z",
   "igodPortalUrl": "https://igod.gov.in/sg/GJ/E042/organizations",
   "directoryStats": {
-    "verified": 388,
+    "verified": 623,
     "needsReview": 8
   },
   "districts": [
@@ -65,10 +65,10 @@
       },
       "hq": "Amreli",
       "portalUrl": "https://amreli.nic.in/",
-      "portalStatus": "needs_review",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-amreli.json"
     },
     {
@@ -145,10 +145,10 @@
       },
       "hq": "Bhavnagar",
       "portalUrl": "https://bhavnagar.nic.in/",
-      "portalStatus": "needs_review",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-bhavnagar.json"
     },
     {
@@ -161,10 +161,10 @@
       },
       "hq": "Botad",
       "portalUrl": "https://botad.nic.in/",
-      "portalStatus": "needs_review",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-botad.json"
     },
     {
@@ -209,10 +209,10 @@
       },
       "hq": "Ahwa",
       "portalUrl": "https://dangs.nic.in/",
-      "portalStatus": "needs_review",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-dang.json"
     },
     {
@@ -225,10 +225,10 @@
       },
       "hq": "Khambhalia",
       "portalUrl": "https://devbhumidwarka.nic.in/",
-      "portalStatus": "needs_review",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-devbhoomi-dwarka.json"
     },
     {
@@ -260,7 +260,7 @@
       "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-gir-somnath.json"
     },
     {
@@ -273,10 +273,10 @@
       },
       "hq": "Jamnagar",
       "portalUrl": "https://jamnagar.nic.in/",
-      "portalStatus": "needs_review",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-jamnagar.json"
     },
     {
@@ -289,10 +289,10 @@
       },
       "hq": "Junagadh",
       "portalUrl": "https://junagadh.nic.in/",
-      "portalStatus": "needs_review",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-junagadh.json"
     },
     {
@@ -369,10 +369,10 @@
       },
       "hq": "Morbi",
       "portalUrl": "https://morbi.nic.in/",
-      "portalStatus": "needs_review",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-morbi.json"
     },
     {
@@ -401,10 +401,10 @@
       },
       "hq": "Navsari",
       "portalUrl": "https://navsari.nic.in/",
-      "portalStatus": "needs_review",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-navsari.json"
     },
     {
@@ -433,10 +433,10 @@
       },
       "hq": "Porbandar",
       "portalUrl": "https://porbandar.nic.in/",
-      "portalStatus": "needs_review",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-porbandar.json"
     },
     {
@@ -497,10 +497,10 @@
       },
       "hq": "Surendranagar",
       "portalUrl": "https://surendranagar.nic.in/",
-      "portalStatus": "needs_review",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-surendranagar.json"
     },
     {
@@ -513,10 +513,10 @@
       },
       "hq": "Vyara",
       "portalUrl": "https://tapi.nic.in/",
-      "portalStatus": "needs_review",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-tapi.json"
     },
     {
@@ -545,10 +545,10 @@
       },
       "hq": "Valsad",
       "portalUrl": "https://valsad.nic.in/",
-      "portalStatus": "needs_review",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-valsad.json"
     }
   ]

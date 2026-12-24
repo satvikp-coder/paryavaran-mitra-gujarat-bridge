@@ -1,5 +1,265 @@
 {
   "id": "gj-gir-somnath",
-  "talukas": [],
-  "authorities": []
+  "talukas": [
+    {
+      "id": "veraval",
+      "name": {
+        "gu": "વેરાવળ",
+        "en": "Veraval",
+        "hi": "वेरावळ"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "talala",
+      "name": {
+        "gu": "તાલાલા",
+        "en": "Talala",
+        "hi": "तालाला"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "sutrapada",
+      "name": {
+        "gu": "સુત્રાપાડા",
+        "en": "Sutrapada",
+        "hi": "सुत्रापाडा"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "kodinar",
+      "name": {
+        "gu": "કોડીનાર",
+        "en": "Kodinar",
+        "hi": "कोडीनार"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "una",
+      "name": {
+        "gu": "ઉના",
+        "en": "Una",
+        "hi": "उना"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "gir-gadhada",
+      "name": {
+        "gu": "ગીર ગઢડા",
+        "en": "Gir Gadhada",
+        "hi": "गीर गढडा"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    }
+  ],
+  "authorities": [
+    {
+      "id": "gir-collector",
+      "level": "district",
+      "department": "collector",
+      "designation": {
+        "gu": "જિલ્લા કલેક્ટર, Gir Somnath",
+        "en": "District Collector, Gir Somnath",
+        "hi": "ज़िला कलेक्टर, Gir Somnath"
+      },
+      "officeName": "Gir Somnath Collector Office",
+      "districtId": "gj-gir-somnath",
+      "phones": [
+        "02876-285344"
+      ],
+      "emails": [
+        "collector-girsomnath@gujarat.gov.in"
+      ],
+      "address": null,
+      "portalUrl": "https://girsomnath.gujarat.gov.in/showpage.aspx?contentid=63",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://girsomnath.gujarat.gov.in/showpage.aspx?contentid=63"
+    },
+    {
+      "id": "gir-ddo",
+      "level": "district",
+      "department": "ddo",
+      "designation": {
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Gir Somnath",
+        "en": "District Development Officer (DDO), Gir Somnath",
+        "hi": "ज़िला विकास अधिकारी (DDO), Gir Somnath"
+      },
+      "officeName": "Gir Somnath District Panchayat",
+      "districtId": "gj-gir-somnath",
+      "phones": [
+        "02876-249250",
+        "9978406495"
+      ],
+      "emails": [
+        "ddo.girsomnath@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://girsomnathdp.gujarat.gov.in/gu/About-DDO"
+    },
+    {
+      "id": "gir-tdo-veraval",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Veraval",
+        "en": "Taluka Development Officer (TDO), Veraval",
+        "hi": "तालुका विकास अधिकारी (TDO), Veraval"
+      },
+      "officeName": "Taluka Panchayat, Veraval",
+      "districtId": "gj-gir-somnath",
+      "talukaId": "veraval",
+      "phones": [
+        "9978469903"
+      ],
+      "emails": [
+        "tdo-veraval@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://girsomnathdp.gujarat.gov.in/gu/taluka/Veraval/About-TDO"
+    },
+    {
+      "id": "gir-tdo-talala",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Talala",
+        "en": "Taluka Development Officer (TDO), Talala",
+        "hi": "तालुका विकास अधिकारी (TDO), Talala"
+      },
+      "officeName": "Taluka Panchayat, Talala",
+      "districtId": "gj-gir-somnath",
+      "talukaId": "talala",
+      "phones": [
+        "02877-222221",
+        "7567019067"
+      ],
+      "emails": [
+        "tdo-talala@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://girsomnathdp.gujarat.gov.in/gu/taluka/Talala/About-TDO"
+    },
+    {
+      "id": "gir-tdo-sutrapada",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Sutrapada",
+        "en": "Taluka Development Officer (TDO), Sutrapada",
+        "hi": "तालुका विकास अधिकारी (TDO), Sutrapada"
+      },
+      "officeName": "Taluka Panchayat, Sutrapada",
+      "districtId": "gj-gir-somnath",
+      "talukaId": "sutrapada",
+      "phones": [
+        "9979070107"
+      ],
+      "emails": [
+        "tdo-sutrapada@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://girsomnathdp.gujarat.gov.in/gu/taluka/Sutrapada/About-TDO"
+    },
+    {
+      "id": "gir-tdo-kodinar",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Kodinar",
+        "en": "Taluka Development Officer (TDO), Kodinar",
+        "hi": "तालुका विकास अधिकारी (TDO), Kodinar"
+      },
+      "officeName": "Taluka Panchayat, Kodinar",
+      "districtId": "gj-gir-somnath",
+      "talukaId": "kodinar",
+      "phones": [
+        "7990715980"
+      ],
+      "emails": [
+        "tdo-kodinar@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://girsomnathdp.gujarat.gov.in/gu/taluka/Kodinar/About-TDO"
+    },
+    {
+      "id": "gir-tdo-una",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Una",
+        "en": "Taluka Development Officer (TDO), Una",
+        "hi": "तालुका विकास अधिकारी (TDO), Una"
+      },
+      "officeName": "Taluka Panchayat, Una",
+      "districtId": "gj-gir-somnath",
+      "talukaId": "una",
+      "phones": [
+        "02875-221622",
+        "9428373529"
+      ],
+      "emails": [
+        "tdo-una@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://girsomnathdp.gujarat.gov.in/gu/taluka/Una/About-TDO"
+    },
+    {
+      "id": "gir-tdo-gir-gadhada",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Gir Gadhada",
+        "en": "Taluka Development Officer (TDO), Gir Gadhada",
+        "hi": "तालुका विकास अधिकारी (TDO), Gir Gadhada"
+      },
+      "officeName": "Taluka Panchayat, Gir Gadhada",
+      "districtId": "gj-gir-somnath",
+      "talukaId": "gir-gadhada",
+      "phones": [],
+      "emails": [
+        "tpgirgadhada@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://girsomnathdp.gujarat.gov.in/gu/taluka/GirGadhada/About-TDO"
+    }
+  ]
 }

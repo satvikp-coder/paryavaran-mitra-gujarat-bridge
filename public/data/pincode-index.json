@@ -808,5 +808,340 @@
     "districtId": "gj-kutch",
     "talukaId": "rapar",
     "verificationStatus": "verified"
+  },
+  "365601": {
+    "districtId": "gj-amreli",
+    "talukaId": "amreli",
+    "verificationStatus": "verified"
+  },
+  "365220": {
+    "districtId": "gj-amreli",
+    "talukaId": "kunkavav-vadia",
+    "verificationStatus": "verified"
+  },
+  "365421": {
+    "districtId": "gj-amreli",
+    "talukaId": "babra",
+    "verificationStatus": "verified"
+  },
+  "365430": {
+    "districtId": "gj-amreli",
+    "talukaId": "lathi",
+    "verificationStatus": "verified"
+  },
+  "365535": {
+    "districtId": "gj-amreli",
+    "talukaId": "liliya",
+    "verificationStatus": "verified"
+  },
+  "364515": {
+    "districtId": "gj-amreli",
+    "talukaId": "savarkundla",
+    "verificationStatus": "verified"
+  },
+  "365440": {
+    "districtId": "gj-amreli",
+    "talukaId": "bagasara",
+    "verificationStatus": "verified"
+  },
+  "365640": {
+    "districtId": "gj-amreli",
+    "talukaId": "dhari",
+    "verificationStatus": "verified"
+  },
+  "365650": {
+    "districtId": "gj-amreli",
+    "talukaId": "khambha",
+    "verificationStatus": "verified"
+  },
+  "365560": {
+    "districtId": "gj-amreli",
+    "talukaId": "rajula",
+    "verificationStatus": "verified"
+  },
+  "365540": {
+    "districtId": "gj-amreli",
+    "talukaId": "jafrabad",
+    "verificationStatus": "verified"
+  },
+  "364001": {
+    "districtId": "gj-bhavnagar",
+    "talukaId": "bhavnagar",
+    "verificationStatus": "verified"
+  },
+  "364110": {
+    "districtId": "gj-bhavnagar",
+    "talukaId": "ghogha",
+    "verificationStatus": "verified"
+  },
+  "364505": {
+    "districtId": "gj-bhavnagar",
+    "talukaId": "gariadhar",
+    "verificationStatus": "verified"
+  },
+  "364510": {
+    "districtId": "gj-bhavnagar",
+    "talukaId": "jesar",
+    "verificationStatus": "verified"
+  },
+  "364290": {
+    "districtId": "gj-bhavnagar",
+    "talukaId": "mahuva",
+    "verificationStatus": "verified"
+  },
+  "364270": {
+    "districtId": "gj-bhavnagar",
+    "talukaId": "palitana",
+    "verificationStatus": "verified"
+  },
+  "364240": {
+    "districtId": "gj-bhavnagar",
+    "talukaId": "sihor",
+    "verificationStatus": "verified"
+  },
+  "364140": {
+    "districtId": "gj-bhavnagar",
+    "talukaId": "talaja",
+    "verificationStatus": "verified"
+  },
+  "364330": {
+    "districtId": "gj-bhavnagar",
+    "talukaId": "umrala",
+    "verificationStatus": "verified"
+  },
+  "364310": {
+    "districtId": "gj-bhavnagar",
+    "talukaId": "vallabhipur",
+    "verificationStatus": "verified"
+  },
+  "364710": {
+    "districtId": "gj-botad",
+    "talukaId": "botad",
+    "verificationStatus": "verified"
+  },
+  "364750": {
+    "districtId": "gj-botad",
+    "talukaId": "gadhada",
+    "verificationStatus": "verified"
+  },
+  "382245": {
+    "districtId": "gj-botad",
+    "talukaId": "ranpur",
+    "verificationStatus": "verified"
+  },
+  "382450": {
+    "districtId": "gj-botad",
+    "talukaId": "barwala",
+    "verificationStatus": "verified"
+  },
+  "362001": {
+    "districtId": "gj-junagadh",
+    "talukaId": "junagadh",
+    "verificationStatus": "verified"
+  },
+  "362610": {
+    "districtId": "gj-junagadh",
+    "talukaId": "vanthali",
+    "verificationStatus": "verified"
+  },
+  "362630": {
+    "districtId": "gj-junagadh",
+    "talukaId": "manavadar",
+    "verificationStatus": "verified"
+  },
+  "362220": {
+    "districtId": "gj-junagadh",
+    "talukaId": "keshod",
+    "verificationStatus": "verified"
+  },
+  "362225": {
+    "districtId": "gj-junagadh",
+    "talukaId": "mangrol",
+    "verificationStatus": "verified"
+  },
+  "362260": {
+    "districtId": "gj-junagadh",
+    "talukaId": "mendarda",
+    "verificationStatus": "verified"
+  },
+  "362020": {
+    "districtId": "gj-junagadh",
+    "talukaId": "bhesan",
+    "verificationStatus": "verified"
+  },
+  "362130": {
+    "districtId": "gj-junagadh",
+    "talukaId": "visavadar",
+    "verificationStatus": "verified"
+  },
+  "363621": {
+    "districtId": "gj-morbi",
+    "talukaId": "wankaner",
+    "verificationStatus": "verified"
+  },
+  "363330": {
+    "districtId": "gj-morbi",
+    "talukaId": "halvad",
+    "verificationStatus": "verified"
+  },
+  "363650": {
+    "districtId": "gj-morbi",
+    "talukaId": "tankara",
+    "verificationStatus": "verified"
+  },
+  "360575": {
+    "districtId": "gj-porbandar",
+    "talukaId": "porbandar",
+    "verificationStatus": "verified"
+  },
+  "360550": {
+    "districtId": "gj-porbandar",
+    "talukaId": "ranavav",
+    "verificationStatus": "verified"
+  },
+  "362650": {
+    "districtId": "gj-porbandar",
+    "talukaId": "kutiyana",
+    "verificationStatus": "verified"
+  },
+  "363520": {
+    "districtId": "gj-surendranagar",
+    "talukaId": "chotila",
+    "verificationStatus": "verified"
+  },
+  "363410": {
+    "districtId": "gj-surendranagar",
+    "talukaId": "chuda",
+    "verificationStatus": "verified"
+  },
+  "382765": {
+    "districtId": "gj-surendranagar",
+    "talukaId": "dasada",
+    "verificationStatus": "verified"
+  },
+  "363310": {
+    "districtId": "gj-surendranagar",
+    "talukaId": "dhrangadhra",
+    "verificationStatus": "verified"
+  },
+  "382775": {
+    "districtId": "gj-surendranagar",
+    "talukaId": "lakhtar",
+    "verificationStatus": "verified"
+  },
+  "363421": {
+    "districtId": "gj-surendranagar",
+    "talukaId": "limbdi",
+    "verificationStatus": "verified"
+  },
+  "363510": {
+    "districtId": "gj-surendranagar",
+    "talukaId": "muli",
+    "verificationStatus": "verified"
+  },
+  "363430": {
+    "districtId": "gj-surendranagar",
+    "talukaId": "sayla",
+    "verificationStatus": "verified"
+  },
+  "363530": {
+    "districtId": "gj-surendranagar",
+    "talukaId": "thangadh",
+    "verificationStatus": "verified"
+  },
+  "363030": {
+    "districtId": "gj-surendranagar",
+    "talukaId": "wadhwan",
+    "verificationStatus": "verified"
+  },
+  "396445": {
+    "districtId": "gj-navsari",
+    "talukaId": "navsari",
+    "verificationStatus": "verified"
+  },
+  "396421": {
+    "districtId": "gj-navsari",
+    "talukaId": "jalalpore",
+    "verificationStatus": "verified"
+  },
+  "396521": {
+    "districtId": "gj-navsari",
+    "talukaId": "chikhli",
+    "verificationStatus": "verified"
+  },
+  "396040": {
+    "districtId": "gj-navsari",
+    "talukaId": "khergam",
+    "verificationStatus": "verified"
+  },
+  "396360": {
+    "districtId": "gj-navsari",
+    "talukaId": "gandevi",
+    "verificationStatus": "verified"
+  },
+  "396580": {
+    "districtId": "gj-navsari",
+    "talukaId": "vansda",
+    "verificationStatus": "verified"
+  },
+  "394650": {
+    "districtId": "gj-tapi",
+    "talukaId": "vyara",
+    "verificationStatus": "verified"
+  },
+  "394680": {
+    "districtId": "gj-tapi",
+    "talukaId": "songadh",
+    "verificationStatus": "verified"
+  },
+  "394651": {
+    "districtId": "gj-tapi",
+    "talukaId": "vyara",
+    "verificationStatus": "verified"
+  },
+  "394641": {
+    "districtId": "gj-tapi",
+    "talukaId": "valod",
+    "verificationStatus": "verified"
+  },
+  "394652": {
+    "districtId": "gj-tapi",
+    "talukaId": "vyara",
+    "verificationStatus": "verified"
+  },
+  "394630": {
+    "districtId": "gj-tapi",
+    "talukaId": "valod",
+    "verificationStatus": "verified"
+  },
+  "394635": {
+    "districtId": "gj-tapi",
+    "talukaId": "dolvan",
+    "verificationStatus": "verified"
+  },
+  "396050": {
+    "districtId": "gj-valsad",
+    "talukaId": "dharampur",
+    "verificationStatus": "verified"
+  },
+  "396065": {
+    "districtId": "gj-valsad",
+    "talukaId": "kaprada",
+    "verificationStatus": "verified"
+  },
+  "396126": {
+    "districtId": "gj-valsad",
+    "talukaId": "nanapondha",
+    "verificationStatus": "verified"
+  },
+  "396170": {
+    "districtId": "gj-valsad",
+    "talukaId": "umbergaon",
+    "verificationStatus": "verified"
+  },
+  "396191": {
+    "districtId": "gj-valsad",
+    "talukaId": "vapi",
+    "verificationStatus": "verified"
   }
 }

@@ -10,6 +10,7 @@
     "clean": "rm -rf dist server.js",
     "lint": "tsc --noEmit",
     "test": "tsx --test \"src/**/*.test.ts\"",
+    "check:links": "tsx scripts/check-links.ts",
     "validate:data": "tsx scripts/validate-data.ts"
   },
   "dependencies": {

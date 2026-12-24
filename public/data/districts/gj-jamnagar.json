@@ -1,5 +1,1713 @@
 {
   "id": "gj-jamnagar",
-  "talukas": [],
-  "authorities": []
+  "talukas": [
+    {
+      "id": "jamnagar-city",
+      "name": {
+        "gu": "જામનગર શહેર",
+        "en": "Jamnagar City",
+        "hi": "जामनगर शहेर"
+      },
+      "type": "urban",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "jamnagar",
+      "name": {
+        "gu": "જામનગર",
+        "en": "Jamnagar",
+        "hi": "जामनगर"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "kalavad",
+      "name": {
+        "gu": "કાલાવડ",
+        "en": "Kalavad",
+        "hi": "कालावड"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "dhrol",
+      "name": {
+        "gu": "ધ્રોલ",
+        "en": "Dhrol",
+        "hi": "ध्रोल"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": [
+        {
+          "id": "dhrol-v-bhensdad",
+          "name": {
+            "gu": "Bhensdad",
+            "en": "Bhensdad",
+            "hi": "Bhensdad"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-bijalka",
+          "name": {
+            "gu": "Bijalka",
+            "en": "Bijalka",
+            "hi": "Bijalka"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-dangra",
+          "name": {
+            "gu": "Dangra",
+            "en": "Dangra",
+            "hi": "Dangra"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-dedakdad",
+          "name": {
+            "gu": "Dedakdad",
+            "en": "Dedakdad",
+            "hi": "Dedakdad"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-dharampur",
+          "name": {
+            "gu": "Dharampur",
+            "en": "Dharampur",
+            "hi": "Dharampur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-gadhada",
+          "name": {
+            "gu": "Gadhada",
+            "en": "Gadhada",
+            "hi": "Gadhada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-golita",
+          "name": {
+            "gu": "Golita",
+            "en": "Golita",
+            "hi": "Golita"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-hadatoda",
+          "name": {
+            "gu": "Hadatoda",
+            "en": "Hadatoda",
+            "hi": "Hadatoda"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-hajamchora",
+          "name": {
+            "gu": "Hajamchora",
+            "en": "Hajamchora",
+            "hi": "Hajamchora"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-hamapar",
+          "name": {
+            "gu": "Hamapar",
+            "en": "Hamapar",
+            "hi": "Hamapar"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-haripar",
+          "name": {
+            "gu": "Haripar",
+            "en": "Haripar",
+            "hi": "Haripar"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-jabida",
+          "name": {
+            "gu": "Jabida",
+            "en": "Jabida",
+            "hi": "Jabida"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-jaliya-mansar",
+          "name": {
+            "gu": "Jaliya Mansar",
+            "en": "Jaliya Mansar",
+            "hi": "Jaliya Mansar"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-jayva",
+          "name": {
+            "gu": "Jayva",
+            "en": "Jayva",
+            "hi": "Jayva"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-katda",
+          "name": {
+            "gu": "Katda",
+            "en": "Katda",
+            "hi": "Katda"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-khakhara",
+          "name": {
+            "gu": "Khakhara",
+            "en": "Khakhara",
+            "hi": "Khakhara"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-kharva",
+          "name": {
+            "gu": "Kharva",
+            "en": "Kharva",
+            "hi": "Kharva"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-khengarka",
+          "name": {
+            "gu": "Khengarka",
+            "en": "Khengarka",
+            "hi": "Khengarka"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-khijadiya",
+          "name": {
+            "gu": "Khijadiya",
+            "en": "Khijadiya",
+            "hi": "Khijadiya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-laiyala",
+          "name": {
+            "gu": "Laiyala",
+            "en": "Laiyala",
+            "hi": "Laiyala"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-latipur",
+          "name": {
+            "gu": "Latipur",
+            "en": "Latipur",
+            "hi": "Latipur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-majoth",
+          "name": {
+            "gu": "Majoth",
+            "en": "Majoth",
+            "hi": "Majoth"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-manekpar",
+          "name": {
+            "gu": "Manekpar",
+            "en": "Manekpar",
+            "hi": "Manekpar"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-mavapar",
+          "name": {
+            "gu": "Mavapar",
+            "en": "Mavapar",
+            "hi": "Mavapar"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-modpar",
+          "name": {
+            "gu": "Modpar",
+            "en": "Modpar",
+            "hi": "Modpar"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-mota-garediya",
+          "name": {
+            "gu": "Mota Garediya",
+            "en": "Mota Garediya",
+            "hi": "Mota Garediya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-mota-itala",
+          "name": {
+            "gu": "Mota Itala",
+            "en": "Mota Itala",
+            "hi": "Mota Itala"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-mota-vagudad",
+          "name": {
+            "gu": "Mota Vagudad",
+            "en": "Mota Vagudad",
+            "hi": "Mota Vagudad"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-nana-garediya",
+          "name": {
+            "gu": "Nana Garediya",
+            "en": "Nana Garediya",
+            "hi": "Nana Garediya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-nana-vagudad",
+          "name": {
+            "gu": "Nana Vagudad",
+            "en": "Nana Vagudad",
+            "hi": "Nana Vagudad"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-nathuvadla",
+          "name": {
+            "gu": "Nathuvadla",
+            "en": "Nathuvadla",
+            "hi": "Nathuvadla"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-pipartoda",
+          "name": {
+            "gu": "Pipartoda",
+            "en": "Pipartoda",
+            "hi": "Pipartoda"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-rajpar",
+          "name": {
+            "gu": "Rajpar",
+            "en": "Rajpar",
+            "hi": "Rajpar"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-roziya",
+          "name": {
+            "gu": "Roziya",
+            "en": "Roziya",
+            "hi": "Roziya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-sagaliya",
+          "name": {
+            "gu": "Sagaliya",
+            "en": "Sagaliya",
+            "hi": "Sagaliya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-sanosara-chhalla",
+          "name": {
+            "gu": "Sanosara-Chhalla",
+            "en": "Sanosara-Chhalla",
+            "hi": "Sanosara-Chhalla"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-soyal",
+          "name": {
+            "gu": "Soyal",
+            "en": "Soyal",
+            "hi": "Soyal"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-sudhadhuna",
+          "name": {
+            "gu": "Sudhadhuna",
+            "en": "Sudhadhuna",
+            "hi": "Sudhadhuna"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-sumra",
+          "name": {
+            "gu": "Sumra",
+            "en": "Sumra",
+            "hi": "Sumra"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "dhrol-v-vankiya",
+          "name": {
+            "gu": "Vankiya",
+            "en": "Vankiya",
+            "hi": "Vankiya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "jodiya",
+      "name": {
+        "gu": "જોડિયા",
+        "en": "Jodiya",
+        "hi": "जोडिया"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": [
+        {
+          "id": "jodiya-v-jodiya",
+          "name": {
+            "gu": "જોડિયા",
+            "en": "Jodiya",
+            "hi": "जोडिया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-badanapar-jo",
+          "name": {
+            "gu": "બાદનપર (જો.)",
+            "en": "Badanapar (Jo.)",
+            "hi": "बादनपर (जो.)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-kunad",
+          "name": {
+            "gu": "કુનાડ",
+            "en": "Kunad",
+            "hi": "कुनाड"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-bhadara",
+          "name": {
+            "gu": "ભાદરા",
+            "en": "Bhadara",
+            "hi": "भादरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-lakhatar",
+          "name": {
+            "gu": "લખતર",
+            "en": "Lakhatar",
+            "hi": "लखतर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-keshiya",
+          "name": {
+            "gu": "કેશિયા",
+            "en": "Keshiya",
+            "hi": "केशिया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-ananda",
+          "name": {
+            "gu": "આણંદા",
+            "en": "Ananda",
+            "hi": "आणंदा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-linbuda",
+          "name": {
+            "gu": "લીંબુડા",
+            "en": "Linbuda",
+            "hi": "लींबुडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-hadiyana",
+          "name": {
+            "gu": "હડિયાણા",
+            "en": "Hadiyana",
+            "hi": "हडियाणा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-beraja",
+          "name": {
+            "gu": "બેરાજા",
+            "en": "Beraja",
+            "hi": "बेराजा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-baradi",
+          "name": {
+            "gu": "બારાડી",
+            "en": "Baradi",
+            "hi": "बाराडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-balachadi",
+          "name": {
+            "gu": "બાલાચડી",
+            "en": "Balachadi",
+            "hi": "बालाचडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-khiri",
+          "name": {
+            "gu": "ખીરી",
+            "en": "Khiri",
+            "hi": "खीरी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-vavadi",
+          "name": {
+            "gu": "વાવડી",
+            "en": "Vavadi",
+            "hi": "वावडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-neshada",
+          "name": {
+            "gu": "નેશડા",
+            "en": "Neshada",
+            "hi": "नेशडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-balanbha",
+          "name": {
+            "gu": "બાલંભા",
+            "en": "Balanbha",
+            "hi": "बालंभा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-moghapar",
+          "name": {
+            "gu": "મોઘપર",
+            "en": "Moghapar",
+            "hi": "मोघपर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-shamapar",
+          "name": {
+            "gu": "શામપર",
+            "en": "Shamapar",
+            "hi": "शामपर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-madhapar",
+          "name": {
+            "gu": "માધાપર",
+            "en": "Madhapar",
+            "hi": "माधापर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-morana",
+          "name": {
+            "gu": "મોરાણા",
+            "en": "Morana",
+            "hi": "मोराणा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-manapar",
+          "name": {
+            "gu": "માનપર",
+            "en": "Manapar",
+            "hi": "मानपर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-tarana",
+          "name": {
+            "gu": "તારાણા",
+            "en": "Tarana",
+            "hi": "ताराणा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-dhulakot",
+          "name": {
+            "gu": "ધુળકોટ",
+            "en": "Dhulakot",
+            "hi": "धुळकोट"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-anbala",
+          "name": {
+            "gu": "અંબાલા",
+            "en": "Anbala",
+            "hi": "अंबाला"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-mavanun-gam",
+          "name": {
+            "gu": "માવનું ગામ",
+            "en": "Mavanun Gam",
+            "hi": "मावनुं गाम"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-jivapar",
+          "name": {
+            "gu": "જીવાપર",
+            "en": "Jivapar",
+            "hi": "जीवापर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-kerali",
+          "name": {
+            "gu": "કેરાળી",
+            "en": "Kerali",
+            "hi": "केराळी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-jam-dudhai",
+          "name": {
+            "gu": "જામ-દુધઇ",
+            "en": "Jam-Dudhai",
+            "hi": "जाम-दुधइ"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-bhimakata",
+          "name": {
+            "gu": "ભીમકટા",
+            "en": "Bhimakata",
+            "hi": "भीमकटा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-jamasar",
+          "name": {
+            "gu": "જામસર",
+            "en": "Jamasar",
+            "hi": "जामसर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-amaran",
+          "name": {
+            "gu": "આમરણ",
+            "en": "Amaran",
+            "hi": "आमरण"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-katasar",
+          "name": {
+            "gu": "કાટસર",
+            "en": "Katasar",
+            "hi": "काटसर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-badanapar-a",
+          "name": {
+            "gu": "બાદનપર (આ.)",
+            "en": "Badanapar (A.)",
+            "hi": "बादनपर (आ.)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-manamora",
+          "name": {
+            "gu": "માણામોરા",
+            "en": "Manamora",
+            "hi": "माणामोरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-kothariya",
+          "name": {
+            "gu": "કોઠારીયા",
+            "en": "Kothariya",
+            "hi": "कोठारीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-ramapar-padabekar",
+          "name": {
+            "gu": "રામપર પાડાબેકર",
+            "en": "Ramapar Padabekar",
+            "hi": "रामपर पाडाबेकर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-bela",
+          "name": {
+            "gu": "બેલા",
+            "en": "Bela",
+            "hi": "बेला"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-u-shamapar",
+          "name": {
+            "gu": "ઉ. શામપર",
+            "en": "U. Shamapar",
+            "hi": "उ. शामपर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-kharachiya",
+          "name": {
+            "gu": "ખારચીયા",
+            "en": "Kharachiya",
+            "hi": "खारचीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-jhinjhuda",
+          "name": {
+            "gu": "ઝીંઝુડા",
+            "en": "Jhinjhuda",
+            "hi": "झींझुडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-rajapar",
+          "name": {
+            "gu": "રાજપર",
+            "en": "Rajapar",
+            "hi": "राजपर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-pithad",
+          "name": {
+            "gu": "પીઠડ",
+            "en": "Pithad",
+            "hi": "पीठड"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-fadasar",
+          "name": {
+            "gu": "ફડસર",
+            "en": "Fadasar",
+            "hi": "फडसर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-jiragadh",
+          "name": {
+            "gu": "જીરાગઢ",
+            "en": "Jiragadh",
+            "hi": "जीरागढ"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-bodaka",
+          "name": {
+            "gu": "બોડકા",
+            "en": "Bodaka",
+            "hi": "बोडका"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-padana",
+          "name": {
+            "gu": "પડાણા",
+            "en": "Padana",
+            "hi": "पडाणा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-jasapar",
+          "name": {
+            "gu": "જસાપર",
+            "en": "Jasapar",
+            "hi": "जसापर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-koyali",
+          "name": {
+            "gu": "કોયલી",
+            "en": "Koyali",
+            "hi": "कोयली"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-gajadi",
+          "name": {
+            "gu": "ગજડી",
+            "en": "Gajadi",
+            "hi": "गजडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-rasanal",
+          "name": {
+            "gu": "રસનાળ",
+            "en": "Rasanal",
+            "hi": "रसनाळ"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-tinbadi",
+          "name": {
+            "gu": "ટીંબડી",
+            "en": "Tinbadi",
+            "hi": "टींबडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jodiya-v-ranajitapar",
+          "name": {
+            "gu": "રણજીતપર",
+            "en": "Ranajitapar",
+            "hi": "रणजीतपर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "lalpur",
+      "name": {
+        "gu": "લાલપુર",
+        "en": "Lalpur",
+        "hi": "लालपुर"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "jamjodhpur",
+      "name": {
+        "gu": "જામજોધપુર",
+        "en": "Jamjodhpur",
+        "hi": "जामजोधपुर"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": [
+        {
+          "id": "jamjodhpur-v-melan",
+          "name": {
+            "gu": "Melan",
+            "en": "Melan",
+            "hi": "Melan"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jamjodhpur-v-methan",
+          "name": {
+            "gu": "Methan",
+            "en": "Methan",
+            "hi": "Methan"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jamjodhpur-v-mota-vadiya",
+          "name": {
+            "gu": "Mota Vadiya",
+            "en": "Mota Vadiya",
+            "hi": "Mota Vadiya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jamjodhpur-v-moti-gop",
+          "name": {
+            "gu": "Moti Gop",
+            "en": "Moti Gop",
+            "hi": "Moti Gop"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jamjodhpur-v-nandana",
+          "name": {
+            "gu": "Nandana",
+            "en": "Nandana",
+            "hi": "Nandana"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jamjodhpur-v-narmana",
+          "name": {
+            "gu": "Narmana",
+            "en": "Narmana",
+            "hi": "Narmana"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jamjodhpur-v-paradva",
+          "name": {
+            "gu": "Paradva",
+            "en": "Paradva",
+            "hi": "Paradva"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jamjodhpur-v-patan",
+          "name": {
+            "gu": "Patan",
+            "en": "Patan",
+            "hi": "Patan"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    }
+  ],
+  "authorities": [
+    {
+      "id": "jam-collector",
+      "level": "district",
+      "department": "collector",
+      "designation": {
+        "gu": "જિલ્લા કલેક્ટર, Jamnagar",
+        "en": "District Collector, Jamnagar",
+        "hi": "ज़िला कलेक्टर, Jamnagar"
+      },
+      "officeName": "Jamnagar Collector Office",
+      "districtId": "gj-jamnagar",
+      "phones": [
+        "02882555869"
+      ],
+      "emails": [
+        "collector-jam@gujarat.gov.in"
+      ],
+      "address": "Collector Office, 1st Floor, Jilla Seva Sadan, Saru Section Road, Jamnagar - 361002",
+      "portalUrl": "https://jamnagar.nic.in/about-district/whos-who/",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://jamnagar.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "jam-ddo",
+      "level": "district",
+      "department": "ddo",
+      "designation": {
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Jamnagar",
+        "en": "District Development Officer (DDO), Jamnagar",
+        "hi": "ज़िला विकास अधिकारी (DDO), Jamnagar"
+      },
+      "officeName": "Jamnagar District Panchayat",
+      "districtId": "gj-jamnagar",
+      "phones": [
+        "0288-2550286"
+      ],
+      "emails": [
+        "ddo-jam@gujarat.gov.in"
+      ],
+      "address": "Jilla Panchayat, Opp. Cricket Bunglow, Jamnagar - 361001",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://jamnagar.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "jam-sp",
+      "level": "district",
+      "department": "sp-police",
+      "designation": {
+        "gu": "પોલીસ અધિક્ષક, જામનગર",
+        "en": "Superintendent of Police, Jamnagar",
+        "hi": "पुलिस अधीक्षक, जामनगर"
+      },
+      "officeName": "SP Office, Jamnagar",
+      "districtId": "gj-jamnagar",
+      "phones": [
+        "02882554203"
+      ],
+      "emails": [
+        "sp-jam@gujarat.gov.in"
+      ],
+      "address": "Office of Supdt. of Police, Opp. Ayurved University, Jamnagar",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://jamnagar.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "jam-mam-jamnagar-city",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Jamnagar City",
+        "en": "Mamlatdar, Jamnagar City",
+        "hi": "मामलतदार, Jamnagar City"
+      },
+      "officeName": "Mamlatdar Office, Jamnagar City",
+      "districtId": "gj-jamnagar",
+      "talukaId": "jamnagar-city",
+      "phones": [
+        "0288-2674575"
+      ],
+      "emails": [
+        "mam-jam@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://jamnagar.nic.in/tehsil/"
+    },
+    {
+      "id": "jam-mam-jamnagar",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Jamnagar",
+        "en": "Mamlatdar, Jamnagar",
+        "hi": "मामलतदार, Jamnagar"
+      },
+      "officeName": "Mamlatdar Office, Jamnagar",
+      "districtId": "gj-jamnagar",
+      "talukaId": "jamnagar",
+      "phones": [
+        "0288-2557602"
+      ],
+      "emails": [
+        "mam-jam-rural@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://jamnagar.nic.in/tehsil/"
+    },
+    {
+      "id": "jam-mam-kalavad",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Kalavad",
+        "en": "Mamlatdar, Kalavad",
+        "hi": "मामलतदार, Kalavad"
+      },
+      "officeName": "Mamlatdar Office, Kalavad",
+      "districtId": "gj-jamnagar",
+      "talukaId": "kalavad",
+      "phones": [
+        "02894-222002"
+      ],
+      "emails": [
+        "mam-kalavad@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://jamnagar.nic.in/tehsil/"
+    },
+    {
+      "id": "jam-mam-dhrol",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Dhrol",
+        "en": "Mamlatdar, Dhrol",
+        "hi": "मामलतदार, Dhrol"
+      },
+      "officeName": "Mamlatdar Office, Dhrol",
+      "districtId": "gj-jamnagar",
+      "talukaId": "dhrol",
+      "phones": [
+        "02897-222001"
+      ],
+      "emails": [
+        "mam-dhrol@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://jamnagar.nic.in/tehsil/"
+    },
+    {
+      "id": "jam-mam-jodiya",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Jodiya",
+        "en": "Mamlatdar, Jodiya",
+        "hi": "मामलतदार, Jodiya"
+      },
+      "officeName": "Mamlatdar Office, Jodiya",
+      "districtId": "gj-jamnagar",
+      "talukaId": "jodiya",
+      "phones": [],
+      "emails": [
+        "mam-jodia@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://jamnagar.nic.in/tehsil/",
+      "verificationNote": "A phone number is left out: the source lists it for more than one taluka."
+    },
+    {
+      "id": "jam-mam-lalpur",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Lalpur",
+        "en": "Mamlatdar, Lalpur",
+        "hi": "मामलतदार, Lalpur"
+      },
+      "officeName": "Mamlatdar Office, Lalpur",
+      "districtId": "gj-jamnagar",
+      "talukaId": "lalpur",
+      "phones": [],
+      "emails": [
+        "mam-lalpur@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://jamnagar.nic.in/tehsil/",
+      "verificationNote": "A phone number is left out: the source lists it for more than one taluka."
+    },
+    {
+      "id": "jam-mam-jamjodhpur",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Jamjodhpur",
+        "en": "Mamlatdar, Jamjodhpur",
+        "hi": "मामलतदार, Jamjodhpur"
+      },
+      "officeName": "Mamlatdar Office, Jamjodhpur",
+      "districtId": "gj-jamnagar",
+      "talukaId": "jamjodhpur",
+      "phones": [
+        "02898-220036"
+      ],
+      "emails": [
+        "mam-jamjodhpur@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://jamnagar.nic.in/tehsil/"
+    },
+    {
+      "id": "jam-sdm-jamnagar",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Jamnagar",
+        "en": "Prant Officer & SDM, Jamnagar",
+        "hi": "प्रांत अधिकारी एवं SDM, Jamnagar"
+      },
+      "officeName": "Prant Office, Jamnagar",
+      "districtId": "gj-jamnagar",
+      "talukaId": "jamnagar",
+      "phones": [
+        "02882552130"
+      ],
+      "emails": [
+        "po-jam@gujarat.gov.in"
+      ],
+      "address": "Prant Office Jamnagar City, Mehsul Seva Sadan, Saru Section Road, Jamnagar - 361002",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://jamnagar.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "jam-sdm-dhrol",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Dhrol",
+        "en": "Prant Officer & SDM, Dhrol",
+        "hi": "प्रांत अधिकारी एवं SDM, Dhrol"
+      },
+      "officeName": "Prant Office, Dhrol",
+      "districtId": "gj-jamnagar",
+      "talukaId": "dhrol",
+      "phones": [
+        "02897222411"
+      ],
+      "emails": [
+        "po-dhrol-jam@gujarat.gov.in"
+      ],
+      "address": "Prant Office, Jamnagar-Rajkot Highway, Dhrol",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://jamnagar.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "jam-sdm-lalpur",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Lalpur",
+        "en": "Prant Officer & SDM, Lalpur",
+        "hi": "प्रांत अधिकारी एवं SDM, Lalpur"
+      },
+      "officeName": "Prant Office, Lalpur",
+      "districtId": "gj-jamnagar",
+      "talukaId": "lalpur",
+      "phones": [
+        "02895272711"
+      ],
+      "emails": [
+        "po-lalpur-jam@gujarat.gov.in"
+      ],
+      "address": "Prant Office, Lalpur",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://jamnagar.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "jam-sdm-jodiya",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, ધ્રોલ",
+        "en": "Prant Officer & SDM, Dhrol",
+        "hi": "प्रांत अधिकारी एवं SDM, ध्रोल"
+      },
+      "officeName": "Prant Office, Dhrol",
+      "districtId": "gj-jamnagar",
+      "talukaId": "jodiya",
+      "phones": [
+        "02897-222411"
+      ],
+      "emails": [
+        "po-dhrol-jam@gujarat.gov.in"
+      ],
+      "address": "Prant Office – Dhrol",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://jamnagar.nic.in/subdivision-blocks/"
+    },
+    {
+      "id": "jam-sdm-jamjodhpur",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, લાલપુર",
+        "en": "Prant Officer & SDM, Lalpur",
+        "hi": "प्रांत अधिकारी एवं SDM, लालपुर"
+      },
+      "officeName": "Prant Office, Lalpur",
+      "districtId": "gj-jamnagar",
+      "talukaId": "jamjodhpur",
+      "phones": [
+        "02895-272711"
+      ],
+      "emails": [
+        "po-lalpur-jam@gujarat.gov.in"
+      ],
+      "address": "Prant Office – Lalpur",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://jamnagar.nic.in/subdivision-blocks/"
+    },
+    {
+      "id": "jam-tdo-jamnagar",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Jamnagar",
+        "en": "Taluka Development Officer (TDO), Jamnagar",
+        "hi": "तालुका विकास अधिकारी (TDO), Jamnagar"
+      },
+      "officeName": "Taluka Panchayat, Jamnagar",
+      "districtId": "gj-jamnagar",
+      "talukaId": "jamnagar",
+      "phones": [
+        "0288-2678188",
+        "7567018994"
+      ],
+      "emails": [
+        "tdo-jamnagar@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://jamnagardp.gujarat.gov.in/gu/taluka/Jamnagar/About-TDO"
+    },
+    {
+      "id": "jam-tdo-kalavad",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Kalavad",
+        "en": "Taluka Development Officer (TDO), Kalavad",
+        "hi": "तालुका विकास अधिकारी (TDO), Kalavad"
+      },
+      "officeName": "Taluka Panchayat, Kalavad",
+      "districtId": "gj-jamnagar",
+      "talukaId": "kalavad",
+      "phones": [
+        "9190339172"
+      ],
+      "emails": [
+        "dlejamnagar@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://jamnagardp.gujarat.gov.in/gu/taluka/Kalavad/About-TDO",
+      "verificationNote": "A value is left out: the source prints it in a form that cannot be this office."
+    },
+    {
+      "id": "jam-tdo-dhrol",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Dhrol",
+        "en": "Taluka Development Officer (TDO), Dhrol",
+        "hi": "तालुका विकास अधिकारी (TDO), Dhrol"
+      },
+      "officeName": "Taluka Panchayat, Dhrol",
+      "districtId": "gj-jamnagar",
+      "talukaId": "dhrol",
+      "phones": [
+        "02897 222004",
+        "02897 223804",
+        "7567013194"
+      ],
+      "emails": [
+        "tdo-dhrol@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://jamnagardp.gujarat.gov.in/gu/taluka/Dhrol/About-TDO"
+    },
+    {
+      "id": "jam-tdo-jodiya",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Jodiya",
+        "en": "Taluka Development Officer (TDO), Jodiya",
+        "hi": "तालुका विकास अधिकारी (TDO), Jodiya"
+      },
+      "officeName": "Taluka Panchayat, Jodiya",
+      "districtId": "gj-jamnagar",
+      "talukaId": "jodiya",
+      "phones": [],
+      "emails": [
+        "tDO-JODIA@GUJARAT.GOV.IN"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://jamnagardp.gujarat.gov.in/gu/taluka/Jodiya/About-TDO"
+    },
+    {
+      "id": "jam-tdo-lalpur",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Lalpur",
+        "en": "Taluka Development Officer (TDO), Lalpur",
+        "hi": "तालुका विकास अधिकारी (TDO), Lalpur"
+      },
+      "officeName": "Taluka Panchayat, Lalpur",
+      "districtId": "gj-jamnagar",
+      "talukaId": "lalpur",
+      "phones": [
+        "7567013284"
+      ],
+      "emails": [
+        "lalpur-tdo-jam@gujarat.gov.in",
+        "tdolalpurjam@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://jamnagardp.gujarat.gov.in/gu/taluka/Lalpur/About-TDO"
+    },
+    {
+      "id": "jam-tdo-jamjodhpur",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Jamjodhpur",
+        "en": "Taluka Development Officer (TDO), Jamjodhpur",
+        "hi": "तालुका विकास अधिकारी (TDO), Jamjodhpur"
+      },
+      "officeName": "Taluka Panchayat, Jamjodhpur",
+      "districtId": "gj-jamnagar",
+      "talukaId": "jamjodhpur",
+      "phones": [
+        "7567013131"
+      ],
+      "emails": [
+        "tDO-jamjodhpur@GUJARAT.GOV.IN"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://jamnagardp.gujarat.gov.in/gu/taluka/JamJodhpur/About-TDO"
+    },
+    {
+      "id": "jam-gpcb-ro",
+      "level": "district",
+      "department": "gpcb-ro",
+      "designation": {
+        "gu": "GPCB પ્રાદેશિક અધિકારી, જામનગર",
+        "en": "GPCB Regional Officer, Jamnagar",
+        "hi": "GPCB क्षेत्रीय अधिकारी, जामनगर"
+      },
+      "officeName": "GPCB Regional Office (Jamnagar)",
+      "districtId": "gj-jamnagar",
+      "phones": [
+        "0288-2752366"
+      ],
+      "emails": [
+        "ro-gpcb-jamn@gujarat.gov.in"
+      ],
+      "address": "Sardar Patel Commercial Complex, Rameshwar Nagar Kasturba Gandhi Vikas Gruh Marg, Bedi Bandar Road Jamnagar- 361 008",
+      "acceptsAnonymous": true,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://gpcb.gujarat.gov.in/Home/RegionalOfficeContactUs"
+    }
+  ]
 }

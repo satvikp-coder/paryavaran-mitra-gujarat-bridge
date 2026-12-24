@@ -1,5 +1,232 @@
 {
   "id": "gj-dang",
-  "talukas": [],
-  "authorities": []
+  "talukas": [
+    {
+      "id": "ahwa",
+      "name": {
+        "gu": "આહવા",
+        "en": "Ahwa",
+        "hi": "आहवा"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "waghai",
+      "name": {
+        "gu": "વઘઈ",
+        "en": "Waghai",
+        "hi": "वघई"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "subir",
+      "name": {
+        "gu": "સુબીર",
+        "en": "Subir",
+        "hi": "सुबीर"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    }
+  ],
+  "authorities": [
+    {
+      "id": "dan-collector",
+      "level": "district",
+      "department": "collector",
+      "designation": {
+        "gu": "જિલ્લા કલેક્ટર, Dang",
+        "en": "District Collector, Dang",
+        "hi": "ज़िला कलेक्टर, Dang"
+      },
+      "officeName": "Dang Collector Office",
+      "districtId": "gj-dang",
+      "phones": [
+        "02631-220201"
+      ],
+      "emails": [
+        "collector-dan@gujarat.gov.in"
+      ],
+      "address": "Jilla Seva Sadan, Ahwa District-Dang",
+      "portalUrl": "https://dangs.nic.in/about-district/whos-who/",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dangs.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "dan-ddo",
+      "level": "district",
+      "department": "ddo",
+      "designation": {
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Dang",
+        "en": "District Development Officer (DDO), Dang",
+        "hi": "ज़िला विकास अधिकारी (DDO), Dang"
+      },
+      "officeName": "Dang District Panchayat",
+      "districtId": "gj-dang",
+      "phones": [
+        "02631220254",
+        "9978406233"
+      ],
+      "emails": [
+        "ddo-dan@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dangdp.gujarat.gov.in/gu/About-DDO"
+    },
+    {
+      "id": "dan-mam-ahwa",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Ahwa",
+        "en": "Mamlatdar, Ahwa",
+        "hi": "मामलतदार, Ahwa"
+      },
+      "officeName": "Mamlatdar Office, Ahwa",
+      "districtId": "gj-dang",
+      "talukaId": "ahwa",
+      "phones": [
+        "02631-220272"
+      ],
+      "emails": [
+        "mamcls2-ahwa@gujarat.gov.in"
+      ],
+      "address": "Jilla Seva Sadan, Ahwa Ground Floor District-Dang",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dangs.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "dan-mam-waghai",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Waghai",
+        "en": "Mamlatdar, Waghai",
+        "hi": "मामलतदार, Waghai"
+      },
+      "officeName": "Mamlatdar Office, Waghai",
+      "districtId": "gj-dang",
+      "talukaId": "waghai",
+      "phones": [
+        "02631-246391"
+      ],
+      "emails": [
+        "mamcls2-waghai@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dangs.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "dan-mam-subir",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Subir",
+        "en": "Mamlatdar, Subir",
+        "hi": "मामलतदार, Subir"
+      },
+      "officeName": "Mamlatdar Office, Subir",
+      "districtId": "gj-dang",
+      "talukaId": "subir",
+      "phones": [],
+      "emails": [
+        "mamcls2-subir@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dangs.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "dan-sdm-ahwa",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Ahwa",
+        "en": "Prant Officer & SDM, Ahwa",
+        "hi": "प्रांत अधिकारी एवं SDM, Ahwa"
+      },
+      "officeName": "Prant Office, Ahwa",
+      "districtId": "gj-dang",
+      "talukaId": "ahwa",
+      "phones": [
+        "02631-221303"
+      ],
+      "emails": [
+        "po-dan@gujarat.gov.in"
+      ],
+      "address": "Prand Office Jilla Seva Sadan, Ahwa District-Dang",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dangs.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "dan-tdo-ahwa",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Ahwa",
+        "en": "Taluka Development Officer (TDO), Ahwa",
+        "hi": "तालुका विकास अधिकारी (TDO), Ahwa"
+      },
+      "officeName": "Taluka Panchayat, Ahwa",
+      "districtId": "gj-dang",
+      "talukaId": "ahwa",
+      "phones": [
+        "02631 220523",
+        "9727376873"
+      ],
+      "emails": [
+        "tdo-dan@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dangdp.gujarat.gov.in/gu/taluka/Aahva/About-TDO"
+    },
+    {
+      "id": "dan-tdo-waghai",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Waghai",
+        "en": "Taluka Development Officer (TDO), Waghai",
+        "hi": "तालुका विकास अधिकारी (TDO), Waghai"
+      },
+      "officeName": "Taluka Panchayat, Waghai",
+      "districtId": "gj-dang",
+      "talukaId": "waghai",
+      "phones": [
+        "02631246313",
+        "9913041190"
+      ],
+      "emails": [
+        "tdo-waghai@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dangdp.gujarat.gov.in/gu/taluka/Vaghai/About-TDO"
+    }
+  ]
 }
