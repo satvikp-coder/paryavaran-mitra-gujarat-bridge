@@ -1,0 +1,6 @@
+{
+  "name": "Paryavaran Mitra — Gujarat Civic Bridge",
+  "description": "Calm, bilingual civic and environmental bridge helping Gujarat residents and students locate the right government authority and draft legal complaints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

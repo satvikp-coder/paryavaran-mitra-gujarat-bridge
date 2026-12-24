@@ -1,0 +1,208 @@
+@import "tailwindcss";
+
+@theme {
+  /* Dark Archival Forest */
+  --color-emerald-deep: #111d14;
+  --color-emerald-surface: #18291c;
+  --color-emerald-card: #243b28;
+
+  /* Light Editorial Paper */
+  --color-alabaster: #faf8f3;
+  --color-khadi: #efe9dc;
+  --color-khadi-soft: #f5f1e6;
+
+  /* Signature Forest, Sage & Luminous Dark Highlights */
+  --color-forest: #3a5a40;
+  --color-pine: #243b28;
+  --color-sage-mid: #588157;
+  --color-sage-border: #e0e5d9;
+  --color-sage-muted: #a3b18a;
+  --color-sage-luminous: #dde8d0;
+
+  /* Luxury Accent & Urgent Signal */
+  --color-terracotta: #c87965;
+  --color-terracotta-luminous: #d98a73;
+  --color-terracotta-deep: #a45643;
+
+  /* Ink */
+  --color-ink: #1d261f;
+  --color-ink-muted: #4a5c4a;
+
+  --font-display: "Lora", "Noto Serif Gujarati", "Noto Serif Devanagari", Georgia, serif;
+  --font-sans: "DM Sans", "Noto Sans Gujarati", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  --pm-emerald-deep: #111d14;
+  --pm-emerald-surface: #18291c;
+  --pm-emerald-card: #243b28;
+
+  --pm-alabaster: #faf8f3;
+  --pm-khadi: #efe9dc;
+  --pm-forest: #3a5a40;
+  --pm-pine: #243b28;
+  --pm-sage-mid: #588157;
+  --pm-sage-hairline: rgba(58, 90, 64, 0.14);
+  --pm-dark-hairline: rgba(221, 232, 208, 0.16);
+  --pm-sage-muted: #a3b18a;
+  --pm-sage-luminous: #dde8d0;
+  --pm-terracotta: #c87965;
+  --pm-terracotta-luminous: #d98a73;
+  --pm-terracotta-deep: #a45643;
+  --pm-ink: #1d261f;
+  --pm-ink-muted: #4a5c4a;
+}
+
+html {
+  background-color: var(--pm-alabaster);
+  color: var(--pm-ink);
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--pm-alabaster);
+  color: var(--pm-ink);
+  overflow-x: hidden;
+}
+
+/* Tactile fine archival cotton paper grain overlay (light bands only, never captures clicks) */
+.paper-grain {
+  opacity: 0.028;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 220px 220px;
+}
+
+.font-editorial {
+  font-family: var(--font-display);
+}
+
+/* Protect Gujarati and Devanagari conjuncts from breaking */
+html[lang="gu"] *,
+[lang="gu"] {
+  letter-spacing: 0 !important;
+}
+
+html[lang="hi"] *,
+[lang="hi"] {
+  letter-spacing: 0 !important;
+}
+
+html[lang="gu"] body {
+  line-height: 1.72;
+}
+
+html[lang="gu"] h1,
+html[lang="gu"] h2,
+html[lang="gu"] h3 {
+  line-height: 1.28;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+@keyframes pm-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-editorial-in {
+  animation: pm-fade-up 680ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-editorial-delay-1 {
+  animation: pm-fade-up 740ms cubic-bezier(0.16, 1, 0.3, 1) 110ms both;
+}
+
+.animate-editorial-delay-2 {
+  animation: pm-fade-up 780ms cubic-bezier(0.16, 1, 0.3, 1) 220ms both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-editorial-in,
+  .animate-editorial-delay-1,
+  .animate-editorial-delay-2 {
+    animation: none;
+  }
+}
+
+/* Refined focus ring matching Deep Forest */
+:focus-visible {
+  outline: 2px solid var(--pm-terracotta);
+  outline-offset: 2px;
+}
+
+/* Clean A4 print styling — preserves Gujarati conjuncts natively via HarfBuzz */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 14mm;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    background-image: none !important;
+    color: #111811 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  header,
+  footer,
+  nav,
+  .paper-grain,
+  .no-print {
+    display: none !important;
+  }
+
+  main {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .printable-complaint-sheet {
+    border: none !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: none !important;
+    background: #ffffff !important;
+    color: #111811 !important;
+  }
+
+  .printable-complaint-sheet pre {
+    white-space: pre-wrap !important;
+    word-break: break-word !important;
+    color: #111811 !important;
+  }
+
+  .printable-inward-box {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    border-color: #2c362c !important;
+  }
+}
