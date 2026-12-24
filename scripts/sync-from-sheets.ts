@@ -51,6 +51,16 @@ export function parseCsv(text: string): SheetRow[] {
   return body.map((r) => Object.fromEntries(keys.map((k, i) => [k, (r[i] ?? '').trim()])) as unknown as SheetRow);
 }
 
+const squash = (s: string) => s.toLowerCase().replace(/[\s,.|]+/g, ' ').trim();
+
+function echoes(row: SheetRow): boolean {
+  let url = row.source_url;
+  try { url = decodeURIComponent(url); } catch { return true; }
+  return row.field === 'phones'
+    ? url.replace(/\D/g, '').includes(row.value.replace(/\D/g, ''))
+    : squash(url.replace(/[-_+/]/g, ' ')).includes(squash(row.value));
+}
+
 /** Why a row cannot be applied, or null. */
 export function rowError(row: SheetRow, today = new Date().toISOString().slice(0, 10)): string | null {
   if (!(FIELDS as readonly string[]).includes(row.field)) return `unknown field "${row.field}"`;
@@ -59,9 +69,12 @@ export function rowError(row: SheetRow, today = new Date().toISOString().slice(0
   let url: URL;
   try { url = new URL(row.source_url); } catch { return 'source_url is not a URL'; }
   if (url.protocol !== 'https:' || !OFFICIAL.test(url.hostname)) return 'source_url must be an official https page';
+  // Search pages echo whatever the address asks for, which would "confirm" any value.
+  if (url.search || url.hash) return 'source_url must not contain "?" or "#"';
+  if (row.field !== 'verificationStatus' && echoes(row)) return 'source_url must not contain the value itself';
   if (row.field === 'phones' && (!PHONE.test(row.value) || !phoneShape(row.value))) return `"${row.value}" is not a complete phone number`;
   if (row.field === 'emails' && !/^[a-z0-9._+-]+@[a-z0-9-]+(\.[a-z0-9-]+)+$/i.test(row.value)) return `"${row.value}" is not an email address`;
-  if (row.field === 'address' && row.value.length < 10) return 'address is too short';
+  if (row.field === 'address' && (squash(row.value).length < 10 || !/\p{L}/u.test(row.value))) return 'address is too short';
   if (row.field === 'verificationStatus' && !['verified', 'needs_review'].includes(row.value)) return 'status must be verified or needs_review';
   return null;
 }
@@ -70,22 +83,28 @@ export function rowError(row: SheetRow, today = new Date().toISOString().slice(0
 export function printedOn(page: string, field: string, value: string): boolean {
   const text = page
     .replace(/<(script|style)[\s\S]*?<\/\1>|<!--[\s\S]*?-->/gi, ' ')
-    .replace(/<[^>]*>/g, ' ')
+    .replace(/<a\b[^>]*href=["']tel:[^>]*>/gi, ' tel ')
+    // A separator no number pattern crosses, so two elements cannot make one number.
+    .replace(/<[^>]*>/g, ' | ')
     .replace(/&nbsp;|&#160;/g, ' ')
     .replace(/&amp;/g, '&')
     .toLowerCase();
   const wanted = value.toLowerCase();
   if (field === 'phones') {
     // Whole numbers only: a shorter number must not match inside a longer one.
-    const digits = wanted.replace(/\D/g, '').split('').join('[ ()-]*');
-    return new RegExp(`(?<!\\d)${digits}(?!\\d)`).test(text);
+    const bare = wanted.replace(/\D/g, '');
+    if (!bare) return false;
+    const digits = bare.split('').join('[ ()-]*');
+    // 3-5 digit helplines also match years and counts, so a phone label must be next to them.
+    const label = bare.length <= 5 ? '(?:phone|tel|helpline|toll[ -]?free|call|dial|ફોન|हेल्पलाइन|फोन)[^0-9]{0,30}' : '';
+    return new RegExp(`${label}(?<!\\d)${digits}(?!\\d)`).test(text);
   }
   if (field === 'emails') {
     const plain = text.replace(/\s*[[({]\s*at\s*[\])}]\s*/g, '@').replace(/\s*[[({]\s*dot\s*[\])}]\s*/g, '.');
     return (plain.match(/[a-z0-9._+-]+@[a-z0-9.-]+[a-z0-9]/g) ?? ([] as string[])).includes(wanted);
   }
-  const squash = (s: string) => s.replace(/[\s,.]+/g, ' ').trim();
-  return squash(text).includes(squash(wanted));
+  const address = squash(wanted);
+  return address.length >= 10 && ` ${squash(text)} `.includes(` ${address} `);
 }
 
 /** Official pages only, no redirects, at most 5 MB. */
@@ -121,12 +140,13 @@ export async function confirmSources(rows: SheetRow[], root: string, load = fetc
       const page = pages.get(row.source_url)!;
       const record = records.get(row.record_id);
       // A status row has no value of its own, so the page must show a contact the record already has.
-      const contacts: [string, string][] = [
-        ...record.phones.map((v: string): [string, string] => ['phones', v]),
-        ...record.emails.map((v: string): [string, string] => ['emails', v]),
-      ];
+      // Contacts replaced by this sheet are checked on their own rows; the rest must be on this page.
+      const kept: [string, string][] = (['phones', 'emails'] as const)
+        .filter((field) => !rows.some((r) => r.record_id === row.record_id && r.field === field))
+        .flatMap((field) => record[field].map((v: string): [string, string] => [field, v]));
+      const replaced = rows.some((r) => r.record_id === row.record_id && (r.field === 'phones' || r.field === 'emails'));
       const found = row.field === 'verificationStatus'
-        ? row.value !== 'verified' || contacts.some(([field, value]) => printedOn(page, field, value))
+        ? row.value !== 'verified' || ((kept.length > 0 || replaced) && kept.every(([field, value]) => printedOn(page, field, value)))
         : printedOn(page, row.field, row.value);
       if (!found) problems.push(`row ${i + 2}: the source page does not print this ${row.field === 'verificationStatus' ? "record's contacts" : row.field}`);
     } catch (error) {
@@ -156,6 +176,7 @@ export function applyRows(rows: SheetRow[], root: string, dryRun = false): strin
   });
   if (problems.length) throw new Error(problems.join('\n'));
 
+  const known = JSON.stringify([registry, ...loaded.values()]);
   const changed = new Set<string>();
   const log: string[] = [];
   const replaced = new Set<string>();
@@ -175,7 +196,7 @@ export function applyRows(rows: SheetRow[], root: string, dryRun = false): strin
     if (row.field === 'verificationStatus' && row.value === 'verified') delete record.verificationNote;
     record.lastVerifiedDate = row.verified_on;
     changed.add(file);
-    log.push(`${row.record_id} ${row.field} = ${row.value} (${row.source_url})`);
+    log.push(`${row.record_id} ${row.field} = ${row.value} (${row.source_url})${known.includes(`"${row.source_url}"`) ? '' : ' — NEW SOURCE, please open it'}`);
   }
 
   const all = [...loaded.values()].flatMap((c) => c.authorities);

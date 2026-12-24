@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parseCsv, printedOn, rowError } from '../../scripts/sync-from-sheets';
+import { confirmSources, parseCsv, printedOn, rowError } from '../../scripts/sync-from-sheets';
 
 const good = { record_id: 'pan-collector', field: 'phones', value: '02672-242800', source_url: 'https://panchmahals.nic.in/', verified_by: 'PM-07', verified_on: '2026-01-05' };
 
@@ -27,4 +27,20 @@ test('a value counts only when the source page prints it', () => {
   assert.equal(printedOn(page, 'phones', '02672-24280'), false);
   assert.equal(printedOn(page, 'phones', '02672-111111'), false);
   assert.equal(printedOn(page, 'emails', 'pan@gujarat.gov.in'), false);
+});
+
+test('a page cannot be made to confirm a value', () => {
+  for (const source_url of ['https://panchmahals.nic.in/?s=02672-242800', 'https://panchmahals.nic.in/#x', 'https://panchmahals.nic.in/search/02672242800/']) {
+    assert.notEqual(rowError({ ...good, source_url }), null, source_url);
+  }
+  assert.notEqual(rowError({ ...good, field: 'address', value: ',,,,,,,,,,,,' }), null);
+  assert.equal(printedOn('<p>anything</p>', 'address', ',,,,,,,,,,,,'), false);
+  assert.equal(printedOn('<td>02672</td><td>242800</td>', 'phones', '02672-242800'), false);
+  assert.equal(printedOn('<p>Established 1926</p>', 'phones', '1926'), false);
+  assert.equal(printedOn('<p>Forest Helpline: 1926</p>', 'phones', '1926'), true);
+});
+
+test('a status row must cover every contact the record keeps', async () => {
+  const status = { ...good, field: 'verificationStatus', value: 'verified' };
+  await assert.rejects(confirmSources([status], process.cwd(), async () => '<p>02672-242800</p>'), /does not print/);
 });

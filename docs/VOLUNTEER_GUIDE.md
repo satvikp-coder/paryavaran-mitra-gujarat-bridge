@@ -37,4 +37,5 @@ Try it locally first: `npm run sync:sheets -- export.csv --dry-run`.
 **Before you sync**
 
 - `verified_by` is a volunteer code such as `PM-07`, never a name. Keep the code list outside the sheet, and give edit access only to trusted volunteers.
-- The sync opens each `source_url` and stops unless the page prints the value. Use the final address of the page (redirects are refused). PDF and image sources must be added by hand.
+- The sync opens each `source_url` and stops unless the page prints the value. Use the final address of the page (redirects are refused). PDF and image sources must be added by hand, as must pages whose address contains `?` or `#`.
+- A `verified` row needs every number and email the record keeps to be on that page. Read lines marked **NEW SOURCE** with extra care.
