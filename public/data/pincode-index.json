@@ -288,5 +288,10 @@
     "districtId": "gj-rajkot",
     "talukaId": "jamkandorna",
     "verificationStatus": "verified"
+  },
+  "389380": {
+    "districtId": "gj-panchmahal",
+    "talukaId": "ghoghamba",
+    "verificationStatus": "needs_review"
   }
 }

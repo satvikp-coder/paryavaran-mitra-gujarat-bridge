@@ -2636,17 +2636,6 @@
           "verificationStatus": "needs_review"
         },
         {
-          "id": "ranjitnagar",
-          "name": {
-            "en": "Ranjitnagar",
-            "gu": "રણજીતનગર",
-            "hi": "रंजीत नगर"
-          },
-          "type": "locality",
-          "pincode": null,
-          "verificationStatus": "needs_review"
-        },
-        {
           "id": "gidc-halol",
           "name": {
             "en": "GIDC Halol",
@@ -5727,7 +5716,8 @@
       },
       "type": "rural",
       "pincodes": [
-        "389365"
+        "389365",
+        "389380"
       ],
       "villagesOrWards": [
         {
@@ -6503,12 +6493,12 @@
         {
           "id": "ghoghamba-v-ranjitnagar",
           "name": {
-            "gu": "Ranjitnagar",
+            "gu": "રણજીતનગર",
             "en": "Ranjitnagar",
-            "hi": "Ranjitnagar"
+            "hi": "रंजीत नगर"
           },
           "type": "village",
-          "pincode": null,
+          "pincode": "389380",
           "verificationStatus": "needs_review"
         },
         {

@@ -8,6 +8,7 @@ import {
   FileDown,
   Mail,
   MessageCircle,
+  Phone,
   Printer,
   ShieldCheck,
   Sparkles,
@@ -50,7 +51,7 @@ export interface ComplaintStudioViewProps {
   onNavigate: (route: AppRoute, options?: { boardsTab?: BoardsSubTab }) => void;
 }
 
-const PM_DESK_PHONE = '+919714839280';
+const PM_DESK_PHONE = '+919714839280'; // tel: only, never wa.me
 const PM_DESK_EMAIL = 'paryavaranmitra@yahoo.com';
 
 const STUDIO_COPY = {
@@ -97,7 +98,9 @@ const STUDIO_COPY = {
     patternPh: 'e.g., Daily 11 PM – 2 AM',
     descLabel: 'Brief Factual Description',
     descPh: 'Describe what happened, who is affected, and visible impacts calmly and factually.',
-    fillExample: 'Fill Realistic Example',
+    fillExample: 'Fill Realistic Example (sample text)',
+    descMissing: 'Describe the incident first. Print, copy, email, share and save stay off until you do.',
+    sampleWarning: 'This is sample text, not your report. Replace it with what you actually saw.',
     priorRefLabel: 'Prior Complaint / Inward Ref No. (optional)',
     priorRefPh: 'e.g., AMC-155303-2026 or GPCB inward no.',
 
@@ -123,7 +126,7 @@ const STUDIO_COPY = {
     escalateTitle: 'Severe Environmental Case? Escalate to Paryavaran Mitra Desk',
     escalateDesc:
       'Share your drafted summary directly with the Ahmedabad advocacy desk for guidance before filing an NGT or EPA Section 19 notice.',
-    escalateWa: 'WhatsApp Desk',
+    escalateCall: 'Call Desk',
     escalateEmail: 'Email Desk',
     inwardBoxLabel: 'Office Acknowledgement / Inward Stamp Box',
   },
@@ -170,7 +173,9 @@ const STUDIO_COPY = {
     patternPh: 'દા.ત., દરરોજ રાત્રે 11 થી 2',
     descLabel: 'ટૂંકી હકીકતલક્ષી વિગત',
     descPh: 'શું બન્યું, કોને અસર થઈ અને કેવું નુકસાન થયું તે શાંતિથી અને સ્પષ્ટ લખો.',
-    fillExample: 'વાસ્તવિક ઉદાહરણ ભરો',
+    fillExample: 'વાસ્તવિક ઉદાહરણ ભરો (નમૂનાનું લખાણ)',
+    descMissing: 'પહેલાં ઘટનાની વિગત લખો. ત્યાં સુધી પ્રિન્ટ, કોપી, ઈમેલ, શેર અને સાચવવાનું બંધ રહેશે.',
+    sampleWarning: 'આ નમૂનાનું લખાણ છે, તમારી ફરિયાદ નથી. તમે ખરેખર જે જોયું તે લખો.',
     priorRefLabel: 'અગાઉની ફરિયાદ / ઇનવર્ડ નંબર (વૈકલ્પિક)',
     priorRefPh: 'દા.ત., AMC-155303 અથવા GPCB નંબર',
 
@@ -196,7 +201,7 @@ const STUDIO_COPY = {
     escalateTitle: 'ગંભીર પર્યાવરણ સમસ્યા? પર્યાવરણ મિત્ર ડેસ્કનો સંપર્ક કરો',
     escalateDesc:
       'NGT અથવા EPA કલમ 19 નોટિસ પહેલાં અમદાવાદ કાનૂની માર્ગદર્શન ડેસ્ક સાથે તમારી અરજીનો સાર શેર કરો.',
-    escalateWa: 'વોટ્સએપ ડેસ્ક',
+    escalateCall: 'ડેસ્ક પર ફોન કરો',
     escalateEmail: 'ઈમેલ ડેસ્ક',
     inwardBoxLabel: 'પહોંચ / ઇનવર્ડ નંબર બોક્સ',
   },
@@ -243,7 +248,9 @@ const STUDIO_COPY = {
     patternPh: 'जैसे: प्रतिदिन रात 11–2 बजे',
     descLabel: 'संक्षिप्त तथ्यात्मक विवरण',
     descPh: 'क्या हुआ, कौन प्रभावित है और क्या क्षति हुई — शांत एवं तथ्यात्मक ढंग से लिखें।',
-    fillExample: 'यथार्थवादी उदाहरण भरें',
+    fillExample: 'वास्तविक उदाहरण भरें (नमूना पाठ)',
+    descMissing: 'पहले घटना का विवरण लिखें। तब तक प्रिंट, कॉपी, ईमेल, साझा करना और सहेजना बंद रहेगा।',
+    sampleWarning: 'यह नमूना पाठ है, आपकी शिकायत नहीं। जो आपने वास्तव में देखा वह लिखें।',
     priorRefLabel: 'पूर्व शिकायत / आवक संदर्भ सं. (वैकल्पिक)',
     priorRefPh: 'जैसे: AMC-155303 या GPCB नंबर',
 
@@ -269,7 +276,7 @@ const STUDIO_COPY = {
     escalateTitle: 'गंभीर पर्यावरण मामला? पर्यावरण मित्र डेस्क से जुड़ें',
     escalateDesc:
       'NGT या EPA धारा 19 नोटिस से पहले अहमदाबाद मार्गदर्शन डेस्क के साथ अपना ड्राफ़्ट साझा करें।',
-    escalateWa: 'व्हाट्सएप डेस्क',
+    escalateCall: 'डेस्क को कॉल करें',
     escalateEmail: 'ईमेल डेस्क',
     inwardBoxLabel: 'कार्यालय पावती / आवक मुहर बॉक्स',
   },
@@ -467,7 +474,7 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
     const langForSample = values.letterLanguage === 'gu' ? 'gu' : 'en';
     setValues((prev) => ({
       ...prev,
-      villageOrLandmark: prev.villageOrLandmark.trim() || (activeDistrict.id === 'gj-panchmahal' ? 'Ranjitnagar, Halol' : 'Thaltej, near main canal'),
+      villageOrLandmark: prev.villageOrLandmark.trim() || (activeDistrict.id === 'gj-panchmahal' ? 'Ranjitnagar, Ghoghamba' : 'Thaltej, near main canal'),
       incidentTimeOrPattern: prev.incidentTimeOrPattern.trim() || 'Daily 10:30 PM – 5:30 AM',
       description: getSampleDescription(activeIssue.id, langForSample),
     }));
@@ -509,15 +516,19 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
     document.getElementById('letter-preview-sheet')?.scrollIntoView({ behavior: 'smooth' });
   };
 
+  // An empty description must never leave the device as a complaint.
+  const missingDescription = !values.description.trim();
+  const isSampleText = (['en', 'gu'] as const).some(
+    (lang) => values.description === getSampleDescription(activeIssue.id, lang)
+  );
+
   const mailtoUrl =
-    generatedLetter && activeAuthority && activeAuthority.emails.length > 0
+    !missingDescription && generatedLetter && activeAuthority && activeAuthority.emails.length > 0
       ? buildMailtoUrl(activeAuthority, generatedLetter)
       : null;
 
-  const whatsappShareUrl = generatedLetter ? buildWhatsAppShareUrl(generatedLetter) : '#';
-  const pmDeskWaUrl = generatedLetter
-    ? buildWhatsAppShareUrl(generatedLetter, PM_DESK_PHONE)
-    : '#';
+  const whatsappShareUrl =
+    !missingDescription && generatedLetter ? buildWhatsAppShareUrl(generatedLetter) : undefined;
   const pmDeskMailUrl =
     generatedLetter && activeAuthority
       ? buildMailtoUrl(activeAuthority, generatedLetter, PM_DESK_EMAIL)
@@ -869,6 +880,9 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
                 placeholder={copy.descPh}
                 className="mt-1.5 w-full rounded-xl border border-[#d6ddd0] bg-[#faf9f6] px-3.5 py-2.5 text-sm leading-relaxed text-[#2c362c] focus:border-[#3a5a40] focus:outline-none"
               />
+              {isSampleText && (
+                <p className="mt-1.5 text-[11px] font-medium leading-snug text-[#8c4332]">{copy.sampleWarning}</p>
+              )}
             </div>
 
             <div>
@@ -978,7 +992,8 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
               <button
                 type="button"
                 onClick={() => window.print()}
-                className="inline-flex min-h-[42px] items-center gap-1.5 rounded-full bg-[#3a5a40] px-4 text-xs font-medium text-[#faf9f6] transition-colors hover:bg-[#243b28] whitespace-nowrap cursor-pointer"
+                disabled={missingDescription}
+                className="inline-flex min-h-[42px] items-center gap-1.5 rounded-full bg-[#3a5a40] px-4 text-xs font-medium text-[#faf9f6] transition-colors hover:bg-[#243b28] whitespace-nowrap cursor-pointer disabled:cursor-not-allowed disabled:opacity-50"
               >
                 <Printer className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>{copy.printBtn}</span>
@@ -987,7 +1002,8 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
               <button
                 type="button"
                 onClick={handleSaveToTracker}
-                className="inline-flex min-h-[42px] items-center gap-1.5 rounded-full border border-[#3a5a40]/45 bg-[#f0ebe1] px-4 text-xs font-semibold text-[#243b28] transition-colors hover:bg-[#e5dfd2] whitespace-nowrap cursor-pointer"
+                disabled={missingDescription}
+                className="inline-flex min-h-[42px] items-center gap-1.5 rounded-full border border-[#3a5a40]/45 bg-[#f0ebe1] px-4 text-xs font-semibold text-[#243b28] transition-colors hover:bg-[#e5dfd2] whitespace-nowrap cursor-pointer disabled:cursor-not-allowed disabled:opacity-50"
               >
                 <BookmarkPlus className="h-3.5 w-3.5 text-[#3a5a40]" aria-hidden="true" />
                 <span>{copy.saveBtn}</span>
@@ -998,7 +1014,8 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
               <button
                 type="button"
                 onClick={handleCopy}
-                className="inline-flex min-h-[42px] items-center gap-1.5 rounded-full border border-[#d6ddd0] bg-[#faf9f6] px-3.5 text-xs font-medium text-[#2c362c] transition-colors hover:bg-[#f0ebe1] whitespace-nowrap cursor-pointer"
+                disabled={missingDescription}
+                className="inline-flex min-h-[42px] items-center gap-1.5 rounded-full border border-[#d6ddd0] bg-[#faf9f6] px-3.5 text-xs font-medium text-[#2c362c] transition-colors hover:bg-[#f0ebe1] whitespace-nowrap cursor-pointer disabled:cursor-not-allowed disabled:opacity-50"
               >
                 {copied ? (
                   <Check className="h-3.5 w-3.5 text-[#3a5a40]" aria-hidden="true" />
@@ -1020,7 +1037,7 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
                 <button
                   type="button"
                   disabled
-                  title={copy.emailDisabledHint}
+                  title={missingDescription ? copy.descMissing : copy.emailDisabledHint}
                   className="inline-flex min-h-[42px] cursor-not-allowed items-center gap-1.5 rounded-full border border-[#e2e8dd] bg-[#f0ebe1]/60 px-3.5 text-xs font-medium text-[#7c8c7c] whitespace-nowrap"
                 >
                   <Mail className="h-3.5 w-3.5" aria-hidden="true" />
@@ -1030,15 +1047,22 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
 
               <a
                 href={whatsappShareUrl}
+                aria-disabled={missingDescription}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-[42px] items-center gap-1.5 rounded-full border border-[#d6ddd0] bg-[#faf9f6] px-3.5 text-xs font-medium text-[#2c362c] transition-colors hover:bg-[#f0ebe1] whitespace-nowrap"
+                className="inline-flex min-h-[42px] items-center gap-1.5 rounded-full border border-[#d6ddd0] bg-[#faf9f6] px-3.5 text-xs font-medium text-[#2c362c] transition-colors hover:bg-[#f0ebe1] whitespace-nowrap aria-disabled:cursor-not-allowed aria-disabled:opacity-50"
               >
                 <MessageCircle className="h-3.5 w-3.5 text-[#3a5a40]" aria-hidden="true" />
                 <span>{copy.whatsappBtn}</span>
               </a>
             </div>
           </div>
+
+          {(missingDescription || isSampleText) && (
+            <p role="status" className="no-print text-xs font-medium leading-relaxed text-[#8c4332]">
+              {missingDescription ? copy.descMissing : copy.sampleWarning}
+            </p>
+          )}
 
           {activeGuide && (
             <SubmissionGuidePanel guide={activeGuide} language={language} anonymous={values.isAnonymous} />
@@ -1099,13 +1123,11 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
             </div>
             <div className="flex flex-wrap items-center gap-2 shrink-0">
               <a
-                href={pmDeskWaUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+                href={`tel:${PM_DESK_PHONE}`}
                 className="inline-flex min-h-[42px] items-center gap-1.5 rounded-full border border-[#3a5a40]/35 bg-[#faf9f6] px-4 text-xs font-medium text-[#243b28] transition-colors hover:bg-white whitespace-nowrap"
               >
-                <MessageCircle className="h-3.5 w-3.5 text-[#3a5a40]" aria-hidden="true" />
-                <span>{copy.escalateWa}</span>
+                <Phone className="h-3.5 w-3.5 text-[#3a5a40]" aria-hidden="true" />
+                <span>{copy.escalateCall}</span>
               </a>
               <a
                 href={pmDeskMailUrl}

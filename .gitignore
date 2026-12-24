@@ -10,3 +10,6 @@ coverage/
 *.key
 .aistudio/
 *.zip
+
+scripts/collectors/.cache/
+__pycache__/

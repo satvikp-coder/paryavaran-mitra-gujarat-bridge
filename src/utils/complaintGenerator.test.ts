@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { getAuthorityById, getDistrictById, getIssueById } from './routingEngine';
 import {
   buildMailtoUrl,
@@ -38,6 +39,10 @@ const BASE_VALUES: ComplaintFormValues = {
   includeEpaSec19Notice: false,
   letterLanguage: 'en',
 };
+
+const SAMPLE_ISSUES = Object.fromEntries(
+  ['industrial-pollution', 'water-body-damage', 'noise-pollution', 'tree-forest-wildlife', 'village-civic-infra', 'gauchar-encroachment', 'waste-open-burning'].map((id) => [id, true])
+);
 
 test('generates crisp English formal application with statutory Acts and inward stamp box', () => {
   const district = getDistrictById('gj-panchmahal')!;
@@ -179,4 +184,30 @@ test('caseTracker creates PM-YYYY-XXXX references and saves/reads from localStor
   } finally {
     (globalThis as unknown as { window?: unknown }).window = prevWindow;
   }
+});
+
+test('a blank description yields a placeholder, never sample allegations', () => {
+  const district = getDistrictById('gj-panchmahal')!;
+  const authority = getAuthorityById('pan-gpcb-ro')!;
+  for (const issueId of Object.keys(SAMPLE_ISSUES)) {
+    const issue = getIssueById(issueId)!;
+    for (const lang of ['en', 'gu', 'bilingual'] as const) {
+      const letter = generateComplaintLetter(
+        { ...BASE_VALUES, issueCategoryId: issueId, letterLanguage: lang, description: '   ' },
+        district,
+        authority,
+        issue
+      );
+      if (lang !== 'gu') assert.ok(letter.fullPlainText.includes('[Describe the exact incident, location, and impact here]'));
+      if (lang !== 'en') assert.ok(letter.fullPlainText.includes('[અહીં ઘટના, સ્થળ અને અસરની વિગત લખો]'));
+      for (const sampleLang of ['en', 'gu'] as const) {
+        assert.ok(!letter.fullPlainText.includes(getSampleDescription(issueId, sampleLang)), `${issueId} ${lang}`);
+      }
+    }
+  }
+});
+
+test('no view builds a wa.me link to a Paryavaran Mitra number', () => {
+  const studio = readFileSync(new URL('../views/ComplaintStudioView.tsx', import.meta.url), 'utf8');
+  assert.doesNotMatch(studio, /buildWhatsAppShareUrl\([^)]*PM_DESK|wa\.me\/91(97148|94271)/);
 });

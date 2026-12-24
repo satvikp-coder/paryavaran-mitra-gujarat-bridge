@@ -56,6 +56,11 @@ const SAMPLE_DESCRIPTIONS: Record<string, { en: string; gu: string; hi: string }
   },
 };
 
+const DESCRIPTION_PLACEHOLDER = {
+  en: '[Describe the exact incident, location, and impact here]',
+  gu: '[અહીં ઘટના, સ્થળ અને અસરની વિગત લખો]',
+};
+
 export function getSampleDescription(issueCategoryId: string, lang: LetterLanguage | 'gu' | 'en' | 'hi'): string {
   const entry = SAMPLE_DESCRIPTIONS[issueCategoryId] ?? SAMPLE_DESCRIPTIONS['industrial-pollution'];
   if (lang === 'gu') return entry.gu;
@@ -159,7 +164,7 @@ function buildEnglishSection(
     `Location: ${locationLine}${values.surveyOrPlotNo.trim() ? ` (Survey / Plot No.: ${values.surveyOrPlotNo.trim()})` : ''}`,
     `Incident Date: ${dateLine}${values.incidentTimeOrPattern.trim() ? ` | Time / Pattern: ${values.incidentTimeOrPattern.trim()}` : ''}`,
     '',
-    values.description.trim() || getSampleDescription(issue.id, 'en'),
+    values.description.trim() || DESCRIPTION_PLACEHOLDER.en,
     '',
     `2. APPLICABLE LEGAL FRAMEWORK:`,
     `The above facts attract statutory obligations under: ${actsList}.`,
@@ -270,7 +275,7 @@ function buildGujaratiSection(
     `સ્થળ: ${locationLine}${values.surveyOrPlotNo.trim() ? ` (સર્વે / પ્લોટ નંબર: ${values.surveyOrPlotNo.trim()})` : ''}`,
     `ઘટનાની તારીખ: ${dateLine}${values.incidentTimeOrPattern.trim() ? ` | સમય / આવર્તન: ${values.incidentTimeOrPattern.trim()}` : ''}`,
     '',
-    values.description.trim() || getSampleDescription(issue.id, 'gu'),
+    values.description.trim() || DESCRIPTION_PLACEHOLDER.gu,
     '',
     '૨. લાગુ પડતા કાયદા અને નિયમો:',
     `ઉપરોક્ત હકીકત નીચેના કાયદાઓ હેઠળ કાર્યવાહીને પાત્ર છે: ${actsList}.`,
