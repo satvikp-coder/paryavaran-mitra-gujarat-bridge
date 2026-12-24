@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
-  "lastSyncedAt": "2026-12-23T00:00:00Z",
+  "lastSyncedAt": "2026-12-24T00:00:00Z",
   "igodPortalUrl": "https://igod.gov.in/sg/GJ/E042/organizations",
   "directoryStats": {
-    "verified": 28,
+    "verified": 141,
     "needsReview": 8
   },
   "districts": [
@@ -48,11 +48,11 @@
         "hi": "वाव-थराद"
       },
       "hq": "Tharad",
-      "portalUrl": null,
-      "portalStatus": "needs_review",
+      "portalUrl": "https://vavtharad.nic.in/",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": true,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-vav-tharad.json"
     },
     {
@@ -240,11 +240,11 @@
         "hi": "गांधीनगर"
       },
       "hq": "Gandhinagar",
-      "portalUrl": "https://gandhinagar.nic.in/",
-      "portalStatus": "needs_review",
+      "portalUrl": "https://gandhinagar.gujarat.gov.in/",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-gandhinagar.json"
     },
     {
@@ -449,10 +449,10 @@
       },
       "hq": "Rajkot",
       "portalUrl": "https://rajkot.nic.in/",
-      "portalStatus": "needs_review",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-rajkot.json"
     },
     {
@@ -481,10 +481,10 @@
       },
       "hq": "Surat",
       "portalUrl": "https://surat.nic.in/",
-      "portalStatus": "needs_review",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-surat.json"
     },
     {
@@ -529,10 +529,10 @@
       },
       "hq": "Vadodara",
       "portalUrl": "https://vadodara.nic.in/",
-      "portalStatus": "needs_review",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-vadodara.json"
     },
     {

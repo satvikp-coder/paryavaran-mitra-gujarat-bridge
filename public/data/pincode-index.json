@@ -27,12 +27,12 @@
   "382110": {
     "districtId": "gj-ahmedabad",
     "talukaId": "sanand",
-    "verificationStatus": "needs_review"
+    "verificationStatus": "verified"
   },
   "382150": {
     "districtId": "gj-ahmedabad",
     "talukaId": "viramgam",
-    "verificationStatus": "needs_review"
+    "verificationStatus": "verified"
   },
   "382213": {
     "districtId": "gj-ahmedabad",
@@ -56,13 +56,13 @@
   },
   "382445": {
     "districtId": "gj-ahmedabad",
-    "talukaId": "amc-urban",
+    "talukaId": "ahd-east",
     "verificationStatus": "verified"
   },
   "382460": {
     "districtId": "gj-ahmedabad",
     "talukaId": "dhandhuka",
-    "verificationStatus": "needs_review"
+    "verificationStatus": "verified"
   },
   "389001": {
     "districtId": "gj-panchmahal",
@@ -72,22 +72,22 @@
   "389115": {
     "districtId": "gj-panchmahal",
     "talukaId": "morva-hadaf",
-    "verificationStatus": "needs_review"
+    "verificationStatus": "verified"
   },
   "389210": {
     "districtId": "gj-panchmahal",
     "talukaId": "shahera",
-    "verificationStatus": "needs_review"
+    "verificationStatus": "verified"
   },
   "389330": {
     "districtId": "gj-panchmahal",
     "talukaId": "kalol-pan",
-    "verificationStatus": "needs_review"
+    "verificationStatus": "verified"
   },
   "389350": {
     "districtId": "gj-panchmahal",
     "talukaId": "halol",
-    "verificationStatus": "needs_review"
+    "verificationStatus": "verified"
   },
   "389360": {
     "districtId": "gj-panchmahal",
@@ -97,11 +97,196 @@
   "389365": {
     "districtId": "gj-panchmahal",
     "talukaId": "ghoghamba",
-    "verificationStatus": "needs_review"
+    "verificationStatus": "verified"
   },
   "389390": {
     "districtId": "gj-panchmahal",
     "talukaId": "jambughoda",
+    "verificationStatus": "verified"
+  },
+  "382140": {
+    "districtId": "gj-ahmedabad",
+    "talukaId": "detroj",
+    "verificationStatus": "verified"
+  },
+  "382130": {
+    "districtId": "gj-ahmedabad",
+    "talukaId": "mandal",
+    "verificationStatus": "verified"
+  },
+  "382455": {
+    "districtId": "gj-ahmedabad",
+    "talukaId": "dholera",
+    "verificationStatus": "verified"
+  },
+  "382415": {
+    "districtId": "gj-ahmedabad",
+    "talukaId": "daskroi",
     "verificationStatus": "needs_review"
+  },
+  "390001": {
+    "districtId": "gj-vadodara",
+    "talukaId": "vmc-urban",
+    "verificationStatus": "verified"
+  },
+  "391770": {
+    "districtId": "gj-vadodara",
+    "talukaId": "savli",
+    "verificationStatus": "verified"
+  },
+  "391110": {
+    "districtId": "gj-vadodara",
+    "talukaId": "dabhoi",
+    "verificationStatus": "verified"
+  },
+  "391240": {
+    "districtId": "gj-vadodara",
+    "talukaId": "karjan",
+    "verificationStatus": "verified"
+  },
+  "391115": {
+    "districtId": "gj-vadodara",
+    "talukaId": "sinor",
+    "verificationStatus": "verified"
+  },
+  "391440": {
+    "districtId": "gj-vadodara",
+    "talukaId": "padra",
+    "verificationStatus": "verified"
+  },
+  "391760": {
+    "districtId": "gj-vadodara",
+    "talukaId": "vaghodia",
+    "verificationStatus": "verified"
+  },
+  "391774": {
+    "districtId": "gj-vadodara",
+    "talukaId": "desar",
+    "verificationStatus": "verified"
+  },
+  "394510": {
+    "districtId": "gj-surat",
+    "talukaId": "choryasi",
+    "verificationStatus": "verified"
+  },
+  "394540": {
+    "districtId": "gj-surat",
+    "talukaId": "olpad",
+    "verificationStatus": "verified"
+  },
+  "394185": {
+    "districtId": "gj-surat",
+    "talukaId": "kamrej",
+    "verificationStatus": "verified"
+  },
+  "394410": {
+    "districtId": "gj-surat",
+    "talukaId": "mangrol-sur",
+    "verificationStatus": "verified"
+  },
+  "394160": {
+    "districtId": "gj-surat",
+    "talukaId": "mandvi-sur",
+    "verificationStatus": "verified"
+  },
+  "394445": {
+    "districtId": "gj-surat",
+    "talukaId": "umarpada",
+    "verificationStatus": "verified"
+  },
+  "394601": {
+    "districtId": "gj-surat",
+    "talukaId": "bardoli",
+    "verificationStatus": "verified"
+  },
+  "394250": {
+    "districtId": "gj-surat",
+    "talukaId": "mahuva-sur",
+    "verificationStatus": "verified"
+  },
+  "394315": {
+    "districtId": "gj-surat",
+    "talukaId": "palsana",
+    "verificationStatus": "verified"
+  },
+  "395009": {
+    "districtId": "gj-surat",
+    "talukaId": "adajan",
+    "verificationStatus": "verified"
+  },
+  "395004": {
+    "districtId": "gj-surat",
+    "talukaId": "katargam",
+    "verificationStatus": "verified"
+  },
+  "395006": {
+    "districtId": "gj-surat",
+    "talukaId": "puna",
+    "verificationStatus": "verified"
+  },
+  "395001": {
+    "districtId": "gj-surat",
+    "talukaId": "majura",
+    "verificationStatus": "verified"
+  },
+  "394210": {
+    "districtId": "gj-surat",
+    "talukaId": "udhna",
+    "verificationStatus": "verified"
+  },
+  "360001": {
+    "districtId": "gj-rajkot",
+    "talukaId": "raj-city",
+    "verificationStatus": "verified"
+  },
+  "360311": {
+    "districtId": "gj-rajkot",
+    "talukaId": "gondal",
+    "verificationStatus": "verified"
+  },
+  "360050": {
+    "districtId": "gj-rajkot",
+    "talukaId": "jasdan",
+    "verificationStatus": "verified"
+  },
+  "360410": {
+    "districtId": "gj-rajkot",
+    "talukaId": "dhoraji",
+    "verificationStatus": "verified"
+  },
+  "360035": {
+    "districtId": "gj-rajkot",
+    "talukaId": "lodhika",
+    "verificationStatus": "verified"
+  },
+  "360030": {
+    "districtId": "gj-rajkot",
+    "talukaId": "kotda-sangani",
+    "verificationStatus": "verified"
+  },
+  "360055": {
+    "districtId": "gj-rajkot",
+    "talukaId": "vinchhiya",
+    "verificationStatus": "verified"
+  },
+  "360110": {
+    "districtId": "gj-rajkot",
+    "talukaId": "paddhari",
+    "verificationStatus": "verified"
+  },
+  "360370": {
+    "districtId": "gj-rajkot",
+    "talukaId": "jetpur",
+    "verificationStatus": "verified"
+  },
+  "360490": {
+    "districtId": "gj-rajkot",
+    "talukaId": "upleta",
+    "verificationStatus": "verified"
+  },
+  "360405": {
+    "districtId": "gj-rajkot",
+    "talukaId": "jamkandorna",
+    "verificationStatus": "verified"
   }
 }

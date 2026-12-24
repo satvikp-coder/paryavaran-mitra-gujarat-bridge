@@ -1,5 +1,469 @@
 {
   "id": "gj-rajkot",
-  "talukas": [],
-  "authorities": []
+  "talukas": [
+    {
+      "id": "raj-city",
+      "name": {
+        "gu": "રાજકોટ શહેર (RMC)",
+        "en": "Rajkot City (RMC)",
+        "hi": "राजकोट शहर (RMC)"
+      },
+      "type": "urban",
+      "pincodes": [
+        "360001"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "rajkot-rural",
+      "name": {
+        "gu": "રાજકોટ ગ્રામ્ય",
+        "en": "Rajkot Rural",
+        "hi": "राजकोट ग्राम्य"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "dhoraji",
+      "name": {
+        "gu": "ધોરાજી",
+        "en": "Dhoraji",
+        "hi": "धोराजी"
+      },
+      "type": "rural",
+      "pincodes": [
+        "360410"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "gondal",
+      "name": {
+        "gu": "ગોંડલ",
+        "en": "Gondal",
+        "hi": "गोंडल"
+      },
+      "type": "rural",
+      "pincodes": [
+        "360311"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "jasdan",
+      "name": {
+        "gu": "જસદણ",
+        "en": "Jasdan",
+        "hi": "जसदण"
+      },
+      "type": "rural",
+      "pincodes": [
+        "360050"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "jetpur",
+      "name": {
+        "gu": "જેતપુર",
+        "en": "Jetpur",
+        "hi": "जेतपुर"
+      },
+      "type": "rural",
+      "pincodes": [
+        "360370"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "jamkandorna",
+      "name": {
+        "gu": "જામકંડોરણા",
+        "en": "Jamkandorna",
+        "hi": "जामकंडोरणा"
+      },
+      "type": "rural",
+      "pincodes": [
+        "360405"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "kotda-sangani",
+      "name": {
+        "gu": "કોટડા સાંગાણી",
+        "en": "Kotda Sangani",
+        "hi": "कोटडा सांगाणी"
+      },
+      "type": "rural",
+      "pincodes": [
+        "360030"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "lodhika",
+      "name": {
+        "gu": "લોધિકા",
+        "en": "Lodhika",
+        "hi": "लोधिका"
+      },
+      "type": "rural",
+      "pincodes": [
+        "360035"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "upleta",
+      "name": {
+        "gu": "ઉપલેટા",
+        "en": "Upleta",
+        "hi": "उपलेटा"
+      },
+      "type": "rural",
+      "pincodes": [
+        "360490"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "vinchhiya",
+      "name": {
+        "gu": "વિંછીયા",
+        "en": "Vinchhiya",
+        "hi": "विंछीया"
+      },
+      "type": "rural",
+      "pincodes": [
+        "360055"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "paddhari",
+      "name": {
+        "gu": "પડધરી",
+        "en": "Paddhari",
+        "hi": "पडधरी"
+      },
+      "type": "rural",
+      "pincodes": [
+        "360110"
+      ],
+      "villagesOrWards": []
+    }
+  ],
+  "authorities": [
+    {
+      "id": "raj-tdo-gondal",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Gondal",
+        "en": "Taluka Development Officer (TDO), Gondal",
+        "hi": "तालुका विकास अधिकारी (TDO), Gondal"
+      },
+      "officeName": "Taluka Panchayat, Gondal",
+      "districtId": "gj-rajkot",
+      "talukaId": "gondal",
+      "phones": [
+        "02825-220868",
+        "7567019289"
+      ],
+      "emails": [
+        "tdo-gondal@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://rajkotdp.gujarat.gov.in/gu/taluka/gondal/About-TDO"
+    },
+    {
+      "id": "raj-tdo-jamkandorna",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Jamkandorna",
+        "en": "Taluka Development Officer (TDO), Jamkandorna",
+        "hi": "तालुका विकास अधिकारी (TDO), Jamkandorna"
+      },
+      "officeName": "Taluka Panchayat, Jamkandorna",
+      "districtId": "gj-rajkot",
+      "talukaId": "jamkandorna",
+      "phones": [
+        "02824 271324",
+        "7567015450"
+      ],
+      "emails": [
+        "tdo-jamkandorna@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://rajkotdp.gujarat.gov.in/gu/taluka/jamkandorna/About-TDO"
+    },
+    {
+      "id": "raj-tdo-lodhika",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Lodhika",
+        "en": "Taluka Development Officer (TDO), Lodhika",
+        "hi": "तालुका विकास अधिकारी (TDO), Lodhika"
+      },
+      "officeName": "Taluka Panchayat, Lodhika",
+      "districtId": "gj-rajkot",
+      "talukaId": "lodhika",
+      "phones": [
+        "02827-244223",
+        "7567015453"
+      ],
+      "emails": [
+        "tdo-lodhika@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://rajkotdp.gujarat.gov.in/gu/taluka/lodhika/About-TDO"
+    },
+    {
+      "id": "raj-tdo-vinchhiya",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Vinchhiya",
+        "en": "Taluka Development Officer (TDO), Vinchhiya",
+        "hi": "तालुका विकास अधिकारी (TDO), Vinchhiya"
+      },
+      "officeName": "Taluka Panchayat, Vinchhiya",
+      "districtId": "gj-rajkot",
+      "talukaId": "vinchhiya",
+      "phones": [],
+      "emails": [
+        "vinchhiyatalukapanchayat@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://rajkotdp.gujarat.gov.in/gu/taluka/Vinchhiya/About-TDO"
+    },
+    {
+      "id": "raj-tdo-paddhari",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Paddhari",
+        "en": "Taluka Development Officer (TDO), Paddhari",
+        "hi": "तालुका विकास अधिकारी (TDO), Paddhari"
+      },
+      "officeName": "Taluka Panchayat, Paddhari",
+      "districtId": "gj-rajkot",
+      "talukaId": "paddhari",
+      "phones": [
+        "02820233189",
+        "9428191105"
+      ],
+      "emails": [
+        "tdo-paddhari@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://rajkotdp.gujarat.gov.in/gu/taluka/paddhari/About-TDO"
+    },
+    {
+      "id": "raj-ddo",
+      "level": "district",
+      "department": "ddo",
+      "designation": {
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Rajkot",
+        "en": "District Development Officer (DDO), Rajkot",
+        "hi": "ज़िला विकास अधिकारी (DDO), Rajkot"
+      },
+      "officeName": "Rajkot District Panchayat",
+      "districtId": "gj-rajkot",
+      "phones": [],
+      "emails": [
+        "ddo-raj@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://rajkotdp.gujarat.gov.in/gu/About-DDO"
+    },
+    {
+      "id": "raj-collector",
+      "level": "district",
+      "department": "collector",
+      "designation": {
+        "gu": "જિલ્લા કલેક્ટર, Rajkot",
+        "en": "District Collector, Rajkot",
+        "hi": "ज़िला कलेक्टर, Rajkot"
+      },
+      "officeName": "Rajkot Collector Office",
+      "districtId": "gj-rajkot",
+      "phones": [
+        "0281-2473900"
+      ],
+      "emails": [
+        "collector-raj@gujarat.gov.in"
+      ],
+      "address": "Collector office, Opp. Jam Tower, Rajkot",
+      "portalUrl": "https://rajkot.nic.in/whos-who/",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://rajkot.nic.in/whos-who/"
+    },
+    {
+      "id": "raj-mam-raj-city",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Rajkot City (East)",
+        "en": "Mamlatdar, Rajkot City (East)",
+        "hi": "मामलतदार, Rajkot City (East)"
+      },
+      "officeName": "Mamlatdar Office, Rajkot City (East)",
+      "districtId": "gj-rajkot",
+      "talukaId": "raj-city",
+      "phones": [
+        "0281-2479654"
+      ],
+      "emails": [
+        "mam-revenue-rajeast@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://rajkot.nic.in/whos-who/"
+    },
+    {
+      "id": "raj-sdm-dhoraji",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Dhoraji",
+        "en": "Prant Officer & SDM, Dhoraji",
+        "hi": "प्रांत अधिकारी एवं SDM, Dhoraji"
+      },
+      "officeName": "Prant Office, Dhoraji",
+      "districtId": "gj-rajkot",
+      "talukaId": "dhoraji",
+      "phones": [
+        "02824-226681"
+      ],
+      "emails": [
+        "dycoll-dhor-raj@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://rajkot.nic.in/whos-who/"
+    },
+    {
+      "id": "raj-sdm-rajkot-rural",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Rajkot Rural",
+        "en": "Prant Officer & SDM, Rajkot Rural",
+        "hi": "प्रांत अधिकारी एवं SDM, Rajkot Rural"
+      },
+      "officeName": "Prant Office, Rajkot Rural",
+      "districtId": "gj-rajkot",
+      "talukaId": "rajkot-rural",
+      "phones": [
+        "0281-2471091"
+      ],
+      "emails": [
+        "dycollc-rev-ruralraj@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://rajkot.nic.in/whos-who/"
+    },
+    {
+      "id": "raj-mam-raj-city-west",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Rajkot City (West)",
+        "en": "Mamlatdar, Rajkot City (West)",
+        "hi": "मामलतदार, Rajkot City (West)"
+      },
+      "officeName": "Mamlatdar Office, Rajkot City (West)",
+      "districtId": "gj-rajkot",
+      "talukaId": "raj-city",
+      "phones": [],
+      "emails": [
+        "mam-revenue-rajwest@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://rajkot.nic.in/whos-who/"
+    },
+    {
+      "id": "raj-mam-raj-city-south",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Rajkot City (South)",
+        "en": "Mamlatdar, Rajkot City (South)",
+        "hi": "मामलतदार, Rajkot City (South)"
+      },
+      "officeName": "Mamlatdar Office, Rajkot City (South)",
+      "districtId": "gj-rajkot",
+      "talukaId": "raj-city",
+      "phones": [
+        "0281-2364991"
+      ],
+      "emails": [
+        "mam-raj-south@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://rajkot.nic.in/whos-who/"
+    },
+    {
+      "id": "raj-rmc",
+      "level": "district",
+      "department": "municipal",
+      "designation": {
+        "gu": "રાજકોટ મહાનગરપાલિકા (RMC) ફરિયાદ",
+        "en": "Rajkot Municipal Corporation (RMC) Complaints",
+        "hi": "राजकोट महानगरपालिका (RMC) शिकायत"
+      },
+      "officeName": "Rajkot Municipal Corporation (RMC)",
+      "districtId": "gj-rajkot",
+      "phones": [
+        "155304"
+      ],
+      "emails": [],
+      "address": null,
+      "portalUrl": "https://www.rmc.gov.in/ComplaintRegistration",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://www.rmc.gov.in/ComplaintRegistration",
+      "submissionGuideId": "rmc"
+    }
+  ]
 }

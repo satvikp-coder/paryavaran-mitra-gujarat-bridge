@@ -13,6 +13,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { DataGate, DataPending } from '../components/DataStates';
+import { SubmissionGuidePanel } from '../components/SubmissionGuidePanel';
 import { WorkspaceBanner } from '../components/WorkspaceBanner';
 import { useLanguage } from '../context/LanguageContext';
 import { useData } from '../hooks/useData';
@@ -40,6 +41,7 @@ import {
   getIssueCategories,
   getOrderedDistricts,
   resolveEscalationLadder,
+  resolveSubmissionGuide,
 } from '../utils/routingEngine';
 
 export interface ComplaintStudioViewProps {
@@ -74,6 +76,7 @@ const STUDIO_COPY = {
     anonymousToggle: 'Submit as Anonymous Public-Interest Representation',
     anonymousAllowedNote:
       'This authority accepts anonymous factual complaints with photo/location proof.',
+    anonymousSendNote: 'Sending from your own email, phone or in person shows who you are, even if the letter is unsigned.',
     anonymousKeptNote:
       'Your letter is still anonymous and this office may not act on it. Choose another recipient, or add your details.',
     includeIdentityBtn: 'Include my name and contact',
@@ -146,6 +149,7 @@ const STUDIO_COPY = {
     anonymousToggle: 'જાહેર હિતમાં અનામી અરજી તરીકે રજૂ કરો',
     anonymousAllowedNote:
       'આ કચેરી પુરાવા સાથેની અનામી હકીકતલક્ષી ફરિયાદ સ્વીકારે છે.',
+    anonymousSendNote: 'તમારા ઇમેઇલ, ફોન કે રૂબરૂ મોકલવાથી, પત્ર અનામી હોય તો પણ, તમારી ઓળખ છતી થાય છે.',
     anonymousKeptNote:
       'તમારો પત્ર હજી અનામી છે અને આ કચેરી તેના પર કાર્યવાહી ન પણ કરે. બીજી કચેરી પસંદ કરો અથવા તમારી વિગત ઉમેરો.',
     includeIdentityBtn: 'મારું નામ અને સંપર્ક ઉમેરો',
@@ -218,6 +222,7 @@ const STUDIO_COPY = {
     anonymousToggle: 'जनहित में अनाम आवेदन के रूप में भेजें',
     anonymousAllowedNote:
       'यह कार्यालय प्रमाण सहित अनाम तथ्यात्मक शिकायत स्वीकार करता है।',
+    anonymousSendNote: 'अपने ईमेल, फ़ोन या स्वयं जाकर भेजने से, पत्र अनाम होने पर भी, आपकी पहचान ज़ाहिर होती है।',
     anonymousKeptNote:
       'आपका पत्र अभी भी अनाम है और यह कार्यालय उस पर कार्रवाई न भी करे। दूसरा कार्यालय चुनें या अपना विवरण जोड़ें।',
     includeIdentityBtn: 'मेरा नाम और संपर्क जोड़ें',
@@ -369,9 +374,15 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
   const activeAuthority = useMemo<AuthorityRecord>(() => {
     return (
       availableAuthorities.find((a) => a.id === values.authorityId) ??
+      // A written letter defaults to an office that takes one, not to the 112 dispatch line.
+      // Pollution letters cite the Water and Air Acts, so they start at the Pollution Board.
+      (activeIssue.id === 'industrial-pollution'
+        ? availableAuthorities.find((a) => a.department === 'gpcb-ro' || a.department === 'gpcb-ho')
+        : availableAuthorities.find((a) => a.department !== 'police')) ??
       availableAuthorities[0]
     );
-  }, [availableAuthorities, values.authorityId]);
+  }, [availableAuthorities, values.authorityId, activeIssue.id]);
+  const activeGuide = activeAuthority ? resolveSubmissionGuide(activeAuthority) : undefined;
 
   // Keep authorityId valid. Anonymity is the citizen's choice: it is never switched off for
   // them, because that would put their name back into the letter without their noticing.
@@ -1028,6 +1039,14 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
               </a>
             </div>
           </div>
+
+          {activeGuide && (
+            <SubmissionGuidePanel guide={activeGuide} language={language} anonymous={values.isAnonymous} />
+          )}
+
+          {values.isAnonymous && (
+            <p className="no-print text-xs font-medium leading-relaxed text-[#8c4332]">{copy.anonymousSendNote}</p>
+          )}
 
           {/* Stationery-Grade Printable White Paper Document floating on warm khadi desk */}
           {!data.ready && <DataPending state={data} />}

@@ -116,7 +116,20 @@ export interface PincodeEntry {
   verificationStatus: VerificationStatus;
 }
 
+export interface SubmissionGuide {
+  mode: 'online_portal' | 'in_person' | 'email' | 'phone';
+  officialSubmitUrl?: string;
+  officialPortalLabel?: LocalizedText;
+  steps: LocalizedText[];
+  inwardReceiptTip?: LocalizedText;
+  loginRequirement: 'required' | 'not_required' | 'unverified';
+  verificationStatus: VerificationStatus;
+  lastVerifiedDate: string | null;
+  sourceUrls: string[];
+}
+
 export interface CoreData {
+  submissionGuides: Record<string, SubmissionGuide>;
   meta: DirectoryMeta;
   stateAuthorities: AuthorityRecord[];
   issues: IssueCategoryRecord[];
@@ -143,6 +156,8 @@ export interface AuthorityRecord {
   verificationStatus: VerificationStatus;
   verificationNote?: string;
   sourceRef?: string;
+  /** Overrides the department default; null shows no guide. */
+  submissionGuideId?: string | null;
 }
 
 export interface IssueTierRecord {
@@ -162,6 +177,8 @@ export interface IssueCategoryRecord {
   acts: string[];
   /** Phone helplines for the category; kept apart from statutes so letters never cite them. */
   helplines: string[];
+  /** Official routes outside the escalation ladder, e.g. RTI. */
+  relatedGuideIds?: string[];
   evidenceChecklist: LocalizedText[];
   anonymityAdvice: LocalizedText;
   tiers: IssueTierRecord[];

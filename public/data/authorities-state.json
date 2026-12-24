@@ -15,7 +15,7 @@
       ],
       "emails": [],
       "address": "Statewide 24×7 integrated emergency dispatch, Gujarat",
-      "acceptsAnonymous": true,
+      "acceptsAnonymous": false,
       "lastVerifiedDate": "2026-12-23",
       "verificationStatus": "verified",
       "sourceRef": "Blueprint p6"
@@ -41,7 +41,7 @@
       ],
       "address": "Aranya Bhavan, Block A/B, 1st Flr, Sector 10/A, Gandhinagar - 382010",
       "portalUrl": "https://forests.gujarat.gov.in/gujarat-forest-helpline-number.htm",
-      "acceptsAnonymous": true,
+      "acceptsAnonymous": false,
       "lastVerifiedDate": "2026-12-23",
       "verificationStatus": "verified",
       "sourceRef": "Blueprint p6"
@@ -167,7 +167,6 @@
         "+91 94271 73787",
         "+91 79 4895 0365"
       ],
-      "whatsapp": "+91 97148 39280",
       "emails": [
         "paryavaranmitra@yahoo.com"
       ],
@@ -185,9 +184,9 @@
       "emails": [
         "ro-gpcb-vado@gujarat.gov.in"
       ],
-      "address": "GERI Compound, Race Course Rd - 390007",
+      "address": "GERI Compound, Race Course Road, Vadodara - 390007",
       "acceptsAnonymous": true,
-      "lastVerifiedDate": "2026-12-23",
+      "lastVerifiedDate": "2026-12-24",
       "verificationStatus": "verified",
       "id": "gpcb-ro-vadodara",
       "level": "district",
@@ -199,19 +198,19 @@
         "hi": "GPCB क्षेत्रीय कार्यालय (वडोदरा)"
       },
       "officeName": "Gujarat Pollution Control Board — RO Vadodara",
-      "sourceRef": "Blueprint p6"
+      "sourceRef": "https://gpcb.gujarat.gov.in/Home/RegionalOfficeContactUs"
     },
     {
       "phones": [
-        "0261-2442696"
+        "0261-2891696"
       ],
       "emails": [
-        "gpcb-sur@gujarat.gov.in"
+        "ro-gpcb-sura@gujarat.gov.in"
       ],
-      "address": null,
+      "address": "Plot No: 11-12/2, 3 GIDC Pandesara, Surat - 394221",
       "acceptsAnonymous": true,
-      "lastVerifiedDate": "2026-12-23",
-      "verificationStatus": "needs_review",
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
       "id": "gpcb-ro-surat",
       "level": "district",
       "department": "gpcb-ro",
@@ -222,8 +221,7 @@
         "hi": "GPCB क्षेत्रीय कार्यालय (सूरत)"
       },
       "officeName": "Gujarat Pollution Control Board — RO Surat",
-      "sourceRef": "Blueprint p6",
-      "verificationNote": "Confirm current email before sending."
+      "sourceRef": "https://gpcb.gujarat.gov.in/Home/RegionalOfficeContactUs"
     },
     {
       "phones": [
@@ -232,9 +230,9 @@
       "emails": [
         "ro-gpcb-rajk@gujarat.gov.in"
       ],
-      "address": "Race Course Ring Rd, Rajkot - 360001",
+      "address": "Race course ring road, Near Union Bank of India, Rajkot - 360001",
       "acceptsAnonymous": true,
-      "lastVerifiedDate": "2026-12-23",
+      "lastVerifiedDate": "2026-12-24",
       "verificationStatus": "verified",
       "id": "gpcb-ro-rajkot",
       "level": "district",
@@ -246,7 +244,7 @@
         "hi": "GPCB क्षेत्रीय कार्यालय (राजकोट)"
       },
       "officeName": "Gujarat Pollution Control Board — RO Rajkot",
-      "sourceRef": "Blueprint p6"
+      "sourceRef": "https://gpcb.gujarat.gov.in/Home/RegionalOfficeContactUs"
     },
     {
       "phones": [
@@ -270,6 +268,320 @@
       "officeName": "Sachivalaya, Gandhinagar",
       "verificationNote": "Secondary source; confirm phone, email and block number.",
       "sourceRef": "Blueprint p6 (secondary)"
+    },
+    {
+      "phones": [
+        "079-23222096"
+      ],
+      "emails": [
+        "ro-gpcb-gana@gujarat.gov.in"
+      ],
+      "address": "Paryavaran Bhavan, Sector 10/A, Opp. Bij Nigam, Gandhinagar",
+      "acceptsAnonymous": true,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "id": "gpcb-ro-gandhinagar",
+      "level": "district",
+      "department": "gpcb-ro",
+      "districtId": "gj-gandhinagar",
+      "designation": {
+        "gu": "GPCB પ્રાદેશિક કચેરી (ગાંધીનગર)",
+        "en": "GPCB Regional Office (Gandhinagar)",
+        "hi": "GPCB क्षेत्रीय कार्यालय (गांधीनगर)"
+      },
+      "officeName": "Gujarat Pollution Control Board, Regional Office Gandhinagar",
+      "sourceRef": "https://gpcb.gujarat.gov.in/Home/RegionalOfficeContactUs"
     }
-  ]
+  ],
+  "submissionGuides": {
+    "swagat": {
+      "mode": "online_portal",
+      "loginRequirement": "unverified",
+      "officialPortalLabel": {
+        "gu": "SWAGAT ફરિયાદ પોર્ટલ",
+        "en": "SWAGAT grievance portal",
+        "hi": "SWAGAT शिकायत पोर्टल"
+      },
+      "steps": [
+        {
+          "gu": "SWAGAT ખોલો અને \"ફરિયાદ નોંધાવો\" પસંદ કરો.",
+          "en": "Open SWAGAT and choose \"ફરિયાદ નોંધાવો\" (register a grievance).",
+          "hi": "SWAGAT खोलें और \"ફરિયાદ નોંધાવો\" (शिकायत दर्ज करें) चुनें।"
+        },
+        {
+          "gu": "તાલુકા અને જિલ્લા SWAGAT દર મહિનાની ૧ થી ૧૦ તારીખ સુધી અરજી સ્વીકારે છે.",
+          "en": "Taluka and District SWAGAT accept applications from the 1st to the 10th of each month.",
+          "hi": "तालुका और ज़िला SWAGAT हर महीने 1 से 10 तारीख तक आवेदन लेते हैं।"
+        }
+      ],
+      "verificationStatus": "verified",
+      "lastVerifiedDate": "2026-12-24",
+      "sourceUrls": [
+        "https://swagat.gujarat.gov.in/"
+      ],
+      "officialSubmitUrl": "https://swagat.gujarat.gov.in/"
+    },
+    "cpgrams": {
+      "mode": "online_portal",
+      "loginRequirement": "required",
+      "officialPortalLabel": {
+        "gu": "CPGRAMS (pgportal.gov.in)",
+        "en": "CPGRAMS (pgportal.gov.in)",
+        "hi": "CPGRAMS (pgportal.gov.in)"
+      },
+      "steps": [
+        {
+          "gu": "નોંધણી કરો અથવા સાઇન ઇન કરો: ફક્ત નોંધાયેલા વપરાશકર્તા જ ફરિયાદ કરી શકે છે.",
+          "en": "Register or sign in: grievances can be lodged only by registered users.",
+          "hi": "पंजीकरण या साइन इन करें: केवल पंजीकृत उपयोगकर्ता ही शिकायत दर्ज कर सकते हैं।"
+        },
+        {
+          "gu": "ફરિયાદ નોંધાવો અને નોંધણી નંબર સાચવો. કોઈ ફી નથી; ઇમેઇલ ફરિયાદ સ્વીકારાતી નથી.",
+          "en": "Lodge the grievance and keep the registration number. No fee; email complaints are not accepted.",
+          "hi": "शिकायत दर्ज करें और पंजीकरण संख्या रखें। कोई शुल्क नहीं; ईमेल शिकायत स्वीकार नहीं होती।"
+        }
+      ],
+      "verificationStatus": "verified",
+      "lastVerifiedDate": "2026-12-24",
+      "sourceUrls": [
+        "https://pgportal.gov.in/",
+        "https://pgportal.gov.in/Home/LodgeGrievance"
+      ],
+      "officialSubmitUrl": "https://pgportal.gov.in/"
+    },
+    "amc-ccrs": {
+      "mode": "online_portal",
+      "loginRequirement": "unverified",
+      "officialPortalLabel": {
+        "gu": "AMC CCRS ફરિયાદ ફોર્મ",
+        "en": "AMC CCRS complaint form",
+        "hi": "AMC CCRS शिकायत फ़ॉर्म"
+      },
+      "steps": [
+        {
+          "gu": "સમસ્યા પસંદ કરો, પછી તમારી વિગત ભરો.",
+          "en": "Choose the problem, then enter your details.",
+          "hi": "समस्या चुनें, फिर अपना विवरण भरें।"
+        },
+        {
+          "gu": "સ્થાન અને ફોટો ઉમેરો, સબમિટ કરો અને ફરિયાદ નંબર નોંધો.",
+          "en": "Add the location and photo, then submit and note the complaint number.",
+          "hi": "स्थान और फ़ोटो जोड़ें, जमा करें और शिकायत संख्या नोट करें।"
+        }
+      ],
+      "verificationStatus": "verified",
+      "lastVerifiedDate": "2026-12-24",
+      "sourceUrls": [
+        "https://www.amccrs.com/Complaint/Register"
+      ],
+      "officialSubmitUrl": "https://www.amccrs.com/Complaint/Register"
+    },
+    "smc": {
+      "mode": "online_portal",
+      "loginRequirement": "unverified",
+      "officialPortalLabel": {
+        "gu": "SMC ફરિયાદ નોંધણી",
+        "en": "SMC complaint registration",
+        "hi": "SMC शिकायत पंजीकरण"
+      },
+      "steps": [
+        {
+          "gu": "ઓનલાઇન ફરિયાદ નોંધાવો, અથવા આ કાર્ડ પરના ટોલ-ફ્રી નંબર પર કૉલ કરો.",
+          "en": "Register the complaint online, or call the toll-free number on this card.",
+          "hi": "ऑनलाइन शिकायत दर्ज करें, या इस कार्ड के टोल-फ्री नंबर पर कॉल करें।"
+        }
+      ],
+      "verificationStatus": "verified",
+      "lastVerifiedDate": "2026-12-24",
+      "sourceUrls": [
+        "https://www.suratmunicipal.gov.in/Home/TollFreeNumbers"
+      ],
+      "officialSubmitUrl": "https://www.suratmunicipal.gov.in/OnlineServices/complaint/New"
+    },
+    "rmc": {
+      "mode": "online_portal",
+      "loginRequirement": "unverified",
+      "officialPortalLabel": {
+        "gu": "RMC ફરિયાદ નોંધણી",
+        "en": "RMC complaint registration",
+        "hi": "RMC शिकायत पंजीकरण"
+      },
+      "steps": [
+        {
+          "gu": "૨૪x૭ કેન્દ્ર 155304 પર કૉલ કરો, અથવા ઓનલાઇન ફોર્મ ભરો.",
+          "en": "Call the 24x7 centre on 155304, or fill the online form.",
+          "hi": "24x7 केंद्र 155304 पर कॉल करें, या ऑनलाइन फ़ॉर्म भरें।"
+        }
+      ],
+      "verificationStatus": "verified",
+      "lastVerifiedDate": "2026-12-24",
+      "sourceUrls": [
+        "https://www.rmc.gov.in/ComplaintRegistration"
+      ],
+      "officialSubmitUrl": "https://www.rmc.gov.in/ComplaintRegistration"
+    },
+    "gpcb": {
+      "mode": "email",
+      "loginRequirement": "not_required",
+      "officialPortalLabel": {
+        "gu": "GPCB કચેરીને ઇમેઇલ કરો",
+        "en": "Email the GPCB office",
+        "hi": "GPCB कार्यालय को ईमेल करें"
+      },
+      "steps": [
+        {
+          "gu": "ફોટા સાથે તમારો પત્ર આ કાર્ડ પરના ઇમેઇલ પર મોકલો, અથવા કચેરીમાં રૂબરૂ આપો.",
+          "en": "Email your letter with photos to the address on this card, or hand it in at the office.",
+          "hi": "फ़ोटो सहित अपना पत्र इस कार्ड के ईमेल पर भेजें, या कार्यालय में स्वयं दें।"
+        }
+      ],
+      "verificationStatus": "verified",
+      "lastVerifiedDate": "2026-12-24",
+      "sourceUrls": [
+        "https://gpcb.gujarat.gov.in/Home/RegionalOfficeContactUs"
+      ],
+      "inwardReceiptTip": {
+        "gu": "સામાન્ય સલાહ: બે નકલ લઈ જાઓ અને તારીખ-સિક્કા સાથે એક પાછી માગો.",
+        "en": "General advice: carry two copies and ask for one back, dated and stamped.",
+        "hi": "सामान्य सलाह: दो प्रतियाँ ले जाएँ और तारीख-मुहर के साथ एक वापस माँगें।"
+      }
+    },
+    "gram-panchayat": {
+      "mode": "in_person",
+      "loginRequirement": "not_required",
+      "officialPortalLabel": {
+        "gu": "ગ્રામ પંચાયત ઇનવર્ડ",
+        "en": "Gram Panchayat inward desk",
+        "hi": "ग्राम पंचायत आवक काउंटर"
+      },
+      "steps": [
+        {
+          "gu": "ગ્રામ પંચાયતમાં તલાટી કમ મંત્રી અરજી સ્વીકારે છે.",
+          "en": "The Talati-cum-Mantri accepts applications at the Gram Panchayat.",
+          "hi": "ग्राम पंचायत में तलाटी-कम-मंत्री आवेदन लेते हैं।"
+        },
+        {
+          "gu": "ગ્રામ SWAGAT માટે દર મહિનાની ૧ થી ૧૦ તારીખ સુધી.",
+          "en": "For Gram SWAGAT, this is from the 1st to the 10th of each month.",
+          "hi": "ग्राम SWAGAT के लिए हर महीने 1 से 10 तारीख तक।"
+        }
+      ],
+      "verificationStatus": "verified",
+      "lastVerifiedDate": "2026-12-24",
+      "sourceUrls": [
+        "https://swagat.gujarat.gov.in/"
+      ],
+      "inwardReceiptTip": {
+        "gu": "સામાન્ય સલાહ: બે નકલ લઈ જાઓ અને તારીખ-સિક્કા સાથે એક પાછી માગો.",
+        "en": "General advice: carry two copies and ask for one back, dated and stamped.",
+        "hi": "सामान्य सलाह: दो प्रतियाँ ले जाएँ और तारीख-मुहर के साथ एक वापस माँगें।"
+      }
+    },
+    "taluka-office": {
+      "mode": "in_person",
+      "loginRequirement": "not_required",
+      "officialPortalLabel": {
+        "gu": "તાલુકા કચેરી ઇનવર્ડ",
+        "en": "Taluka office inward desk",
+        "hi": "तालुका कार्यालय आवक काउंटर"
+      },
+      "steps": [
+        {
+          "gu": "તાલુકા SWAGAT માટે ૧ થી ૧૦ તારીખ વચ્ચે પ્રાંત અધિકારી / મામલતદારને અરજી કરો.",
+          "en": "For Taluka SWAGAT, address the Prant Officer / Mamlatdar between the 1st and 10th.",
+          "hi": "तालुका SWAGAT के लिए 1 से 10 तारीख के बीच प्रांत अधिकारी / मामलतदार को आवेदन दें।"
+        }
+      ],
+      "verificationStatus": "verified",
+      "lastVerifiedDate": "2026-12-24",
+      "sourceUrls": [
+        "https://swagat.gujarat.gov.in/"
+      ],
+      "inwardReceiptTip": {
+        "gu": "સામાન્ય સલાહ: બે નકલ લઈ જાઓ અને તારીખ-સિક્કા સાથે એક પાછી માગો.",
+        "en": "General advice: carry two copies and ask for one back, dated and stamped.",
+        "hi": "सामान्य सलाह: दो प्रतियाँ ले जाएँ और तारीख-मुहर के साथ एक वापस माँगें।"
+      }
+    },
+    "collectorate": {
+      "mode": "in_person",
+      "loginRequirement": "not_required",
+      "officialPortalLabel": {
+        "gu": "કલેક્ટર કચેરી ઇનવર્ડ",
+        "en": "Collectorate inward desk",
+        "hi": "कलेक्ट्रेट आवक काउंटर"
+      },
+      "steps": [
+        {
+          "gu": "જિલ્લા SWAGAT માટે ૧ થી ૧૦ તારીખ વચ્ચે જિલ્લા કલેક્ટરને અરજી કરો.",
+          "en": "For District SWAGAT, address the District Collector between the 1st and 10th.",
+          "hi": "ज़िला SWAGAT के लिए 1 से 10 तारीख के बीच ज़िला कलेक्टर को आवेदन दें।"
+        }
+      ],
+      "verificationStatus": "verified",
+      "lastVerifiedDate": "2026-12-24",
+      "sourceUrls": [
+        "https://swagat.gujarat.gov.in/"
+      ],
+      "inwardReceiptTip": {
+        "gu": "સામાન્ય સલાહ: બે નકલ લઈ જાઓ અને તારીખ-સિક્કા સાથે એક પાછી માગો.",
+        "en": "General advice: carry two copies and ask for one back, dated and stamped.",
+        "hi": "सामान्य सलाह: दो प्रतियाँ ले जाएँ और तारीख-मुहर के साथ एक वापस माँगें।"
+      }
+    },
+    "rti-gujarat": {
+      "mode": "online_portal",
+      "loginRequirement": "unverified",
+      "officialPortalLabel": {
+        "gu": "ગુજરાત RTI ઓનલાઇન",
+        "en": "Gujarat RTI Online",
+        "hi": "गुजरात RTI ऑनलाइन"
+      },
+      "steps": [
+        {
+          "gu": "રાજ્ય સરકારની કચેરી માટે ફી ₹૨૦ (ગુજરાત RTI નિયમો, ૨૦૧૦); BPL અરજદારને મુક્તિ.",
+          "en": "For State offices the fee is ₹20 (Gujarat RTI Rules, 2010); BPL applicants are exempt.",
+          "hi": "राज्य कार्यालयों के लिए शुल्क ₹20 (गुजरात RTI नियम, 2010); BPL आवेदक मुक्त।"
+        },
+        {
+          "gu": "પોર્ટલ પર Login / Register વાપરો. તે તબક્કાવાર શરૂ થઈ રહ્યું છે, તેથી તમારી કચેરી હજી ન પણ હોય.",
+          "en": "Use Login / Register on the portal. It is being rolled out in phases, so your office may not be listed yet.",
+          "hi": "पोर्टल पर Login / Register का उपयोग करें। यह चरणों में लागू हो रहा है, इसलिए आपका कार्यालय अभी न भी हो।"
+        }
+      ],
+      "verificationStatus": "verified",
+      "lastVerifiedDate": "2026-12-24",
+      "sourceUrls": [
+        "https://onlinerti.gujarat.gov.in/rti_portal/"
+      ],
+      "officialSubmitUrl": "https://onlinerti.gujarat.gov.in/"
+    },
+    "rti-central": {
+      "mode": "online_portal",
+      "loginRequirement": "unverified",
+      "officialPortalLabel": {
+        "gu": "કેન્દ્ર સરકાર RTI ઓનલાઇન",
+        "en": "Central RTI Online",
+        "hi": "केंद्रीय RTI ऑनलाइन"
+      },
+      "steps": [
+        {
+          "gu": "ફક્ત કેન્દ્ર સરકારની કચેરી માટે; ફી ₹૧૦.",
+          "en": "Use only for Central Government offices; the fee is ₹10.",
+          "hi": "केवल केंद्र सरकार के कार्यालयों के लिए; शुल्क ₹10।"
+        },
+        {
+          "gu": "Submit Request પસંદ કરો, ફોર્મ ભરો અને ઓનલાઇન ચુકવણી કરો.",
+          "en": "Submit Request, fill the form and make the payment online.",
+          "hi": "Submit Request चुनें, फ़ॉर्म भरें और ऑनलाइन भुगतान करें।"
+        }
+      ],
+      "verificationStatus": "verified",
+      "lastVerifiedDate": "2026-12-24",
+      "sourceUrls": [
+        "https://rtionline.gov.in/guidelines.php?request"
+      ],
+      "officialSubmitUrl": "https://rtionline.gov.in/"
+    }
+  }
 }

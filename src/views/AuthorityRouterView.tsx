@@ -8,6 +8,7 @@ import {
   Shield,
 } from 'lucide-react';
 import { AuthorityCard } from '../components/AuthorityCard';
+import { SubmissionGuidePanel } from '../components/SubmissionGuidePanel';
 import { DataGate, DataPending } from '../components/DataStates';
 import { FlagOutdatedModal } from '../components/FlagOutdatedModal';
 import { IssueIcon } from '../components/IssueIcon';
@@ -25,6 +26,7 @@ import {
   lookupByPincode,
   lookupPincode,
   resolveEscalationLadder,
+  getGuideById,
 } from '../utils/routingEngine';
 
 export interface AuthorityRouterViewProps {
@@ -57,6 +59,8 @@ const ROUTER_COPY = {
     pinFound: 'Matched location',
     pinNotFound: 'PIN not mapped yet in pilot districts. Try a sample pilot PIN or browse all 34 districts.',
     newBadge: 'New 2025',
+    portalUnchecked: 'District portal: not yet checked (needs review)',
+    otherRoutes: 'Other official routes',
     pilotBadge: 'Deep Pilot',
     fallbackBanner: 'Pilot Expansion — Verify Local Taluka Contacts',
     fallbackDetail:
@@ -97,6 +101,8 @@ const ROUTER_COPY = {
     pinFound: 'મળેલું સ્થળ',
     pinNotFound: 'આ પિનકોડ હજી પાયલટ યાદીમાં નથી. નમૂના પિનકોડ અજમાવો અથવા 34 જિલ્લામાંથી પસંદ કરો.',
     newBadge: 'નવો 2025',
+    portalUnchecked: 'જિલ્લા પોર્ટલ: હજી ચકાસાયેલ નથી',
+    otherRoutes: 'અન્ય સત્તાવાર માર્ગો',
     pilotBadge: 'પાયલટ',
     fallbackBanner: 'પાયલટ વિસ્તરણ — સ્થાનિક તાલુકા સંપર્કો ચકાસો',
     fallbackDetail:
@@ -137,6 +143,8 @@ const ROUTER_COPY = {
     pinFound: 'मिला स्थान',
     pinNotFound: 'यह पिनकोड अभी पायलट सूची में नहीं है। कृपया नमूना पिन चुनें या 34 ज़िलों में से खोजें।',
     newBadge: 'नया 2025',
+    portalUnchecked: 'ज़िला पोर्टल: अभी सत्यापित नहीं',
+    otherRoutes: 'अन्य आधिकारिक रास्ते',
     pilotBadge: 'पायलट',
     fallbackBanner: 'पायलट विस्तार — स्थानीय तालुका संपर्क सत्यापित करें',
     fallbackDetail:
@@ -514,14 +522,20 @@ function RouterWorkspace({
               {copy.newBadge}
             </span>
           )}
-          {!activeDistrict.isPilot && (
+          {!activeDistrict.hasAuthorities && (
             <span className="rounded-full bg-[#c87965]/14 px-2.5 py-0.5 text-[11px] font-medium text-[#8c4332]">
               {copy.fallbackBanner}
             </span>
           )}
         </div>
 
-        {!activeDistrict.isPilot && (
+        {activeDistrict.portalStatus === 'needs_review' && (
+          <p className="mt-2 inline-flex rounded-full border border-[#c87965]/40 bg-[#c87965]/12 px-2.5 py-0.5 text-[11px] font-medium text-[#8c4332]">
+            {copy.portalUnchecked}
+          </p>
+        )}
+
+        {!activeDistrict.hasAuthorities && (
           <p className="mt-2.5 max-w-3xl text-xs leading-relaxed text-[#4a5c4a]">
             {copy.fallbackDetail}
           </p>
@@ -704,6 +718,18 @@ function RouterWorkspace({
               </div>
             ))}
           </div>
+
+          {(resolution.issue.relatedGuideIds?.length ?? 0) > 0 && (
+            <div className="mt-10">
+              <h3 className="font-editorial text-lg font-medium text-[#243b28]">{copy.otherRoutes}</h3>
+              <div className="mt-3 grid grid-cols-1 gap-3 md:grid-cols-2">
+                {resolution.issue.relatedGuideIds!.map((id) => {
+                  const guide = getGuideById(id);
+                  return guide ? <SubmissionGuidePanel key={id} guide={guide} language={language} /> : null;
+                })}
+              </div>
+            </div>
+          )}
 
           {/* Collapsible Editorial Drawers: Evidence Checklist & Anonymity Safety */}
           <div className="mt-12 grid grid-cols-1 gap-4 md:grid-cols-2">

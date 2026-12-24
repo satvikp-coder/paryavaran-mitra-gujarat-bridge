@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+### Batch 1 districts and submission guidance
+- Panchmahal, Ahmedabad, Vadodara, Surat, Rajkot, Gandhinagar and Vav-Tharad populated from official pages (talukas, offices, PINs, village lists where published).
+- "Where and how to submit" guidance on authority cards and the letter preview; Gujarat (₹20) and Central (₹10) RTI kept apart.
+- Escalation tiers and wait times follow Blueprint section 04.
+- Anonymous filing offered only for GPCB and the NGO; Paryavaran Mitra is phone and email only; PIN 382445 routes to GPCB Ahmedabad East.
+
 ### Changed
 - Directory data moved from the JS bundle to split static JSON in `public/data/`, loaded on demand by `src/utils/dataLoader.ts` (only the selected district is downloaded).
 - Contacts, addresses and check dates aligned with the Blueprint; unsupported details removed or marked `needs_review`.

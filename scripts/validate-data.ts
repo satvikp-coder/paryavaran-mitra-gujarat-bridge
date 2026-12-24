@@ -14,9 +14,16 @@ const EMAIL = /^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/;
 const PHONE = /^\+?[0-9][0-9 -]{1,18}$/;
 const PLACEHOLDER = /\b(TBD|TODO|FIXME|XXX+)\b|example\.(com|org)/i;
 const STATUSES = ['verified', 'needs_review'];
+const PM_PHONES_ONLY = 'paryavaran-mitra';
+const ANONYMOUS_DEPARTMENTS = ['gpcb-ho', 'gpcb-ro', 'ngo'];
+// Mirrors DEFAULT_GUIDES in routingEngine; the Gram Panchayat desk is synthesized there.
+const DEFAULT_GUIDE_IDS = ['swagat', 'cpgrams', 'gpcb', 'gram-panchayat', 'taluka-office', 'collectorate'];
+const GUIDE_KEYS = ['mode', 'officialSubmitUrl', 'officialPortalLabel', 'steps', 'inwardReceiptTip', 'loginRequirement', 'verificationStatus', 'lastVerifiedDate', 'sourceUrls'];
+const OFFICIAL_HOST = /(\.gov\.in|\.nic\.in)$|^www\.(amccrs\.com|suratmunicipal\.gov\.in)$/;
 const LOCALIZED_KEYS = new Set([
   'name', 'designation', 'filingWindowNote', 'title', 'shortDesc', 'anonymityAdvice',
   'label', 'waitBadge', 'actionGuidance', 'evidenceChecklist',
+  'officialPortalLabel', 'steps', 'inwardReceiptTip',
 ]);
 
 function isHttps(value: unknown): boolean {
@@ -153,6 +160,49 @@ export function validateData(dataDir: string): string[] {
     if (a.talukaId && !talukas.get(a.districtId)?.some((t) => t.id === a.talukaId)) {
       fail(`${at}: unknown talukaId ${a.talukaId}`);
     }
+  }
+
+  const guides: Record<string, any> = state.submissionGuides ?? {};
+  const usedGuides = new Set<string>(DEFAULT_GUIDE_IDS);
+  for (const id of DEFAULT_GUIDE_IDS) if (!guides[id]) fail(`submissionGuides: default "${id}" is missing`);
+  for (const a of authorities) {
+    if (a.id === PM_PHONES_ONLY && a.whatsapp) fail(`authority ${a.id}: phone and email only, no WhatsApp link`);
+    if (a.acceptsAnonymous && !ANONYMOUS_DEPARTMENTS.includes(a.department)) {
+      fail(`authority ${a.id}: only GPCB and NGO desks accept anonymous filing`);
+    }
+    if (a.submissionGuide) fail(`authority ${a.id}: use submissionGuideId, not an inline guide`);
+    if (a.submissionGuideId) {
+      usedGuides.add(a.submissionGuideId);
+      if (!guides[a.submissionGuideId]) fail(`authority ${a.id}: unknown guide ${a.submissionGuideId}`);
+    }
+  }
+  for (const issue of issueFile.issues ?? []) {
+    for (const id of issue.relatedGuideIds ?? []) {
+      usedGuides.add(id);
+      if (!guides[id]) fail(`issue ${issue.id}: unknown guide ${id}`);
+    }
+  }
+  for (const [id, g] of Object.entries<any>(guides)) {
+    const at = `guide ${id}`;
+    if (!usedGuides.has(id)) fail(`${at}: not used anywhere`);
+    for (const key of Object.keys(g)) if (!GUIDE_KEYS.includes(key)) fail(`${at}: unknown field ${key}`);
+    if (!['online_portal', 'in_person', 'email', 'phone'].includes(g.mode)) fail(`${at}: invalid mode`);
+    if (!['required', 'not_required', 'unverified'].includes(g.loginRequirement)) fail(`${at}: invalid loginRequirement`);
+    if (!STATUSES.includes(g.verificationStatus)) fail(`${at}: invalid verificationStatus`);
+    if (!Array.isArray(g.steps) || !Array.isArray(g.sourceUrls) || !g.sourceUrls.every(isHttps)) {
+      fail(`${at}: steps[] and https sourceUrls[] are required`);
+      continue;
+    }
+    if (g.verificationStatus === 'verified') {
+      if (!isIsoDate(g.lastVerifiedDate) || !g.sourceUrls.length) fail(`${at}: verified needs a date and a source`);
+      if ((g.mode === 'online_portal') !== Boolean(g.officialSubmitUrl)) fail(`${at}: officialSubmitUrl is for online_portal only, and required there`);
+    } else if (g.steps.length || g.officialSubmitUrl) {
+      fail(`${at}: needs_review guides carry no steps or submit URL`);
+    }
+    if (g.officialSubmitUrl && !(isHttps(g.officialSubmitUrl) && OFFICIAL_HOST.test(new URL(g.officialSubmitUrl).hostname))) {
+      fail(`${at}: officialSubmitUrl must be an official https host`);
+    }
+    if (g.mode === 'in_person' && !g.inwardReceiptTip) fail(`${at}: in_person needs inwardReceiptTip`);
   }
 
   const stats = {

@@ -12,7 +12,8 @@ import {
   AlertCircle,
 } from 'lucide-react';
 import type { AuthorityRecord, SupportedLanguage } from '../types/app';
-import { formatAuthorityForClipboard } from '../utils/routingEngine';
+import { formatAuthorityForClipboard, resolveSubmissionGuide } from '../utils/routingEngine';
+import { SubmissionGuidePanel } from './SubmissionGuidePanel';
 
 interface AuthorityCardProps {
   authority: AuthorityRecord;
@@ -107,6 +108,7 @@ export function AuthorityCard({
   };
 
   const isVerified = authority.verificationStatus === 'verified';
+  const guide = resolveSubmissionGuide(authority);
 
   return (
     <article className="rounded-2xl border border-[#e2e8dd] bg-[#faf9f6] p-5 transition-colors hover:border-[#3a5a40]/40 sm:p-6">
@@ -158,7 +160,7 @@ export function AuthorityCard({
             {authority.emails.join(' · ')}
           </p>
         )}
-        {authority.phones.length === 0 && authority.emails.length === 0 && (
+        {authority.phones.length === 0 && authority.emails.length === 0 && guide?.mode !== 'in_person' && authority.portalUrl && (
           <p className="text-xs italic text-[#4a5c4a]">{copy.noPhoneNote}</p>
         )}
         {authority.address && (
@@ -176,6 +178,12 @@ export function AuthorityCard({
           </p>
         )}
       </div>
+
+      {guide && (
+        <div className="mt-4">
+          <SubmissionGuidePanel guide={guide} language={language} />
+        </div>
+      )}
 
       {/* One-tap action bar */}
       <div className="mt-5 flex flex-wrap items-center gap-2 border-t border-[#e2e8dd] pt-4">
@@ -211,7 +219,7 @@ export function AuthorityCard({
           </a>
         )}
 
-        {authority.portalUrl && (
+        {authority.portalUrl && authority.portalUrl !== guide?.officialSubmitUrl && (
           <a
             href={authority.portalUrl}
             target="_blank"

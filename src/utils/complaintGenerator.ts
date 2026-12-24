@@ -64,6 +64,8 @@ export function getSampleDescription(issueCategoryId: string, lang: LetterLangua
 }
 
 function getSuggestedEscalationDays(issue: IssueCategoryRecord): number {
+  // Blueprint section 04 gives the Gram Panchayat 30 days on encroachment.
+  if (issue.id === 'gauchar-encroachment') return 30;
   const level1 = issue.tiers[0];
   if (level1?.isUrgent) {
     return 7;

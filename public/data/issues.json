@@ -44,71 +44,70 @@
         {
           "level": 1,
           "label": {
-            "en": "Immediate Field Inspection & Stop-Discharge",
-            "gu": "તાત્કાલિક સ્થળ તપાસ અને રોકથામ",
-            "hi": "तत्काल स्थल निरीक्षण और रोकथाम"
+            "gu": "સ્થાનિક / તાત્કાલિક",
+            "en": "Local / Immediate",
+            "hi": "स्थानीय / तत्काल"
           },
           "waitBadge": {
-            "en": "24–72 hrs",
-            "gu": "૨૪–૭૨ કલાક",
-            "hi": "24–72 घंटे"
+            "gu": "૨૪ કલાક (ચાલુ ઘટના)",
+            "en": "24 hrs (live incident)",
+            "hi": "24 घंटे (जारी घटना)"
           },
-          "isUrgent": true,
           "departmentKeys": [
-            "gpcb-ro",
-            "police"
+            "police",
+            "gram-panchayat"
           ],
           "actionGuidance": {
-            "en": "Send timestamped photos and exact site coordinates to your GPCB Regional Office; dial 112 if acute toxic fumes pose an immediate health risk.",
-            "gu": "સમય અને સ્થળ સાથેના ફોટા GPCB પ્રાદેશિક કચેરીને મોકલો; તાત્કાલિક શ્વાસની તકલીફ જેવી જોખમી સ્થિતિમાં 112 ડાયલ કરો.",
-            "hi": "समय व स्थान सहित फ़ोटो GPCB क्षेत्रीय कार्यालय को भेजें; गंभीर स्वास्थ्य ख़तरे की स्थिति में 112 डायल करें।"
-          }
+            "gu": "ચાલુ લીકેજ કે ડમ્પિંગ માટે 112 ડાયલ કરો; GIDC એસ્ટેટ મેનેજર અથવા ગ્રામ પંચાયતને જાણ કરો.",
+            "en": "Dial 112 for an active leak or dumping; inform the GIDC Estate Manager or the Gram Panchayat.",
+            "hi": "जारी रिसाव या डंपिंग के लिए 112 डायल करें; GIDC एस्टेट मैनेजर या ग्राम पंचायत को सूचित करें।"
+          },
+          "isUrgent": true
         },
         {
           "level": 2,
           "label": {
-            "en": "District Magistrate & Executive Oversight",
-            "gu": "જિલ્લા કલેક્ટર અને પ્રાંત અધિકારીની દેખરેખ",
-            "hi": "ज़िला कलेक्टर एवं प्रशासनिक समीक्षा"
+            "gu": "જિલ્લા / ટેકનિકલ",
+            "en": "District / Technical",
+            "hi": "ज़िला / तकनीकी"
           },
           "waitBadge": {
-            "en": "7–15 days",
             "gu": "૭–૧૫ દિવસ",
+            "en": "7–15 days",
             "hi": "7–15 दिन"
           },
           "departmentKeys": [
-            "collector",
-            "sdm",
-            "mamlatdar"
+            "gpcb-ro"
           ],
           "actionGuidance": {
-            "en": "Escalate with GPCB inward reference if discharge continues; request joint inspection under public nuisance powers.",
-            "gu": "પ્રદૂષણ ચાલુ રહે તો GPCB આવક નંબર સાથે કલેક્ટર/પ્રાંત અધિકારીને સંયુક્ત તપાસ માટે અરજી કરો.",
-            "hi": "प्रदूषण जारी रहने पर GPCB आवक संख्या सहित कलेक्टर/SDM से संयुक्त निरीक्षण की माँग करें।"
+            "gu": "સમય સાથેના ફોટા અને ચોક્કસ સ્થાન સાથે GPCB પ્રાદેશિક કચેરીમાં રજૂઆત કરો.",
+            "en": "File with the GPCB Regional Office with time-stamped photos and exact coordinates.",
+            "hi": "समय सहित फ़ोटो और सटीक स्थान के साथ GPCB क्षेत्रीय कार्यालय में शिकायत दें।"
           }
         },
         {
           "level": 3,
           "label": {
-            "en": "State Board, Tribunal & Legal Support",
-            "gu": "રાજ્ય બોર્ડ, ટ્રિબ્યુનલ અને કાનૂની સહાય",
-            "hi": "राज्य बोर्ड, अधिकरण एवं कानूनी सहायता"
+            "gu": "રાજ્ય / કાનૂની",
+            "en": "State / Legal",
+            "hi": "राज्य / कानूनी"
           },
           "waitBadge": {
-            "en": "15–60 days",
-            "gu": "૧૫–૬૦ દિવસ",
-            "hi": "15–60 दिन"
+            "gu": "૩૦–૬૦ દિવસ",
+            "en": "30–60 days",
+            "hi": "30–60 दिन"
           },
           "departmentKeys": [
             "gpcb-ho",
             "swagat",
+            "cpgrams",
             "ngt",
             "ngo"
           ],
           "actionGuidance": {
-            "en": "File to GPCB HQ (Member Secretary), raise in monthly SWAGAT, consult Paryavaran Mitra before issuing a 60-day EPA S.19 notice or NGT filing.",
-            "gu": "GPCB મુખ્ય કચેરી, માસિક સ્વાગત અને 60 દિવસની EPA S.19 નોટિસ કે NGT કાર્યવાહી પહેલા પર્યાવરણ મિત્રનો સંપર્ક કરો.",
-            "hi": "GPCB मुख्यालय, मासिक स्वागत में शिकायत दर्ज करें और 60-दिन की EPA S.19 नोटिस या NGT आवेदन से पूर्व पर्यावरण मित्र से सलाह लें।"
+            "gu": "GPCB સભ્ય સચિવ, પછી SWAGAT / CPGRAMS, પછી પેરવી માટે પર્યાવરણ મિત્ર સાથે NGT પશ્ચિમ ઝોન બેન્ચ (પુણે).",
+            "en": "GPCB Member Secretary, then SWAGAT / CPGRAMS, then NGT Western Zone Bench (Pune) with Paryavaran Mitra.",
+            "hi": "GPCB सदस्य सचिव, फिर SWAGAT / CPGRAMS, फिर पर्यावरण मित्र के साथ NGT पश्चिमी ज़ोन पीठ (पुणे)।"
           }
         }
       ],
@@ -158,71 +157,71 @@
         {
           "level": 1,
           "label": {
-            "en": "Local Revenue, Civic & Pollution Action",
-            "gu": "સ્થાનિક મહેસૂલ, પાલિકા અને પ્રદૂષણ તપાસ",
-            "hi": "स्थानीय राजस्व, निकाय और प्रदूषण जाँच"
+            "gu": "સ્થાનિક / તાત્કાલિક",
+            "en": "Local / Immediate",
+            "hi": "स्थानीय / तत्काल"
           },
           "waitBadge": {
-            "en": "2–7 days",
-            "gu": "૨–૭ દિવસ",
-            "hi": "2–7 दिन"
+            "gu": "૭ દિવસ (ડમ્પિંગ)",
+            "en": "7 days (dumping)",
+            "hi": "7 दिन (डंपिंग)"
           },
-          "isUrgent": true,
           "departmentKeys": [
-            "mamlatdar",
-            "municipal",
-            "gpcb-ro"
+            "gram-panchayat",
+            "municipal"
           ],
           "actionGuidance": {
-            "en": "Report sewage/dumping to AMC 155303 (urban) or Mamlatdar/Talati (rural) and chemical contamination to GPCB Regional Office.",
-            "gu": "શહેરી વિસ્તારમાં AMC 155303, ગ્રામ્યમાં મામલતદાર અને કેમિકલ પ્રદૂષણ માટે GPCB પ્રાદેશિક કચેરીને જાણ કરો.",
-            "hi": "शहरी क्षेत्र में AMC 155303, ग्रामीण में मामलातदार तथा रासायनिक प्रदूषण हेतु GPCB क्षेत्रीय कार्यालय में दर्ज कराएँ।"
-          }
+            "gu": "તલાટી / સરપંચ (ગ્રામ્ય) અથવા મ્યુનિસિપલ ઈજનેરી વિભાગ (શહેરી)ને જાણ કરો.",
+            "en": "Report to the Talati / Sarpanch (rural) or the Municipal Engineering Department (urban).",
+            "hi": "तलाटी / सरपंच (ग्रामीण) या नगर अभियांत्रिकी विभाग (शहरी) को सूचित करें।"
+          },
+          "isUrgent": true
         },
         {
           "level": 2,
           "label": {
-            "en": "District Collector & DDO Escalation",
-            "gu": "જિલ્લા કલેક્ટર અને DDO સ્તરે રજૂઆત",
-            "hi": "ज़िला कलेक्टर एवं DDO को अपील"
+            "gu": "જિલ્લા / ટેકનિકલ",
+            "en": "District / Technical",
+            "hi": "ज़िला / तकनीकी"
           },
           "waitBadge": {
-            "en": "15 days",
-            "gu": "૧૫ દિવસ",
-            "hi": "15 दिन"
+            "gu": "૧૫–૩૦ દિવસ (માપણી)",
+            "en": "15–30 days (survey)",
+            "hi": "15–30 दिन (सर्वे)"
           },
           "departmentKeys": [
-            "collector",
-            "ddo"
+            "gpcb-ro",
+            "mamlatdar",
+            "tdo",
+            "collector"
           ],
           "actionGuidance": {
-            "en": "Request measurement, demarcation, and removal of encroachment under GLRC 1879 S.61 & S.202.",
-            "gu": "GLRC 1879 કલમ 61 અને 202 મુજબ માપણી અને દબાણ હટાવવા માટે લેખિત રજૂઆત કરો.",
-            "hi": "GLRC 1879 धारा 61 व 202 के अंतर्गत सीमांकन एवं अतिक्रमण हटाने की माँग करें।"
+            "gu": "ગંદા પાણી માટે GPCB; GLRC કલમ ૬૧ અને ૨૦૨ હેઠળ દબાણ માપણી માટે મામલતદાર / TDO; પછી કલેક્ટર.",
+            "en": "GPCB for effluent; Mamlatdar / TDO for encroachment survey under GLRC S.61 and S.202; then Collector.",
+            "hi": "अपशिष्ट जल के लिए GPCB; GLRC धारा 61 व 202 के तहत अतिक्रमण सर्वे के लिए मामलतदार / TDO; फिर कलेक्टर।"
           }
         },
         {
           "level": 3,
           "label": {
-            "en": "State Water Protection & Legal Forum",
-            "gu": "રાજ્ય સ્તરની દેખરેખ અને કાનૂની ફોરમ",
-            "hi": "राज्य स्तरीय निगरानी एवं कानूनी मंच"
+            "gu": "રાજ્ય / કાનૂની",
+            "en": "State / Legal",
+            "hi": "राज्य / कानूनी"
           },
           "waitBadge": {
-            "en": "30–60 days",
-            "gu": "૩૦–૬૦ દિવસ",
-            "hi": "30–60 दिन"
+            "gu": "૯૦ દિવસ (TDO)",
+            "en": "90 days (TDO)",
+            "hi": "90 दिन (TDO)"
           },
           "departmentKeys": [
-            "gpcb-ho",
             "swagat",
-            "ngt",
-            "ngo"
+            "cpgrams",
+            "ngt"
           ],
           "actionGuidance": {
-            "en": "Escalate persistent lake encroachment or river poisoning via SWAGAT, GPCB HQ, NGT Western Bench, or Paryavaran Mitra.",
-            "gu": "લાંબા સમયથી ચાલતા અતિક્રમણ કે નદી પ્રદૂષણ માટે સ્વાગત, GPCB મુખ્ય કચેરી, NGT અથવા પર્યાવરણ મિત્રનો સંપર્ક કરો.",
-            "hi": "स्थायी अतिक्रमण या नदी प्रदूषण को स्वागत, GPCB मुख्यालय, NGT या पर्यावरण मित्र के माध्यम से उठाएँ।"
+            "gu": "જિલ્લા / રાજ્ય SWAGAT, પછી CPGRAMS, પછી NGT પશ્ચિમ ઝોન અથવા ગુજરાત હાઈકોર્ટમાં PIL.",
+            "en": "District / State SWAGAT, then CPGRAMS, then NGT Western Zone or a Gujarat High Court PIL.",
+            "hi": "ज़िला / राज्य SWAGAT, फिर CPGRAMS, फिर NGT पश्चिमी ज़ोन या गुजरात उच्च न्यायालय में PIL।"
           }
         }
       ],
@@ -272,70 +271,69 @@
         {
           "level": 1,
           "label": {
-            "en": "Immediate Live Enforcement",
-            "gu": "તાત્કાલિક પોલીસ કાર્યવાહી",
-            "hi": "तत्काल पुलिस कार्रवाई"
+            "gu": "સ્થાનિક / તાત્કાલિક",
+            "en": "Local / Immediate",
+            "hi": "स्थानीय / तत्काल"
           },
           "waitBadge": {
-            "en": "0–2 hrs",
-            "gu": "૦–૨ કલાક",
-            "hi": "0–2 घंटे"
+            "gu": "૦–૨ કલાક (ચાલુ)",
+            "en": "0–2 hrs (live)",
+            "hi": "0–2 घंटे (जारी)"
           },
-          "isUrgent": true,
           "departmentKeys": [
-            "police",
-            "noise-police"
+            "police"
           ],
           "actionGuidance": {
-            "en": "Call Dial 112 immediately for active 10 PM–6 AM violations; in Ahmedabad also notify the ACP Noise Nodal Officer.",
-            "gu": "રાત્રે 10 થી સવારે 6ના ભંગ માટે તરત 112 પર ફોન કરો; અમદાવાદમાં ACP ધ્વનિ નોડલ અધિકારીને જાણ કરો.",
-            "hi": "रात 10–सुबह 6 उल्लंघन पर तुरंत 112 पर कॉल करें; अहमदाबाद में ACP ध्वनि नोडल अधिकारी को सूचित करें।"
-          }
+            "gu": "અવાજ ચાલુ હોય ત્યારે 112 ડાયલ કરો અથવા સ્થાનિક પોલીસ સ્ટેશન જાઓ.",
+            "en": "Dial 112 while the noise is active, or go to the local Police Station.",
+            "hi": "शोर जारी रहते 112 डायल करें या स्थानीय पुलिस थाने जाएँ।"
+          },
+          "isUrgent": true
         },
         {
           "level": 2,
           "label": {
-            "en": "District Police & Technical Measurement",
-            "gu": "જિલ્લા પોલીસ અને ડેસિબલ તપાસ",
-            "hi": "ज़िला पुलिस एवं तकनीकी जाँच"
+            "gu": "જિલ્લા / ટેકનિકલ",
+            "en": "District / Technical",
+            "hi": "ज़िला / तकनीकी"
           },
           "waitBadge": {
-            "en": "3–7 days",
-            "gu": "૩–૭ દિવસ",
-            "hi": "3–7 दिन"
+            "gu": "૭ દિવસ",
+            "en": "7 days",
+            "hi": "7 दिन"
           },
           "departmentKeys": [
+            "noise-police",
             "sp-police",
-            "gpcb-ro",
-            "collector"
+            "gpcb-ro"
           ],
           "actionGuidance": {
-            "en": "For recurring industrial or venue noise, submit a written request to SP/Collector and GPCB RO for decibel monitoring.",
-            "gu": "વારંવાર થતા ઔદ્યોગિક કે સ્થાયી અવાજ માટે SP/કલેક્ટર અને GPCBને ડેસિબલ માપણી માટે લેખિત અરજી કરો.",
-            "hi": "बार-बार होने वाले औद्योगिक शोर के लिए SP/कलेक्टर व GPCB से डेसिबल जाँच की लिखित माँग करें।"
+            "gu": "શહેર / જિલ્લા પોલીસ નોઈઝ અધિકારી, અથવા ઔદ્યોગિક અવાજ માટે GPCB.",
+            "en": "City / District Police Noise Officer, or GPCB for industrial noise.",
+            "hi": "शहर / ज़िला पुलिस शोर अधिकारी, या औद्योगिक शोर के लिए GPCB।"
           }
         },
         {
           "level": 3,
           "label": {
-            "en": "State Grievance & Legal Escalation",
-            "gu": "રાજ્ય સ્તરની ફરિયાદ અને સહાય",
-            "hi": "राज्य स्तरीय शिकायत और सहायता"
+            "gu": "રાજ્ય / કાનૂની",
+            "en": "State / Legal",
+            "hi": "राज्य / कानूनी"
           },
           "waitBadge": {
-            "en": "15–30 days",
             "gu": "૧૫–૩૦ દિવસ",
+            "en": "15–30 days",
             "hi": "15–30 दिन"
           },
           "departmentKeys": [
+            "cpgrams",
             "swagat",
-            "gpcb-ho",
-            "ngo"
+            "ngt"
           ],
           "actionGuidance": {
-            "en": "Attach past 112 call logs and submit via SWAGAT Online or seek guidance from Paryavaran Mitra.",
-            "gu": "અગાઉના 112 કોલ લોગ જોડીને સ્વાગત ઓનલાઇનમાં રજૂઆત કરો અથવા પર્યાવરણ મિત્રની સલાહ લો.",
-            "hi": "पिछले 112 कॉल विवरण के साथ स्वागत ऑनलाइन पर आवेदन दें या पर्यावरण मित्र से सहायता लें।"
+            "gu": "તૂટેલા સમય નિયમ અને પોલીસ નિષ્ક્રિયતાનો ઉલ્લેખ કરી CPGRAMS, અથવા SWAGAT / NGT.",
+            "en": "CPGRAMS citing the broken time rule and police inaction, or SWAGAT / NGT.",
+            "hi": "समय नियम के उल्लंघन और पुलिस निष्क्रियता का उल्लेख कर CPGRAMS, या SWAGAT / NGT।"
           }
         }
       ],
@@ -385,71 +383,70 @@
         {
           "level": 1,
           "label": {
-            "en": "Immediate Forest & Ranger Response",
-            "gu": "તાત્કાલિક વન વિભાગ અને રેન્જર સહાય",
-            "hi": "तत्काल वन विभाग और रेंजर सहायता"
+            "gu": "સ્થાનિક / તાત્કાલિક",
+            "en": "Local / Immediate",
+            "hi": "स्थानीय / तत्काल"
           },
           "waitBadge": {
-            "en": "0–24 hrs",
-            "gu": "૦–૨૪ કલાક",
-            "hi": "0–24 घंटे"
+            "gu": "૦–૨૪ કલાક (ચાલુ)",
+            "en": "0–24 hrs (live)",
+            "hi": "0–24 घंटे (जारी)"
           },
-          "isUrgent": true,
           "departmentKeys": [
             "forest",
             "police"
           ],
           "actionGuidance": {
-            "en": "Call 1926 or send GPS + photo to Forest WhatsApp +91 8320002000; call 112 if active timber loading or threat occurs.",
-            "gu": "1926 પર ફોન કરો અથવા +91 8320002000 પર ફોટો/લોકેશન મોકલો; તાત્કાલિક જોખમમાં 112 ડાયલ કરો.",
-            "hi": "1926 पर कॉल करें या +91 8320002000 पर फ़ोटो/लोकेशन भेजें; तात्कालिक ख़तरे में 112 डायल करें।"
-          }
+            "gu": "1926 પર કૉલ કરો, RFO શોધવા વન વોટ્સએપ +91 8320002000 વાપરો, અથવા 112 ડાયલ કરો.",
+            "en": "Call 1926, use the Forest WhatsApp +91 8320002000 to locate the RFO, or dial 112.",
+            "hi": "1926 पर कॉल करें, RFO खोजने के लिए वन व्हाट्सएप +91 8320002000 का उपयोग करें, या 112 डायल करें।"
+          },
+          "isUrgent": true
         },
         {
           "level": 2,
           "label": {
-            "en": "Mamlatdar & Collector Verification",
-            "gu": "મામલતદાર અને કલેક્ટર ચકાસણી",
-            "hi": "मामलातदार एवं कलेक्टर सत्यापन"
+            "gu": "જિલ્લા / ટેકનિકલ",
+            "en": "District / Technical",
+            "hi": "ज़िला / तकनीकी"
           },
           "waitBadge": {
-            "en": "7–15 days",
-            "gu": "૭–૧૫ દિવસ",
-            "hi": "7–15 दिन"
+            "gu": "૧૦–૩૦ દિવસ (લેખિત)",
+            "en": "10–30 days (formal)",
+            "hi": "10–30 दिन (लिखित)"
           },
           "departmentKeys": [
-            "mamlatdar",
-            "collector",
+            "forest",
             "municipal"
           ],
           "actionGuidance": {
-            "en": "Verify tree-cutting permission on revenue/urban land with Mamlatdar or AMC Garden Department (urban areas).",
-            "gu": "મહેસૂલી/શહેરી જમીન પર વૃક્ષ કાપવાની મંજૂરી અંગે મામલતદાર કે પાલિકામાં લેખિત ચકાસણી કરો.",
-            "hi": "राजस्व या शहरी भूमि पर कटाई अनुमति की पुष्टि हेतु मामलातदार अथवा नगर निकाय से लिखित जानकारी लें।"
+            "gu": "રેન્જ ફોરેસ્ટ ઓફિસર / DCF ને લખો; શહેરમાં મ્યુનિસિપલ ગાર્ડન વિભાગને પણ.",
+            "en": "Write to the Range Forest Officer / DCF; in cities also the Municipal Garden Department.",
+            "hi": "रेंज वन अधिकारी / DCF को लिखें; शहर में नगर उद्यान विभाग को भी।"
           }
         },
         {
           "level": 3,
           "label": {
-            "en": "Central, Tribunal & Legal Follow-Up",
-            "gu": "કેન્દ્રીય અને કાનૂની ફોલો-અપ",
-            "hi": "केंद्रीय एवं कानूनी फॉलो-अप"
+            "gu": "રાજ્ય / કાનૂની",
+            "en": "State / Legal",
+            "hi": "राज्य / कानूनी"
           },
           "waitBadge": {
-            "en": "15–45 days",
-            "gu": "૧૫–૪૫ દિવસ",
-            "hi": "15–45 दिन"
+            "gu": "૧૦–૩૦ દિવસ",
+            "en": "10–30 days",
+            "hi": "10–30 दिन"
           },
           "departmentKeys": [
+            "forest",
             "swagat",
             "cpgrams",
-            "ngt",
-            "ngo"
+            "ngt"
           ],
           "actionGuidance": {
-            "en": "For large-scale canopy loss or sanctuary encroachment, escalate to SWAGAT, CPGRAMS, NGT, or Paryavaran Mitra.",
-            "gu": "મોટા પાયે વનનાશ કે અભયારણ્ય દબાણ માટે સ્વાગત, CPGRAMS, NGT અથવા પર્યાવરણ મિત્રનો સંપર્ક કરો.",
-            "hi": "बड़े पैमाने पर वन क्षति या अभयारण्य अतिक्रमण को स्वागत, CPGRAMS, NGT या पर्यावरण मित्र के समक्ष उठाएँ।"
+            "gu": "PCCF (અરણ્ય ભવન), પછી SWAGAT, પછી CPGRAMS / NGT પશ્ચિમ ઝોન.",
+            "en": "PCCF (Aranya Bhavan), then SWAGAT, then CPGRAMS / NGT Western Zone.",
+            "hi": "PCCF (अरण्य भवन), फिर SWAGAT, फिर CPGRAMS / NGT पश्चिमी ज़ोन।"
           }
         }
       ],
@@ -492,80 +489,85 @@
         }
       ],
       "anonymityAdvice": {
-        "en": "Urban AMC 155303 allows low-friction tracking by phone. Rural work-order delays can be politely audited via Gram Sabha minutes or a simple ₹10 RTI application under S.7(1).",
-        "gu": "શહેરી AMC 155303 પર સીધી ફરિયાદ નોંધાય છે. ગ્રામ્ય વિકાસ કામોમાં વિલંબ અંગે ગ્રામસભામાં પ્રશ્ન પૂછી શકાય અથવા ₹10ની સાદી RTI કરી શકાય.",
-        "hi": "शहरी AMC 155303 पर सीधी शिकायत दर्ज होती है। ग्रामीण कार्यों में देरी पर ग्राम सभा या ₹10 के सरल RTI आवेदन का उपयोग करें।"
+        "en": "Urban AMC 155303 allows low-friction tracking by phone. Rural work-order delays can be politely audited via Gram Sabha minutes or a simple Gujarat ₹20 / Central ₹10 RTI application under S.7(1).",
+        "gu": "શહેરી AMC 155303 પર સીધી ફરિયાદ નોંધાય છે. ગ્રામ્ય વિકાસ કામોમાં વિલંબ અંગે ગ્રામસભામાં પ્રશ્ન પૂછી શકાય અથવા Gujarat ₹20 / Central ₹10ની સાદી RTI કરી શકાય.",
+        "hi": "शहरी AMC 155303 पर सीधी शिकायत दर्ज होती है। ग्रामीण कार्यों में देरी पर ग्राम सभा या Gujarat ₹20 / Central ₹10 के सरल RTI आवेदन का उपयोग करें।"
       },
       "tiers": [
         {
           "level": 1,
           "label": {
-            "en": "Local Civic Desk / Taluka Office",
-            "gu": "સ્થાનિક નાગરિક કેન્દ્ર / તાલુકા કચેરી",
-            "hi": "स्थानीय नागरिक केंद्र / तालुका कार्यालय"
+            "gu": "સ્થાનિક / તાત્કાલિક",
+            "en": "Local / Immediate",
+            "hi": "स्थानीय / तत्काल"
           },
           "waitBadge": {
-            "en": "3–7 days",
-            "gu": "૩–૭ દિવસ",
-            "hi": "3–7 दिन"
+            "gu": "૭–૧૫ દિવસ",
+            "en": "7–15 days",
+            "hi": "7–15 दिन"
           },
           "departmentKeys": [
-            "municipal",
-            "mamlatdar"
+            "gram-panchayat",
+            "municipal"
           ],
           "actionGuidance": {
-            "en": "Use AMC CCRS 155303 (Ahmedabad urban) or submit written application to Gram Panchayat / Taluka office with dated receipt.",
-            "gu": "અમદાવાદ શહેરમાં 155303 પર નોંધો અથવા ગ્રામ પંચાયત/તાલુકા કચેરીમાં તારીખ સાથે આવક રસીદ મેળવો.",
-            "hi": "अहमदाबाद शहर में 155303 पर दर्ज करें या ग्राम पंचायत/तालुका कार्यालय से दिनांकित आवक रसीद लें।"
+            "gu": "ગ્રામ્ય: તલાટી અને સરપંચ. શહેરી: વોર્ડ ઓફિસ અથવા શહેરની નાગરિક હેલ્પલાઇન.",
+            "en": "Rural: Talati and Sarpanch. Urban: Ward Office or the city civic helpline.",
+            "hi": "ग्रामीण: तलाटी और सरपंच। शहरी: वार्ड कार्यालय या शहर की नागरिक हेल्पलाइन।"
           }
         },
         {
           "level": 2,
           "label": {
-            "en": "District Development Officer & Collector",
-            "gu": "જિલ્લા વિકાસ અધિકારી (DDO) અને કલેક્ટર",
-            "hi": "ज़िला विकास अधिकारी (DDO) एवं कलेक्टर"
+            "gu": "જિલ્લા / ટેકનિકલ",
+            "en": "District / Technical",
+            "hi": "ज़िला / तकनीकी"
           },
           "waitBadge": {
-            "en": "15–30 days",
             "gu": "૧૫–૩૦ દિવસ",
+            "en": "15–30 days",
             "hi": "15–30 दिन"
           },
           "departmentKeys": [
+            "tdo",
             "ddo",
-            "collector"
+            "municipal"
           ],
           "actionGuidance": {
-            "en": "If unresolved after 7–15 days, escalate with ticket/receipt copy to DDO (rural panchayat works) or Collectorate.",
-            "gu": "7–15 દિવસમાં કામ ન થાય તો રસીદની નકલ સાથે DDO (ગ્રામ્ય કામો માટે) અથવા કલેક્ટર કચેરીમાં અરજી કરો.",
-            "hi": "7–15 दिन में समाधान न होने पर रसीद प्रति के साथ DDO या कलेक्ट्रेट में आवेदन दें।"
+            "gu": "ગ્રામ્ય: TDO, પછી DDO. શહેરી: ઝોનલ નાયબ કમિશનર.",
+            "en": "Rural: TDO, then DDO. Urban: Zonal Deputy Commissioner.",
+            "hi": "ग्रामीण: TDO, फिर DDO। शहरी: ज़ोनल उपायुक्त।"
           }
         },
         {
           "level": 3,
           "label": {
-            "en": "SWAGAT & Central Escalation",
-            "gu": "સ્વાગત અને કેન્દ્રીય ફરિયાદ પોર્ટલ",
-            "hi": "स्वागत एवं केंद्रीय शिकायत पोर्टल"
+            "gu": "રાજ્ય / કાનૂની",
+            "en": "State / Legal",
+            "hi": "राज्य / कानूनी"
           },
           "waitBadge": {
-            "en": "30 days",
-            "gu": "૩૦ દિવસ",
-            "hi": "30 दिन"
+            "gu": "૩૦ દિવસ (RTI)",
+            "en": "30 days (RTI)",
+            "hi": "30 दिन (RTI)"
           },
           "departmentKeys": [
             "swagat",
             "cpgrams"
           ],
           "actionGuidance": {
-            "en": "File online at SWAGAT (1st–10th monthly for district/taluka) or CPGRAMS for federally funded rural schemes.",
-            "gu": "દર મહિનાની 1–10 તારીખે સ્વાગત ઓનલાઇનમાં અરજી કરો; કેન્દ્રીય યોજનાઓ માટે CPGRAMSનો ઉપયોગ કરો.",
-            "hi": "माह की 1–10 तारीख़ को स्वागत ऑनलाइन में आवेदन करें; केंद्रीय योजनाओं हेतु CPGRAMS का उपयोग करें।"
+            "gu": "તાલુકા / જિલ્લા / રાજ્ય SWAGAT, પછી CPGRAMS, પછી RTI અરજી.",
+            "en": "Taluka / District / State SWAGAT, then CPGRAMS, then an RTI application.",
+            "hi": "तालुका / ज़िला / राज्य SWAGAT, फिर CPGRAMS, फिर RTI आवेदन।"
           }
         }
       ],
       "helplines": [
         "155303"
+      ],
+      "relatedGuideIds": [
+        "rti-gujarat",
+        "rti-central"
       ]
     },
     {
@@ -611,71 +613,73 @@
         {
           "level": 1,
           "label": {
-            "en": "Taluka Revenue & Gram Panchayat Notice",
-            "gu": "તાલુકા મહેસૂલ અને પંચાયત નોટિસ",
-            "hi": "तालुका राजस्व एवं पंचायत नोटिस"
+            "gu": "સ્થાનિક / તાત્કાલિક",
+            "en": "Local / Immediate",
+            "hi": "स्थानीय / तत्काल"
           },
           "waitBadge": {
-            "en": "7–15 days",
-            "gu": "૭–૧૫ દિવસ",
-            "hi": "7–15 दिन"
+            "gu": "૩૦ દિવસ",
+            "en": "30 days",
+            "hi": "30 दिन"
           },
           "departmentKeys": [
-            "mamlatdar",
-            "sdm"
+            "gram-panchayat"
           ],
           "actionGuidance": {
-            "en": "Request site panchnama and notice to encroachers citing Panchayats Act S.105 and GLRC S.61.",
-            "gu": "પંચાયત અધિનિયમ કલમ 105 અને GLRC કલમ 61 મુજબ પંચનામું અને નોટિસ માટે અરજી કરો.",
-            "hi": "पंचायत अधिनियम धारा 105 व GLRC धारा 61 के अंतर्गत पंचनामा और नोटिस हेतु आवेदन दें।"
+            "gu": "કલમ ૧૦૫ હેઠળ ઠરાવ માટે ગ્રામ પંચાયતને લેખિત નોટિસ આપો.",
+            "en": "Give the Gram Panchayat a written notice asking for a Section 105 resolution.",
+            "hi": "धारा 105 के तहत प्रस्ताव के लिए ग्राम पंचायत को लिखित नोटिस दें।"
           }
         },
         {
           "level": 2,
           "label": {
-            "en": "90-Day TDO & Collector Escalation",
-            "gu": "90 દિવસ બાદ TDO અને કલેક્ટર કાર્યવાહી",
-            "hi": "90 दिन बाद TDO एवं कलेक्टर कार्रवाई"
+            "gu": "જિલ્લા / ટેકનિકલ",
+            "en": "District / Technical",
+            "hi": "ज़िला / तकनीकी"
           },
           "waitBadge": {
-            "en": "30–90 days",
-            "gu": "૩૦–૯૦ દિવસ",
-            "hi": "30–90 दिन"
+            "gu": "૯૦ દિવસ (TDO)",
+            "en": "90 days (TDO trigger)",
+            "hi": "90 दिन (TDO)"
           },
           "departmentKeys": [
-            "ddo",
+            "mamlatdar",
+            "tdo",
             "collector"
           ],
           "actionGuidance": {
-            "en": "If Panchayat fails to act within 90 days, invoke S.105(8) suo motu trigger via TDO and request eviction order from Collector.",
-            "gu": "90 દિવસમાં પંચાયત પગલાં ન લે તો TDO સમક્ષ કલમ 105(8) મુજબ સુઓ-મોટો કાર્યવાહી અને કલેક્ટર પાસે દબાણ હટાવવાનો હુકમ માંગો.",
-            "hi": "90 दिन में कार्रवाई न होने पर TDO से धारा 105(8) के तहत स्वतः संज्ञान और कलेक्टर से निष्कासन आदेश की माँग करें।"
+            "gu": "મામલતદાર (GLRC કલમ ૬૧ / ૨૦૨), ૯૦ દિવસ પછી કલમ ૧૦૫(૮) હેઠળ TDO, પછી કલેક્ટર.",
+            "en": "Mamlatdar (GLRC S.61 / S.202), TDO suo motu after 90 days under S.105(8), then Collector.",
+            "hi": "मामलतदार (GLRC धारा 61 / 202), 90 दिन बाद धारा 105(8) के तहत TDO, फिर कलेक्टर।"
           }
         },
         {
           "level": 3,
           "label": {
-            "en": "SWAGAT & Civic Legal Support",
-            "gu": "સ્વાગત અને કાનૂની માર્ગદર્શન",
-            "hi": "स्वागत एवं कानूनी मार्गदर्शन"
+            "gu": "રાજ્ય / કાનૂની",
+            "en": "State / Legal",
+            "hi": "राज्य / कानूनी"
           },
           "waitBadge": {
-            "en": "30–60 days",
-            "gu": "૩૦–૬૦ દિવસ",
-            "hi": "30–60 दिन"
+            "gu": "TDO તબક્કા પછી",
+            "en": "After the TDO stage",
+            "hi": "TDO चरण के बाद"
           },
           "departmentKeys": [
-            "swagat",
-            "ngo"
+            "swagat"
           ],
           "actionGuidance": {
-            "en": "Bring survey extracts and inward receipts to SWAGAT or consult Paryavaran Mitra for public-interest advocacy.",
-            "gu": "સર્વે નંબર અને આવક રસીદ સાથે સ્વાગતમાં રજૂઆત કરો અથવા પર્યાવરણ મિત્રનો સંપર્ક કરો.",
-            "hi": "सर्वे रिकॉर्ड और आवक रसीद के साथ स्वागत में आवेदन करें या पर्यावरण मित्र से परामर्श लें।"
+            "gu": "જિલ્લા / રાજ્ય SWAGAT, પછી RTI થી મેળવેલ ૭/૧૨ સાથે ગુજરાત હાઈકોર્ટમાં રિટ / PIL.",
+            "en": "District / State SWAGAT, then a Gujarat High Court writ / PIL with 7/12 records obtained under RTI.",
+            "hi": "ज़िला / राज्य SWAGAT, फिर RTI से प्राप्त 7/12 के साथ गुजरात उच्च न्यायालय में रिट / PIL।"
           }
         }
       ],
-      "helplines": []
+      "helplines": [],
+      "relatedGuideIds": [
+        "rti-gujarat"
+      ]
     },
     {
       "id": "waste-open-burning",
@@ -713,79 +717,78 @@
         }
       ],
       "anonymityAdvice": {
-        "en": "Civic apps/helplines like AMC 155303 and GPCB accept waste-burning photos without disclosing your identity to dumpers. Call 112 if flames threaten nearby homes or power lines.",
-        "gu": "AMC 155303 અને GPCB તમારી ઓળખ જાહેર કર્યા વગર કચરો સળગાવવાની ફરિયાદ સ્વીકારે છે. આગ ઘર કે વીજલાઇન નજીક હોય તો 112 પર ફોન કરો.",
-        "hi": "AMC 155303 और GPCB बिना आपकी पहचान बताए शिकायत लेते हैं। यदि आग घरों या बिजली लाइनों के पास हो तो 112 डायल करें।"
+        "en": "GPCB accepts waste-burning complaints without your name; civic helplines like AMC 155303 may record your number. Call 112 if flames threaten nearby homes or power lines.",
+        "gu": "GPCB નામ વગર કચરો સળગાવવાની ફરિયાદ સ્વીકારે છે; AMC 155303 જેવી હેલ્પલાઇન તમારો નંબર નોંધી શકે છે. આગ ઘર કે વીજલાઇન નજીક હોય તો 112 પર ફોન કરો.",
+        "hi": "GPCB बिना नाम के कचरा जलाने की शिकायत लेता है; AMC 155303 जैसी हेल्पलाइन आपका नंबर दर्ज कर सकती है। यदि आग घरों या बिजली लाइनों के पास हो तो 112 डायल करें।"
       },
       "tiers": [
         {
           "level": 1,
           "label": {
-            "en": "Immediate Fire-Safety & Civic Fine",
-            "gu": "તાત્કાલિક અગ્નિસુરક્ષા અને દંડ કાર્યવાહી",
-            "hi": "तत्काल अग्नि सुरक्षा एवं जुर्माना कार्रवाई"
+            "gu": "સ્થાનિક / તાત્કાલિક",
+            "en": "Local / Immediate",
+            "hi": "स्थानीय / तत्काल"
           },
           "waitBadge": {
-            "en": "0–24 hrs",
-            "gu": "૦–૨૪ કલાક",
-            "hi": "0–24 घंटे"
+            "gu": "૨૪–૪૮ કલાક (આગ)",
+            "en": "24–48 hrs (fire)",
+            "hi": "24–48 घंटे (आग)"
           },
-          "isUrgent": true,
           "departmentKeys": [
-            "municipal",
-            "gpcb-ro",
-            "police"
+            "gram-panchayat",
+            "municipal"
           ],
           "actionGuidance": {
-            "en": "Report active burning to AMC 155303 (urban) or local Mamlatdar/GPCB RO; cite NGT ₹5,000 / ₹25,000 fine order. Call 112 if fire spreads.",
-            "gu": "શહેરમાં AMC 155303 અથવા સ્થાનિક મામલતદાર/GPCBને જાણ કરો; NGTના ₹5,000/₹25,000 દંડનો ઉલ્લેખ કરો. આગ વધે તો 112 કરો.",
-            "hi": "शहरी क्षेत्र में AMC 155303 या स्थानीय मामलातदार/GPCB को सूचित करें; NGT जुर्माना आदेश का उल्लेख करें। आग फैलने पर 112 डायल करें।"
-          }
+            "gu": "ગ્રામ્ય: ગ્રામ પંચાયત / સ્વચ્છતા સમિતિ. શહેરી: ઘન કચરા નિરીક્ષક.",
+            "en": "Rural: Gram Panchayat / Swachhata Committee. Urban: SWM Inspector.",
+            "hi": "ग्रामीण: ग्राम पंचायत / स्वच्छता समिति। शहरी: ठोस अपशिष्ट निरीक्षक।"
+          },
+          "isUrgent": true
         },
         {
           "level": 2,
           "label": {
-            "en": "District Administration Escalation",
-            "gu": "જિલ્લા વહીવટીતંત્રને રજૂઆત",
-            "hi": "ज़िला प्रशासन को अपील"
+            "gu": "જિલ્લા / ટેકનિકલ",
+            "en": "District / Technical",
+            "hi": "ज़िला / तकनीकी"
           },
           "waitBadge": {
-            "en": "7–15 days",
-            "gu": "૭–૧૫ દિવસ",
-            "hi": "7–15 दिन"
+            "gu": "૭ દિવસ (કચરો)",
+            "en": "7 days (waste)",
+            "hi": "7 दिन (कचरा)"
           },
           "departmentKeys": [
-            "collector",
-            "ddo"
+            "municipal",
+            "ddo",
+            "gpcb-ro"
           ],
           "actionGuidance": {
-            "en": "Escalate recurring dumping grounds or unsegregated waste hotspots to Collector / DDO with dated photos.",
-            "gu": "નિયમિત કચરો સળગતા કે ઠાલવતા સ્થળો માટે તારીખ સાથેના ફોટા જોડી કલેક્ટર/DDOને રજૂઆત કરો.",
-            "hi": "नियमित डंपिंग व जलाने वाले स्थलों की दिनांकित फ़ोटो सहित कलेक्टर/DDO में शिकायत करें।"
+            "gu": "ચીફ ઓફિસર / મ્યુનિસિપલ કમિશનર અથવા DDO; ઝેરી કે પ્લાસ્ટિક આગ માટે GPCB.",
+            "en": "Chief Officer / Municipal Commissioner or DDO; GPCB for toxic or plastic fires.",
+            "hi": "मुख्य अधिकारी / नगर आयुक्त या DDO; ज़हरीली या प्लास्टिक आग के लिए GPCB।"
           }
         },
         {
           "level": 3,
           "label": {
-            "en": "State Pollution Board & NGT",
-            "gu": "રાજ્ય પ્રદૂષણ બોર્ડ અને NGT",
-            "hi": "राज्य प्रदूषण बोर्ड एवं NGT"
+            "gu": "રાજ્ય / કાનૂની",
+            "en": "State / Legal",
+            "hi": "राज्य / कानूनी"
           },
           "waitBadge": {
-            "en": "15–45 days",
-            "gu": "૧૫–૪૫ દિવસ",
-            "hi": "15–45 दिन"
+            "gu": "૧૫–૩૦ દિવસ",
+            "en": "15–30 days",
+            "hi": "15–30 दिन"
           },
           "departmentKeys": [
-            "gpcb-ho",
             "swagat",
-            "ngt",
-            "ngo"
+            "cpgrams",
+            "ngt"
           ],
           "actionGuidance": {
-            "en": "For bulk plastic/tyre burning or illegal municipal dump sites, file with GPCB HQ, SWAGAT, NGT, or seek Paryavaran Mitra support.",
-            "gu": "મોટા પાયે પ્લાસ્ટિક/ટાયર સળગાવવા અંગે GPCB મુખ્ય કચેરી, સ્વાગત, NGT અથવા પર્યાવરણ મિત્રનો સંપર્ક કરો.",
-            "hi": "बड़े पैमाने पर प्लास्टिक/टायर जलाने पर GPCB मुख्यालय, स्वागत, NGT या पर्यावरण मित्र से संपर्क करें।"
+            "gu": "SWAGAT, પછી CPGRAMS, પછી NGT પશ્ચિમ ઝોન.",
+            "en": "SWAGAT, then CPGRAMS, then NGT Western Zone.",
+            "hi": "SWAGAT, फिर CPGRAMS, फिर NGT पश्चिमी ज़ोन।"
           }
         }
       ],

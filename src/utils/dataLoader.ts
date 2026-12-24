@@ -115,6 +115,17 @@ function safePortals<T extends { portalUrl?: string | null }>(records: T[]): T[]
   );
 }
 
+function safeGuides(guides: CoreData['submissionGuides']): CoreData['submissionGuides'] {
+  return Object.fromEntries(
+    Object.entries(guides).map(([id, g]) => [
+      id,
+      g.officialSubmitUrl && !g.officialSubmitUrl.startsWith('https://')
+        ? { ...g, officialSubmitUrl: undefined }
+        : g,
+    ])
+  );
+}
+
 async function fetchCore(): Promise<CoreData> {
   const meta = await fetchJson<DirectoryMeta>(
     dataUrl('meta.json'),
@@ -123,7 +134,10 @@ async function fetchCore(): Promise<CoreData> {
   );
   const v = meta.lastSyncedAt;
   const [state, issues, pincodes] = await Promise.all([
-    fetchJson<{ authorities: AuthorityRecord[] }>(
+    fetchJson<{
+      authorities: AuthorityRecord[];
+      submissionGuides?: CoreData['submissionGuides'];
+    }>(
       dataUrl('authorities-state.json', v),
       (b) => Array.isArray(b.authorities)
     ),
@@ -141,6 +155,7 @@ async function fetchCore(): Promise<CoreData> {
     stateAuthorities: safePortals(state.authorities),
     issues: issues.issues,
     pincodes,
+    submissionGuides: safeGuides(state.submissionGuides ?? {}),
   };
 }
 

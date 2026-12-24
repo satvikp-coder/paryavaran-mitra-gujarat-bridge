@@ -2,6 +2,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   formatAuthorityForClipboard,
+  getAllAuthorities,
+  getGuideById,
+  resolveSubmissionGuide,
   getDistrictById,
   getDistricts,
   getIgodPortalUrl,
@@ -42,7 +45,7 @@ test('pilot districts include complete taluka/zone sets', () => {
   const ahmedabad = getDistrictById('gj-ahmedabad');
   assert.ok(ahmedabad);
   assert.equal(ahmedabad.isPilot, true);
-  assert.equal(ahmedabad.talukas.length, 8);
+  assert.equal(ahmedabad.talukas.length, 12);
   assert.ok(ahmedabad.talukas.some((t) => t.id === 'amc-urban'));
 });
 
@@ -51,7 +54,7 @@ test('PIN code lookup resolves verified pilot PINs and rejects invalid/unmapped 
   assert.equal(lookupByPincode('389350')?.taluka.id, 'halol');
   assert.equal(lookupByPincode('380001')?.district.id, 'gj-ahmedabad');
   assert.equal(lookupByPincode('380059')?.taluka.id, 'amc-urban');
-  assert.equal(lookupByPincode('382445')?.taluka.id, 'amc-urban');
+  assert.equal(lookupByPincode('382445')?.taluka.id, 'ahd-east');
   assert.equal(lookupByPincode('382213')?.taluka.id, 'sanand');
 
   assert.equal(lookupByPincode('12345'), null);
@@ -65,13 +68,11 @@ test('Panchmahal industrial pollution resolves verified GPCB RO Godhra, Collecto
   assert.equal(res.tiers.length, 3);
 
   const level1Ids = res.tiers[0].authorities.map((a) => a.id);
-  assert.ok(level1Ids.includes('pan-gpcb-ro'));
   assert.ok(level1Ids.includes('police-112'));
+  assert.ok(level1Ids.includes('gj-panchmahal-gram-panchayat'));
 
   const level2Ids = res.tiers[1].authorities.map((a) => a.id);
-  assert.ok(level2Ids.includes('pan-collector'));
-  assert.ok(level2Ids.includes('pan-sdm-halol'));
-  assert.ok(level2Ids.includes('pan-mam-halol'));
+  assert.deepEqual(level2Ids, ['pan-gpcb-ro']);
 
   const level3Ids = res.tiers[2].authorities.map((a) => a.id);
   assert.ok(level3Ids.includes('gpcb-ho'));
@@ -83,27 +84,22 @@ test('Panchmahal industrial pollution resolves verified GPCB RO Godhra, Collecto
 test('Ahmedabad noise pollution resolves Dial 112 and ACP Noise Nodal Officer', () => {
   const res = resolveEscalationLadder('gj-ahmedabad', 'noise-pollution', 'amc-urban');
   assert.ok(res);
-  const level1Ids = res.tiers[0].authorities.map((a) => a.id);
-  assert.ok(level1Ids.includes('police-112'));
-  assert.ok(level1Ids.includes('ahd-noise-nodal'));
+  assert.ok(res.tiers[0].authorities.some((a) => a.id === 'police-112'));
+  assert.ok(res.tiers[1].authorities.some((a) => a.id === 'ahd-noise-nodal'));
 });
 
-test('non-pilot districts generate clean official Collectorate fallback with IGOD link', () => {
-  const res = resolveEscalationLadder('gj-surat', 'water-body-damage');
+test('districts without listed offices generate clean official Collectorate fallback with IGOD link', () => {
+  const res = resolveEscalationLadder('gj-amreli', 'water-body-damage');
   assert.ok(res);
   assert.equal(res.isFallbackDistrict, true);
 
-  const level2 = res.tiers[1].authorities;
-  const fallback = level2.find((a) => a.id === 'gj-surat-collector-fallback');
+  const fallback = res.tiers[1].authorities.find((a) => a.id === 'gj-amreli-collector-fallback');
   assert.ok(fallback);
-  assert.equal(fallback.portalUrl, 'https://surat.nic.in/');
+  assert.equal(fallback.portalUrl, getDistrictById('gj-amreli')?.portalUrl);
   assert.equal(fallback.verificationStatus, 'needs_review');
   assert.ok(fallback.filingWindowNote?.en.includes(IGOD_GUJARAT_PORTAL_URL));
   assert.equal(fallback.phones.length, 0);
-
-  const level3Ids = res.tiers[2].authorities.map((a) => a.id);
-  assert.ok(level3Ids.includes('gpcb-ho'));
-  assert.ok(level3Ids.includes('paryavaran-mitra'));
+  assert.equal(resolveSubmissionGuide(fallback), undefined);
 });
 
 test('all 7 issue categories define trilingual copy, 3 tiers, Acts, evidence checklist, and anonymity advice', () => {
@@ -125,18 +121,69 @@ test('Vadodara, Surat and Rajkot resolve their own GPCB regional office', () => 
   for (const city of ['vadodara', 'surat', 'rajkot']) {
     const res = resolveEscalationLadder(`gj-${city}`, 'industrial-pollution');
     assert.deepEqual(
-      res?.tiers[0].authorities.filter((a) => a.department === 'gpcb-ro').map((a) => a.id),
+      res?.tiers[1].authorities.filter((a) => a.department === 'gpcb-ro').map((a) => a.id),
       [`gpcb-ro-${city}`]
     );
   }
 });
 
-test('Vav-Tharad has no borrowed portal; its fallback card points at IGOD', () => {
-  assert.equal(getDistrictById('gj-vav-tharad')?.portalUrl, null);
-  const res = resolveEscalationLadder('gj-vav-tharad', 'village-civic-infra');
-  const fallback = res?.tiers[1].authorities.find((a) => a.id === 'gj-vav-tharad-collector-fallback');
-  assert.equal(fallback?.portalUrl, IGOD_GUJARAT_PORTAL_URL);
-  assert.equal(fallback?.lastVerifiedDate, null);
+test('Vav-Tharad uses its own portal and Collector, never Banaskantha’s', () => {
+  assert.equal(getDistrictById('gj-vav-tharad')?.portalUrl, 'https://vavtharad.nic.in/');
+  const res = resolveEscalationLadder('gj-vav-tharad', 'water-body-damage', 'tharad');
+  const ids = res!.tiers[1].authorities.map((a) => a.id);
+  assert.ok(ids.includes('vav-collector'), ids.join());
+  assert.ok(ids.includes('gpcb-ho'));
+});
+
+test('rural talukas never get a city civic desk or a neighbour’s officer', () => {
+  for (const district of getDistricts().filter((d) => d.hasAuthorities)) {
+    for (const taluka of district.talukas.filter((t) => t.type === 'rural')) {
+      for (const issue of ISSUE_CATEGORIES) {
+        for (const a of resolveEscalationLadder(district.id, issue.id, taluka.id)!.tiers.flatMap((t) => t.authorities)) {
+          assert.notEqual(a.department, 'municipal', `${taluka.id} ${a.id}`);
+          if (['mamlatdar', 'sdm', 'tdo'].includes(a.department) && a.talukaId) assert.equal(a.talukaId, taluka.id);
+        }
+      }
+    }
+  }
+});
+
+test('rural Ahmedabad goes to the Rural GPCB office, with no city noise officer', () => {
+  for (const taluka of getDistrictById('gj-ahmedabad')!.talukas.filter((t) => t.type === 'rural')) {
+    const air = resolveEscalationLadder('gj-ahmedabad', 'industrial-pollution', taluka.id)!;
+    assert.deepEqual(air.tiers[1].authorities.map((a) => a.id), ['ahd-gpcb-rural'], taluka.id);
+    const noise = resolveEscalationLadder('gj-ahmedabad', 'noise-pollution', taluka.id)!;
+    assert.ok(!noise.tiers[1].authorities.some((a) => a.id === 'ahd-noise-nodal'), taluka.id);
+  }
+});
+
+test('noise complaints always have a police desk for a written letter', () => {
+  for (const district of getDistricts()) {
+    const res = resolveEscalationLadder(district.id, 'noise-pollution')!;
+    assert.ok(res.tiers[1].authorities.some((a) => ['noise-police', 'sp-police'].includes(a.department)), district.id);
+  }
+});
+
+test('transliterated village names have no mid-word capitals', () => {
+  for (const d of getDistricts()) {
+    for (const v of d.talukas.flatMap((t) => t.villagesOrWards)) {
+      if (v.verificationStatus === 'needs_review' && v.name.gu !== v.name.en) {
+        assert.doesNotMatch(v.name.en, /[a-z][A-Z]|[\u0A80-\u0AFF]/, `${d.id} ${v.id}`);
+      }
+    }
+  }
+});
+
+test('submission guides resolve by department, with Gujarat and Central RTI kept apart', () => {
+  const by = (id: string) => resolveSubmissionGuide(getAllAuthorities().find((a) => a.id === id)!);
+  assert.equal(by('swagat-cmo')?.officialSubmitUrl, 'https://swagat.gujarat.gov.in/');
+  assert.equal(by('cpgrams')?.loginRequirement, 'required');
+  assert.equal(by('ahd-amc-ccrs')?.officialSubmitUrl, 'https://www.amccrs.com/Complaint/Register');
+  assert.equal(by('pan-mam-halol')?.mode, 'in_person');
+  assert.equal(by('police-112'), undefined);
+  assert.equal(by('vad-vmc'), undefined); // no AMC guide inherited by another city
+  assert.ok(getGuideById('rti-gujarat')?.steps[0].en.includes('₹20'));
+  assert.ok(getGuideById('rti-central')?.steps[0].en.includes('₹10'));
 });
 
 test('Ahmedabad never offers another zone’s SDM', () => {
@@ -157,10 +204,10 @@ test('helplines are never cited as Acts', () => {
 test('formatAuthorityForClipboard includes name, phone, email, and address', () => {
   const res = resolveEscalationLadder('gj-panchmahal', 'industrial-pollution', 'halol');
   assert.ok(res);
-  const gpcb = res.tiers[0].authorities.find((a) => a.id === 'pan-gpcb-ro');
+  const gpcb = res.tiers[1].authorities.find((a) => a.id === 'pan-gpcb-ro');
   assert.ok(gpcb);
   const formatted = formatAuthorityForClipboard(gpcb, 'en');
   assert.ok(formatted.includes('GPCB Regional Office (Godhra)'));
-  assert.ok(formatted.includes('02672-245869'));
+  assert.ok(formatted.includes('Halol GIDC'));
   assert.ok(formatted.includes('ro-gpcb-godh@gujarat.gov.in'));
 });
