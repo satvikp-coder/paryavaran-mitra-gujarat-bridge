@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#18291c"/>
+  <circle cx="256" cy="256" r="178" fill="none" stroke="#faf8f3" stroke-width="10" opacity="0.45"/>
+  <!-- PM monogram drawn as paths so it needs no font -->
+  <g fill="none" stroke="#faf8f3" stroke-width="28" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M142 340V172h50a46 46 0 0 1 0 92h-50"/>
+    <path d="M276 340V172l47 84 47-84v168"/>
+  </g>
+</svg>

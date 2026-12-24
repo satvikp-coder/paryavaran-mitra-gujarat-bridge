@@ -1,0 +1,17 @@
+{
+  "name": "Paryavaran Mitra — Gujarat Civic & Environmental Bridge",
+  "short_name": "Paryavaran Mitra",
+  "description": "Find the right Gujarat authority and draft an environmental complaint, even with a weak signal.",
+  "lang": "gu",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#18291c",
+  "background_color": "#faf8f3",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Footer } from './components/Footer';
 import { Header } from './components/Header';
 import { MobileBottomNav } from './components/MobileBottomNav';
+import { OfflinePill } from './components/OfflinePill';
 import { LanguageProvider } from './context/LanguageContext';
 import { useDeviceCapability } from './hooks/useDeviceCapability';
 import type { AppRoute, BoardsSubTab, CivicContextDraft, TrackedCaseRecord } from './types/app';
@@ -82,6 +83,8 @@ function AppShell() {
             />
           )}
         </main>
+
+        <OfflinePill />
 
         <Footer onNavigate={(route) => handleNavigate(route)} />
 

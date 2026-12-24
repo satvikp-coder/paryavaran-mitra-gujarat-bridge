@@ -206,3 +206,21 @@ html[lang="gu"] h3 {
     border-color: #2c362c !important;
   }
 }
+
+/* Phones: every control is at least 48px, for thumbs on small screens. Desktop is unchanged. */
+@media screen and (max-width: 767px) {
+  button,
+  select,
+  summary,
+  textarea,
+  input:not([type='checkbox']):not([type='radio']):not([type='file']),
+  a.inline-flex,
+  a.flex {
+    min-height: 48px;
+  }
+
+  button,
+  a.inline-flex {
+    min-width: 48px;
+  }
+}
