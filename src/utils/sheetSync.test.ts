@@ -72,3 +72,13 @@ test('a status row cannot verify against a page that shows none of the contacts'
   const load = async (url: string) => (url.endsWith('/other/') ? '<p>nothing</p>' : '<p>02672-242800 collector-pan@gujarat.gov.in</p>');
   await assert.rejects(confirmSources(rows, process.cwd(), load), /row 4/);
 });
+
+test('a source address cannot use page spellings to smuggle a value', () => {
+  const base = 'https://panchmahals.nic.in/';
+  const email = { ...good, field: 'emails', value: 'collector-pan@gujarat.gov.in' };
+  for (const path of ['collector-pan[at]gujarat[dot]gov[dot]in', 'collector-pan(at)gujarat.gov.in', 'a&nbsp;b', 'search/anything/']) {
+    assert.notEqual(rowError({ ...email, source_url: base + path }), null, path);
+  }
+  assert.notEqual(rowError({ ...good, source_url: `${base}02672/24/28/00/` }), null);
+  assert.equal(rowError({ ...email, source_url: `${base}about-district/whos-who/` }), null);
+});

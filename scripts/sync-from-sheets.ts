@@ -53,11 +53,24 @@ export function parseCsv(text: string): SheetRow[] {
 
 const squash = (s: string) => s.toLowerCase().replace(/[\s,.|]+/g, ' ').trim();
 
+function plainPath(url: URL): boolean {
+  try {
+    const path = decodeURIComponent(url.pathname);
+    return /^[\p{L}\p{M}\p{N}/_.~-]*$/u.test(path) && !/\/search(\/|$)/i.test(path);
+  } catch {
+    return false;
+  }
+}
+
 /** Whether the address itself carries the value, so a "not found" page could echo it back. */
 function echoes(source: string, value: string): boolean {
   const bare = (s: string) => s.toLowerCase().replace(/[^\p{L}\p{M}\p{N}]+/gu, '');
   try {
-    return bare(value) !== '' && bare(decodeURIComponent(new URL(source).href)).includes(bare(value));
+    const address = decodeURIComponent(new URL(source).href);
+    // Phone numbers are compared digit by digit, however the address separates them.
+    const digits = /^[+0-9 ()-]+$/.test(value) ? value.replace(/\D/g, '') : '';
+    if (digits && address.replace(/\D/g, '').includes(digits)) return true;
+    return bare(value) !== '' && bare(address).includes(bare(value));
   } catch {
     return true;
   }
@@ -74,6 +87,8 @@ export function rowError(row: SheetRow, today = new Date().toISOString().slice(0
   if (url.protocol !== 'https:' || !OFFICIAL.test(url.hostname)) return 'source_url must be an official https page';
   // Search pages echo whatever the address asks for, which would "confirm" any value.
   if (url.href !== row.source_url || url.username) return 'source_url must be copied exactly from the address bar';
+  // Only plain path characters, so an address cannot spell out "[at]", "&nbsp;" or similar.
+  if (!plainPath(url)) return 'source_url has unusual characters or is a search page';
   if (url.search || url.hash) return 'source_url must not contain "?" or "#"';
   if (row.field !== 'verificationStatus' && echoes(row.source_url, row.value)) return 'source_url must not contain the value itself';
   if (row.field === 'phones' && (!PHONE.test(row.value) || !phoneShape(row.value))) return `"${row.value}" is not a complete phone number`;
