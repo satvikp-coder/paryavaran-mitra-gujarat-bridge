@@ -6946,6 +6946,29 @@
       "sourceRef": "https://surendranagardp.gujarat.gov.in/gu/taluka/Dasda/About-TDO"
     },
     {
+      "id": "snr-snmc",
+      "level": "district",
+      "department": "municipal",
+      "designation": {
+        "gu": "સુરેન્દ્રનગર મહાનગરપાલિકા (SNMC) ફરિયાદ",
+        "en": "Surendranagar Municipal Corporation (SNMC) Complaints",
+        "hi": "सुरेंद्रनगर महानगरपालिका (SNMC) शिकायत"
+      },
+      "officeName": "Surendranagar Municipal Corporation (SNMC)",
+      "districtId": "gj-surendranagar",
+      "phones": [
+        "02752-282858"
+      ],
+      "emails": [
+        "adm-snmc@gujarat.gov.in"
+      ],
+      "address": "Nr. Collector Office, Tower Road, Surendranagar, Gujarat - 363040",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://surendranagar.nic.in/public-utility-category/municipality/"
+    },
+    {
       "id": "snr-gpcb-ro",
       "level": "district",
       "department": "gpcb-ro",

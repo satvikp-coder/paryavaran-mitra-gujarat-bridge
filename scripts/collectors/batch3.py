@@ -133,4 +133,15 @@ def villages(C, taluka_for):
                     add('gj-botad', name, u, en=village)
 
 
-run('batch3', DISTRICTS, TALUKAS, RO, PAGES, villages)
+# Morbi's page gives no phone or email and Bhavnagar's gives none either, so neither is listed.
+# Jamnagar's two pages spell its mailbox differently, so no email is taken for it.
+MUNI = '/public-utility-category/municipality/'
+MUNICIPAL = [
+    ('gj-jamnagar', 'jam-jmc', 'JMC', 'Jamnagar', 'જામનગર', 'जामनगर', MUNI, '0288-2550231', None,
+     'Jubilee Garden, Lal Bungalow Circle, Jamnagar - 361 001.'),
+    ('gj-junagadh', 'jun-jumc', 'JuMC', 'Junagadh', 'જૂનાગઢ', 'जूनागढ़', MUNI, '02852654730', 'municipalcorporationjund@yahoo.co.in', None),
+    ('gj-surendranagar', 'snr-snmc', 'SNMC', 'Surendranagar', 'સુરેન્દ્રનગર', 'सुरेंद्रनगर', MUNI, '02752-282858', 'adm-snmc@gujarat.gov.in',
+     'Nr. Collector Office, Tower Road, Surendranagar, Gujarat - 363040'),
+]
+
+run('batch3', DISTRICTS, TALUKAS, RO, PAGES, villages, MUNICIPAL)

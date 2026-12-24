@@ -3530,7 +3530,6 @@
       "districtId": "gj-ahmedabad",
       "talukaId": "bavla",
       "phones": [
-        "0271423107",
         "7802013384"
       ],
       "emails": [
@@ -3540,7 +3539,8 @@
       "acceptsAnonymous": false,
       "lastVerifiedDate": "2026-12-24",
       "verificationStatus": "verified",
-      "sourceRef": "https://ahmedabaddp.gujarat.gov.in/gu/taluka/Bavala/About-TDO"
+      "sourceRef": "https://ahmedabaddp.gujarat.gov.in/gu/taluka/Bavala/About-TDO",
+      "verificationNote": "A value is left out: the source prints it truncated."
     },
     {
       "id": "ahm-tdo-dholera",

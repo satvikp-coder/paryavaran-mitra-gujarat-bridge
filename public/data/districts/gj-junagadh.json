@@ -725,6 +725,29 @@
       "sourceRef": "https://junagadhdp.gujarat.gov.in/gu/taluka/Bhensan/About-TDO"
     },
     {
+      "id": "jun-jumc",
+      "level": "district",
+      "department": "municipal",
+      "designation": {
+        "gu": "જૂનાગઢ મહાનગરપાલિકા (JuMC) ફરિયાદ",
+        "en": "Junagadh Municipal Corporation (JuMC) Complaints",
+        "hi": "जूनागढ़ महानगरपालिका (JuMC) शिकायत"
+      },
+      "officeName": "Junagadh Municipal Corporation (JuMC)",
+      "districtId": "gj-junagadh",
+      "phones": [
+        "02852654730"
+      ],
+      "emails": [
+        "municipalcorporationjund@yahoo.co.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://junagadh.nic.in/public-utility-category/municipality/"
+    },
+    {
       "id": "jun-gpcb-ro",
       "level": "district",
       "department": "gpcb-ro",

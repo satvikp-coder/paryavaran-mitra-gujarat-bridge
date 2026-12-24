@@ -1579,9 +1579,7 @@
       "phones": [
         "9190339172"
       ],
-      "emails": [
-        "dlejamnagar@gmail.com"
-      ],
+      "emails": [],
       "address": null,
       "acceptsAnonymous": false,
       "lastVerifiedDate": "2026-12-24",
@@ -1685,6 +1683,27 @@
       "lastVerifiedDate": "2026-12-24",
       "verificationStatus": "verified",
       "sourceRef": "https://jamnagardp.gujarat.gov.in/gu/taluka/JamJodhpur/About-TDO"
+    },
+    {
+      "id": "jam-jmc",
+      "level": "district",
+      "department": "municipal",
+      "designation": {
+        "gu": "જામનગર મહાનગરપાલિકા (JMC) ફરિયાદ",
+        "en": "Jamnagar Municipal Corporation (JMC) Complaints",
+        "hi": "जामनगर महानगरपालिका (JMC) शिकायत"
+      },
+      "officeName": "Jamnagar Municipal Corporation (JMC)",
+      "districtId": "gj-jamnagar",
+      "phones": [
+        "0288-2550231"
+      ],
+      "emails": [],
+      "address": "Jubilee Garden, Lal Bungalow Circle, Jamnagar - 361 001.",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://jamnagar.nic.in/public-utility-category/municipality/"
     },
     {
       "id": "jam-gpcb-ro",

@@ -22,7 +22,7 @@ def village_columns(header):
     return out
 
 
-def run(BATCH, DISTRICTS, TALUKAS, RO, PAGES=None, villages=None):
+def run(BATCH, DISTRICTS, TALUKAS, RO, PAGES=None, villages=None, MUNICIPAL=()):
     PAGES = PAGES or {}
     def norm(s):
         s = re.sub(r'mamlatdar|executive|magistrate|office|taluka|\band\b|&', '', s.lower())
@@ -210,6 +210,12 @@ def run(BATCH, DISTRICTS, TALUKAS, RO, PAGES=None, villages=None):
                 u, ph, em = C.tdo_page(dp, t['path'])
                 add(C.officer('tdo', d, t['id'], t['name'], u, ph, em))
 
+    # ---------- Municipal Corporations named with a contact on the district site ----------
+    for d, rid, abbr, en, gu, hi, page, phone, email, address in MUNICIPAL:
+        add(C.rec(rid, 'municipal', 'district', d,
+                  L(f'{en} Municipal Corporation ({abbr}) Complaints', f'{gu} મહાનગરપાલિકા ({abbr}) ફરિયાદ', f'{hi} महानगरपालिका ({abbr}) शिकायत'),
+                  f'{en} Municipal Corporation ({abbr})', f'https://{site(DISTRICTS[d][0])}{page}', phones=[phone], emails=[email] if email else [], address=address))
+
     # ---------- GPCB regional offices that sit inside these districts ----------
     _, page = parse(GPCB)
     blocks = {}
@@ -228,13 +234,16 @@ def run(BATCH, DISTRICTS, TALUKAS, RO, PAGES=None, villages=None):
         add(r)
 
     # Values the source prints that cannot be right, or that are not an office contact.
-    REJECT = {'bot-sdm-botad': ['08249231233'], 'ahm-tdo-bavla': ['0271423107'], 'bhv-tdo-mahuva': ['pc32056@gmail.com'],
-              'jam-tdo-kalavad': ['dl-prh-jam@gujarat.gov.in', 'dlejamnagar@gujarat.gov.in']}
+    REJECT = {'bot-sdm-botad': ['08249231233'], 'bhv-tdo-mahuva': ['pc32056@gmail.com'],
+              'jam-tdo-kalavad': ['dl-prh-jam@gujarat.gov.in', 'dlejamnagar@gmail.com']}
     # One Prant office serving two talukas is named after its own town.
     SHARED_PRANT = {'jam-sdm-jodiya': ('Dhrol', 'ધ્રોલ', 'ध्रोल'), 'jam-sdm-jamjodhpur': ('Lalpur', 'લાલપુર', 'लालपुर')}
     for lst in records.values():
         for r in lst:
             bad = REJECT.get(r['id'], [])
+            printed = r['emails'] + [re.sub(r'\D', '', p) for p in r['phones']]
+            unmatched = [v for v in bad if v not in printed]
+            assert not unmatched, (r['id'], 'reject entry matches nothing', unmatched)
             if any(v in r['phones'] + r['emails'] for v in bad) or any(re.sub(r'\D', '', p) in bad for p in r['phones']):
                 r['phones'] = [p for p in r['phones'] if re.sub(r'\D', '', p) not in bad]
                 r['emails'] = [m for m in r['emails'] if m not in bad]

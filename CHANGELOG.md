@@ -9,6 +9,7 @@
 - Where a district has two regional offices and no published boundary (Kutch, Bharuch, Valsad), the citizen picks the office; known towns are pre-selected.
 - Filling the sample no longer invents a village or time, and Ctrl+P does not print a blocked letter.
 - Statewide audit fixes: contacts on the wrong officer or shared between districts removed or corrected; village lists re-read so names stay in their own taluka.
+- Jamnagar, Junagadh and Surendranagar Municipal Corporations added; an unusable Kalavad mailbox and a truncated Bavla number removed.
 
 ### Village picker and Batch 2
 - Searchable village field in the Authority Router (English, Gujarati and Hindi names; free text always allowed).

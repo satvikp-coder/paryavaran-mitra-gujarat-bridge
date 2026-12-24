@@ -24,6 +24,8 @@ test('no mailbox is shared by taluka offices of two districts, and no typo domai
   }
   assert.deepEqual([...holders].filter(([, d]) => d.size > 1).map(([m]) => m), []);
   assert.deepEqual(authorities.flatMap((a) => a.emails).filter((m: string) => m.endsWith('.govt.in')), []);
+  assert.deepEqual(byId('jam-tdo-kalavad')?.emails ?? [], []);
+  assert.ok(!byId('ahm-tdo-bavla')!.phones.includes('0271423107'));
 });
 
 test('village lists keep their taluka and hold no headers or municipalities', () => {
