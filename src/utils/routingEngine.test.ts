@@ -11,8 +11,11 @@ import {
   getIssueCategories,
   getOrderedDistricts,
   lookupByPincode,
+  needsOfficeChoice,
+  defaultTalukaId,
   resolveEscalationLadder,
 } from './routingEngine';
+import { getCore, getDistrictData } from './dataLoader';
 import { loadAllData } from './testData';
 
 await loadAllData();
@@ -88,8 +91,19 @@ test('Ahmedabad noise pollution resolves Dial 112 and ACP Noise Nodal Officer', 
   assert.ok(res.tiers[1].authorities.some((a) => a.id === 'ahd-noise-nodal'));
 });
 
-test('districts without listed offices generate clean official Collectorate fallback with IGOD link', () => {
-  const res = resolveEscalationLadder('gj-amreli', 'water-body-damage');
+test('districts without listed offices generate clean official Collectorate fallback with IGOD link', (t) => {
+  // All 34 districts now list offices, so one is emptied to exercise the fallback.
+  const data = getDistrictData('gj-amreli')!;
+  const meta = getCore()!.meta.districts.find((d) => d.id === 'gj-amreli')!;
+  const { authorities } = data;
+  const { hasAuthorities } = meta;
+  data.authorities = [];
+  meta.hasAuthorities = false;
+  t.after(() => {
+    data.authorities = authorities;
+    meta.hasAuthorities = hasAuthorities;
+  });
+  const res = resolveEscalationLadder('gj-amreli', 'water-body-damage')!;
   assert.ok(res);
   assert.equal(res.isFallbackDistrict, true);
 
@@ -231,4 +245,25 @@ test('a city taluka without a municipal record still gets a contact-free municip
     .tiers[0].authorities.filter((a) => a.department === 'municipal');
   assert.equal(desks.length, 1);
   assert.deepEqual([desks[0].phones, desks[0].emails], [[], []]);
+});
+
+test('a dual-office district forces a choice only where no office town settles it', () => {
+  const offered = (district: string, taluka: string | undefined, issue = 'industrial-pollution') =>
+    resolveEscalationLadder(district, issue, taluka)!.tiers.flatMap((t) => t.authorities);
+  const mustChoose = (district: string, taluka: string | undefined, dept: string, issue?: string) => {
+    const list = offered(district, taluka, issue);
+    return needsOfficeChoice(list.find((a) => a.department === dept)!, list);
+  };
+  assert.equal(mustChoose('gj-kutch', 'rapar', 'gpcb-ro'), true);
+  assert.equal(mustChoose('gj-kutch', undefined, 'gpcb-ro'), true);
+  assert.equal(mustChoose('gj-kutch', 'mundra', 'gpcb-ro'), false);
+  assert.equal(offered('gj-kutch', 'mundra').find((a) => a.department === 'gpcb-ro')!.id, 'kut-gpcb-ro-east');
+  assert.equal(mustChoose('gj-kutch', 'mundra', 'sp-police', 'noise-pollution'), true);
+  assert.equal(mustChoose('gj-bharuch', 'jhagadia', 'gpcb-ro'), true);
+  assert.equal(mustChoose('gj-bharuch', 'ankleshwar', 'gpcb-ro'), false);
+  assert.equal(mustChoose('gj-ahmedabad', undefined, 'gpcb-ro'), true);
+  assert.equal(mustChoose('gj-rajkot', 'raj-city', 'mamlatdar', 'gauchar-encroachment'), true);
+  assert.equal(defaultTalukaId(getDistrictById('gj-kutch')), '');
+  assert.equal(defaultTalukaId(getDistrictById('gj-valsad')), '');
+  assert.ok(defaultTalukaId(getDistrictById('gj-surat')));
 });

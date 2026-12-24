@@ -7,6 +7,7 @@ import {
   buildWhatsAppShareUrl,
   generateComplaintLetter,
   getSampleDescription,
+  isUneditedSample,
   supportsEpaSec19Notice,
 } from './complaintGenerator';
 import {
@@ -210,4 +211,15 @@ test('a blank description yields a placeholder, never sample allegations', () =>
 test('no view builds a wa.me link to a Paryavaran Mitra number', () => {
   const studio = readFileSync(new URL('../views/ComplaintStudioView.tsx', import.meta.url), 'utf8');
   assert.doesNotMatch(studio, /buildWhatsAppShareUrl\([^)]*PM_DESK|wa\.me\/91(97148|94271)/);
+});
+
+test('unedited example text is recognised for every issue and language until edited', () => {
+  for (const issueId of Object.keys(SAMPLE_ISSUES)) {
+    for (const lang of ['en', 'gu', 'hi'] as const) {
+      const sample = getSampleDescription(issueId, lang);
+      assert.ok(isUneditedSample(sample) && isUneditedSample(`  ${sample}\n`), `${issueId} ${lang}`);
+      assert.ok(!isUneditedSample(`${sample} Near the bus stand.`), `${issueId} ${lang}`);
+    }
+  }
+  assert.ok(!isUneditedSample(''));
 });

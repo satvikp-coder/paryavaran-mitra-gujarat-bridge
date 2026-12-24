@@ -68,6 +68,12 @@ export function getSampleDescription(issueCategoryId: string, lang: LetterLangua
   return entry.en;
 }
 
+/** True while the description is still a "Fill Realistic Example" text, whichever issue it came from. */
+export function isUneditedSample(description: string): boolean {
+  const text = description.trim();
+  return Object.values(SAMPLE_DESCRIPTIONS).some((entry) => text === entry.en || text === entry.gu || text === entry.hi);
+}
+
 function getSuggestedEscalationDays(issue: IssueCategoryRecord): number {
   // Blueprint section 04 gives the Gram Panchayat 30 days on encroachment.
   if (issue.id === 'gauchar-encroachment') return 30;

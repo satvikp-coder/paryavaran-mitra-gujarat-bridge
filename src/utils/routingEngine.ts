@@ -215,16 +215,33 @@ const isCity = (taluka: TalukaRecord) =>
   taluka.type === 'urban' || taluka.id === 'ahd-east' || taluka.id === 'ahd-west';
 
 /**
- * Districts with two offices and no published jurisdiction: only the office's own town is mapped.
- * Every other taluka is shown both.
+ * Districts with two offices and no published jurisdiction: only the office's own town is mapped
+ * (plus Mundra with Kutch East, by the maintainer's decision). Every other taluka is shown both.
  */
 const TOWN_OFFICES: Record<string, Record<string, Record<string, string>>> = {
   'gj-kutch': {
-    'gpcb-ro': { bhuj: 'kut-gpcb-ro-west', 'bhuj-city': 'kut-gpcb-ro-west', gandhidham: 'kut-gpcb-ro-east' },
+    'gpcb-ro': { bhuj: 'kut-gpcb-ro-west', 'bhuj-city': 'kut-gpcb-ro-west', gandhidham: 'kut-gpcb-ro-east', mundra: 'kut-gpcb-ro-east' },
     'sp-police': { bhuj: 'kut-sp-west', 'bhuj-city': 'kut-sp-west', gandhidham: 'kut-sp-east' },
   },
   'gj-bharuch': { 'gpcb-ro': { ankleshwar: 'bha-gpcb-ro-ankleshwar' } },
+  'gj-valsad': {
+    'gpcb-ro': { vapi: 'val-gpcb-ro-vapi', 'vapi-city': 'val-gpcb-ro-vapi', umbergaon: 'val-gpcb-ro-sarigam' },
+  },
 };
+
+/**
+ * True when more than one office of the same department is on offer and nothing says which serves
+ * this place, so the citizen has to pick one; the app must not pre-select for them.
+ */
+export function needsOfficeChoice(authority: AuthorityRecord, offered: AuthorityRecord[]): boolean {
+  return offered.filter((a) => a.department === authority.department).length > 1;
+}
+
+/** The taluka the studio starts on: none where picking one would also pick a regional office. */
+export function defaultTalukaId(district: DistrictRecord | undefined): string | undefined {
+  if (!district) return undefined;
+  return TOWN_OFFICES[district.id] ? '' : district.talukas[0]?.id;
+}
 
 /** A town body without a listed office: named, with no contact invented for it. */
 function buildMunicipalDesk(district: DistrictRecord, taluka: TalukaRecord): AuthorityRecord {

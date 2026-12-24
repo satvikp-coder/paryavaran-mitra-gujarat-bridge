@@ -36,12 +36,15 @@ import {
   buildWhatsAppShareUrl,
   generateComplaintLetter,
   getSampleDescription,
+  isUneditedSample,
   supportsEpaSec19Notice,
 } from '../utils/complaintGenerator';
 import {
   getIssueCategories,
   getOrderedDistricts,
   resolveEscalationLadder,
+  needsOfficeChoice,
+  defaultTalukaId,
   resolveSubmissionGuide,
 } from '../utils/routingEngine';
 
@@ -100,7 +103,9 @@ const STUDIO_COPY = {
     descPh: 'Describe what happened, who is affected, and visible impacts calmly and factually.',
     fillExample: 'Fill Realistic Example (sample text)',
     descMissing: 'Describe the incident first. Print, copy, email, share and save stay off until you do.',
-    sampleWarning: 'This is sample text, not your report. Replace it with what you actually saw.',
+    sampleWarning: 'Replace the example text with your real incident details before sending',
+    chooseOffice: 'Choose your office',
+    chooseOfficeNote: 'This district has two offices and no published boundary. Pick the one that serves your area.',
     priorRefLabel: 'Prior Complaint / Inward Ref No. (optional)',
     priorRefPh: 'e.g., AMC-155303-2026 or GPCB inward no.',
 
@@ -175,7 +180,9 @@ const STUDIO_COPY = {
     descPh: 'શું બન્યું, કોને અસર થઈ અને કેવું નુકસાન થયું તે શાંતિથી અને સ્પષ્ટ લખો.',
     fillExample: 'વાસ્તવિક ઉદાહરણ ભરો (નમૂનાનું લખાણ)',
     descMissing: 'પહેલાં ઘટનાની વિગત લખો. ત્યાં સુધી પ્રિન્ટ, કોપી, ઈમેલ, શેર અને સાચવવાનું બંધ રહેશે.',
-    sampleWarning: 'આ નમૂનાનું લખાણ છે, તમારી ફરિયાદ નથી. તમે ખરેખર જે જોયું તે લખો.',
+    sampleWarning: 'મોકલતા પહેલાં ઉદાહરણના લખાણને બદલે તમારી ખરી ઘટનાની વિગત લખો',
+    chooseOffice: 'તમારી કચેરી પસંદ કરો',
+    chooseOfficeNote: 'આ જિલ્લામાં બે કચેરીઓ છે અને હદ પ્રકાશિત નથી. તમારા વિસ્તારની કચેરી પસંદ કરો.',
     priorRefLabel: 'અગાઉની ફરિયાદ / ઇનવર્ડ નંબર (વૈકલ્પિક)',
     priorRefPh: 'દા.ત., AMC-155303 અથવા GPCB નંબર',
 
@@ -250,7 +257,9 @@ const STUDIO_COPY = {
     descPh: 'क्या हुआ, कौन प्रभावित है और क्या क्षति हुई — शांत एवं तथ्यात्मक ढंग से लिखें।',
     fillExample: 'वास्तविक उदाहरण भरें (नमूना पाठ)',
     descMissing: 'पहले घटना का विवरण लिखें। तब तक प्रिंट, कॉपी, ईमेल, साझा करना और सहेजना बंद रहेगा।',
-    sampleWarning: 'यह नमूना पाठ है, आपकी शिकायत नहीं। जो आपने वास्तव में देखा वह लिखें।',
+    sampleWarning: 'भेजने से पहले उदाहरण पाठ की जगह अपनी असली घटना का विवरण लिखें',
+    chooseOffice: 'अपना कार्यालय चुनें',
+    chooseOfficeNote: 'इस ज़िले में दो कार्यालय हैं और सीमा प्रकाशित नहीं है। अपने क्षेत्र वाला कार्यालय चुनें।',
     priorRefLabel: 'पूर्व शिकायत / आवक संदर्भ सं. (वैकल्पिक)',
     priorRefPh: 'जैसे: AMC-155303 या GPCB नंबर',
 
@@ -306,7 +315,7 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
   const initialIssueId = draftContext?.issueCategoryId || 'industrial-pollution';
   const initialTalukaId =
     draftContext?.talukaId ??
-    getOrderedDistricts().find((d) => d.id === initialDistrictId)?.talukas[0]?.id ??
+    defaultTalukaId(getOrderedDistricts().find((d) => d.id === initialDistrictId)) ??
     '';
 
   const [values, setValues] = useState<ComplaintFormValues>(() => {
@@ -348,7 +357,7 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
   useEffect(() => {
     if (!data.ready || awaitingTalukaFor.current !== values.districtId) return;
     awaitingTalukaFor.current = null;
-    const first = activeDistrict.talukas[0]?.id ?? '';
+    const first = defaultTalukaId(activeDistrict) ?? '';
     setValues((prev) => ({ ...prev, talukaId: prev.talukaId || first }));
   }, [data.ready, values.districtId, activeDistrict]);
 
@@ -378,17 +387,18 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
     return list;
   }, [activeDistrict.id, activeIssue.id, values.talukaId, data.revision]);
 
-  const activeAuthority = useMemo<AuthorityRecord>(() => {
-    return (
-      availableAuthorities.find((a) => a.id === values.authorityId) ??
+  const activeAuthority = useMemo<AuthorityRecord | undefined>(() => {
+    const chosen = availableAuthorities.find((a) => a.id === values.authorityId);
+    if (chosen) return chosen;
+    const fallback =
       // A written letter defaults to an office that takes one, not to the 112 dispatch line.
       // Pollution letters cite the Water and Air Acts, so they start at the Pollution Board.
       (activeIssue.id === 'industrial-pollution'
         ? availableAuthorities.find((a) => a.department === 'gpcb-ro' || a.department === 'gpcb-ho')
         : availableAuthorities.find((a) => a.department !== 'police')) ??
-      availableAuthorities[0]
-    );
-  }, [availableAuthorities, values.authorityId, activeIssue.id]);
+      availableAuthorities[0];
+    return fallback && needsOfficeChoice(fallback, availableAuthorities) ? undefined : fallback;
+  }, [availableAuthorities, values.authorityId, activeIssue.id, activeDistrict.id]);
   const activeGuide = activeAuthority ? resolveSubmissionGuide(activeAuthority) : undefined;
 
   // Keep authorityId valid. Anonymity is the citizen's choice: it is never switched off for
@@ -440,7 +450,7 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
     setValues((prev) => ({
       ...prev,
       districtId: nextDistrictId,
-      talukaId: dist?.talukas[0]?.id ?? '',
+      talukaId: defaultTalukaId(dist) ?? '',
       villageOrLandmark: '',
       authorityId: '',
     }));
@@ -473,10 +483,9 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
 
   const handleFillExample = () => {
     const langForSample = values.letterLanguage === 'gu' ? 'gu' : 'en';
+    // Only the description: an invented place or time would survive the citizen's edits.
     setValues((prev) => ({
       ...prev,
-      villageOrLandmark: prev.villageOrLandmark.trim() || (activeDistrict.id === 'gj-panchmahal' ? 'Ranjitnagar, Ghoghamba' : 'Thaltej, near main canal'),
-      incidentTimeOrPattern: prev.incidentTimeOrPattern.trim() || 'Daily 10:30 PM – 5:30 AM',
       description: getSampleDescription(activeIssue.id, langForSample),
     }));
   };
@@ -519,19 +528,20 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
 
   // An empty description must never leave the device as a complaint.
   const missingDescription = !values.description.trim();
-  const isSampleText = (['en', 'gu'] as const).some(
-    (lang) => values.description === getSampleDescription(activeIssue.id, lang)
-  );
+  const isSampleText = isUneditedSample(values.description);
+  const officeUnchosen = !activeAuthority && availableAuthorities.length > 0;
+  const sendBlocked = missingDescription || isSampleText || !activeAuthority;
+  const blockedReason = officeUnchosen ? copy.chooseOfficeNote : missingDescription ? copy.descMissing : copy.sampleWarning;
 
   const mailtoUrl =
-    !missingDescription && generatedLetter && activeAuthority && activeAuthority.emails.length > 0
+    !sendBlocked && generatedLetter && activeAuthority && activeAuthority.emails.length > 0
       ? buildMailtoUrl(activeAuthority, generatedLetter)
       : null;
 
   const whatsappShareUrl =
-    !missingDescription && generatedLetter ? buildWhatsAppShareUrl(generatedLetter) : undefined;
+    !sendBlocked && generatedLetter ? buildWhatsAppShareUrl(generatedLetter) : undefined;
   const pmDeskMailUrl =
-    !missingDescription && generatedLetter && activeAuthority
+    !sendBlocked && generatedLetter && activeAuthority
       ? buildMailtoUrl(activeAuthority, generatedLetter, PM_DESK_EMAIL)
       : `mailto:${PM_DESK_EMAIL}`;
 
@@ -684,12 +694,20 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
                 onChange={(e) => setValues((p) => ({ ...p, authorityId: e.target.value }))}
                 className="mt-1.5 w-full min-h-[48px] rounded-xl border border-[#d6ddd0] bg-[#faf9f6] px-3.5 text-sm text-[#2c362c] focus:border-[#3a5a40] focus:outline-none"
               >
+                {officeUnchosen && (
+                  <option value="" disabled>
+                    {copy.chooseOffice}
+                  </option>
+                )}
                 {availableAuthorities.map((auth) => (
                   <option key={auth.id} value={auth.id}>
                     {auth.designation[language]}
                   </option>
                 ))}
               </select>
+              {officeUnchosen && (
+                <p className="mt-1.5 text-[11px] font-medium leading-snug text-[#8c4332]">{copy.chooseOfficeNote}</p>
+              )}
             </div>
           </div>
 
@@ -993,7 +1011,7 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
               <button
                 type="button"
                 onClick={() => window.print()}
-                disabled={missingDescription}
+                disabled={sendBlocked}
                 className="inline-flex min-h-[42px] items-center gap-1.5 rounded-full bg-[#3a5a40] px-4 text-xs font-medium text-[#faf9f6] transition-colors hover:bg-[#243b28] whitespace-nowrap cursor-pointer disabled:cursor-not-allowed disabled:opacity-50"
               >
                 <Printer className="h-3.5 w-3.5" aria-hidden="true" />
@@ -1003,7 +1021,7 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
               <button
                 type="button"
                 onClick={handleSaveToTracker}
-                disabled={missingDescription}
+                disabled={sendBlocked}
                 className="inline-flex min-h-[42px] items-center gap-1.5 rounded-full border border-[#3a5a40]/45 bg-[#f0ebe1] px-4 text-xs font-semibold text-[#243b28] transition-colors hover:bg-[#e5dfd2] whitespace-nowrap cursor-pointer disabled:cursor-not-allowed disabled:opacity-50"
               >
                 <BookmarkPlus className="h-3.5 w-3.5 text-[#3a5a40]" aria-hidden="true" />
@@ -1015,7 +1033,7 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
               <button
                 type="button"
                 onClick={handleCopy}
-                disabled={missingDescription}
+                disabled={sendBlocked}
                 className="inline-flex min-h-[42px] items-center gap-1.5 rounded-full border border-[#d6ddd0] bg-[#faf9f6] px-3.5 text-xs font-medium text-[#2c362c] transition-colors hover:bg-[#f0ebe1] whitespace-nowrap cursor-pointer disabled:cursor-not-allowed disabled:opacity-50"
               >
                 {copied ? (
@@ -1038,7 +1056,7 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
                 <button
                   type="button"
                   disabled
-                  title={missingDescription ? copy.descMissing : copy.emailDisabledHint}
+                  title={sendBlocked ? blockedReason : copy.emailDisabledHint}
                   className="inline-flex min-h-[42px] cursor-not-allowed items-center gap-1.5 rounded-full border border-[#e2e8dd] bg-[#f0ebe1]/60 px-3.5 text-xs font-medium text-[#7c8c7c] whitespace-nowrap"
                 >
                   <Mail className="h-3.5 w-3.5" aria-hidden="true" />
@@ -1048,7 +1066,7 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
 
               <a
                 href={whatsappShareUrl}
-                aria-disabled={missingDescription}
+                aria-disabled={sendBlocked}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex min-h-[42px] items-center gap-1.5 rounded-full border border-[#d6ddd0] bg-[#faf9f6] px-3.5 text-xs font-medium text-[#2c362c] transition-colors hover:bg-[#f0ebe1] whitespace-nowrap aria-disabled:cursor-not-allowed aria-disabled:opacity-50"
@@ -1059,9 +1077,9 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
             </div>
           </div>
 
-          {(missingDescription || isSampleText) && (
+          {sendBlocked && (
             <p role="status" className="no-print text-xs font-medium leading-relaxed text-[#8c4332]">
-              {missingDescription ? copy.descMissing : copy.sampleWarning}
+              {blockedReason}
             </p>
           )}
 
@@ -1078,7 +1096,7 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
           {generatedLetter && (
             <article
               lang={values.letterLanguage === 'en' ? 'en' : 'gu'}
-              className="printable-complaint-sheet rounded-xl border border-[#3a5a40]/16 bg-[#fffefb] p-7 shadow-[0_18px_48px_rgba(17,29,20,0.09),0_2px_6px_rgba(17,29,20,0.04)] sm:p-10"
+              className={`printable-complaint-sheet ${sendBlocked ? 'no-print ' : ''}rounded-xl border border-[#3a5a40]/16 bg-[#fffefb] p-7 shadow-[0_18px_48px_rgba(17,29,20,0.09),0_2px_6px_rgba(17,29,20,0.04)] sm:p-10`}
               data-testid="printable-letter-preview"
             >
               <div className="border-b-2 border-double border-[#243b28]/35 pb-4 text-xs text-[#4a5c4a]">
