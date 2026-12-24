@@ -3,7 +3,8 @@
  *   npm run sync:sheets -- path/to/export.csv [--dry-run]
  *   SHEET_CSV_URL="https://docs.google.com/spreadsheets/d/.../pub?output=csv" npm run sync:sheets
  * Columns: record_id, field, value, source_url, verified_by, verified_on
- * One bad row stops the whole run, so a half-applied sheet is never committed.
+ * verified_by is a volunteer code (e.g. PM-07), never a name: it is not logged, but the sheet is shared.
+ * Every value must be printed on its source page. One bad row stops the whole run.
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
@@ -53,7 +54,7 @@ export function parseCsv(text: string): SheetRow[] {
 /** Why a row cannot be applied, or null. */
 export function rowError(row: SheetRow, today = new Date().toISOString().slice(0, 10)): string | null {
   if (!(FIELDS as readonly string[]).includes(row.field)) return `unknown field "${row.field}"`;
-  if (!row.verified_by) return 'verified_by is empty';
+  if (!/^[A-Z]{1,4}-?\d{1,4}$/.test(row.verified_by)) return 'verified_by must be a volunteer code such as PM-07, not a name';
   if (!/^\d{4}-\d{2}-\d{2}$/.test(row.verified_on) || row.verified_on > today) return 'verified_on must be a past YYYY-MM-DD';
   let url: URL;
   try { url = new URL(row.source_url); } catch { return 'source_url is not a URL'; }
@@ -63,6 +64,76 @@ export function rowError(row: SheetRow, today = new Date().toISOString().slice(0
   if (row.field === 'address' && row.value.length < 10) return 'address is too short';
   if (row.field === 'verificationStatus' && !['verified', 'needs_review'].includes(row.value)) return 'status must be verified or needs_review';
   return null;
+}
+
+/** Whether an official page really prints a phone number, email or address. */
+export function printedOn(page: string, field: string, value: string): boolean {
+  const text = page
+    .replace(/<(script|style)[\s\S]*?<\/\1>|<!--[\s\S]*?-->/gi, ' ')
+    .replace(/<[^>]*>/g, ' ')
+    .replace(/&nbsp;|&#160;/g, ' ')
+    .replace(/&amp;/g, '&')
+    .toLowerCase();
+  const wanted = value.toLowerCase();
+  if (field === 'phones') {
+    // Whole numbers only: a shorter number must not match inside a longer one.
+    const digits = wanted.replace(/\D/g, '').split('').join('[ ()-]*');
+    return new RegExp(`(?<!\\d)${digits}(?!\\d)`).test(text);
+  }
+  if (field === 'emails') {
+    const plain = text.replace(/\s*[[({]\s*at\s*[\])}]\s*/g, '@').replace(/\s*[[({]\s*dot\s*[\])}]\s*/g, '.');
+    return (plain.match(/[a-z0-9._+-]+@[a-z0-9.-]+[a-z0-9]/g) ?? ([] as string[])).includes(wanted);
+  }
+  const squash = (s: string) => s.replace(/[\s,.]+/g, ' ').trim();
+  return squash(text).includes(squash(wanted));
+}
+
+/** Official pages only, no redirects, at most 5 MB. */
+async function fetchPage(url: string): Promise<string> {
+  const response = await fetch(url, { redirect: 'error', signal: AbortSignal.timeout(30_000) });
+  if (!response.ok || !response.body) throw new Error(`HTTP ${response.status}`);
+  const chunks: Uint8Array[] = [];
+  let size = 0;
+  for await (const chunk of response.body) {
+    size += chunk.length;
+    if (size > 5_000_000) throw new Error('page is larger than 5 MB');
+    chunks.push(chunk);
+  }
+  return Buffer.concat(chunks).toString('utf8');
+}
+
+/** Stops the run unless each row's value is on its source page. */
+export async function confirmSources(rows: SheetRow[], root: string, load = fetchPage): Promise<void> {
+  const data = join(root, 'public/data');
+  const meta = read(join(data, 'meta.json'));
+  const records = new Map<string, any>(
+    ['authorities-state.json', ...meta.districts.map((d: { dataFile: string }) => d.dataFile)]
+      .flatMap((f) => read(join(data, f)).authorities)
+      .map((a: { id: string }) => [a.id, a])
+  );
+  const pages = new Map<string, string>();
+  const problems: string[] = [];
+  for (const [i, row] of rows.entries()) {
+    const invalid = rowError(row) ?? (records.has(row.record_id) ? null : `no record "${row.record_id}"`);
+    if (invalid) { problems.push(`row ${i + 2}: ${invalid}`); continue; }
+    try {
+      if (!pages.has(row.source_url)) pages.set(row.source_url, await load(row.source_url));
+      const page = pages.get(row.source_url)!;
+      const record = records.get(row.record_id);
+      // A status row has no value of its own, so the page must show a contact the record already has.
+      const contacts: [string, string][] = [
+        ...record.phones.map((v: string): [string, string] => ['phones', v]),
+        ...record.emails.map((v: string): [string, string] => ['emails', v]),
+      ];
+      const found = row.field === 'verificationStatus'
+        ? row.value !== 'verified' || contacts.some(([field, value]) => printedOn(page, field, value))
+        : printedOn(page, row.field, row.value);
+      if (!found) problems.push(`row ${i + 2}: the source page does not print this ${row.field === 'verificationStatus' ? "record's contacts" : row.field}`);
+    } catch (error) {
+      problems.push(`row ${i + 2}: could not read the source page (${(error as Error).message})`);
+    }
+  }
+  if (problems.length) throw new Error(problems.join('\n'));
 }
 
 const read = (path: string) => JSON.parse(readFileSync(path, 'utf8'));
@@ -104,7 +175,7 @@ export function applyRows(rows: SheetRow[], root: string, dryRun = false): strin
     if (row.field === 'verificationStatus' && row.value === 'verified') delete record.verificationNote;
     record.lastVerifiedDate = row.verified_on;
     changed.add(file);
-    log.push(`${row.record_id} ${row.field} = ${row.value} (${row.verified_by}, ${row.source_url})`);
+    log.push(`${row.record_id} ${row.field} = ${row.value} (${row.source_url})`);
   }
 
   const all = [...loaded.values()].flatMap((c) => c.authorities);
@@ -135,7 +206,9 @@ async function main() {
     if (!response.ok) throw new Error(`Sheet download failed: HTTP ${response.status}`);
     text = await response.text();
   }
-  const log = applyRows(parseCsv(text), process.cwd(), args.includes('--dry-run'));
+  const rows = parseCsv(text);
+  await confirmSources(rows, process.cwd());
+  const log = applyRows(rows, process.cwd(), args.includes('--dry-run'));
   console.log(log.join('\n') || 'No rows to apply.');
 }
 

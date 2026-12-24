@@ -16,8 +16,8 @@ Use a Google Sheet owned by the NGO's own dedicated Google account, with exactly
 
 | record_id | field | value | source_url | verified_by | verified_on |
 |---|---|---|---|---|---|
-| pan-collector | phones | 02672-242800 | https://panchmahals.nic.in/about-district/whos-who/ | your name | 2026-12-25 |
-| pan-collector | verificationStatus | verified | https://panchmahals.nic.in/about-district/whos-who/ | your name | 2026-12-25 |
+| pan-collector | phones | 02672-242800 | https://panchmahals.nic.in/about-district/whos-who/ | PM-07 | 2026-12-25 |
+| pan-collector | verificationStatus | verified | https://panchmahals.nic.in/about-district/whos-who/ | PM-07 | 2026-12-25 |
 
 * `record_id` comes from the checklist. `field` is `phones`, `emails`, `address` or `verificationStatus`.
 * For `phones` and `emails`, the rows for one record **replace** its whole list, so include the values that stay.
@@ -33,3 +33,8 @@ Use a Google Sheet owned by the NGO's own dedicated Google account, with exactly
 5. Read the pull request line by line, then merge.
 
 Try it locally first: `npm run sync:sheets -- export.csv --dry-run`.
+
+**Before you sync**
+
+- `verified_by` is a volunteer code such as `PM-07`, never a name. Keep the code list outside the sheet, and give edit access only to trusted volunteers.
+- The sync opens each `source_url` and stops unless the page prints the value. Use the final address of the page (redirects are refused). PDF and image sources must be added by hand.
