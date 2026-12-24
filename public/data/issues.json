@@ -36,9 +36,9 @@
         }
       ],
       "anonymityAdvice": {
-        "en": "GPCB Regional Office and Head Office accept anonymous factual complaints with photo/location proof. Never trespass inside factory premises or confront security staff directly.",
-        "gu": "GPCB પ્રાદેશિક અને મુખ્ય કચેરી પુરાવા સાથેના અનામી લેખિત આવેદનો સ્વીકારે છે. ફેક્ટરીની અંદર પ્રવેશશો નહીં અને સુરક્ષાકર્મીઓ સાથે સીધો વિવાદ ટાળો.",
-        "hi": "GPCB क्षेत्रीय एवं मुख्यालय प्रमाण सहित अनाम शिकायत स्वीकार करते हैं। फ़ैक्ट्री परिसर में प्रवेश न करें और सीधे विवाद से बचें।"
+        "en": "GPCB Regional Office and Head Office accept anonymous factual complaints with photo/location proof. Never trespass inside factory premises or confront security staff directly. To stay anonymous, remove location (GPS) data from photos taken at home before attaching them.",
+        "gu": "GPCB પ્રાદેશિક અને મુખ્ય કચેરી પુરાવા સાથેના અનામી લેખિત આવેદનો સ્વીકારે છે. ફેક્ટરીની અંદર પ્રવેશશો નહીં અને સુરક્ષાકર્મીઓ સાથે સીધો વિવાદ ટાળો. નામ છુપાવવું હોય તો ઘરે પાડેલા ફોટામાંથી લોકેશન (GPS) માહિતી કાઢી નાખીને જોડો.",
+        "hi": "GPCB क्षेत्रीय एवं मुख्यालय प्रमाण सहित अनाम शिकायत स्वीकार करते हैं। फ़ैक्ट्री परिसर में प्रवेश न करें और सीधे विवाद से बचें। गुमनाम रहना हो तो घर पर ली गई तस्वीरों से लोकेशन (GPS) जानकारी हटाकर ही जोड़ें।"
       },
       "tiers": [
         {
@@ -111,7 +111,12 @@
           }
         }
       ],
-      "helplines": []
+      "helplines": [],
+      "actsGu": [
+        "પાણી (પ્રદૂષણ નિવારણ અને નિયંત્રણ) અધિનિયમ, ૧૯૭૪, કલમ ૩૩A",
+        "હવા (પ્રદૂષણ નિવારણ અને નિયંત્રણ) અધિનિયમ, ૧૯૮૧, કલમ ૩૧A",
+        "પર્યાવરણ (સંરક્ષણ) અધિનિયમ, ૧૯૮૬, કલમ ૧૯ (૬૦ દિવસની નોટિસ)"
+      ]
     },
     {
       "id": "water-body-damage",
@@ -149,9 +154,9 @@
         }
       ],
       "anonymityAdvice": {
-        "en": "Pollution reports to GPCB may be filed anonymously. Formal land-encroachment removal applications under GLRC work strongest when signed by multiple villagers or the Gram Sabha.",
-        "gu": "પ્રદૂષણની ફરિયાદ GPCBને અનામી મોકલી શકાય છે. તળાવ દબાણ હટાવવાની GLRC અરજી ગ્રામસભા કે અનેક ગ્રામજનોની સહીથી વધુ મજબૂત બને છે.",
-        "hi": "प्रदूषण शिकायत GPCB को अनाम भेजी जा सकती है। तालाब अतिक्रमण हटाने का आवेदन ग्राम सभा या अनेक ग्रामीणों के हस्ताक्षर से अधिक प्रभावी होता है।"
+        "en": "Pollution reports to GPCB may be filed anonymously. Formal land-encroachment removal applications under GLRC work strongest when signed by multiple villagers or the Gram Sabha. To stay anonymous, remove location (GPS) data from photos taken at home before attaching them.",
+        "gu": "પ્રદૂષણની ફરિયાદ GPCBને અનામી મોકલી શકાય છે. તળાવ દબાણ હટાવવાની GLRC અરજી ગ્રામસભા કે અનેક ગ્રામજનોની સહીથી વધુ મજબૂત બને છે. નામ છુપાવવું હોય તો ઘરે પાડેલા ફોટામાંથી લોકેશન (GPS) માહિતી કાઢી નાખીને જોડો.",
+        "hi": "प्रदूषण शिकायत GPCB को अनाम भेजी जा सकती है। तालाब अतिक्रमण हटाने का आवेदन ग्राम सभा या अनेक ग्रामीणों के हस्ताक्षर से अधिक प्रभावी होता है। गुमनाम रहना हो तो घर पर ली गई तस्वीरों से लोकेशन (GPS) जानकारी हटाकर ही जोड़ें।"
       },
       "tiers": [
         {
@@ -225,7 +230,12 @@
           }
         }
       ],
-      "helplines": []
+      "helplines": [],
+      "actsGu": [
+        "પાણી (પ્રદૂષણ નિવારણ અને નિયંત્રણ) અધિનિયમ, ૧૯૭૪, કલમ ૨૪",
+        "ગુજરાત જમીન મહેસૂલ સંહિતા, ૧૮૭૯, કલમ ૬૧ અને ૨૦૨",
+        "ગુજરાત પંચાયત અધિનિયમ, કલમ ૧૦૫"
+      ]
     },
     {
       "id": "noise-pollution",
@@ -263,9 +273,9 @@
         }
       ],
       "anonymityAdvice": {
-        "en": "Dial 112 allows immediate distress calls without revealing your name to the event organizer. Ask the control room only for the call incident number.",
-        "gu": "ડાયલ 112 દ્વારા તમારું નામ જાહેર કર્યા વગર તાત્કાલિક મદદ મેળવી શકાય છે. કંટ્રોલ રૂમમાંથી ફરિયાદ નંબર અચૂક નોંધી લો.",
-        "hi": "डायल 112 पर आयोजक को आपकी पहचान बताए बिना तत्काल सहायता मिल सकती है। केवल घटना संख्या नोट कर लें।"
+        "en": "Dial 112 works for a live disturbance, but the control room may record your number. Ask only for the call incident number and do not confront the organiser. Only GPCB offices and Paryavaran Mitra are listed here as accepting a complaint without your name. To stay anonymous, remove location (GPS) data from photos taken at home before attaching them.",
+        "gu": "ચાલુ ઘોંઘાટ માટે 112 પર ફોન કરો, પરંતુ કંટ્રોલ રૂમ તમારો નંબર નોંધી શકે છે. માત્ર કૉલ ઇન્સિડન્ટ નંબર માંગો અને આયોજક સાથે ઝઘડો ન કરો. નામ વગરની ફરિયાદ સ્વીકારનાર તરીકે અહીં માત્ર GPCB કચેરીઓ અને પર્યાવરણ મિત્ર દર્શાવેલ છે. નામ છુપાવવું હોય તો ઘરે પાડેલા ફોટામાંથી લોકેશન (GPS) માહિતી કાઢી નાખીને જોડો.",
+        "hi": "चालू शोर के लिए 112 पर कॉल करें, पर कंट्रोल रूम आपका नंबर दर्ज कर सकता है। केवल कॉल इंसिडेंट नंबर माँगें और आयोजक से न उलझें। बिना नाम की शिकायत लेने वालों में यहाँ केवल GPCB कार्यालय और पर्यावरण मित्र सूचीबद्ध हैं। गुमनाम रहना हो तो घर पर ली गई तस्वीरों से लोकेशन (GPS) जानकारी हटाकर ही जोड़ें।"
       },
       "tiers": [
         {
@@ -337,7 +347,12 @@
           }
         }
       ],
-      "helplines": []
+      "helplines": [],
+      "actsGu": [
+        "ધ્વનિ પ્રદૂષણ નિયમો, ૨૦૦૦ (રાત્રે ૧૦ થી સવારે ૬ પ્રતિબંધ)",
+        "૧૦૦ મીટર શાંત વિસ્તારનો નિયમ",
+        "ગુજરાત પોલીસ અધિનિયમ, કલમ ૩૬"
+      ]
     },
     {
       "id": "tree-forest-wildlife",
@@ -375,9 +390,9 @@
         }
       ],
       "anonymityAdvice": {
-        "en": "Gujarat Forest Helpline 1926 and WhatsApp +91 8320002000 accept confidential tips on illegal felling and poaching. Keep a safe distance from wildlife and timber gangs.",
-        "gu": "ગુજરાત વન હેલ્પલાઇન 1926 અને વોટ્સએપ +91 8320002000 પર ગુપ્ત માહિતી આપી શકાય છે. વન્યજીવ અને ગેરકાયદે કટાઈ કરનારાઓથી સુરક્ષિત અંતર જાળવો.",
-        "hi": "गुजरात वन हेल्पलाइन 1926 एवं व्हाट्सएप +91 8320002000 पर गोपनीय सूचना दी जा सकती है। वन्यजीवों से सुरक्षित दूरी रखें।"
+        "en": "Forest helpline 1926 and WhatsApp +91 8320002000 may record your number. Keep a safe distance from wildlife and timber gangs. To complain without your name, ask Paryavaran Mitra for guidance. To stay anonymous, remove location (GPS) data from photos taken at home before attaching them.",
+        "gu": "વન હેલ્પલાઇન 1926 અને વોટ્સએપ +91 8320002000 તમારો નંબર નોંધી શકે છે. વન્ય પ્રાણીઓ અને લાકડાચોરોથી સલામત અંતર રાખો. નામ વગર ફરિયાદ કરવી હોય તો પર્યાવરણ મિત્રનું માર્ગદર્શન લો. નામ છુપાવવું હોય તો ઘરે પાડેલા ફોટામાંથી લોકેશન (GPS) માહિતી કાઢી નાખીને જોડો.",
+        "hi": "वन हेल्पलाइन 1926 और व्हाट्सएप +91 8320002000 आपका नंबर दर्ज कर सकते हैं। वन्यजीवों और लकड़ी तस्करों से सुरक्षित दूरी रखें। बिना नाम शिकायत करनी हो तो पर्यावरण मित्र से मार्गदर्शन लें। गुमनाम रहना हो तो घर पर ली गई तस्वीरों से लोकेशन (GPS) जानकारी हटाकर ही जोड़ें।"
       },
       "tiers": [
         {
@@ -452,6 +467,11 @@
       ],
       "helplines": [
         "1926"
+      ],
+      "actsGu": [
+        "સૌરાષ્ટ્ર વૃક્ષ છેદન અધિનિયમ, ૧૯૫૧",
+        "પર્યાવરણ (સંરક્ષણ) અધિનિયમ, ૧૯૮૬",
+        "વન્યજીવ (સંરક્ષણ) અધિનિયમ, ૧૯૭૨"
       ]
     },
     {
@@ -489,9 +509,9 @@
         }
       ],
       "anonymityAdvice": {
-        "en": "Urban AMC 155303 allows low-friction tracking by phone. Rural work-order delays can be politely audited via Gram Sabha minutes or a simple Gujarat ₹20 / Central ₹10 RTI application under S.7(1).",
-        "gu": "શહેરી AMC 155303 પર સીધી ફરિયાદ નોંધાય છે. ગ્રામ્ય વિકાસ કામોમાં વિલંબ અંગે ગ્રામસભામાં પ્રશ્ન પૂછી શકાય અથવા Gujarat ₹20 / Central ₹10ની સાદી RTI કરી શકાય.",
-        "hi": "शहरी AMC 155303 पर सीधी शिकायत दर्ज होती है। ग्रामीण कार्यों में देरी पर ग्राम सभा या Gujarat ₹20 / Central ₹10 के सरल RTI आवेदन का उपयोग करें।"
+        "en": "Urban AMC 155303 allows low-friction tracking by phone. Rural work-order delays can be politely audited via Gram Sabha minutes or a simple Gujarat ₹20 / Central ₹10 RTI application under S.7(1). To stay anonymous, remove location (GPS) data from photos taken at home before attaching them.",
+        "gu": "શહેરી AMC 155303 પર સીધી ફરિયાદ નોંધાય છે. ગ્રામ્ય વિકાસ કામોમાં વિલંબ અંગે ગ્રામસભામાં પ્રશ્ન પૂછી શકાય અથવા Gujarat ₹20 / Central ₹10ની સાદી RTI કરી શકાય. નામ છુપાવવું હોય તો ઘરે પાડેલા ફોટામાંથી લોકેશન (GPS) માહિતી કાઢી નાખીને જોડો.",
+        "hi": "शहरी AMC 155303 पर सीधी शिकायत दर्ज होती है। ग्रामीण कार्यों में देरी पर ग्राम सभा या Gujarat ₹20 / Central ₹10 के सरल RTI आवेदन का उपयोग करें। गुमनाम रहना हो तो घर पर ली गई तस्वीरों से लोकेशन (GPS) जानकारी हटाकर ही जोड़ें।"
       },
       "tiers": [
         {
@@ -568,6 +588,10 @@
       "relatedGuideIds": [
         "rti-gujarat",
         "rti-central"
+      ],
+      "actsGu": [
+        "ગુજરાત પંચાયત અધિનિયમ, ૧૯૯૩, અનુસૂચિ ૧",
+        "માહિતી અધિકાર અધિનિયમ, ૨૦૦૫, કલમ ૭(૧) (૩૦ દિવસમાં જવાબ)"
       ]
     },
     {
@@ -605,9 +629,9 @@
         }
       ],
       "anonymityAdvice": {
-        "en": "Land-encroachment disputes can be sensitive at the village level. File collectively through multiple families or request guidance from Paryavaran Mitra before submitting individual names.",
-        "gu": "જમીન દબાણના પ્રશ્નો ગામ સ્તરે સંવેદનશીલ હોઈ શકે છે. વ્યક્તિગત નામ આપવાને બદલે સામૂહિક અરજી કરો અથવા પહેલા પર્યાવરણ મિત્રનું માર્ગદર્શન લો.",
-        "hi": "भूमि अतिक्रमण मामले स्थानीय स्तर पर संवेदनशील हो सकते हैं। सामूहिक आवेदन करें या पहले पर्यावरण मित्र से मार्गदर्शन लें।"
+        "en": "Land-encroachment disputes can be sensitive at the village level. File collectively through multiple families or request guidance from Paryavaran Mitra before submitting individual names. To stay anonymous, remove location (GPS) data from photos taken at home before attaching them.",
+        "gu": "જમીન દબાણના પ્રશ્નો ગામ સ્તરે સંવેદનશીલ હોઈ શકે છે. વ્યક્તિગત નામ આપવાને બદલે સામૂહિક અરજી કરો અથવા પહેલા પર્યાવરણ મિત્રનું માર્ગદર્શન લો. નામ છુપાવવું હોય તો ઘરે પાડેલા ફોટામાંથી લોકેશન (GPS) માહિતી કાઢી નાખીને જોડો.",
+        "hi": "भूमि अतिक्रमण मामले स्थानीय स्तर पर संवेदनशील हो सकते हैं। सामूहिक आवेदन करें या पहले पर्यावरण मित्र से मार्गदर्शन लें। गुमनाम रहना हो तो घर पर ली गई तस्वीरों से लोकेशन (GPS) जानकारी हटाकर ही जोड़ें।"
       },
       "tiers": [
         {
@@ -679,6 +703,10 @@
       "helplines": [],
       "relatedGuideIds": [
         "rti-gujarat"
+      ],
+      "actsGu": [
+        "પંચાયત અધિનિયમ, કલમ ૧૦૫(૮) (૯૦ દિવસ પછી TDO સ્વયં પગલાં)",
+        "ગુજરાત જમીન મહેસૂલ સંહિતા, ૧૮૭૯, કલમ ૬૧ અને ૨૦૨"
       ]
     },
     {
@@ -695,7 +723,7 @@
         "hi": "आवासीय क्षेत्रों, सड़कों या खुले प्लॉट में कचरा, टायर अथवा प्लास्टिक जलाना।"
       },
       "acts": [
-        "SWM Rules 2016",
+        "SWM Rules 2026",
         "NGT Open-Burning Ban (₹5,000 / ₹25,000 fines)",
         "Single-Use Plastic Ban 2022"
       ],
@@ -717,9 +745,9 @@
         }
       ],
       "anonymityAdvice": {
-        "en": "GPCB accepts waste-burning complaints without your name; civic helplines like AMC 155303 may record your number. Call 112 if flames threaten nearby homes or power lines.",
-        "gu": "GPCB નામ વગર કચરો સળગાવવાની ફરિયાદ સ્વીકારે છે; AMC 155303 જેવી હેલ્પલાઇન તમારો નંબર નોંધી શકે છે. આગ ઘર કે વીજલાઇન નજીક હોય તો 112 પર ફોન કરો.",
-        "hi": "GPCB बिना नाम के कचरा जलाने की शिकायत लेता है; AMC 155303 जैसी हेल्पलाइन आपका नंबर दर्ज कर सकती है। यदि आग घरों या बिजली लाइनों के पास हो तो 112 डायल करें।"
+        "en": "GPCB accepts waste-burning complaints without your name; civic helplines like AMC 155303 may record your number. Call 112 if flames threaten nearby homes or power lines. To stay anonymous, remove location (GPS) data from photos taken at home before attaching them.",
+        "gu": "GPCB નામ વગર કચરો સળગાવવાની ફરિયાદ સ્વીકારે છે; AMC 155303 જેવી હેલ્પલાઇન તમારો નંબર નોંધી શકે છે. આગ ઘર કે વીજલાઇન નજીક હોય તો 112 પર ફોન કરો. નામ છુપાવવું હોય તો ઘરે પાડેલા ફોટામાંથી લોકેશન (GPS) માહિતી કાઢી નાખીને જોડો.",
+        "hi": "GPCB बिना नाम के कचरा जलाने की शिकायत लेता है; AMC 155303 जैसी हेल्पलाइन आपका नंबर दर्ज कर सकती है। यदि आग घरों या बिजली लाइनों के पास हो तो 112 डायल करें। गुमनाम रहना हो तो घर पर ली गई तस्वीरों से लोकेशन (GPS) जानकारी हटाकर ही जोड़ें।"
       },
       "tiers": [
         {
@@ -792,7 +820,12 @@
           }
         }
       ],
-      "helplines": []
+      "helplines": [],
+      "actsGu": [
+        "ઘન કચરા વ્યવસ્થાપન નિયમો, ૨૦૨૬",
+        "ખુલ્લામાં કચરો બાળવા પર NGT પ્રતિબંધ (₹૫,૦૦૦ / ₹૨૫,૦૦૦ દંડ)",
+        "સિંગલ-યુઝ પ્લાસ્ટિક પ્રતિબંધ, ૨૦૨૨"
+      ]
     }
   ]
 }

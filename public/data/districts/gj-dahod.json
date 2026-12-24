@@ -129,9 +129,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Dahod",
+        "gu": "જિલ્લા કલેક્ટર, દાહોદ",
         "en": "District Collector, Dahod",
-        "hi": "ज़िला कलेक्टर, Dahod"
+        "hi": "ज़िला कलेक्टर, दाहोद"
       },
       "officeName": "Dahod Collector Office",
       "districtId": "gj-dahod",
@@ -153,9 +153,9 @@
       "level": "district",
       "department": "ddo",
       "designation": {
-        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Dahod",
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), દાહોદ",
         "en": "District Development Officer (DDO), Dahod",
-        "hi": "ज़िला विकास अधिकारी (DDO), Dahod"
+        "hi": "ज़िला विकास अधिकारी (DDO), दाहोद"
       },
       "officeName": "Dahod District Panchayat",
       "districtId": "gj-dahod",
@@ -177,9 +177,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Devgadh Baria",
+        "gu": "મામલતદાર, દેવગઢ બારિયા",
         "en": "Mamlatdar, Devgadh Baria",
-        "hi": "मामलतदार, Devgadh Baria"
+        "hi": "मामलतदार, देवगढ बारिया"
       },
       "officeName": "Mamlatdar Office, Devgadh Baria",
       "districtId": "gj-dahod",
@@ -201,9 +201,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Dhanpur",
+        "gu": "મામલતદાર, ધાનપુર",
         "en": "Mamlatdar, Dhanpur",
-        "hi": "मामलतदार, Dhanpur"
+        "hi": "मामलतदार, धानपुर"
       },
       "officeName": "Mamlatdar Office, Dhanpur",
       "districtId": "gj-dahod",
@@ -225,9 +225,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Fatepura",
+        "gu": "મામલતદાર, ફતેપુરા",
         "en": "Mamlatdar, Fatepura",
-        "hi": "मामलतदार, Fatepura"
+        "hi": "मामलतदार, फतेपुरा"
       },
       "officeName": "Mamlatdar Office, Fatepura",
       "districtId": "gj-dahod",
@@ -249,9 +249,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Garbada",
+        "gu": "મામલતદાર, ગરબાડા",
         "en": "Mamlatdar, Garbada",
-        "hi": "मामलतदार, Garbada"
+        "hi": "मामलतदार, गरबाडा"
       },
       "officeName": "Mamlatdar Office, Garbada",
       "districtId": "gj-dahod",
@@ -273,9 +273,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Jhalod",
+        "gu": "મામલતદાર, ઝાલોદ",
         "en": "Mamlatdar, Jhalod",
-        "hi": "मामलतदार, Jhalod"
+        "hi": "मामलतदार, झालोद"
       },
       "officeName": "Mamlatdar Office, Jhalod",
       "districtId": "gj-dahod",
@@ -297,9 +297,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Limkheda",
+        "gu": "મામલતદાર, લીમખેડા",
         "en": "Mamlatdar, Limkheda",
-        "hi": "मामलतदार, Limkheda"
+        "hi": "मामलतदार, लीमखेडा"
       },
       "officeName": "Mamlatdar Office, Limkheda",
       "districtId": "gj-dahod",
@@ -320,9 +320,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Sanjeli",
+        "gu": "મામલતદાર, સંજેલી",
         "en": "Mamlatdar, Sanjeli",
-        "hi": "मामलतदार, Sanjeli"
+        "hi": "मामलतदार, संजेली"
       },
       "officeName": "Mamlatdar Office, Sanjeli",
       "districtId": "gj-dahod",
@@ -344,9 +344,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Singvad",
+        "gu": "મામલતદાર, સિંગવડ",
         "en": "Mamlatdar, Singvad",
-        "hi": "मामलतदार, Singvad"
+        "hi": "मामलतदार, सिंगवड"
       },
       "officeName": "Mamlatdar Office, Singvad",
       "districtId": "gj-dahod",
@@ -367,9 +367,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Sukhsar",
+        "gu": "મામલતદાર, સુખસર",
         "en": "Mamlatdar, Sukhsar",
-        "hi": "मामलतदार, Sukhsar"
+        "hi": "मामलतदार, सुखसर"
       },
       "officeName": "Mamlatdar Office, Sukhsar",
       "districtId": "gj-dahod",
@@ -389,9 +389,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Jhalod",
+        "gu": "પ્રાંત અધિકારી અને SDM, ઝાલોદ",
         "en": "Prant Officer & SDM, Jhalod",
-        "hi": "प्रांत अधिकारी एवं SDM, Jhalod"
+        "hi": "प्रांत अधिकारी एवं SDM, झालोद"
       },
       "officeName": "Prant Office, Jhalod",
       "districtId": "gj-dahod",
@@ -413,9 +413,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Limkheda",
+        "gu": "પ્રાંત અધિકારી અને SDM, લીમખેડા",
         "en": "Prant Officer & SDM, Limkheda",
-        "hi": "प्रांत अधिकारी एवं SDM, Limkheda"
+        "hi": "प्रांत अधिकारी एवं SDM, लीमखेडा"
       },
       "officeName": "Prant Office, Limkheda",
       "districtId": "gj-dahod",
@@ -437,9 +437,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Dahod",
+        "gu": "પ્રાંત અધિકારી અને SDM, દાહોદ",
         "en": "Prant Officer & SDM, Dahod",
-        "hi": "प्रांत अधिकारी एवं SDM, Dahod"
+        "hi": "प्रांत अधिकारी एवं SDM, दाहोद"
       },
       "officeName": "Prant Office, Dahod",
       "districtId": "gj-dahod",
@@ -461,9 +461,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Devgadh Baria",
+        "gu": "પ્રાંત અધિકારી અને SDM, દેવગઢ બારિયા",
         "en": "Prant Officer & SDM, Devgadh Baria",
-        "hi": "प्रांत अधिकारी एवं SDM, Devgadh Baria"
+        "hi": "प्रांत अधिकारी एवं SDM, देवगढ बारिया"
       },
       "officeName": "Prant Office, Devgadh Baria",
       "districtId": "gj-dahod",
@@ -485,9 +485,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Dahod",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), દાહોદ",
         "en": "Taluka Development Officer (TDO), Dahod",
-        "hi": "तालुका विकास अधिकारी (TDO), Dahod"
+        "hi": "तालुका विकास अधिकारी (TDO), दाहोद"
       },
       "officeName": "Taluka Panchayat, Dahod",
       "districtId": "gj-dahod",
@@ -510,9 +510,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Devgadh Baria",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), દેવગઢ બારિયા",
         "en": "Taluka Development Officer (TDO), Devgadh Baria",
-        "hi": "तालुका विकास अधिकारी (TDO), Devgadh Baria"
+        "hi": "तालुका विकास अधिकारी (TDO), देवगढ बारिया"
       },
       "officeName": "Taluka Panchayat, Devgadh Baria",
       "districtId": "gj-dahod",
@@ -535,9 +535,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Dhanpur",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ધાનપુર",
         "en": "Taluka Development Officer (TDO), Dhanpur",
-        "hi": "तालुका विकास अधिकारी (TDO), Dhanpur"
+        "hi": "तालुका विकास अधिकारी (TDO), धानपुर"
       },
       "officeName": "Taluka Panchayat, Dhanpur",
       "districtId": "gj-dahod",
@@ -560,9 +560,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Fatepura",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ફતેપુરા",
         "en": "Taluka Development Officer (TDO), Fatepura",
-        "hi": "तालुका विकास अधिकारी (TDO), Fatepura"
+        "hi": "तालुका विकास अधिकारी (TDO), फतेपुरा"
       },
       "officeName": "Taluka Panchayat, Fatepura",
       "districtId": "gj-dahod",
@@ -585,9 +585,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Garbada",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ગરબાડા",
         "en": "Taluka Development Officer (TDO), Garbada",
-        "hi": "तालुका विकास अधिकारी (TDO), Garbada"
+        "hi": "तालुका विकास अधिकारी (TDO), गरबाडा"
       },
       "officeName": "Taluka Panchayat, Garbada",
       "districtId": "gj-dahod",
@@ -608,9 +608,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Jhalod",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ઝાલોદ",
         "en": "Taluka Development Officer (TDO), Jhalod",
-        "hi": "तालुका विकास अधिकारी (TDO), Jhalod"
+        "hi": "तालुका विकास अधिकारी (TDO), झालोद"
       },
       "officeName": "Taluka Panchayat, Jhalod",
       "districtId": "gj-dahod",
@@ -634,9 +634,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Limkheda",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), લીમખેડા",
         "en": "Taluka Development Officer (TDO), Limkheda",
-        "hi": "तालुका विकास अधिकारी (TDO), Limkheda"
+        "hi": "तालुका विकास अधिकारी (TDO), लीमखेडा"
       },
       "officeName": "Taluka Panchayat, Limkheda",
       "districtId": "gj-dahod",
@@ -659,9 +659,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Sanjeli",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), સંજેલી",
         "en": "Taluka Development Officer (TDO), Sanjeli",
-        "hi": "तालुका विकास अधिकारी (TDO), Sanjeli"
+        "hi": "तालुका विकास अधिकारी (TDO), संजेली"
       },
       "officeName": "Taluka Panchayat, Sanjeli",
       "districtId": "gj-dahod",
@@ -684,9 +684,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Singvad",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), સિંગવડ",
         "en": "Taluka Development Officer (TDO), Singvad",
-        "hi": "तालुका विकास अधिकारी (TDO), Singvad"
+        "hi": "तालुका विकास अधिकारी (TDO), सिंगवड"
       },
       "officeName": "Taluka Panchayat, Singvad",
       "districtId": "gj-dahod",

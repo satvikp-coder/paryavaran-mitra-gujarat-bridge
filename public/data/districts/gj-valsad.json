@@ -117,9 +117,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Valsad",
+        "gu": "જિલ્લા કલેક્ટર, વલસાડ",
         "en": "District Collector, Valsad",
-        "hi": "ज़िला कलेक्टर, Valsad"
+        "hi": "ज़िला कलेक्टर, वलसाड"
       },
       "officeName": "Valsad Collector Office",
       "districtId": "gj-valsad",
@@ -141,9 +141,9 @@
       "level": "district",
       "department": "ddo",
       "designation": {
-        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Valsad",
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), વલસાડ",
         "en": "District Development Officer (DDO), Valsad",
-        "hi": "ज़िला विकास अधिकारी (DDO), Valsad"
+        "hi": "ज़िला विकास अधिकारी (DDO), वलसाड"
       },
       "officeName": "Valsad District Panchayat",
       "districtId": "gj-valsad",
@@ -164,9 +164,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Valsad City",
+        "gu": "મામલતદાર, વલસાડ શહેર",
         "en": "Mamlatdar, Valsad City",
-        "hi": "मामलतदार, Valsad City"
+        "hi": "मामलतदार, वलसाड शहेर"
       },
       "officeName": "Mamlatdar Office, Valsad City",
       "districtId": "gj-valsad",
@@ -178,18 +178,18 @@
       "address": null,
       "acceptsAnonymous": false,
       "lastVerifiedDate": "2026-12-24",
-      "verificationStatus": "verified",
+      "verificationStatus": "needs_review",
       "sourceRef": "https://valsad.nic.in/about-district/whos-who/",
-      "verificationNote": "A phone number is left out: the source lists it for more than one taluka."
+      "verificationNote": "The source lists one mailbox for two talukas; confirm by phone before relying on it."
     },
     {
       "id": "val-mam-valsad",
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Valsad",
+        "gu": "મામલતદાર, વલસાડ",
         "en": "Mamlatdar, Valsad",
-        "hi": "मामलतदार, Valsad"
+        "hi": "मामलतदार, वलसाड"
       },
       "officeName": "Mamlatdar Office, Valsad",
       "districtId": "gj-valsad",
@@ -201,18 +201,18 @@
       "address": null,
       "acceptsAnonymous": false,
       "lastVerifiedDate": "2026-12-24",
-      "verificationStatus": "verified",
+      "verificationStatus": "needs_review",
       "sourceRef": "https://valsad.nic.in/about-district/whos-who/",
-      "verificationNote": "A phone number is left out: the source lists it for more than one taluka."
+      "verificationNote": "The source lists one mailbox for two talukas; confirm by phone before relying on it."
     },
     {
       "id": "val-mam-vapi-city",
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Vapi City",
+        "gu": "મામલતદાર, વાપી શહેર",
         "en": "Mamlatdar, Vapi City",
-        "hi": "मामलतदार, Vapi City"
+        "hi": "मामलतदार, वापी शहेर"
       },
       "officeName": "Mamlatdar Office, Vapi City",
       "districtId": "gj-valsad",
@@ -233,9 +233,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Pardi",
+        "gu": "મામલતદાર, પારડી",
         "en": "Mamlatdar, Pardi",
-        "hi": "मामलतदार, Pardi"
+        "hi": "मामलतदार, पारडी"
       },
       "officeName": "Mamlatdar Office, Pardi",
       "districtId": "gj-valsad",
@@ -257,9 +257,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Umbergaon",
+        "gu": "મામલતદાર, ઉમરગામ",
         "en": "Mamlatdar, Umbergaon",
-        "hi": "मामलतदार, Umbergaon"
+        "hi": "मामलतदार, उमरगाम"
       },
       "officeName": "Mamlatdar Office, Umbergaon",
       "districtId": "gj-valsad",
@@ -281,9 +281,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Dharampur",
+        "gu": "મામલતદાર, ધરમપુર",
         "en": "Mamlatdar, Dharampur",
-        "hi": "मामलतदार, Dharampur"
+        "hi": "मामलतदार, धरमपुर"
       },
       "officeName": "Mamlatdar Office, Dharampur",
       "districtId": "gj-valsad",
@@ -305,9 +305,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Kaprada",
+        "gu": "મામલતદાર, કપરાડા",
         "en": "Mamlatdar, Kaprada",
-        "hi": "मामलतदार, Kaprada"
+        "hi": "मामलतदार, कपराडा"
       },
       "officeName": "Mamlatdar Office, Kaprada",
       "districtId": "gj-valsad",
@@ -329,9 +329,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Nanapondha",
+        "gu": "મામલતદાર, નાનાપોંઢા",
         "en": "Mamlatdar, Nanapondha",
-        "hi": "मामलतदार, Nanapondha"
+        "hi": "मामलतदार, नानापोंढा"
       },
       "officeName": "Mamlatdar Office, Nanapondha",
       "districtId": "gj-valsad",
@@ -351,9 +351,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Valsad",
+        "gu": "પ્રાંત અધિકારી અને SDM, વલસાડ",
         "en": "Prant Officer & SDM, Valsad",
-        "hi": "प्रांत अधिकारी एवं SDM, Valsad"
+        "hi": "प्रांत अधिकारी एवं SDM, वलसाड"
       },
       "officeName": "Prant Office, Valsad",
       "districtId": "gj-valsad",
@@ -375,9 +375,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Dharampur",
+        "gu": "પ્રાંત અધિકારી અને SDM, ધરમપુર",
         "en": "Prant Officer & SDM, Dharampur",
-        "hi": "प्रांत अधिकारी एवं SDM, Dharampur"
+        "hi": "प्रांत अधिकारी एवं SDM, धरमपुर"
       },
       "officeName": "Prant Office, Dharampur",
       "districtId": "gj-valsad",
@@ -399,9 +399,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Pardi",
+        "gu": "પ્રાંત અધિકારી અને SDM, પારડી",
         "en": "Prant Officer & SDM, Pardi",
-        "hi": "प्रांत अधिकारी एवं SDM, Pardi"
+        "hi": "प्रांत अधिकारी एवं SDM, पारडी"
       },
       "officeName": "Prant Office, Pardi",
       "districtId": "gj-valsad",
@@ -422,9 +422,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Valsad",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), વલસાડ",
         "en": "Taluka Development Officer (TDO), Valsad",
-        "hi": "तालुका विकास अधिकारी (TDO), Valsad"
+        "hi": "तालुका विकास अधिकारी (TDO), वलसाड"
       },
       "officeName": "Taluka Panchayat, Valsad",
       "districtId": "gj-valsad",
@@ -444,9 +444,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Vapi",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), વાપી",
         "en": "Taluka Development Officer (TDO), Vapi",
-        "hi": "तालुका विकास अधिकारी (TDO), Vapi"
+        "hi": "तालुका विकास अधिकारी (TDO), वापी"
       },
       "officeName": "Taluka Panchayat, Vapi",
       "districtId": "gj-valsad",
@@ -470,9 +470,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Pardi",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), પારડી",
         "en": "Taluka Development Officer (TDO), Pardi",
-        "hi": "तालुका विकास अधिकारी (TDO), Pardi"
+        "hi": "तालुका विकास अधिकारी (TDO), पारडी"
       },
       "officeName": "Taluka Panchayat, Pardi",
       "districtId": "gj-valsad",
@@ -493,9 +493,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Umbergaon",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ઉમરગામ",
         "en": "Taluka Development Officer (TDO), Umbergaon",
-        "hi": "तालुका विकास अधिकारी (TDO), Umbergaon"
+        "hi": "तालुका विकास अधिकारी (TDO), उमरगाम"
       },
       "officeName": "Taluka Panchayat, Umbergaon",
       "districtId": "gj-valsad",
@@ -516,9 +516,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Dharampur",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ધરમપુર",
         "en": "Taluka Development Officer (TDO), Dharampur",
-        "hi": "तालुका विकास अधिकारी (TDO), Dharampur"
+        "hi": "तालुका विकास अधिकारी (TDO), धरमपुर"
       },
       "officeName": "Taluka Panchayat, Dharampur",
       "districtId": "gj-valsad",
@@ -539,9 +539,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Kaprada",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), કપરાડા",
         "en": "Taluka Development Officer (TDO), Kaprada",
-        "hi": "तालुका विकास अधिकारी (TDO), Kaprada"
+        "hi": "तालुका विकास अधिकारी (TDO), कपराडा"
       },
       "officeName": "Taluka Panchayat, Kaprada",
       "districtId": "gj-valsad",

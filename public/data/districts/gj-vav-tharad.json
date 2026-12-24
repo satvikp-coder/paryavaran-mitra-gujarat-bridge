@@ -4064,9 +4064,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Vav-Tharad",
+        "gu": "જિલ્લા કલેક્ટર, વાવ-થરાદ",
         "en": "District Collector, Vav-Tharad",
-        "hi": "ज़िला कलेक्टर, Vav-Tharad"
+        "hi": "ज़िला कलेक्टर, वाव-थराद"
       },
       "officeName": "Vav-Tharad Collector Office",
       "districtId": "gj-vav-tharad",
@@ -4088,9 +4088,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Vav",
+        "gu": "મામલતદાર, વાવ",
         "en": "Mamlatdar, Vav",
-        "hi": "मामलतदार, Vav"
+        "hi": "मामलतदार, वाव"
       },
       "officeName": "Mamlatdar Office, Vav",
       "districtId": "gj-vav-tharad",
@@ -4104,17 +4104,18 @@
       "address": null,
       "acceptsAnonymous": false,
       "lastVerifiedDate": "2026-12-24",
-      "verificationStatus": "verified",
-      "sourceRef": "https://vavtharad.nic.in/about-district/whos-who/"
+      "verificationStatus": "needs_review",
+      "sourceRef": "https://vavtharad.nic.in/about-district/whos-who/",
+      "verificationNote": "The source lists one mailbox for two talukas; confirm by phone before relying on it."
     },
     {
       "id": "vav-mam-suigam",
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Suigam",
+        "gu": "મામલતદાર, સુઇગામ",
         "en": "Mamlatdar, Suigam",
-        "hi": "मामलतदार, Suigam"
+        "hi": "मामलतदार, सुइगाम"
       },
       "officeName": "Mamlatdar Office, Suigam",
       "districtId": "gj-vav-tharad",
@@ -4136,9 +4137,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Dharnidhar",
+        "gu": "મામલતદાર, ધરણીધર",
         "en": "Mamlatdar, Dharnidhar",
-        "hi": "मामलतदार, Dharnidhar"
+        "hi": "मामलतदार, धरणीधर"
       },
       "officeName": "Mamlatdar Office, Dharnidhar",
       "districtId": "gj-vav-tharad",
@@ -4152,16 +4153,16 @@
       "lastVerifiedDate": "2026-12-24",
       "verificationStatus": "needs_review",
       "sourceRef": "https://vavtharad.nic.in/about-district/whos-who/",
-      "verificationNote": "The district page lists the Vav Mamlatdar's mailbox for Dharnidhar; confirm before relying on it."
+      "verificationNote": "The source lists one mailbox for two talukas; confirm by phone before relying on it."
     },
     {
       "id": "vav-sdm-suigam",
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Suigam",
+        "gu": "પ્રાંત અધિકારી અને SDM, સુઇગામ",
         "en": "Prant Officer & SDM, Suigam",
-        "hi": "प्रांत अधिकारी एवं SDM, Suigam"
+        "hi": "प्रांत अधिकारी एवं SDM, सुइगाम"
       },
       "officeName": "Prant Office, Suigam",
       "districtId": "gj-vav-tharad",
@@ -4183,9 +4184,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Deodar",
+        "gu": "પ્રાંત અધિકારી અને SDM, દિયોદર",
         "en": "Prant Officer & SDM, Deodar",
-        "hi": "प्रांत अधिकारी एवं SDM, Deodar"
+        "hi": "प्रांत अधिकारी एवं SDM, दियोदर"
       },
       "officeName": "Prant Office, Deodar",
       "districtId": "gj-vav-tharad",
@@ -4207,9 +4208,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Tharad",
+        "gu": "પ્રાંત અધિકારી અને SDM, થરાદ",
         "en": "Prant Officer & SDM, Tharad",
-        "hi": "प्रांत अधिकारी एवं SDM, Tharad"
+        "hi": "प्रांत अधिकारी एवं SDM, थराद"
       },
       "officeName": "Prant Office, Tharad",
       "districtId": "gj-vav-tharad",
@@ -4231,9 +4232,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Tharad",
+        "gu": "મામલતદાર, થરાદ",
         "en": "Mamlatdar, Tharad",
-        "hi": "मामलतदार, Tharad"
+        "hi": "मामलतदार, थराद"
       },
       "officeName": "Mamlatdar Office, Tharad",
       "districtId": "gj-vav-tharad",
@@ -4255,9 +4256,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Bhabhar",
+        "gu": "મામલતદાર, ભાભર",
         "en": "Mamlatdar, Bhabhar",
-        "hi": "मामलतदार, Bhabhar"
+        "hi": "मामलतदार, भाभर"
       },
       "officeName": "Mamlatdar Office, Bhabhar",
       "districtId": "gj-vav-tharad",
@@ -4279,9 +4280,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Deodar",
+        "gu": "મામલતદાર, દિયોદર",
         "en": "Mamlatdar, Deodar",
-        "hi": "मामलतदार, Deodar"
+        "hi": "मामलतदार, दियोदर"
       },
       "officeName": "Mamlatdar Office, Deodar",
       "districtId": "gj-vav-tharad",
@@ -4303,9 +4304,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Lakhni",
+        "gu": "મામલતદાર, લાખણી",
         "en": "Mamlatdar, Lakhni",
-        "hi": "मामलतदार, Lakhni"
+        "hi": "मामलतदार, लाखणी"
       },
       "officeName": "Mamlatdar Office, Lakhni",
       "districtId": "gj-vav-tharad",
@@ -4327,9 +4328,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Rah",
+        "gu": "મામલતદાર, રાહ",
         "en": "Mamlatdar, Rah",
-        "hi": "मामलतदार, Rah"
+        "hi": "मामलतदार, राह"
       },
       "officeName": "Mamlatdar Office, Rah",
       "districtId": "gj-vav-tharad",

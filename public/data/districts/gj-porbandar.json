@@ -47,9 +47,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Porbandar",
+        "gu": "જિલ્લા કલેક્ટર, પોરબંદર",
         "en": "District Collector, Porbandar",
-        "hi": "ज़िला कलेक्टर, Porbandar"
+        "hi": "ज़िला कलेक्टर, पोरबंदर"
       },
       "officeName": "Porbandar Collector Office",
       "districtId": "gj-porbandar",
@@ -71,9 +71,9 @@
       "level": "district",
       "department": "ddo",
       "designation": {
-        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Porbandar",
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), પોરબંદર",
         "en": "District Development Officer (DDO), Porbandar",
-        "hi": "ज़िला विकास अधिकारी (DDO), Porbandar"
+        "hi": "ज़िला विकास अधिकारी (DDO), पोरबंदर"
       },
       "officeName": "Porbandar District Panchayat",
       "districtId": "gj-porbandar",
@@ -95,9 +95,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Porbandar",
+        "gu": "પ્રાંત અધિકારી અને SDM, પોરબંદર",
         "en": "Prant Officer & SDM, Porbandar",
-        "hi": "प्रांत अधिकारी एवं SDM, Porbandar"
+        "hi": "प्रांत अधिकारी एवं SDM, पोरबंदर"
       },
       "officeName": "Prant Office, Porbandar",
       "districtId": "gj-porbandar",
@@ -119,9 +119,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Kutiyana",
+        "gu": "પ્રાંત અધિકારી અને SDM, કુતિયાણા",
         "en": "Prant Officer & SDM, Kutiyana",
-        "hi": "प्रांत अधिकारी एवं SDM, Kutiyana"
+        "hi": "प्रांत अधिकारी एवं SDM, कुतियाणा"
       },
       "officeName": "Prant Office, Kutiyana",
       "districtId": "gj-porbandar",
@@ -143,9 +143,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Porbandar",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), પોરબંદર",
         "en": "Taluka Development Officer (TDO), Porbandar",
-        "hi": "तालुका विकास अधिकारी (TDO), Porbandar"
+        "hi": "तालुका विकास अधिकारी (TDO), पोरबंदर"
       },
       "officeName": "Taluka Panchayat, Porbandar",
       "districtId": "gj-porbandar",
@@ -165,9 +165,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Kutiyana",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), કુતિયાણા",
         "en": "Taluka Development Officer (TDO), Kutiyana",
-        "hi": "तालुका विकास अधिकारी (TDO), Kutiyana"
+        "hi": "तालुका विकास अधिकारी (TDO), कुतियाणा"
       },
       "officeName": "Taluka Panchayat, Kutiyana",
       "districtId": "gj-porbandar",

@@ -134,9 +134,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Junagadh",
+        "gu": "જિલ્લા કલેક્ટર, જૂનાગઢ",
         "en": "District Collector, Junagadh",
-        "hi": "ज़िला कलेक्टर, Junagadh"
+        "hi": "ज़िला कलेक्टर, जूनागढ़"
       },
       "officeName": "Junagadh Collector Office",
       "districtId": "gj-junagadh",
@@ -158,9 +158,9 @@
       "level": "district",
       "department": "ddo",
       "designation": {
-        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Junagadh",
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), જૂનાગઢ",
         "en": "District Development Officer (DDO), Junagadh",
-        "hi": "ज़िला विकास अधिकारी (DDO), Junagadh"
+        "hi": "ज़िला विकास अधिकारी (DDO), जूनागढ़"
       },
       "officeName": "Junagadh District Panchayat",
       "districtId": "gj-junagadh",
@@ -181,9 +181,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Junagadh City",
+        "gu": "મામલતદાર, જૂનાગઢ શહેર",
         "en": "Mamlatdar, Junagadh City",
-        "hi": "मामलतदार, Junagadh City"
+        "hi": "मामलतदार, जूनागढ शहेर"
       },
       "officeName": "Mamlatdar Office, Junagadh City",
       "districtId": "gj-junagadh",
@@ -205,9 +205,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Junagadh",
+        "gu": "મામલતદાર, જૂનાગઢ",
         "en": "Mamlatdar, Junagadh",
-        "hi": "मामलतदार, Junagadh"
+        "hi": "मामलतदार, जूनागढ"
       },
       "officeName": "Mamlatdar Office, Junagadh",
       "districtId": "gj-junagadh",
@@ -229,9 +229,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Vanthali",
+        "gu": "મામલતદાર, વંથલી",
         "en": "Mamlatdar, Vanthali",
-        "hi": "मामलतदार, Vanthali"
+        "hi": "मामलतदार, वंथली"
       },
       "officeName": "Mamlatdar Office, Vanthali",
       "districtId": "gj-junagadh",
@@ -253,9 +253,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Keshod",
+        "gu": "મામલતદાર, કેશોદ",
         "en": "Mamlatdar, Keshod",
-        "hi": "मामलतदार, Keshod"
+        "hi": "मामलतदार, केशोद"
       },
       "officeName": "Mamlatdar Office, Keshod",
       "districtId": "gj-junagadh",
@@ -277,9 +277,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Manavadar",
+        "gu": "મામલતદાર, માણાવદર",
         "en": "Mamlatdar, Manavadar",
-        "hi": "मामलतदार, Manavadar"
+        "hi": "मामलतदार, माणावदर"
       },
       "officeName": "Mamlatdar Office, Manavadar",
       "districtId": "gj-junagadh",
@@ -301,9 +301,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Mendarda",
+        "gu": "મામલતદાર, મેંદરડા",
         "en": "Mamlatdar, Mendarda",
-        "hi": "मामलतदार, Mendarda"
+        "hi": "मामलतदार, मेंदरडा"
       },
       "officeName": "Mamlatdar Office, Mendarda",
       "districtId": "gj-junagadh",
@@ -325,9 +325,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Visavadar",
+        "gu": "મામલતદાર, વિસાવદર",
         "en": "Mamlatdar, Visavadar",
-        "hi": "मामलतदार, Visavadar"
+        "hi": "मामलतदार, विसावदर"
       },
       "officeName": "Mamlatdar Office, Visavadar",
       "districtId": "gj-junagadh",
@@ -349,9 +349,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Mangrol",
+        "gu": "મામલતદાર, માંગરોળ",
         "en": "Mamlatdar, Mangrol",
-        "hi": "मामलतदार, Mangrol"
+        "hi": "मामलतदार, मांगरोळ"
       },
       "officeName": "Mamlatdar Office, Mangrol",
       "districtId": "gj-junagadh",
@@ -372,9 +372,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Maliya Hatina",
+        "gu": "મામલતદાર, માળીયા હાટીના",
         "en": "Mamlatdar, Maliya Hatina",
-        "hi": "मामलतदार, Maliya Hatina"
+        "hi": "मामलतदार, माळीया हाटीना"
       },
       "officeName": "Mamlatdar Office, Maliya Hatina",
       "districtId": "gj-junagadh",
@@ -395,9 +395,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Bhesan",
+        "gu": "મામલતદાર, ભેંસાણ",
         "en": "Mamlatdar, Bhesan",
-        "hi": "मामलतदार, Bhesan"
+        "hi": "मामलतदार, भेंसाण"
       },
       "officeName": "Mamlatdar Office, Bhesan",
       "districtId": "gj-junagadh",
@@ -419,9 +419,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Junagadh",
+        "gu": "પ્રાંત અધિકારી અને SDM, જૂનાગઢ",
         "en": "Prant Officer & SDM, Junagadh",
-        "hi": "प्रांत अधिकारी एवं SDM, Junagadh"
+        "hi": "प्रांत अधिकारी एवं SDM, जूनागढ"
       },
       "officeName": "Prant Office, Junagadh",
       "districtId": "gj-junagadh",
@@ -443,9 +443,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Keshod",
+        "gu": "પ્રાંત અધિકારી અને SDM, કેશોદ",
         "en": "Prant Officer & SDM, Keshod",
-        "hi": "प्रांत अधिकारी एवं SDM, Keshod"
+        "hi": "प्रांत अधिकारी एवं SDM, केशोद"
       },
       "officeName": "Prant Office, Keshod",
       "districtId": "gj-junagadh",
@@ -467,9 +467,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Mendarda",
+        "gu": "પ્રાંત અધિકારી અને SDM, મેંદરડા",
         "en": "Prant Officer & SDM, Mendarda",
-        "hi": "प्रांत अधिकारी एवं SDM, Mendarda"
+        "hi": "प्रांत अधिकारी एवं SDM, मेंदरडा"
       },
       "officeName": "Prant Office, Mendarda",
       "districtId": "gj-junagadh",
@@ -491,9 +491,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Vanthali",
+        "gu": "પ્રાંત અધિકારી અને SDM, વંથલી",
         "en": "Prant Officer & SDM, Vanthali",
-        "hi": "प्रांत अधिकारी एवं SDM, Vanthali"
+        "hi": "प्रांत अधिकारी एवं SDM, वंथली"
       },
       "officeName": "Prant Office, Vanthali",
       "districtId": "gj-junagadh",
@@ -515,9 +515,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Visavadar",
+        "gu": "પ્રાંત અધિકારી અને SDM, વિસાવદર",
         "en": "Prant Officer & SDM, Visavadar",
-        "hi": "प्रांत अधिकारी एवं SDM, Visavadar"
+        "hi": "प्रांत अधिकारी एवं SDM, विसावदर"
       },
       "officeName": "Prant Office, Visavadar",
       "districtId": "gj-junagadh",
@@ -539,9 +539,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Junagadh",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), જૂનાગઢ",
         "en": "Taluka Development Officer (TDO), Junagadh",
-        "hi": "तालुका विकास अधिकारी (TDO), Junagadh"
+        "hi": "तालुका विकास अधिकारी (TDO), जूनागढ"
       },
       "officeName": "Taluka Panchayat, Junagadh",
       "districtId": "gj-junagadh",
@@ -563,9 +563,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Vanthali",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), વંથલી",
         "en": "Taluka Development Officer (TDO), Vanthali",
-        "hi": "तालुका विकास अधिकारी (TDO), Vanthali"
+        "hi": "तालुका विकास अधिकारी (TDO), वंथली"
       },
       "officeName": "Taluka Panchayat, Vanthali",
       "districtId": "gj-junagadh",
@@ -587,9 +587,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Keshod",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), કેશોદ",
         "en": "Taluka Development Officer (TDO), Keshod",
-        "hi": "तालुका विकास अधिकारी (TDO), Keshod"
+        "hi": "तालुका विकास अधिकारी (TDO), केशोद"
       },
       "officeName": "Taluka Panchayat, Keshod",
       "districtId": "gj-junagadh",
@@ -613,9 +613,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Manavadar",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), માણાવદર",
         "en": "Taluka Development Officer (TDO), Manavadar",
-        "hi": "तालुका विकास अधिकारी (TDO), Manavadar"
+        "hi": "तालुका विकास अधिकारी (TDO), माणावदर"
       },
       "officeName": "Taluka Panchayat, Manavadar",
       "districtId": "gj-junagadh",
@@ -637,9 +637,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Visavadar",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), વિસાવદર",
         "en": "Taluka Development Officer (TDO), Visavadar",
-        "hi": "तालुका विकास अधिकारी (TDO), Visavadar"
+        "hi": "तालुका विकास अधिकारी (TDO), विसावदर"
       },
       "officeName": "Taluka Panchayat, Visavadar",
       "districtId": "gj-junagadh",
@@ -661,9 +661,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Mangrol",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), માંગરોળ",
         "en": "Taluka Development Officer (TDO), Mangrol",
-        "hi": "तालुका विकास अधिकारी (TDO), Mangrol"
+        "hi": "तालुका विकास अधिकारी (TDO), मांगरोळ"
       },
       "officeName": "Taluka Panchayat, Mangrol",
       "districtId": "gj-junagadh",
@@ -683,9 +683,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Maliya Hatina",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), માળીયા હાટીના",
         "en": "Taluka Development Officer (TDO), Maliya Hatina",
-        "hi": "तालुका विकास अधिकारी (TDO), Maliya Hatina"
+        "hi": "तालुका विकास अधिकारी (TDO), माळीया हाटीना"
       },
       "officeName": "Taluka Panchayat, Maliya Hatina",
       "districtId": "gj-junagadh",
@@ -707,9 +707,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Bhesan",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ભેંસાણ",
         "en": "Taluka Development Officer (TDO), Bhesan",
-        "hi": "तालुका विकास अधिकारी (TDO), Bhesan"
+        "hi": "तालुका विकास अधिकारी (TDO), भेंसाण"
       },
       "officeName": "Taluka Panchayat, Bhesan",
       "districtId": "gj-junagadh",

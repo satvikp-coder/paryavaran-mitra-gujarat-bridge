@@ -27,6 +27,7 @@ import {
   lookupPincode,
   resolveEscalationLadder,
   getGuideById,
+  defaultTalukaId,
 } from '../utils/routingEngine';
 import { VillageCombobox } from '../components/VillageCombobox';
 
@@ -212,7 +213,7 @@ function RouterWorkspace({
   );
 
   const [talukaId, setTalukaId] = useState<string>(
-    initialContext?.talukaId || 'halol'
+    initialContext?.talukaId ?? ''
   );
   const [villageName, setVillageName] = useState<string>(
     initialContext?.villageName || ''
@@ -258,7 +259,7 @@ function RouterWorkspace({
     setVillageName('');
     setDistrictId(nextId);
     const nextDist = orderedDistricts.find((d) => d.id === nextId);
-    setTalukaId(nextDist?.talukas[0]?.id ?? '');
+    setTalukaId(defaultTalukaId(nextDist) ?? '');
     // Not loaded yet: pick the first taluka once it arrives.
     awaitingTalukaFor.current = nextDist && nextDist.talukas.length === 0 ? nextId : null;
   };
@@ -267,7 +268,7 @@ function RouterWorkspace({
   useEffect(() => {
     if (districtPending || awaitingTalukaFor.current !== districtId) return;
     awaitingTalukaFor.current = null;
-    const first = activeDistrict.talukas[0]?.id ?? '';
+    const first = defaultTalukaId(activeDistrict) ?? '';
     setTalukaId((current) => current || first);
   }, [districtPending, districtId, activeDistrict]);
 
@@ -654,7 +655,7 @@ function RouterWorkspace({
             <span className="mr-1 text-[11px] font-semibold uppercase tracking-[0.12em] text-[#4a5c4a]">
               {copy.actsHeading}
             </span>
-            {resolution.issue.acts.map((act) => (
+            {((language === 'gu' && resolution.issue.actsGu) || resolution.issue.acts).map((act) => (
               <span
                 key={act}
                 className="rounded-full border border-[#d6ddd0] bg-[#f0ebe1]/75 px-3 py-1 text-xs font-medium text-[#2c362c]"

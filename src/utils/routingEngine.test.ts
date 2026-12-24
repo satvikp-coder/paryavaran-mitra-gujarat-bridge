@@ -154,7 +154,8 @@ test('rural talukas never get a city civic desk or a neighbour’s officer', () 
     for (const taluka of district.talukas.filter((t) => t.type === 'rural')) {
       for (const issue of ISSUE_CATEGORIES) {
         for (const a of resolveEscalationLadder(district.id, issue.id, taluka.id)!.tiers.flatMap((t) => t.authorities)) {
-          assert.notEqual(a.department, 'municipal', `${taluka.id} ${a.id}`);
+          // Wadhwan is the Surendranagar Municipal Corporation's own town.
+          if (taluka.id !== 'wadhwan') assert.notEqual(a.department, 'municipal', `${taluka.id} ${a.id}`);
           if (['mamlatdar', 'sdm', 'tdo'].includes(a.department) && a.talukaId) assert.equal(a.talukaId, taluka.id);
         }
       }
@@ -265,5 +266,10 @@ test('a dual-office district forces a choice only where no office town settles i
   assert.equal(mustChoose('gj-rajkot', 'raj-city', 'mamlatdar', 'gauchar-encroachment'), true);
   assert.equal(defaultTalukaId(getDistrictById('gj-kutch')), '');
   assert.equal(defaultTalukaId(getDistrictById('gj-valsad')), '');
-  assert.ok(defaultTalukaId(getDistrictById('gj-surat')));
+  assert.equal(defaultTalukaId(getDistrictById('gj-surat')), '');
+});
+
+test('Wadhwan offers the Surendranagar Municipal Corporation alongside the Gram Panchayat', () => {
+  const ids = resolveEscalationLadder('gj-surendranagar', 'waste-open-burning', 'wadhwan')!.tiers.flatMap((t) => t.authorities.map((a) => a.id));
+  assert.ok(ids.includes('snr-snmc'));
 });

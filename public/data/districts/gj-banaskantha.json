@@ -1317,9 +1317,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Banaskantha",
+        "gu": "જિલ્લા કલેક્ટર, બનાસકાંઠા",
         "en": "District Collector, Banaskantha",
-        "hi": "ज़िला कलेक्टर, Banaskantha"
+        "hi": "ज़िला कलेक्टर, बनासकांठा"
       },
       "officeName": "Banaskantha Collector Office",
       "districtId": "gj-banaskantha",
@@ -1341,9 +1341,9 @@
       "level": "district",
       "department": "ddo",
       "designation": {
-        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Banaskantha",
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), બનાસકાંઠા",
         "en": "District Development Officer (DDO), Banaskantha",
-        "hi": "ज़िला विकास अधिकारी (DDO), Banaskantha"
+        "hi": "ज़िला विकास अधिकारी (DDO), बनासकांठा"
       },
       "officeName": "Banaskantha District Panchayat",
       "districtId": "gj-banaskantha",
@@ -1364,9 +1364,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Palanpur",
+        "gu": "મામલતદાર, પાલનપુર",
         "en": "Mamlatdar, Palanpur",
-        "hi": "मामलतदार, Palanpur"
+        "hi": "मामलतदार, पालनपुर"
       },
       "officeName": "Mamlatdar Office, Palanpur",
       "districtId": "gj-banaskantha",
@@ -1388,9 +1388,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Vadgam",
+        "gu": "મામલતદાર, વડગામ",
         "en": "Mamlatdar, Vadgam",
-        "hi": "मामलतदार, Vadgam"
+        "hi": "मामलतदार, वडगाम"
       },
       "officeName": "Mamlatdar Office, Vadgam",
       "districtId": "gj-banaskantha",
@@ -1412,9 +1412,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Deesa",
+        "gu": "મામલતદાર, ડીસા",
         "en": "Mamlatdar, Deesa",
-        "hi": "मामलतदार, Deesa"
+        "hi": "मामलतदार, डीसा"
       },
       "officeName": "Mamlatdar Office, Deesa",
       "districtId": "gj-banaskantha",
@@ -1436,9 +1436,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Kankrej",
+        "gu": "મામલતદાર, કાંકરેજ",
         "en": "Mamlatdar, Kankrej",
-        "hi": "मामलतदार, Kankrej"
+        "hi": "मामलतदार, कांकरेज"
       },
       "officeName": "Mamlatdar Office, Kankrej",
       "districtId": "gj-banaskantha",
@@ -1460,9 +1460,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Dhanera",
+        "gu": "મામલતદાર, ધાનેરા",
         "en": "Mamlatdar, Dhanera",
-        "hi": "मामलतदार, Dhanera"
+        "hi": "मामलतदार, धानेरा"
       },
       "officeName": "Mamlatdar Office, Dhanera",
       "districtId": "gj-banaskantha",
@@ -1484,9 +1484,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Dantiwada",
+        "gu": "મામલતદાર, દાંતીવાડા",
         "en": "Mamlatdar, Dantiwada",
-        "hi": "मामलतदार, Dantiwada"
+        "hi": "मामलतदार, दांतीवाडा"
       },
       "officeName": "Mamlatdar Office, Dantiwada",
       "districtId": "gj-banaskantha",
@@ -1508,9 +1508,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Amirgadh",
+        "gu": "મામલતદાર, અમીરગઢ",
         "en": "Mamlatdar, Amirgadh",
-        "hi": "मामलतदार, Amirgadh"
+        "hi": "मामलतदार, अमीरगढ"
       },
       "officeName": "Mamlatdar Office, Amirgadh",
       "districtId": "gj-banaskantha",
@@ -1532,9 +1532,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Danta",
+        "gu": "મામલતદાર, દાંતા",
         "en": "Mamlatdar, Danta",
-        "hi": "मामलतदार, Danta"
+        "hi": "मामलतदार, दांता"
       },
       "officeName": "Mamlatdar Office, Danta",
       "districtId": "gj-banaskantha",
@@ -1556,9 +1556,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Palanpur",
+        "gu": "પ્રાંત અધિકારી અને SDM, પાલનપુર",
         "en": "Prant Officer & SDM, Palanpur",
-        "hi": "प्रांत अधिकारी एवं SDM, Palanpur"
+        "hi": "प्रांत अधिकारी एवं SDM, पालनपुर"
       },
       "officeName": "Prant Office, Palanpur",
       "districtId": "gj-banaskantha",
@@ -1580,9 +1580,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Danta",
+        "gu": "પ્રાંત અધિકારી અને SDM, દાંતા",
         "en": "Prant Officer & SDM, Danta",
-        "hi": "प्रांत अधिकारी एवं SDM, Danta"
+        "hi": "प्रांत अधिकारी एवं SDM, दांता"
       },
       "officeName": "Prant Office, Danta",
       "districtId": "gj-banaskantha",
@@ -1604,9 +1604,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Dhanera",
+        "gu": "પ્રાંત અધિકારી અને SDM, ધાનેરા",
         "en": "Prant Officer & SDM, Dhanera",
-        "hi": "प्रांत अधिकारी एवं SDM, Dhanera"
+        "hi": "प्रांत अधिकारी एवं SDM, धानेरा"
       },
       "officeName": "Prant Office, Dhanera",
       "districtId": "gj-banaskantha",
@@ -1628,9 +1628,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Deesa",
+        "gu": "પ્રાંત અધિકારી અને SDM, ડીસા",
         "en": "Prant Officer & SDM, Deesa",
-        "hi": "प्रांत अधिकारी एवं SDM, Deesa"
+        "hi": "प्रांत अधिकारी एवं SDM, डीसा"
       },
       "officeName": "Prant Office, Deesa",
       "districtId": "gj-banaskantha",
@@ -1652,9 +1652,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Palanpur",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), પાલનપુર",
         "en": "Taluka Development Officer (TDO), Palanpur",
-        "hi": "तालुका विकास अधिकारी (TDO), Palanpur"
+        "hi": "तालुका विकास अधिकारी (TDO), पालनपुर"
       },
       "officeName": "Taluka Panchayat, Palanpur",
       "districtId": "gj-banaskantha",
@@ -1674,9 +1674,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Vadgam",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), વડગામ",
         "en": "Taluka Development Officer (TDO), Vadgam",
-        "hi": "तालुका विकास अधिकारी (TDO), Vadgam"
+        "hi": "तालुका विकास अधिकारी (TDO), वडगाम"
       },
       "officeName": "Taluka Panchayat, Vadgam",
       "districtId": "gj-banaskantha",
@@ -1699,9 +1699,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Deesa",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ડીસા",
         "en": "Taluka Development Officer (TDO), Deesa",
-        "hi": "तालुका विकास अधिकारी (TDO), Deesa"
+        "hi": "तालुका विकास अधिकारी (TDO), डीसा"
       },
       "officeName": "Taluka Panchayat, Deesa",
       "districtId": "gj-banaskantha",
@@ -1724,9 +1724,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Kankrej",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), કાંકરેજ",
         "en": "Taluka Development Officer (TDO), Kankrej",
-        "hi": "तालुका विकास अधिकारी (TDO), Kankrej"
+        "hi": "तालुका विकास अधिकारी (TDO), कांकरेज"
       },
       "officeName": "Taluka Panchayat, Kankrej",
       "districtId": "gj-banaskantha",
@@ -1748,9 +1748,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Dhanera",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ધાનેરા",
         "en": "Taluka Development Officer (TDO), Dhanera",
-        "hi": "तालुका विकास अधिकारी (TDO), Dhanera"
+        "hi": "तालुका विकास अधिकारी (TDO), धानेरा"
       },
       "officeName": "Taluka Panchayat, Dhanera",
       "districtId": "gj-banaskantha",
@@ -1773,15 +1773,14 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Dantiwada",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), દાંતીવાડા",
         "en": "Taluka Development Officer (TDO), Dantiwada",
-        "hi": "तालुका विकास अधिकारी (TDO), Dantiwada"
+        "hi": "तालुका विकास अधिकारी (TDO), दांतीवाडा"
       },
       "officeName": "Taluka Panchayat, Dantiwada",
       "districtId": "gj-banaskantha",
       "talukaId": "dantiwada",
       "phones": [
-        "02428278300",
         "7359198899"
       ],
       "emails": [
@@ -1791,16 +1790,17 @@
       "acceptsAnonymous": false,
       "lastVerifiedDate": "2026-12-24",
       "verificationStatus": "verified",
-      "sourceRef": "https://banaskanthadp.gujarat.gov.in/gu/taluka/Dantiwada/About-TDO"
+      "sourceRef": "https://banaskanthadp.gujarat.gov.in/gu/taluka/Dantiwada/About-TDO",
+      "verificationNote": "A phone number is left out: its STD code is not the one the district publishes for this taluka."
     },
     {
       "id": "ban-tdo-amirgadh",
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Amirgadh",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), અમીરગઢ",
         "en": "Taluka Development Officer (TDO), Amirgadh",
-        "hi": "तालुका विकास अधिकारी (TDO), Amirgadh"
+        "hi": "तालुका विकास अधिकारी (TDO), अमीरगढ"
       },
       "officeName": "Taluka Panchayat, Amirgadh",
       "districtId": "gj-banaskantha",
@@ -1823,9 +1823,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Danta",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), દાંતા",
         "en": "Taluka Development Officer (TDO), Danta",
-        "hi": "तालुका विकास अधिकारी (TDO), Danta"
+        "hi": "तालुका विकास अधिकारी (TDO), दांता"
       },
       "officeName": "Taluka Panchayat, Danta",
       "districtId": "gj-banaskantha",

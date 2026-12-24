@@ -4684,9 +4684,9 @@
         {
           "id": "savli-v-ivatonj",
           "name": {
-            "gu": "િવટોંજ",
+            "gu": "Ivatonj",
             "en": "Ivatonj",
-            "hi": "िवटोंज"
+            "hi": "Ivatonj"
           },
           "type": "village",
           "pincode": null,
@@ -5740,9 +5740,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Vadodara",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), વડોદરા ગ્રામ્ય",
         "en": "Taluka Development Officer (TDO), Vadodara",
-        "hi": "तालुका विकास अधिकारी (TDO), Vadodara"
+        "hi": "तालुका विकास अधिकारी (TDO), वडोदरा ग्रामीण"
       },
       "officeName": "Taluka Panchayat, Vadodara",
       "districtId": "gj-vadodara",
@@ -5765,9 +5765,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Karjan",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), કરજણ",
         "en": "Taluka Development Officer (TDO), Karjan",
-        "hi": "तालुका विकास अधिकारी (TDO), Karjan"
+        "hi": "तालुका विकास अधिकारी (TDO), करजण"
       },
       "officeName": "Taluka Panchayat, Karjan",
       "districtId": "gj-vadodara",
@@ -5787,9 +5787,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Dabhoi",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ડભોઇ",
         "en": "Taluka Development Officer (TDO), Dabhoi",
-        "hi": "तालुका विकास अधिकारी (TDO), Dabhoi"
+        "hi": "तालुका विकास अधिकारी (TDO), डभोई"
       },
       "officeName": "Taluka Panchayat, Dabhoi",
       "districtId": "gj-vadodara",
@@ -5811,9 +5811,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Vaghodia",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), વાઘોડિયા",
         "en": "Taluka Development Officer (TDO), Vaghodia",
-        "hi": "तालुका विकास अधिकारी (TDO), Vaghodia"
+        "hi": "तालुका विकास अधिकारी (TDO), वाघोडिया"
       },
       "officeName": "Taluka Panchayat, Vaghodia",
       "districtId": "gj-vadodara",
@@ -5836,9 +5836,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Padra",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), પાદરા",
         "en": "Taluka Development Officer (TDO), Padra",
-        "hi": "तालुका विकास अधिकारी (TDO), Padra"
+        "hi": "तालुका विकास अधिकारी (TDO), पादरा"
       },
       "officeName": "Taluka Panchayat, Padra",
       "districtId": "gj-vadodara",
@@ -5858,9 +5858,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Savli",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), સાવલી",
         "en": "Taluka Development Officer (TDO), Savli",
-        "hi": "तालुका विकास अधिकारी (TDO), Savli"
+        "hi": "तालुका विकास अधिकारी (TDO), सावली"
       },
       "officeName": "Taluka Panchayat, Savli",
       "districtId": "gj-vadodara",
@@ -5883,9 +5883,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Sinor",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), શિનોર",
         "en": "Taluka Development Officer (TDO), Sinor",
-        "hi": "तालुका विकास अधिकारी (TDO), Sinor"
+        "hi": "तालुका विकास अधिकारी (TDO), शिनोर"
       },
       "officeName": "Taluka Panchayat, Sinor",
       "districtId": "gj-vadodara",
@@ -5907,9 +5907,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Desar",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), દેસર",
         "en": "Taluka Development Officer (TDO), Desar",
-        "hi": "तालुका विकास अधिकारी (TDO), Desar"
+        "hi": "तालुका विकास अधिकारी (TDO), देसर"
       },
       "officeName": "Taluka Panchayat, Desar",
       "districtId": "gj-vadodara",
@@ -5931,9 +5931,9 @@
       "level": "district",
       "department": "ddo",
       "designation": {
-        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Vadodara",
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), વડોદરા",
         "en": "District Development Officer (DDO), Vadodara",
-        "hi": "ज़िला विकास अधिकारी (DDO), Vadodara"
+        "hi": "ज़िला विकास अधिकारी (DDO), वडोदरा"
       },
       "officeName": "Vadodara District Panchayat",
       "districtId": "gj-vadodara",
@@ -5954,9 +5954,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Vadodara",
+        "gu": "જિલ્લા કલેક્ટર, વડોદરા",
         "en": "District Collector, Vadodara",
-        "hi": "ज़िला कलेक्टर, Vadodara"
+        "hi": "ज़िला कलेक्टर, वडोदरा"
       },
       "officeName": "Vadodara Collector Office",
       "districtId": "gj-vadodara",
@@ -5978,9 +5978,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Vadodara Rural",
+        "gu": "મામલતદાર, વડોદરા ગ્રામ્ય",
         "en": "Mamlatdar, Vadodara Rural",
-        "hi": "मामलतदार, Vadodara Rural"
+        "hi": "मामलतदार, वडोदरा ग्रामीण"
       },
       "officeName": "Mamlatdar Office, Vadodara Rural",
       "districtId": "gj-vadodara",
@@ -6002,9 +6002,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Karjan",
+        "gu": "મામલતદાર, કરજણ",
         "en": "Mamlatdar, Karjan",
-        "hi": "मामलतदार, Karjan"
+        "hi": "मामलतदार, करजण"
       },
       "officeName": "Mamlatdar Office, Karjan",
       "districtId": "gj-vadodara",
@@ -6026,9 +6026,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Vaghodia",
+        "gu": "મામલતદાર, વાઘોડિયા",
         "en": "Mamlatdar, Vaghodia",
-        "hi": "मामलतदार, Vaghodia"
+        "hi": "मामलतदार, वाघोडिया"
       },
       "officeName": "Mamlatdar Office, Vaghodia",
       "districtId": "gj-vadodara",
@@ -6050,9 +6050,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Padra",
+        "gu": "મામલતદાર, પાદરા",
         "en": "Mamlatdar, Padra",
-        "hi": "मामलतदार, Padra"
+        "hi": "मामलतदार, पादरा"
       },
       "officeName": "Mamlatdar Office, Padra",
       "districtId": "gj-vadodara",
@@ -6074,9 +6074,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Savli",
+        "gu": "મામલતદાર, સાવલી",
         "en": "Mamlatdar, Savli",
-        "hi": "मामलतदार, Savli"
+        "hi": "मामलतदार, सावली"
       },
       "officeName": "Mamlatdar Office, Savli",
       "districtId": "gj-vadodara",
@@ -6098,9 +6098,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Sinor",
+        "gu": "મામલતદાર, શિનોર",
         "en": "Mamlatdar, Sinor",
-        "hi": "मामलतदार, Sinor"
+        "hi": "मामलतदार, शिनोर"
       },
       "officeName": "Mamlatdar Office, Sinor",
       "districtId": "gj-vadodara",
@@ -6122,9 +6122,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Savli",
+        "gu": "પ્રાંત અધિકારી અને SDM, સાવલી",
         "en": "Prant Officer & SDM, Savli",
-        "hi": "प्रांत अधिकारी एवं SDM, Savli"
+        "hi": "प्रांत अधिकारी एवं SDM, सावली"
       },
       "officeName": "Prant Office, Savli",
       "districtId": "gj-vadodara",
@@ -6146,9 +6146,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Karjan",
+        "gu": "પ્રાંત અધિકારી અને SDM, કરજણ",
         "en": "Prant Officer & SDM, Karjan",
-        "hi": "प्रांत अधिकारी एवं SDM, Karjan"
+        "hi": "प्रांत अधिकारी एवं SDM, करजण"
       },
       "officeName": "Prant Office, Karjan",
       "districtId": "gj-vadodara",
@@ -6170,9 +6170,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Dabhoi",
+        "gu": "પ્રાંત અધિકારી અને SDM, ડભોઇ",
         "en": "Prant Officer & SDM, Dabhoi",
-        "hi": "प्रांत अधिकारी एवं SDM, Dabhoi"
+        "hi": "प्रांत अधिकारी एवं SDM, डभोई"
       },
       "officeName": "Prant Office, Dabhoi",
       "districtId": "gj-vadodara",
@@ -6194,9 +6194,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Vadodara Rural",
+        "gu": "પ્રાંત અધિકારી અને SDM, વડોદરા ગ્રામ્ય",
         "en": "Prant Officer & SDM, Vadodara Rural",
-        "hi": "प्रांत अधिकारी एवं SDM, Vadodara Rural"
+        "hi": "प्रांत अधिकारी एवं SDM, वडोदरा ग्रामीण"
       },
       "officeName": "Prant Office, Vadodara Rural",
       "districtId": "gj-vadodara",
@@ -6218,9 +6218,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Vadodara City",
+        "gu": "પ્રાંત અધિકારી અને SDM, વડોદરા શહેર (VMC)",
         "en": "Prant Officer & SDM, Vadodara City",
-        "hi": "प्रांत अधिकारी एवं SDM, Vadodara City"
+        "hi": "प्रांत अधिकारी एवं SDM, वडोदरा शहर (VMC)"
       },
       "officeName": "Prant Office, Vadodara City",
       "districtId": "gj-vadodara",

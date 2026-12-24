@@ -10110,9 +10110,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Kutch",
+        "gu": "જિલ્લા કલેક્ટર, કચ્છ",
         "en": "District Collector, Kutch",
-        "hi": "ज़िला कलेक्टर, Kutch"
+        "hi": "ज़िला कलेक्टर, कच्छ"
       },
       "officeName": "Kutch Collector Office",
       "districtId": "gj-kutch",
@@ -10134,9 +10134,9 @@
       "level": "district",
       "department": "ddo",
       "designation": {
-        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Kutch",
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), કચ્છ",
         "en": "District Development Officer (DDO), Kutch",
-        "hi": "ज़िला विकास अधिकारी (DDO), Kutch"
+        "hi": "ज़िला विकास अधिकारी (DDO), कच्छ"
       },
       "officeName": "Kutch District Panchayat",
       "districtId": "gj-kutch",
@@ -10203,9 +10203,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Bhuj City",
+        "gu": "મામલતદાર, ભુજ શહેર",
         "en": "Mamlatdar, Bhuj City",
-        "hi": "मामलतदार, Bhuj City"
+        "hi": "मामलतदार, भुज शहेर"
       },
       "officeName": "Mamlatdar Office, Bhuj City",
       "districtId": "gj-kutch",
@@ -10227,9 +10227,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Bhuj",
+        "gu": "મામલતદાર, ભુજ",
         "en": "Mamlatdar, Bhuj",
-        "hi": "मामलतदार, Bhuj"
+        "hi": "मामलतदार, भुज"
       },
       "officeName": "Mamlatdar Office, Bhuj",
       "districtId": "gj-kutch",
@@ -10247,37 +10247,13 @@
       "sourceRef": "https://kachchh.nic.in/tehsil/"
     },
     {
-      "id": "kut-mam-abdasa",
-      "level": "taluka",
-      "department": "mamlatdar",
-      "designation": {
-        "gu": "મામલતદાર, Abdasa",
-        "en": "Mamlatdar, Abdasa",
-        "hi": "मामलतदार, Abdasa"
-      },
-      "officeName": "Mamlatdar Office, Abdasa",
-      "districtId": "gj-kutch",
-      "talukaId": "abdasa",
-      "phones": [
-        "02831-22131"
-      ],
-      "emails": [
-        "mam-abdada@gujarat.gov.in"
-      ],
-      "address": null,
-      "acceptsAnonymous": false,
-      "lastVerifiedDate": "2026-12-24",
-      "verificationStatus": "verified",
-      "sourceRef": "https://kachchh.nic.in/tehsil/"
-    },
-    {
       "id": "kut-mam-anjar",
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Anjar",
+        "gu": "મામલતદાર, અંજાર",
         "en": "Mamlatdar, Anjar",
-        "hi": "मामलतदार, Anjar"
+        "hi": "मामलतदार, अंजार"
       },
       "officeName": "Mamlatdar Office, Anjar",
       "districtId": "gj-kutch",
@@ -10299,9 +10275,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Bhachau",
+        "gu": "મામલતદાર, ભચાઉ",
         "en": "Mamlatdar, Bhachau",
-        "hi": "मामलतदार, Bhachau"
+        "hi": "मामलतदार, भचाउ"
       },
       "officeName": "Mamlatdar Office, Bhachau",
       "districtId": "gj-kutch",
@@ -10323,9 +10299,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Gandhidham",
+        "gu": "મામલતદાર, ગાંધીધામ",
         "en": "Mamlatdar, Gandhidham",
-        "hi": "मामलतदार, Gandhidham"
+        "hi": "मामलतदार, गांधीधाम"
       },
       "officeName": "Mamlatdar Office, Gandhidham",
       "districtId": "gj-kutch",
@@ -10347,9 +10323,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Lakhpat",
+        "gu": "મામલતદાર, લખપત",
         "en": "Mamlatdar, Lakhpat",
-        "hi": "मामलतदार, Lakhpat"
+        "hi": "मामलतदार, लखपत"
       },
       "officeName": "Mamlatdar Office, Lakhpat",
       "districtId": "gj-kutch",
@@ -10371,9 +10347,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Mandvi",
+        "gu": "મામલતદાર, માંડવી",
         "en": "Mamlatdar, Mandvi",
-        "hi": "मामलतदार, Mandvi"
+        "hi": "मामलतदार, मांडवी"
       },
       "officeName": "Mamlatdar Office, Mandvi",
       "districtId": "gj-kutch",
@@ -10395,9 +10371,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Mundra",
+        "gu": "મામલતદાર, મુન્દ્રા",
         "en": "Mamlatdar, Mundra",
-        "hi": "मामलतदार, Mundra"
+        "hi": "मामलतदार, मुन्द्रा"
       },
       "officeName": "Mamlatdar Office, Mundra",
       "districtId": "gj-kutch",
@@ -10419,9 +10395,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Nakhatrana",
+        "gu": "મામલતદાર, નખત્રાણા",
         "en": "Mamlatdar, Nakhatrana",
-        "hi": "मामलतदार, Nakhatrana"
+        "hi": "मामलतदार, नखत्राणा"
       },
       "officeName": "Mamlatdar Office, Nakhatrana",
       "districtId": "gj-kutch",
@@ -10443,9 +10419,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Rapar",
+        "gu": "મામલતદાર, રાપર",
         "en": "Mamlatdar, Rapar",
-        "hi": "मामलतदार, Rapar"
+        "hi": "मामलतदार, रापर"
       },
       "officeName": "Mamlatdar Office, Rapar",
       "districtId": "gj-kutch",
@@ -10467,9 +10443,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Nakhatrana",
+        "gu": "પ્રાંત અધિકારી અને SDM, નખત્રાણા",
         "en": "Prant Officer & SDM, Nakhatrana",
-        "hi": "प्रांत अधिकारी एवं SDM, Nakhatrana"
+        "hi": "प्रांत अधिकारी एवं SDM, नखत्राणा"
       },
       "officeName": "Prant Office, Nakhatrana",
       "districtId": "gj-kutch",
@@ -10491,9 +10467,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Bhuj",
+        "gu": "પ્રાંત અધિકારી અને SDM, ભુજ",
         "en": "Prant Officer & SDM, Bhuj",
-        "hi": "प्रांत अधिकारी एवं SDM, Bhuj"
+        "hi": "प्रांत अधिकारी एवं SDM, भुज"
       },
       "officeName": "Prant Office, Bhuj",
       "districtId": "gj-kutch",
@@ -10515,9 +10491,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Abdasa",
+        "gu": "પ્રાંત અધિકારી અને SDM, અબડાસા",
         "en": "Prant Officer & SDM, Abdasa",
-        "hi": "प्रांत अधिकारी एवं SDM, Abdasa"
+        "hi": "प्रांत अधिकारी एवं SDM, अबडासा"
       },
       "officeName": "Prant Office, Abdasa",
       "districtId": "gj-kutch",
@@ -10539,9 +10515,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Bhachau",
+        "gu": "પ્રાંત અધિકારી અને SDM, ભચાઉ",
         "en": "Prant Officer & SDM, Bhachau",
-        "hi": "प्रांत अधिकारी एवं SDM, Bhachau"
+        "hi": "प्रांत अधिकारी एवं SDM, भचाउ"
       },
       "officeName": "Prant Office, Bhachau",
       "districtId": "gj-kutch",
@@ -10563,9 +10539,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Mundra",
+        "gu": "પ્રાંત અધિકારી અને SDM, મુન્દ્રા",
         "en": "Prant Officer & SDM, Mundra",
-        "hi": "प्रांत अधिकारी एवं SDM, Mundra"
+        "hi": "प्रांत अधिकारी एवं SDM, मुन्द्रा"
       },
       "officeName": "Prant Office, Mundra",
       "districtId": "gj-kutch",
@@ -10587,9 +10563,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Anjar",
+        "gu": "પ્રાંત અધિકારી અને SDM, અંજાર",
         "en": "Prant Officer & SDM, Anjar",
-        "hi": "प्रांत अधिकारी एवं SDM, Anjar"
+        "hi": "प्रांत अधिकारी एवं SDM, अंजार"
       },
       "officeName": "Prant Office, Anjar",
       "districtId": "gj-kutch",
@@ -10611,9 +10587,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Abdasa",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), અબડાસા",
         "en": "Taluka Development Officer (TDO), Abdasa",
-        "hi": "तालुका विकास अधिकारी (TDO), Abdasa"
+        "hi": "तालुका विकास अधिकारी (TDO), अबडासा"
       },
       "officeName": "Taluka Panchayat, Abdasa",
       "districtId": "gj-kutch",

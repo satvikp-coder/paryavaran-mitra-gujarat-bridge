@@ -1,4 +1,5 @@
 import test from 'node:test';
+import volunteerSources from './volunteerSources.json';
 import assert from 'node:assert/strict';
 import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -59,7 +60,7 @@ test('validator rejects broken or fabricated-looking data', () => {
 
 // Hand-transcribed from the Blueprint pages 6-8. A contact not listed here must not be shipped
 // without being added deliberately, with its source.
-const BLUEPRINT_PHONES = `112|1926|079-232-54123|079-23232152|079-23222425|079-23262603|0265-2354850|0261-2442696|
+const BLUEPRINT_PHONES = `112|1926|079-23254123|079-23232152|079-23222425|079-23262603|0265-2354850|0261-2442696|
 0281-2474524|079-23257201|+91 7923250073|+91 7923250074|011-23386447|011-23401479|020-26056020|020-26140448|
 +91 97148 39280|+91 94271 73787|+91 79 4895 0365|02672-242800|02672-242450|02672-253377|02672-242504|
 02672-245869|02672-245996|02672-242942|02672-242939|02672-221066|02676-220277|02672-235339|02676-241231|
@@ -519,15 +520,19 @@ const SOURCED_VILLAGE_LISTS: Record<string, string[]> = {
 
 // The Wild Life (Protection) Act, 1972: https://indiankanoon.org/doc/1781078/
 
+const VOLUNTEER_SOURCES = volunteerSources as Record<string, { values: string[]; sourceUrl: string }>;
+
 test('every shipped contact, address and URL is in the Blueprint or on its cited page', () => {
   const phones = new Set(BLUEPRINT_PHONES.split('|').map((p) => p.trim()));
   const emails = new Set(BLUEPRINT_EMAILS.split(/\s+/));
   for (const a of getAllAuthorities()) {
     const cited = SOURCED[a.sourceRef ?? ''];
-    for (const p of a.phones) assert.ok(cited?.phones.includes(p) || phones.has(p), `${a.id}: unsourced phone ${p}`);
-    for (const e of a.emails) assert.ok(cited?.emails.includes(e) || emails.has(e), `${a.id}: unsourced email ${e}`);
+    // Values volunteers added from the Sheet, each with the official page they read it on.
+    const synced: string[] = VOLUNTEER_SOURCES[a.id]?.values ?? [];
+    for (const p of a.phones) assert.ok(cited?.phones.includes(p) || phones.has(p) || synced.includes(p), `${a.id}: unsourced phone ${p}`);
+    for (const e of a.emails) assert.ok(cited?.emails.includes(e) || emails.has(e) || synced.includes(e), `${a.id}: unsourced email ${e}`);
     if (a.address) {
-      assert.ok(cited?.addresses.includes(a.address) || BLUEPRINT_ADDRESSES.includes(a.address), `${a.id}: unsourced address ${a.address}`);
+      assert.ok(cited?.addresses.includes(a.address) || BLUEPRINT_ADDRESSES.includes(a.address) || synced.includes(a.address), `${a.id}: unsourced address ${a.address}`);
     }
     if (a.whatsapp) assert.ok(BLUEPRINT_WHATSAPP.includes(a.whatsapp), `${a.id}: unsourced WhatsApp`);
   }

@@ -38,6 +38,7 @@ import {
   getSampleDescription,
   isUneditedSample,
   supportsEpaSec19Notice,
+  canAddEpaSec19Notice,
 } from '../utils/complaintGenerator';
 import {
   getIssueCategories,
@@ -105,7 +106,7 @@ const STUDIO_COPY = {
     descMissing: 'Describe the incident first. Print, copy, email, share and save stay off until you do.',
     sampleWarning: 'Replace the example text with your real incident details before sending',
     chooseOffice: 'Choose your office',
-    chooseOfficeNote: 'This district has two offices and no published boundary. Pick the one that serves your area.',
+    chooseOfficeNote: 'This district has more than one such office and no published boundary. Pick the one that serves your area.',
     priorRefLabel: 'Prior Complaint / Inward Ref No. (optional)',
     priorRefPh: 'e.g., AMC-155303-2026 or GPCB inward no.',
 
@@ -113,9 +114,9 @@ const STUDIO_COPY = {
     evidenceSub: 'Checked items are automatically added to the letter annexures list.',
 
     secNotice: '05 · Statutory Notice Option',
-    epaNoticeTitle: 'Include 60-Day EPA 1986 Section 19 Legal Notice',
+    epaNoticeTitle: 'State intent to give a 60-Day EPA Section 19 notice',
     epaNoticeDesc:
-      'Adds a formal 60-day prior notice clause warning of NGT / competent court action if no lawful step is taken.',
+      'Adds your intent to give notice. The notice itself must be in Form IV, sent by registered post A.D. to GPCB, the State Government and the Ministry of Environment.',
 
     previewEyebrow: 'Live Printable Representation',
     previewHeading: 'Formal Legal Letter Preview',
@@ -182,7 +183,7 @@ const STUDIO_COPY = {
     descMissing: 'પહેલાં ઘટનાની વિગત લખો. ત્યાં સુધી પ્રિન્ટ, કોપી, ઈમેલ, શેર અને સાચવવાનું બંધ રહેશે.',
     sampleWarning: 'મોકલતા પહેલાં ઉદાહરણના લખાણને બદલે તમારી ખરી ઘટનાની વિગત લખો',
     chooseOffice: 'તમારી કચેરી પસંદ કરો',
-    chooseOfficeNote: 'આ જિલ્લામાં બે કચેરીઓ છે અને હદ પ્રકાશિત નથી. તમારા વિસ્તારની કચેરી પસંદ કરો.',
+    chooseOfficeNote: 'આ જિલ્લામાં આવી એકથી વધુ કચેરીઓ છે અને હદ પ્રકાશિત નથી. તમારા વિસ્તારની કચેરી પસંદ કરો.',
     priorRefLabel: 'અગાઉની ફરિયાદ / ઇનવર્ડ નંબર (વૈકલ્પિક)',
     priorRefPh: 'દા.ત., AMC-155303 અથવા GPCB નંબર',
 
@@ -190,9 +191,9 @@ const STUDIO_COPY = {
     evidenceSub: 'પસંદ કરેલ મુદ્દા આપમેળે પત્રના બિડાણ વિભાગમાં ઉમેરાશે.',
 
     secNotice: '05 · કાયદાકીય નોટિસ વિકલ્પ',
-    epaNoticeTitle: 'EPA 1986 કલમ 19 હેઠળ 60 દિવસની પૂર્વ નોટિસ સામેલ કરો',
+    epaNoticeTitle: 'EPA કલમ 19 હેઠળ 60 દિવસની નોટિસ આપવાનો ઇરાદો જણાવો',
     epaNoticeDesc:
-      'જો 60 દિવસમાં કાર્યવાહી ન થાય તો NGT / સક્ષમ અદાલતમાં જવાની ઔપચારિક ચેતવણી ઉમેરે છે.',
+      'આ માત્ર ઇરાદો ઉમેરે છે. ખરી નોટિસ ફોર્મ IV માં, રજિસ્ટર્ડ પોસ્ટ એ.ડી.થી GPCB, રાજ્ય સરકાર અને પર્યાવરણ મંત્રાલયને મોકલવી પડે છે.',
 
     previewEyebrow: 'પ્રિન્ટ કરી શકાય તેવી અરજી',
     previewHeading: 'ઔપચારિક કાયદેસર પત્ર પૂર્વાવલોકન',
@@ -259,7 +260,7 @@ const STUDIO_COPY = {
     descMissing: 'पहले घटना का विवरण लिखें। तब तक प्रिंट, कॉपी, ईमेल, साझा करना और सहेजना बंद रहेगा।',
     sampleWarning: 'भेजने से पहले उदाहरण पाठ की जगह अपनी असली घटना का विवरण लिखें',
     chooseOffice: 'अपना कार्यालय चुनें',
-    chooseOfficeNote: 'इस ज़िले में दो कार्यालय हैं और सीमा प्रकाशित नहीं है। अपने क्षेत्र वाला कार्यालय चुनें।',
+    chooseOfficeNote: 'इस ज़िले में ऐसे एक से अधिक कार्यालय हैं और सीमा प्रकाशित नहीं है। अपने क्षेत्र वाला कार्यालय चुनें।',
     priorRefLabel: 'पूर्व शिकायत / आवक संदर्भ सं. (वैकल्पिक)',
     priorRefPh: 'जैसे: AMC-155303 या GPCB नंबर',
 
@@ -267,9 +268,9 @@ const STUDIO_COPY = {
     evidenceSub: 'चुने गए बिंदु स्वतः पत्र के संलग्नक अनुभाग में जुड़ जाएंगे।',
 
     secNotice: '05 · वैधानिक नोटिस विकल्प',
-    epaNoticeTitle: 'EPA 1986 धारा 19 के तहत 60-दिन की पूर्व नोटिस जोड़ें',
+    epaNoticeTitle: 'EPA धारा 19 के तहत 60-दिन की नोटिस देने का इरादा बताएं',
     epaNoticeDesc:
-      '60 दिन में कार्रवाई न होने पर NGT / सक्षम न्यायालय जाने की औपचारिक चेतावनी शामिल करता है।',
+      'यह केवल इरादा जोड़ता है। असली नोटिस फ़ॉर्म IV में, रजिस्टर्ड डाक ए.डी. से GPCB, राज्य सरकार और पर्यावरण मंत्रालय को भेजनी होती है।',
 
     previewEyebrow: 'प्रिंट करने योग्य आवेदन',
     previewHeading: 'औपचारिक कानूनी पत्र पूर्वावलोकन',
@@ -411,7 +412,11 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
   }, [activeAuthority]);
 
   // Keep EPA Sec. 19 toggle off for non-environmental categories
-  const canIncludeEpaNotice = supportsEpaSec19Notice(activeIssue.id);
+  const canIncludeEpaNotice = canAddEpaSec19Notice(
+    activeIssue.id,
+    activeAuthority?.department ?? '',
+    values.isAnonymous
+  );
   useEffect(() => {
     if (!canIncludeEpaNotice && values.includeEpaSec19Notice) {
       setValues((prev) => ({ ...prev, includeEpaSec19Notice: false }));

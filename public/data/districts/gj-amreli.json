@@ -3809,9 +3809,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Amreli",
+        "gu": "જિલ્લા કલેક્ટર, અમરેલી",
         "en": "District Collector, Amreli",
-        "hi": "ज़िला कलेक्टर, Amreli"
+        "hi": "ज़िला कलेक्टर, अमरेली"
       },
       "officeName": "Amreli Collector Office",
       "districtId": "gj-amreli",
@@ -3833,9 +3833,9 @@
       "level": "district",
       "department": "ddo",
       "designation": {
-        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Amreli",
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), અમરેલી",
         "en": "District Development Officer (DDO), Amreli",
-        "hi": "ज़िला विकास अधिकारी (DDO), Amreli"
+        "hi": "ज़िला विकास अधिकारी (DDO), अमरेली"
       },
       "officeName": "Amreli District Panchayat",
       "districtId": "gj-amreli",
@@ -3879,9 +3879,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Amreli City",
+        "gu": "મામલતદાર, અમરેલી શહેર",
         "en": "Mamlatdar, Amreli City",
-        "hi": "मामलतदार, Amreli City"
+        "hi": "मामलतदार, अमरेली शहेर"
       },
       "officeName": "Mamlatdar Office, Amreli City",
       "districtId": "gj-amreli",
@@ -3902,9 +3902,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Amreli",
+        "gu": "મામલતદાર, અમરેલી",
         "en": "Mamlatdar, Amreli",
-        "hi": "मामलतदार, Amreli"
+        "hi": "मामलतदार, अमरेली"
       },
       "officeName": "Mamlatdar Office, Amreli",
       "districtId": "gj-amreli",
@@ -3925,9 +3925,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Babra",
+        "gu": "મામલતદાર, બાબરા",
         "en": "Mamlatdar, Babra",
-        "hi": "मामलतदार, Babra"
+        "hi": "मामलतदार, बाबरा"
       },
       "officeName": "Mamlatdar Office, Babra",
       "districtId": "gj-amreli",
@@ -3949,9 +3949,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Bagasara",
+        "gu": "મામલતદાર, બગસરા",
         "en": "Mamlatdar, Bagasara",
-        "hi": "मामलतदार, Bagasara"
+        "hi": "मामलतदार, बगसरा"
       },
       "officeName": "Mamlatdar Office, Bagasara",
       "districtId": "gj-amreli",
@@ -3973,9 +3973,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Dhari",
+        "gu": "મામલતદાર, ધારી",
         "en": "Mamlatdar, Dhari",
-        "hi": "मामलतदार, Dhari"
+        "hi": "मामलतदार, धारी"
       },
       "officeName": "Mamlatdar Office, Dhari",
       "districtId": "gj-amreli",
@@ -3997,9 +3997,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Jafrabad",
+        "gu": "મામલતદાર, જાફરાબાદ",
         "en": "Mamlatdar, Jafrabad",
-        "hi": "मामलतदार, Jafrabad"
+        "hi": "मामलतदार, जाफराबाद"
       },
       "officeName": "Mamlatdar Office, Jafrabad",
       "districtId": "gj-amreli",
@@ -4021,9 +4021,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Khambha",
+        "gu": "મામલતદાર, ખાંભા",
         "en": "Mamlatdar, Khambha",
-        "hi": "मामलतदार, Khambha"
+        "hi": "मामलतदार, खांभा"
       },
       "officeName": "Mamlatdar Office, Khambha",
       "districtId": "gj-amreli",
@@ -4045,9 +4045,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Kunkavav Vadia",
+        "gu": "મામલતદાર, કુંકાવાવ વડીયા",
         "en": "Mamlatdar, Kunkavav Vadia",
-        "hi": "मामलतदार, Kunkavav Vadia"
+        "hi": "मामलतदार, कुंकावाव वडीया"
       },
       "officeName": "Mamlatdar Office, Kunkavav Vadia",
       "districtId": "gj-amreli",
@@ -4069,9 +4069,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Lathi",
+        "gu": "મામલતદાર, લાઠી",
         "en": "Mamlatdar, Lathi",
-        "hi": "मामलतदार, Lathi"
+        "hi": "मामलतदार, लाठी"
       },
       "officeName": "Mamlatdar Office, Lathi",
       "districtId": "gj-amreli",
@@ -4093,9 +4093,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Liliya",
+        "gu": "મામલતદાર, લીલીયા",
         "en": "Mamlatdar, Liliya",
-        "hi": "मामलतदार, Liliya"
+        "hi": "मामलतदार, लीलीया"
       },
       "officeName": "Mamlatdar Office, Liliya",
       "districtId": "gj-amreli",
@@ -4117,9 +4117,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Rajula",
+        "gu": "મામલતદાર, રાજુલા",
         "en": "Mamlatdar, Rajula",
-        "hi": "मामलतदार, Rajula"
+        "hi": "मामलतदार, राजुला"
       },
       "officeName": "Mamlatdar Office, Rajula",
       "districtId": "gj-amreli",
@@ -4141,9 +4141,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Savarkundla",
+        "gu": "મામલતદાર, સાવરકુંડલા",
         "en": "Mamlatdar, Savarkundla",
-        "hi": "मामलतदार, Savarkundla"
+        "hi": "मामलतदार, सावरकुंडला"
       },
       "officeName": "Mamlatdar Office, Savarkundla",
       "districtId": "gj-amreli",
@@ -4165,9 +4165,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Bagasara",
+        "gu": "પ્રાંત અધિકારી અને SDM, બગસરા",
         "en": "Prant Officer & SDM, Bagasara",
-        "hi": "प्रांत अधिकारी एवं SDM, Bagasara"
+        "hi": "प्रांत अधिकारी एवं SDM, बगसरा"
       },
       "officeName": "Prant Office, Bagasara",
       "districtId": "gj-amreli",
@@ -4187,9 +4187,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Savarkundla",
+        "gu": "પ્રાંત અધિકારી અને SDM, સાવરકુંડલા",
         "en": "Prant Officer & SDM, Savarkundla",
-        "hi": "प्रांत अधिकारी एवं SDM, Savarkundla"
+        "hi": "प्रांत अधिकारी एवं SDM, सावरकुंडला"
       },
       "officeName": "Prant Office, Savarkundla",
       "districtId": "gj-amreli",
@@ -4211,9 +4211,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Dhari",
+        "gu": "પ્રાંત અધિકારી અને SDM, ધારી",
         "en": "Prant Officer & SDM, Dhari",
-        "hi": "प्रांत अधिकारी एवं SDM, Dhari"
+        "hi": "प्रांत अधिकारी एवं SDM, धारी"
       },
       "officeName": "Prant Office, Dhari",
       "districtId": "gj-amreli",
@@ -4235,9 +4235,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Lathi",
+        "gu": "પ્રાંત અધિકારી અને SDM, લાઠી",
         "en": "Prant Officer & SDM, Lathi",
-        "hi": "प्रांत अधिकारी एवं SDM, Lathi"
+        "hi": "प्रांत अधिकारी एवं SDM, लाठी"
       },
       "officeName": "Prant Office, Lathi",
       "districtId": "gj-amreli",
@@ -4259,9 +4259,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Amreli",
+        "gu": "પ્રાંત અધિકારી અને SDM, અમરેલી",
         "en": "Prant Officer & SDM, Amreli",
-        "hi": "प्रांत अधिकारी एवं SDM, Amreli"
+        "hi": "प्रांत अधिकारी एवं SDM, अमरेली"
       },
       "officeName": "Prant Office, Amreli",
       "districtId": "gj-amreli",
@@ -4283,9 +4283,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Rajula",
+        "gu": "પ્રાંત અધિકારી અને SDM, રાજુલા",
         "en": "Prant Officer & SDM, Rajula",
-        "hi": "प्रांत अधिकारी एवं SDM, Rajula"
+        "hi": "प्रांत अधिकारी एवं SDM, राजुला"
       },
       "officeName": "Prant Office, Rajula",
       "districtId": "gj-amreli",
@@ -4307,9 +4307,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Amreli",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), અમરેલી",
         "en": "Taluka Development Officer (TDO), Amreli",
-        "hi": "तालुका विकास अधिकारी (TDO), Amreli"
+        "hi": "तालुका विकास अधिकारी (TDO), अमरेली"
       },
       "officeName": "Taluka Panchayat, Amreli",
       "districtId": "gj-amreli",
@@ -4331,9 +4331,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Dhari",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ધારી",
         "en": "Taluka Development Officer (TDO), Dhari",
-        "hi": "तालुका विकास अधिकारी (TDO), Dhari"
+        "hi": "तालुका विकास अधिकारी (TDO), धारी"
       },
       "officeName": "Taluka Panchayat, Dhari",
       "districtId": "gj-amreli",
@@ -4355,9 +4355,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Jafrabad",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), જાફરાબાદ",
         "en": "Taluka Development Officer (TDO), Jafrabad",
-        "hi": "तालुका विकास अधिकारी (TDO), Jafrabad"
+        "hi": "तालुका विकास अधिकारी (TDO), जाफराबाद"
       },
       "officeName": "Taluka Panchayat, Jafrabad",
       "districtId": "gj-amreli",
@@ -4379,9 +4379,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Khambha",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ખાંભા",
         "en": "Taluka Development Officer (TDO), Khambha",
-        "hi": "तालुका विकास अधिकारी (TDO), Khambha"
+        "hi": "तालुका विकास अधिकारी (TDO), खांभा"
       },
       "officeName": "Taluka Panchayat, Khambha",
       "districtId": "gj-amreli",
@@ -4404,9 +4404,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Lathi",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), લાઠી",
         "en": "Taluka Development Officer (TDO), Lathi",
-        "hi": "तालुका विकास अधिकारी (TDO), Lathi"
+        "hi": "तालुका विकास अधिकारी (TDO), लाठी"
       },
       "officeName": "Taluka Panchayat, Lathi",
       "districtId": "gj-amreli",
@@ -4426,9 +4426,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Liliya",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), લીલીયા",
         "en": "Taluka Development Officer (TDO), Liliya",
-        "hi": "तालुका विकास अधिकारी (TDO), Liliya"
+        "hi": "तालुका विकास अधिकारी (TDO), लीलीया"
       },
       "officeName": "Taluka Panchayat, Liliya",
       "districtId": "gj-amreli",
@@ -4448,9 +4448,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Savarkundla",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), સાવરકુંડલા",
         "en": "Taluka Development Officer (TDO), Savarkundla",
-        "hi": "तालुका विकास अधिकारी (TDO), Savarkundla"
+        "hi": "तालुका विकास अधिकारी (TDO), सावरकुंडला"
       },
       "officeName": "Taluka Panchayat, Savarkundla",
       "districtId": "gj-amreli",

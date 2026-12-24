@@ -4118,9 +4118,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Navsari",
+        "gu": "જિલ્લા કલેક્ટર, નવસારી",
         "en": "District Collector, Navsari",
-        "hi": "ज़िला कलेक्टर, Navsari"
+        "hi": "ज़िला कलेक्टर, नवसारी"
       },
       "officeName": "Navsari Collector Office",
       "districtId": "gj-navsari",
@@ -4140,9 +4140,9 @@
       "level": "district",
       "department": "ddo",
       "designation": {
-        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Navsari",
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), નવસારી",
         "en": "District Development Officer (DDO), Navsari",
-        "hi": "ज़िला विकास अधिकारी (DDO), Navsari"
+        "hi": "ज़िला विकास अधिकारी (DDO), नवसारी"
       },
       "officeName": "Navsari District Panchayat",
       "districtId": "gj-navsari",
@@ -4161,9 +4161,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Navsari City",
+        "gu": "મામલતદાર, નવસારી શહેર",
         "en": "Mamlatdar, Navsari City",
-        "hi": "मामलतदार, Navsari City"
+        "hi": "मामलतदार, नवसारी शहेर"
       },
       "officeName": "Mamlatdar Office, Navsari City",
       "districtId": "gj-navsari",
@@ -4183,9 +4183,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Navsari",
+        "gu": "મામલતદાર, નવસારી",
         "en": "Mamlatdar, Navsari",
-        "hi": "मामलतदार, Navsari"
+        "hi": "मामलतदार, नवसारी"
       },
       "officeName": "Mamlatdar Office, Navsari",
       "districtId": "gj-navsari",
@@ -4205,9 +4205,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Vansda",
+        "gu": "મામલતદાર, વાંસદા",
         "en": "Mamlatdar, Vansda",
-        "hi": "मामलतदार, Vansda"
+        "hi": "मामलतदार, वांसदा"
       },
       "officeName": "Mamlatdar Office, Vansda",
       "districtId": "gj-navsari",
@@ -4227,9 +4227,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Khergam",
+        "gu": "મામલતદાર, ખેરગામ",
         "en": "Mamlatdar, Khergam",
-        "hi": "मामलतदार, Khergam"
+        "hi": "मामलतदार, खेरगाम"
       },
       "officeName": "Mamlatdar Office, Khergam",
       "districtId": "gj-navsari",
@@ -4249,9 +4249,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Navsari",
+        "gu": "પ્રાંત અધિકારી અને SDM, નવસારી",
         "en": "Prant Officer & SDM, Navsari",
-        "hi": "प्रांत अधिकारी एवं SDM, Navsari"
+        "hi": "प्रांत अधिकारी एवं SDM, नवसारी"
       },
       "officeName": "Prant Office, Navsari",
       "districtId": "gj-navsari",
@@ -4271,16 +4271,14 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Chikhli",
+        "gu": "પ્રાંત અધિકારી અને SDM, ચીખલી",
         "en": "Prant Officer & SDM, Chikhli",
-        "hi": "प्रांत अधिकारी एवं SDM, Chikhli"
+        "hi": "प्रांत अधिकारी एवं SDM, चीखली"
       },
       "officeName": "Prant Office, Chikhli",
       "districtId": "gj-navsari",
       "talukaId": "chikhli",
-      "phones": [
-        "02637233544"
-      ],
+      "phones": [],
       "emails": [
         "pochikhli2011@gmail.com"
       ],
@@ -4288,16 +4286,17 @@
       "acceptsAnonymous": false,
       "lastVerifiedDate": "2026-12-24",
       "verificationStatus": "verified",
-      "sourceRef": "https://navsari.nic.in/subdivision-blocks/"
+      "sourceRef": "https://navsari.nic.in/subdivision-blocks/",
+      "verificationNote": "A phone number is left out: its STD code is not the one the district publishes for this taluka."
     },
     {
       "id": "nav-sdm-vansda",
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Vansda",
+        "gu": "પ્રાંત અધિકારી અને SDM, વાંસદા",
         "en": "Prant Officer & SDM, Vansda",
-        "hi": "प्रांत अधिकारी एवं SDM, Vansda"
+        "hi": "प्रांत अधिकारी एवं SDM, वांसदा"
       },
       "officeName": "Prant Office, Vansda",
       "districtId": "gj-navsari",
@@ -4319,9 +4318,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Navsari",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), નવસારી",
         "en": "Taluka Development Officer (TDO), Navsari",
-        "hi": "तालुका विकास अधिकारी (TDO), Navsari"
+        "hi": "तालुका विकास अधिकारी (TDO), नवसारी"
       },
       "officeName": "Taluka Panchayat, Navsari",
       "districtId": "gj-navsari",
@@ -4344,9 +4343,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Jalalpore",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), જલાલપોર",
         "en": "Taluka Development Officer (TDO), Jalalpore",
-        "hi": "तालुका विकास अधिकारी (TDO), Jalalpore"
+        "hi": "तालुका विकास अधिकारी (TDO), जलालपोर"
       },
       "officeName": "Taluka Panchayat, Jalalpore",
       "districtId": "gj-navsari",
@@ -4369,9 +4368,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Gandevi",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ગણદેવી",
         "en": "Taluka Development Officer (TDO), Gandevi",
-        "hi": "तालुका विकास अधिकारी (TDO), Gandevi"
+        "hi": "तालुका विकास अधिकारी (TDO), गणदेवी"
       },
       "officeName": "Taluka Panchayat, Gandevi",
       "districtId": "gj-navsari",
@@ -4394,9 +4393,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Chikhli",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ચીખલી",
         "en": "Taluka Development Officer (TDO), Chikhli",
-        "hi": "तालुका विकास अधिकारी (TDO), Chikhli"
+        "hi": "तालुका विकास अधिकारी (TDO), चीखली"
       },
       "officeName": "Taluka Panchayat, Chikhli",
       "districtId": "gj-navsari",
@@ -4419,9 +4418,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Vansda",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), વાંસદા",
         "en": "Taluka Development Officer (TDO), Vansda",
-        "hi": "तालुका विकास अधिकारी (TDO), Vansda"
+        "hi": "तालुका विकास अधिकारी (TDO), वांसदा"
       },
       "officeName": "Taluka Panchayat, Vansda",
       "districtId": "gj-navsari",
@@ -4441,9 +4440,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Khergam",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ખેરગામ",
         "en": "Taluka Development Officer (TDO), Khergam",
-        "hi": "तालुका विकास अधिकारी (TDO), Khergam"
+        "hi": "तालुका विकास अधिकारी (TDO), खेरगाम"
       },
       "officeName": "Taluka Panchayat, Khergam",
       "districtId": "gj-navsari",

@@ -96,9 +96,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Sabarkantha",
+        "gu": "જિલ્લા કલેક્ટર, સાબરકાંઠા",
         "en": "District Collector, Sabarkantha",
-        "hi": "ज़िला कलेक्टर, Sabarkantha"
+        "hi": "ज़िला कलेक्टर, साबरकांठा"
       },
       "officeName": "Sabarkantha Collector Office",
       "districtId": "gj-sabarkantha",
@@ -120,9 +120,9 @@
       "level": "district",
       "department": "ddo",
       "designation": {
-        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Sabarkantha",
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), સાબરકાંઠા",
         "en": "District Development Officer (DDO), Sabarkantha",
-        "hi": "ज़िला विकास अधिकारी (DDO), Sabarkantha"
+        "hi": "ज़िला विकास अधिकारी (DDO), साबरकांठा"
       },
       "officeName": "Sabarkantha District Panchayat",
       "districtId": "gj-sabarkantha",
@@ -144,9 +144,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Himatnagar",
+        "gu": "મામલતદાર, હિંમતનગર",
         "en": "Mamlatdar, Himatnagar",
-        "hi": "मामलतदार, Himatnagar"
+        "hi": "मामलतदार, हिंमतनगर"
       },
       "officeName": "Mamlatdar Office, Himatnagar",
       "districtId": "gj-sabarkantha",
@@ -168,9 +168,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Idar",
+        "gu": "મામલતદાર, ઈડર",
         "en": "Mamlatdar, Idar",
-        "hi": "मामलतदार, Idar"
+        "hi": "मामलतदार, ईडर"
       },
       "officeName": "Mamlatdar Office, Idar",
       "districtId": "gj-sabarkantha",
@@ -191,9 +191,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Vadali",
+        "gu": "મામલતદાર, વડાલી",
         "en": "Mamlatdar, Vadali",
-        "hi": "मामलतदार, Vadali"
+        "hi": "मामलतदार, वडाली"
       },
       "officeName": "Mamlatdar Office, Vadali",
       "districtId": "gj-sabarkantha",
@@ -214,9 +214,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Prantij",
+        "gu": "મામલતદાર, પ્રાંતિજ",
         "en": "Mamlatdar, Prantij",
-        "hi": "मामलतदार, Prantij"
+        "hi": "मामलतदार, प्रांतिज"
       },
       "officeName": "Mamlatdar Office, Prantij",
       "districtId": "gj-sabarkantha",
@@ -237,9 +237,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Talod",
+        "gu": "મામલતદાર, તલોદ",
         "en": "Mamlatdar, Talod",
-        "hi": "मामलतदार, Talod"
+        "hi": "मामलतदार, तलोद"
       },
       "officeName": "Mamlatdar Office, Talod",
       "districtId": "gj-sabarkantha",
@@ -260,9 +260,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Khedbrahma",
+        "gu": "મામલતદાર, ખેડબ્રહ્મા",
         "en": "Mamlatdar, Khedbrahma",
-        "hi": "मामलतदार, Khedbrahma"
+        "hi": "मामलतदार, खेडब्रह्मा"
       },
       "officeName": "Mamlatdar Office, Khedbrahma",
       "districtId": "gj-sabarkantha",
@@ -284,9 +284,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Poshina",
+        "gu": "મામલતદાર, પોશીના",
         "en": "Mamlatdar, Poshina",
-        "hi": "मामलतदार, Poshina"
+        "hi": "मामलतदार, पोशीना"
       },
       "officeName": "Mamlatdar Office, Poshina",
       "districtId": "gj-sabarkantha",
@@ -308,9 +308,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Himatnagar",
+        "gu": "પ્રાંત અધિકારી અને SDM, હિંમતનગર",
         "en": "Prant Officer & SDM, Himatnagar",
-        "hi": "प्रांत अधिकारी एवं SDM, Himatnagar"
+        "hi": "प्रांत अधिकारी एवं SDM, हिंमतनगर"
       },
       "officeName": "Prant Office, Himatnagar",
       "districtId": "gj-sabarkantha",
@@ -332,9 +332,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Idar",
+        "gu": "પ્રાંત અધિકારી અને SDM, ઈડર",
         "en": "Prant Officer & SDM, Idar",
-        "hi": "प्रांत अधिकारी एवं SDM, Idar"
+        "hi": "प्रांत अधिकारी एवं SDM, ईडर"
       },
       "officeName": "Prant Office, Idar",
       "districtId": "gj-sabarkantha",
@@ -356,9 +356,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Khedbrahma",
+        "gu": "પ્રાંત અધિકારી અને SDM, ખેડબ્રહ્મા",
         "en": "Prant Officer & SDM, Khedbrahma",
-        "hi": "प्रांत अधिकारी एवं SDM, Khedbrahma"
+        "hi": "प्रांत अधिकारी एवं SDM, खेडब्रह्मा"
       },
       "officeName": "Prant Office, Khedbrahma",
       "districtId": "gj-sabarkantha",
@@ -380,9 +380,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Prantij",
+        "gu": "પ્રાંત અધિકારી અને SDM, પ્રાંતિજ",
         "en": "Prant Officer & SDM, Prantij",
-        "hi": "प्रांत अधिकारी एवं SDM, Prantij"
+        "hi": "प्रांत अधिकारी एवं SDM, प्रांतिज"
       },
       "officeName": "Prant Office, Prantij",
       "districtId": "gj-sabarkantha",
@@ -404,9 +404,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Himatnagar",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), હિંમતનગર",
         "en": "Taluka Development Officer (TDO), Himatnagar",
-        "hi": "तालुका विकास अधिकारी (TDO), Himatnagar"
+        "hi": "तालुका विकास अधिकारी (TDO), हिंमतनगर"
       },
       "officeName": "Taluka Panchayat, Himatnagar",
       "districtId": "gj-sabarkantha",
@@ -426,9 +426,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Idar",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ઈડર",
         "en": "Taluka Development Officer (TDO), Idar",
-        "hi": "तालुका विकास अधिकारी (TDO), Idar"
+        "hi": "तालुका विकास अधिकारी (TDO), ईडर"
       },
       "officeName": "Taluka Panchayat, Idar",
       "districtId": "gj-sabarkantha",
@@ -450,9 +450,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Vadali",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), વડાલી",
         "en": "Taluka Development Officer (TDO), Vadali",
-        "hi": "तालुका विकास अधिकारी (TDO), Vadali"
+        "hi": "तालुका विकास अधिकारी (TDO), वडाली"
       },
       "officeName": "Taluka Panchayat, Vadali",
       "districtId": "gj-sabarkantha",
@@ -475,9 +475,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Prantij",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), પ્રાંતિજ",
         "en": "Taluka Development Officer (TDO), Prantij",
-        "hi": "तालुका विकास अधिकारी (TDO), Prantij"
+        "hi": "तालुका विकास अधिकारी (TDO), प्रांतिज"
       },
       "officeName": "Taluka Panchayat, Prantij",
       "districtId": "gj-sabarkantha",
@@ -497,9 +497,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Talod",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), તલોદ",
         "en": "Taluka Development Officer (TDO), Talod",
-        "hi": "तालुका विकास अधिकारी (TDO), Talod"
+        "hi": "तालुका विकास अधिकारी (TDO), तलोद"
       },
       "officeName": "Taluka Panchayat, Talod",
       "districtId": "gj-sabarkantha",
@@ -522,9 +522,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Vijaynagar",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), વિજયનગર",
         "en": "Taluka Development Officer (TDO), Vijaynagar",
-        "hi": "तालुका विकास अधिकारी (TDO), Vijaynagar"
+        "hi": "तालुका विकास अधिकारी (TDO), विजयनगर"
       },
       "officeName": "Taluka Panchayat, Vijaynagar",
       "districtId": "gj-sabarkantha",
@@ -547,23 +547,23 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Poshina",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), પોશીના",
         "en": "Taluka Development Officer (TDO), Poshina",
-        "hi": "तालुका विकास अधिकारी (TDO), Poshina"
+        "hi": "तालुका विकास अधिकारी (TDO), पोशीना"
       },
       "officeName": "Taluka Panchayat, Poshina",
       "districtId": "gj-sabarkantha",
       "talukaId": "poshina",
       "phones": [
-        "02772-283313",
-        "8780058133"
+        "02772-283313"
       ],
       "emails": [],
       "address": null,
       "acceptsAnonymous": false,
       "lastVerifiedDate": "2026-12-24",
       "verificationStatus": "verified",
-      "sourceRef": "https://sabarkanthadp.gujarat.gov.in/gu/taluka/Poshina/About-TDO"
+      "sourceRef": "https://sabarkanthadp.gujarat.gov.in/gu/taluka/Poshina/About-TDO",
+      "verificationNote": "A mobile number is left out: the source lists it for officers of two districts."
     },
     {
       "id": "sab-gpcb-ro",

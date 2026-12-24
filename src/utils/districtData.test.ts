@@ -34,3 +34,13 @@ test('village lists keep their taluka and hold no headers or municipalities', ()
   const all = districts.flatMap((d) => d.talukas).flatMap((t) => t.villagesOrWards).map((v: { name: { gu: string; en: string } }) => v.name);
   assert.deepEqual(all.filter((n) => /પં\.\s*સ|નગરપાલ|\(M\)$/.test(`${n.gu} ${n.en}`) || /^(mobail|mobile|name)/i.test(n.en)), []);
 });
+
+test('values the statewide audit rejected stay withheld', () => {
+  const values = authorities.flatMap((a) => [...a.phones, ...a.emails]);
+  for (const bad of ['9408608316', '8780058133', '02428278300', '02754-233321', '02637233544', '02831-22131',
+    'mam-abdada@gujarat.gov.in', 'mam-mangrol@gujarat.gov.in']) {
+    assert.ok(!values.includes(bad), bad);
+  }
+  assert.equal(byId('val-mam-valsad')?.verificationStatus, 'needs_review');
+  assert.equal(byId('val-mam-valsad-city')?.verificationStatus, 'needs_review');
+});

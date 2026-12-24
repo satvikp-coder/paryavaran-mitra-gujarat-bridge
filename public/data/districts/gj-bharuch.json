@@ -1476,9 +1476,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Bharuch",
+        "gu": "જિલ્લા કલેક્ટર, ભરૂચ",
         "en": "District Collector, Bharuch",
-        "hi": "ज़िला कलेक्टर, Bharuch"
+        "hi": "ज़िला कलेक्टर, भरूच"
       },
       "officeName": "Bharuch Collector Office",
       "districtId": "gj-bharuch",
@@ -1498,9 +1498,9 @@
       "level": "district",
       "department": "ddo",
       "designation": {
-        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Bharuch",
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), ભરૂચ",
         "en": "District Development Officer (DDO), Bharuch",
-        "hi": "ज़िला विकास अधिकारी (DDO), Bharuch"
+        "hi": "ज़िला विकास अधिकारी (DDO), भरूच"
       },
       "officeName": "Bharuch District Panchayat",
       "districtId": "gj-bharuch",
@@ -1519,9 +1519,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Bharuch City",
+        "gu": "મામલતદાર, ભરૂચ શહેર",
         "en": "Mamlatdar, Bharuch City",
-        "hi": "मामलतदार, Bharuch City"
+        "hi": "मामलतदार, भरूच शहेर"
       },
       "officeName": "Mamlatdar Office, Bharuch City",
       "districtId": "gj-bharuch",
@@ -1541,9 +1541,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Bharuch",
+        "gu": "મામલતદાર, ભરૂચ",
         "en": "Mamlatdar, Bharuch",
-        "hi": "मामलतदार, Bharuch"
+        "hi": "मामलतदार, भरूच"
       },
       "officeName": "Mamlatdar Office, Bharuch",
       "districtId": "gj-bharuch",
@@ -1565,9 +1565,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Ankleshwar",
+        "gu": "મામલતદાર, અંકલેશ્વર",
         "en": "Mamlatdar, Ankleshwar",
-        "hi": "मामलतदार, Ankleshwar"
+        "hi": "मामलतदार, अंकलेश्वर"
       },
       "officeName": "Mamlatdar Office, Ankleshwar",
       "districtId": "gj-bharuch",
@@ -1589,9 +1589,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Amod",
+        "gu": "મામલતદાર, આમોદ",
         "en": "Mamlatdar, Amod",
-        "hi": "मामलतदार, Amod"
+        "hi": "मामलतदार, आमोद"
       },
       "officeName": "Mamlatdar Office, Amod",
       "districtId": "gj-bharuch",
@@ -1613,9 +1613,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Jambusar",
+        "gu": "મામલતદાર, જંબુસર",
         "en": "Mamlatdar, Jambusar",
-        "hi": "मामलतदार, Jambusar"
+        "hi": "मामलतदार, जंबुसर"
       },
       "officeName": "Mamlatdar Office, Jambusar",
       "districtId": "gj-bharuch",
@@ -1637,9 +1637,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Jhagadia",
+        "gu": "મામલતદાર, ઝઘડીયા",
         "en": "Mamlatdar, Jhagadia",
-        "hi": "मामलतदार, Jhagadia"
+        "hi": "मामलतदार, झघडीया"
       },
       "officeName": "Mamlatdar Office, Jhagadia",
       "districtId": "gj-bharuch",
@@ -1661,9 +1661,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Hansot",
+        "gu": "મામલતદાર, હાંસોટ",
         "en": "Mamlatdar, Hansot",
-        "hi": "मामलतदार, Hansot"
+        "hi": "मामलतदार, हांसोट"
       },
       "officeName": "Mamlatdar Office, Hansot",
       "districtId": "gj-bharuch",
@@ -1685,9 +1685,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Netrang",
+        "gu": "મામલતદાર, નેત્રંગ",
         "en": "Mamlatdar, Netrang",
-        "hi": "मामलतदार, Netrang"
+        "hi": "मामलतदार, नेत्रंग"
       },
       "officeName": "Mamlatdar Office, Netrang",
       "districtId": "gj-bharuch",
@@ -1708,9 +1708,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Vagra",
+        "gu": "મામલતદાર, વાગરા",
         "en": "Mamlatdar, Vagra",
-        "hi": "मामलतदार, Vagra"
+        "hi": "मामलतदार, वागरा"
       },
       "officeName": "Mamlatdar Office, Vagra",
       "districtId": "gj-bharuch",
@@ -1731,9 +1731,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Valia",
+        "gu": "મામલતદાર, વાલીયા",
         "en": "Mamlatdar, Valia",
-        "hi": "मामलतदार, Valia"
+        "hi": "मामलतदार, वालीया"
       },
       "officeName": "Mamlatdar Office, Valia",
       "districtId": "gj-bharuch",
@@ -1755,9 +1755,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Bharuch",
+        "gu": "પ્રાંત અધિકારી અને SDM, ભરૂચ",
         "en": "Prant Officer & SDM, Bharuch",
-        "hi": "प्रांत अधिकारी एवं SDM, Bharuch"
+        "hi": "प्रांत अधिकारी एवं SDM, भरूच"
       },
       "officeName": "Prant Office, Bharuch",
       "districtId": "gj-bharuch",
@@ -1777,9 +1777,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Ankleshwar",
+        "gu": "પ્રાંત અધિકારી અને SDM, અંકલેશ્વર",
         "en": "Prant Officer & SDM, Ankleshwar",
-        "hi": "प्रांत अधिकारी एवं SDM, Ankleshwar"
+        "hi": "प्रांत अधिकारी एवं SDM, अंकलेश्वर"
       },
       "officeName": "Prant Office, Ankleshwar",
       "districtId": "gj-bharuch",
@@ -1799,9 +1799,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Jambusar",
+        "gu": "પ્રાંત અધિકારી અને SDM, જંબુસર",
         "en": "Prant Officer & SDM, Jambusar",
-        "hi": "प्रांत अधिकारी एवं SDM, Jambusar"
+        "hi": "प्रांत अधिकारी एवं SDM, जंबुसर"
       },
       "officeName": "Prant Office, Jambusar",
       "districtId": "gj-bharuch",
@@ -1821,9 +1821,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Jhagadia",
+        "gu": "પ્રાંત અધિકારી અને SDM, ઝઘડીયા",
         "en": "Prant Officer & SDM, Jhagadia",
-        "hi": "प्रांत अधिकारी एवं SDM, Jhagadia"
+        "hi": "प्रांत अधिकारी एवं SDM, झघडीया"
       },
       "officeName": "Prant Office, Jhagadia",
       "districtId": "gj-bharuch",
@@ -1843,9 +1843,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Netrang",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), નેત્રંગ",
         "en": "Taluka Development Officer (TDO), Netrang",
-        "hi": "तालुका विकास अधिकारी (TDO), Netrang"
+        "hi": "तालुका विकास अधिकारी (TDO), नेत्रंग"
       },
       "officeName": "Taluka Panchayat, Netrang",
       "districtId": "gj-bharuch",

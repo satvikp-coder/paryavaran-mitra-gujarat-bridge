@@ -3371,9 +3371,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Tapi",
+        "gu": "જિલ્લા કલેક્ટર, તાપી",
         "en": "District Collector, Tapi",
-        "hi": "ज़िला कलेक्टर, Tapi"
+        "hi": "ज़िला कलेक्टर, तापी"
       },
       "officeName": "Tapi Collector Office",
       "districtId": "gj-tapi",
@@ -3395,9 +3395,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Vyara",
+        "gu": "મામલતદાર, વ્યારા",
         "en": "Mamlatdar, Vyara",
-        "hi": "मामलतदार, Vyara"
+        "hi": "मामलतदार, व्यारा"
       },
       "officeName": "Mamlatdar Office, Vyara",
       "districtId": "gj-tapi",
@@ -3419,9 +3419,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Valod",
+        "gu": "મામલતદાર, વાલોડ",
         "en": "Mamlatdar, Valod",
-        "hi": "मामलतदार, Valod"
+        "hi": "मामलतदार, वालोड"
       },
       "officeName": "Mamlatdar Office, Valod",
       "districtId": "gj-tapi",
@@ -3443,9 +3443,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Songadh",
+        "gu": "મામલતદાર, સોનગઢ",
         "en": "Mamlatdar, Songadh",
-        "hi": "मामलतदार, Songadh"
+        "hi": "मामलतदार, सोनगढ"
       },
       "officeName": "Mamlatdar Office, Songadh",
       "districtId": "gj-tapi",
@@ -3467,9 +3467,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Uchchhal",
+        "gu": "મામલતદાર, ઉચ્છલ",
         "en": "Mamlatdar, Uchchhal",
-        "hi": "मामलतदार, Uchchhal"
+        "hi": "मामलतदार, उच्छल"
       },
       "officeName": "Mamlatdar Office, Uchchhal",
       "districtId": "gj-tapi",
@@ -3491,9 +3491,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Dolvan",
+        "gu": "મામલતદાર, ડોલવણ",
         "en": "Mamlatdar, Dolvan",
-        "hi": "मामलतदार, Dolvan"
+        "hi": "मामलतदार, डोलवण"
       },
       "officeName": "Mamlatdar Office, Dolvan",
       "districtId": "gj-tapi",
@@ -3515,9 +3515,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Kukarmunda",
+        "gu": "મામલતદાર, કુકરમુંડા",
         "en": "Mamlatdar, Kukarmunda",
-        "hi": "मामलतदार, Kukarmunda"
+        "hi": "मामलतदार, कुकरमुंडा"
       },
       "officeName": "Mamlatdar Office, Kukarmunda",
       "districtId": "gj-tapi",
@@ -3539,9 +3539,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Ukai",
+        "gu": "મામલતદાર, ઉકાઈ",
         "en": "Mamlatdar, Ukai",
-        "hi": "मामलतदार, Ukai"
+        "hi": "मामलतदार, उकाई"
       },
       "officeName": "Mamlatdar Office, Ukai",
       "districtId": "gj-tapi",
@@ -3563,9 +3563,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Vyara",
+        "gu": "પ્રાંત અધિકારી અને SDM, વ્યારા",
         "en": "Prant Officer & SDM, Vyara",
-        "hi": "प्रांत अधिकारी एवं SDM, Vyara"
+        "hi": "प्रांत अधिकारी एवं SDM, व्यारा"
       },
       "officeName": "Prant Office, Vyara",
       "districtId": "gj-tapi",
@@ -3587,9 +3587,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Nizar",
+        "gu": "પ્રાંત અધિકારી અને SDM, નિઝર",
         "en": "Prant Officer & SDM, Nizar",
-        "hi": "प्रांत अधिकारी एवं SDM, Nizar"
+        "hi": "प्रांत अधिकारी एवं SDM, निझर"
       },
       "officeName": "Prant Office, Nizar",
       "districtId": "gj-tapi",

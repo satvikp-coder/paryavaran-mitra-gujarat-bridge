@@ -2828,9 +2828,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Gandhinagar",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ગાંધીનગર",
         "en": "Taluka Development Officer (TDO), Gandhinagar",
-        "hi": "तालुका विकास अधिकारी (TDO), Gandhinagar"
+        "hi": "तालुका विकास अधिकारी (TDO), गांधीनगर"
       },
       "officeName": "Taluka Panchayat, Gandhinagar",
       "districtId": "gj-gandhinagar",
@@ -2852,9 +2852,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Dehgam",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), દહેગામ",
         "en": "Taluka Development Officer (TDO), Dehgam",
-        "hi": "तालुका विकास अधिकारी (TDO), Dehgam"
+        "hi": "तालुका विकास अधिकारी (TDO), दहेगाम"
       },
       "officeName": "Taluka Panchayat, Dehgam",
       "districtId": "gj-gandhinagar",
@@ -2876,9 +2876,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Mansa",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), માણસા",
         "en": "Taluka Development Officer (TDO), Mansa",
-        "hi": "तालुका विकास अधिकारी (TDO), Mansa"
+        "hi": "तालुका विकास अधिकारी (TDO), माणसा"
       },
       "officeName": "Taluka Panchayat, Mansa",
       "districtId": "gj-gandhinagar",
@@ -2898,9 +2898,9 @@
       "level": "district",
       "department": "ddo",
       "designation": {
-        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Gandhinagar",
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), ગાંધીનગર",
         "en": "District Development Officer (DDO), Gandhinagar",
-        "hi": "ज़िला विकास अधिकारी (DDO), Gandhinagar"
+        "hi": "ज़िला विकास अधिकारी (DDO), गांधीनगर"
       },
       "officeName": "Gandhinagar District Panchayat",
       "districtId": "gj-gandhinagar",
@@ -2919,9 +2919,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Gandhinagar",
+        "gu": "જિલ્લા કલેક્ટર, ગાંધીનગર",
         "en": "District Collector, Gandhinagar",
-        "hi": "ज़िला कलेक्टर, Gandhinagar"
+        "hi": "ज़िला कलेक्टर, गांधीनगर"
       },
       "officeName": "Gandhinagar Collector Office",
       "districtId": "gj-gandhinagar",

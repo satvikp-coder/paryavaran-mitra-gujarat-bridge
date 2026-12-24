@@ -6330,9 +6330,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Surendranagar",
+        "gu": "જિલ્લા કલેક્ટર, સુરેન્દ્રનગર",
         "en": "District Collector, Surendranagar",
-        "hi": "ज़िला कलेक्टर, Surendranagar"
+        "hi": "ज़िला कलेक्टर, सुरेंद्रनगर"
       },
       "officeName": "Surendranagar Collector Office",
       "districtId": "gj-surendranagar",
@@ -6354,9 +6354,9 @@
       "level": "district",
       "department": "ddo",
       "designation": {
-        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Surendranagar",
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), સુરેન્દ્રનગર",
         "en": "District Development Officer (DDO), Surendranagar",
-        "hi": "ज़िला विकास अधिकारी (DDO), Surendranagar"
+        "hi": "ज़िला विकास अधिकारी (DDO), सुरेंद्रनगर"
       },
       "officeName": "Surendranagar District Panchayat",
       "districtId": "gj-surendranagar",
@@ -6377,9 +6377,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Wadhwan",
+        "gu": "મામલતદાર, વઢવાણ",
         "en": "Mamlatdar, Wadhwan",
-        "hi": "मामलतदार, Wadhwan"
+        "hi": "मामलतदार, वढवाण"
       },
       "officeName": "Mamlatdar Office, Wadhwan",
       "districtId": "gj-surendranagar",
@@ -6401,9 +6401,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Limbdi",
+        "gu": "મામલતદાર, લીંબડી",
         "en": "Mamlatdar, Limbdi",
-        "hi": "मामलतदार, Limbdi"
+        "hi": "मामलतदार, लींबडी"
       },
       "officeName": "Mamlatdar Office, Limbdi",
       "districtId": "gj-surendranagar",
@@ -6425,9 +6425,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Chotila",
+        "gu": "મામલતદાર, ચોટીલા",
         "en": "Mamlatdar, Chotila",
-        "hi": "मामलतदार, Chotila"
+        "hi": "मामलतदार, चोटीला"
       },
       "officeName": "Mamlatdar Office, Chotila",
       "districtId": "gj-surendranagar",
@@ -6449,9 +6449,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Chuda",
+        "gu": "મામલતદાર, ચુડા",
         "en": "Mamlatdar, Chuda",
-        "hi": "मामलतदार, Chuda"
+        "hi": "मामलतदार, चुडा"
       },
       "officeName": "Mamlatdar Office, Chuda",
       "districtId": "gj-surendranagar",
@@ -6473,9 +6473,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Dhrangadhra",
+        "gu": "મામલતદાર, ધ્રાંગધ્રા",
         "en": "Mamlatdar, Dhrangadhra",
-        "hi": "मामलतदार, Dhrangadhra"
+        "hi": "मामलतदार, ध्रांगध्रा"
       },
       "officeName": "Mamlatdar Office, Dhrangadhra",
       "districtId": "gj-surendranagar",
@@ -6497,9 +6497,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Lakhtar",
+        "gu": "મામલતદાર, લખતર",
         "en": "Mamlatdar, Lakhtar",
-        "hi": "मामलतदार, Lakhtar"
+        "hi": "मामलतदार, लखतर"
       },
       "officeName": "Mamlatdar Office, Lakhtar",
       "districtId": "gj-surendranagar",
@@ -6521,16 +6521,14 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Muli",
+        "gu": "મામલતદાર, મૂળી",
         "en": "Mamlatdar, Muli",
-        "hi": "मामलतदार, Muli"
+        "hi": "मामलतदार, मूळी"
       },
       "officeName": "Mamlatdar Office, Muli",
       "districtId": "gj-surendranagar",
       "talukaId": "muli",
-      "phones": [
-        "02754-233321"
-      ],
+      "phones": [],
       "emails": [
         "mam-muli@gujarat.gov.in"
       ],
@@ -6538,16 +6536,17 @@
       "acceptsAnonymous": false,
       "lastVerifiedDate": "2026-12-24",
       "verificationStatus": "verified",
-      "sourceRef": "https://surendranagar.nic.in/taluka/"
+      "sourceRef": "https://surendranagar.nic.in/taluka/",
+      "verificationNote": "A phone number is left out: its STD code is not the one the district publishes for this taluka."
     },
     {
       "id": "snr-mam-sayla",
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Sayla",
+        "gu": "મામલતદાર, સાયલા",
         "en": "Mamlatdar, Sayla",
-        "hi": "मामलतदार, Sayla"
+        "hi": "मामलतदार, सायला"
       },
       "officeName": "Mamlatdar Office, Sayla",
       "districtId": "gj-surendranagar",
@@ -6569,16 +6568,14 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Thangadh",
+        "gu": "મામલતદાર, થાનગઢ",
         "en": "Mamlatdar, Thangadh",
-        "hi": "मामलतदार, Thangadh"
+        "hi": "मामलतदार, थानगढ"
       },
       "officeName": "Mamlatdar Office, Thangadh",
       "districtId": "gj-surendranagar",
       "talukaId": "thangadh",
-      "phones": [
-        "02754-220343"
-      ],
+      "phones": [],
       "emails": [
         "mam-than@gujarat.gov.in"
       ],
@@ -6586,16 +6583,17 @@
       "acceptsAnonymous": false,
       "lastVerifiedDate": "2026-12-24",
       "verificationStatus": "verified",
-      "sourceRef": "https://surendranagar.nic.in/taluka/"
+      "sourceRef": "https://surendranagar.nic.in/taluka/",
+      "verificationNote": "A phone number is left out: its STD code is not the one the district publishes for this taluka."
     },
     {
       "id": "snr-mam-dasada",
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Dasada",
+        "gu": "મામલતદાર, દસાડા",
         "en": "Mamlatdar, Dasada",
-        "hi": "मामलतदार, Dasada"
+        "hi": "मामलतदार, दसाडा"
       },
       "officeName": "Mamlatdar Office, Dasada",
       "districtId": "gj-surendranagar",
@@ -6617,9 +6615,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Dasada",
+        "gu": "પ્રાંત અધિકારી અને SDM, દસાડા",
         "en": "Prant Officer & SDM, Dasada",
-        "hi": "प्रांत अधिकारी एवं SDM, Dasada"
+        "hi": "प्रांत अधिकारी एवं SDM, दसाडा"
       },
       "officeName": "Prant Office, Dasada",
       "districtId": "gj-surendranagar",
@@ -6641,9 +6639,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Wadhwan",
+        "gu": "પ્રાંત અધિકારી અને SDM, વઢવાણ",
         "en": "Prant Officer & SDM, Wadhwan",
-        "hi": "प्रांत अधिकारी एवं SDM, Wadhwan"
+        "hi": "प्रांत अधिकारी एवं SDM, वढवाण"
       },
       "officeName": "Prant Office, Wadhwan",
       "districtId": "gj-surendranagar",
@@ -6665,9 +6663,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Chotila",
+        "gu": "પ્રાંત અધિકારી અને SDM, ચોટીલા",
         "en": "Prant Officer & SDM, Chotila",
-        "hi": "प्रांत अधिकारी एवं SDM, Chotila"
+        "hi": "प्रांत अधिकारी एवं SDM, चोटीला"
       },
       "officeName": "Prant Office, Chotila",
       "districtId": "gj-surendranagar",
@@ -6689,9 +6687,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Dhrangadhra",
+        "gu": "પ્રાંત અધિકારી અને SDM, ધ્રાંગધ્રા",
         "en": "Prant Officer & SDM, Dhrangadhra",
-        "hi": "प्रांत अधिकारी एवं SDM, Dhrangadhra"
+        "hi": "प्रांत अधिकारी एवं SDM, ध्रांगध्रा"
       },
       "officeName": "Prant Office, Dhrangadhra",
       "districtId": "gj-surendranagar",
@@ -6713,9 +6711,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Limbdi",
+        "gu": "પ્રાંત અધિકારી અને SDM, લીંબડી",
         "en": "Prant Officer & SDM, Limbdi",
-        "hi": "प्रांत अधिकारी एवं SDM, Limbdi"
+        "hi": "प्रांत अधिकारी एवं SDM, लींबडी"
       },
       "officeName": "Prant Office, Limbdi",
       "districtId": "gj-surendranagar",
@@ -6737,9 +6735,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Wadhwan",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), વઢવાણ",
         "en": "Taluka Development Officer (TDO), Wadhwan",
-        "hi": "तालुका विकास अधिकारी (TDO), Wadhwan"
+        "hi": "तालुका विकास अधिकारी (TDO), वढवाण"
       },
       "officeName": "Taluka Panchayat, Wadhwan",
       "districtId": "gj-surendranagar",
@@ -6762,9 +6760,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Limbdi",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), લીંબડી",
         "en": "Taluka Development Officer (TDO), Limbdi",
-        "hi": "तालुका विकास अधिकारी (TDO), Limbdi"
+        "hi": "तालुका विकास अधिकारी (TDO), लींबडी"
       },
       "officeName": "Taluka Panchayat, Limbdi",
       "districtId": "gj-surendranagar",
@@ -6786,9 +6784,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Chotila",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ચોટીલા",
         "en": "Taluka Development Officer (TDO), Chotila",
-        "hi": "तालुका विकास अधिकारी (TDO), Chotila"
+        "hi": "तालुका विकास अधिकारी (TDO), चोटीला"
       },
       "officeName": "Taluka Panchayat, Chotila",
       "districtId": "gj-surendranagar",
@@ -6806,35 +6804,13 @@
       "sourceRef": "https://surendranagardp.gujarat.gov.in/gu/taluka/Chotilla/About-TDO"
     },
     {
-      "id": "snr-tdo-dhrangadhra",
-      "level": "taluka",
-      "department": "tdo",
-      "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Dhrangadhra",
-        "en": "Taluka Development Officer (TDO), Dhrangadhra",
-        "hi": "तालुका विकास अधिकारी (TDO), Dhrangadhra"
-      },
-      "officeName": "Taluka Panchayat, Dhrangadhra",
-      "districtId": "gj-surendranagar",
-      "talukaId": "dhrangadhra",
-      "phones": [
-        "8780058133"
-      ],
-      "emails": [],
-      "address": null,
-      "acceptsAnonymous": false,
-      "lastVerifiedDate": "2026-12-24",
-      "verificationStatus": "verified",
-      "sourceRef": "https://surendranagardp.gujarat.gov.in/gu/taluka/Dhanghadhra/About-TDO"
-    },
-    {
       "id": "snr-tdo-lakhtar",
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Lakhtar",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), લખતર",
         "en": "Taluka Development Officer (TDO), Lakhtar",
-        "hi": "तालुका विकास अधिकारी (TDO), Lakhtar"
+        "hi": "तालुका विकास अधिकारी (TDO), लखतर"
       },
       "officeName": "Taluka Panchayat, Lakhtar",
       "districtId": "gj-surendranagar",
@@ -6854,9 +6830,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Muli",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), મૂળી",
         "en": "Taluka Development Officer (TDO), Muli",
-        "hi": "तालुका विकास अधिकारी (TDO), Muli"
+        "hi": "तालुका विकास अधिकारी (TDO), मूळी"
       },
       "officeName": "Taluka Panchayat, Muli",
       "districtId": "gj-surendranagar",
@@ -6879,9 +6855,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Sayla",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), સાયલા",
         "en": "Taluka Development Officer (TDO), Sayla",
-        "hi": "तालुका विकास अधिकारी (TDO), Sayla"
+        "hi": "तालुका विकास अधिकारी (TDO), सायला"
       },
       "officeName": "Taluka Panchayat, Sayla",
       "districtId": "gj-surendranagar",
@@ -6904,9 +6880,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Thangadh",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), થાનગઢ",
         "en": "Taluka Development Officer (TDO), Thangadh",
-        "hi": "तालुका विकास अधिकारी (TDO), Thangadh"
+        "hi": "तालुका विकास अधिकारी (TDO), थानगढ"
       },
       "officeName": "Taluka Panchayat, Thangadh",
       "districtId": "gj-surendranagar",
@@ -6926,16 +6902,14 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Dasada",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), દસાડા",
         "en": "Taluka Development Officer (TDO), Dasada",
-        "hi": "तालुका विकास अधिकारी (TDO), Dasada"
+        "hi": "तालुका विकास अधिकारी (TDO), दसाडा"
       },
       "officeName": "Taluka Panchayat, Dasada",
       "districtId": "gj-surendranagar",
       "talukaId": "dasada",
-      "phones": [
-        "9408608316"
-      ],
+      "phones": [],
       "emails": [
         "tdo-patdi-srn@gujarat.gov.in"
       ],
@@ -6943,7 +6917,8 @@
       "acceptsAnonymous": false,
       "lastVerifiedDate": "2026-12-24",
       "verificationStatus": "verified",
-      "sourceRef": "https://surendranagardp.gujarat.gov.in/gu/taluka/Dasda/About-TDO"
+      "sourceRef": "https://surendranagardp.gujarat.gov.in/gu/taluka/Dasda/About-TDO",
+      "verificationNote": "A mobile number is left out: the source lists it for officers of two districts."
     },
     {
       "id": "snr-snmc",

@@ -977,9 +977,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Devbhoomi Dwarka",
+        "gu": "જિલ્લા કલેક્ટર, દેવભૂમિ દ્વારકા",
         "en": "District Collector, Devbhoomi Dwarka",
-        "hi": "ज़िला कलेक्टर, Devbhoomi Dwarka"
+        "hi": "ज़िला कलेक्टर, देवभूमि द्वारका"
       },
       "officeName": "Devbhoomi Dwarka Collector Office",
       "districtId": "gj-devbhoomi-dwarka",
@@ -1001,9 +1001,9 @@
       "level": "district",
       "department": "ddo",
       "designation": {
-        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Devbhoomi Dwarka",
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), દેવભૂમિ દ્વારકા",
         "en": "District Development Officer (DDO), Devbhoomi Dwarka",
-        "hi": "ज़िला विकास अधिकारी (DDO), Devbhoomi Dwarka"
+        "hi": "ज़िला विकास अधिकारी (DDO), देवभूमि द्वारका"
       },
       "officeName": "Devbhoomi Dwarka District Panchayat",
       "districtId": "gj-devbhoomi-dwarka",
@@ -1047,9 +1047,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Khambhalia",
+        "gu": "મામલતદાર, ખંભાળિયા",
         "en": "Mamlatdar, Khambhalia",
-        "hi": "मामलतदार, Khambhalia"
+        "hi": "मामलतदार, खंभाळिया"
       },
       "officeName": "Mamlatdar Office, Khambhalia",
       "districtId": "gj-devbhoomi-dwarka",
@@ -1071,9 +1071,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Bhanvad",
+        "gu": "મામલતદાર, ભાણવડ",
         "en": "Mamlatdar, Bhanvad",
-        "hi": "मामलतदार, Bhanvad"
+        "hi": "मामलतदार, भाणवड"
       },
       "officeName": "Mamlatdar Office, Bhanvad",
       "districtId": "gj-devbhoomi-dwarka",
@@ -1095,9 +1095,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Dwarka",
+        "gu": "મામલતદાર, દ્વારકા",
         "en": "Mamlatdar, Dwarka",
-        "hi": "मामलतदार, Dwarka"
+        "hi": "मामलतदार, द्वारका"
       },
       "officeName": "Mamlatdar Office, Dwarka",
       "districtId": "gj-devbhoomi-dwarka",
@@ -1119,9 +1119,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Kalyanpur",
+        "gu": "મામલતદાર, કલ્યાણપુર",
         "en": "Mamlatdar, Kalyanpur",
-        "hi": "मामलतदार, Kalyanpur"
+        "hi": "मामलतदार, कल्याणपुर"
       },
       "officeName": "Mamlatdar Office, Kalyanpur",
       "districtId": "gj-devbhoomi-dwarka",
@@ -1141,9 +1141,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Dwarka",
+        "gu": "પ્રાંત અધિકારી અને SDM, દ્વારકા",
         "en": "Prant Officer & SDM, Dwarka",
-        "hi": "प्रांत अधिकारी एवं SDM, Dwarka"
+        "hi": "प्रांत अधिकारी एवं SDM, द्वारका"
       },
       "officeName": "Prant Office, Dwarka",
       "districtId": "gj-devbhoomi-dwarka",
@@ -1165,9 +1165,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Khambhalia",
+        "gu": "પ્રાંત અધિકારી અને SDM, ખંભાળિયા",
         "en": "Prant Officer & SDM, Khambhalia",
-        "hi": "प्रांत अधिकारी एवं SDM, Khambhalia"
+        "hi": "प्रांत अधिकारी एवं SDM, खंभाळिया"
       },
       "officeName": "Prant Office, Khambhalia",
       "districtId": "gj-devbhoomi-dwarka",
@@ -1189,9 +1189,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Khambhalia",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ખંભાળિયા",
         "en": "Taluka Development Officer (TDO), Khambhalia",
-        "hi": "तालुका विकास अधिकारी (TDO), Khambhalia"
+        "hi": "तालुका विकास अधिकारी (TDO), खंभाळिया"
       },
       "officeName": "Taluka Panchayat, Khambhalia",
       "districtId": "gj-devbhoomi-dwarka",
@@ -1211,9 +1211,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Bhanvad",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ભાણવડ",
         "en": "Taluka Development Officer (TDO), Bhanvad",
-        "hi": "तालुका विकास अधिकारी (TDO), Bhanvad"
+        "hi": "तालुका विकास अधिकारी (TDO), भाणवड"
       },
       "officeName": "Taluka Panchayat, Bhanvad",
       "districtId": "gj-devbhoomi-dwarka",
@@ -1233,9 +1233,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Dwarka",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), દ્વારકા",
         "en": "Taluka Development Officer (TDO), Dwarka",
-        "hi": "तालुका विकास अधिकारी (TDO), Dwarka"
+        "hi": "तालुका विकास अधिकारी (TDO), द्वारका"
       },
       "officeName": "Taluka Panchayat, Dwarka",
       "districtId": "gj-devbhoomi-dwarka",
@@ -1257,9 +1257,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Kalyanpur",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), કલ્યાણપુર",
         "en": "Taluka Development Officer (TDO), Kalyanpur",
-        "hi": "तालुका विकास अधिकारी (TDO), Kalyanpur"
+        "hi": "तालुका विकास अधिकारी (TDO), कल्याणपुर"
       },
       "officeName": "Taluka Panchayat, Kalyanpur",
       "districtId": "gj-devbhoomi-dwarka",

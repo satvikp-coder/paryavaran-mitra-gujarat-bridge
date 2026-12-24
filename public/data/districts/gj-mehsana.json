@@ -1075,9 +1075,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Mehsana",
+        "gu": "જિલ્લા કલેક્ટર, મહેસાણા",
         "en": "District Collector, Mehsana",
-        "hi": "ज़िला कलेक्टर, Mehsana"
+        "hi": "ज़िला कलेक्टर, मेहसाणा"
       },
       "officeName": "Mehsana Collector Office",
       "districtId": "gj-mehsana",
@@ -1099,9 +1099,9 @@
       "level": "district",
       "department": "ddo",
       "designation": {
-        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Mehsana",
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), મહેસાણા",
         "en": "District Development Officer (DDO), Mehsana",
-        "hi": "ज़िला विकास अधिकारी (DDO), Mehsana"
+        "hi": "ज़िला विकास अधिकारी (DDO), मेहसाणा"
       },
       "officeName": "Mehsana District Panchayat",
       "districtId": "gj-mehsana",
@@ -1123,9 +1123,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Mehsana",
+        "gu": "મામલતદાર, મહેસાણા",
         "en": "Mamlatdar, Mehsana",
-        "hi": "मामलतदार, Mehsana"
+        "hi": "मामलतदार, महेसाणा"
       },
       "officeName": "Mamlatdar Office, Mehsana",
       "districtId": "gj-mehsana",
@@ -1145,9 +1145,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Kadi",
+        "gu": "મામલતદાર, કડી",
         "en": "Mamlatdar, Kadi",
-        "hi": "मामलतदार, Kadi"
+        "hi": "मामलतदार, कडी"
       },
       "officeName": "Mamlatdar Office, Kadi",
       "districtId": "gj-mehsana",
@@ -1167,9 +1167,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Vijapur",
+        "gu": "મામલતદાર, વિજાપુર",
         "en": "Mamlatdar, Vijapur",
-        "hi": "मामलतदार, Vijapur"
+        "hi": "मामलतदार, विजापुर"
       },
       "officeName": "Mamlatdar Office, Vijapur",
       "districtId": "gj-mehsana",
@@ -1189,9 +1189,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Visnagar",
+        "gu": "મામલતદાર, વિસનગર",
         "en": "Mamlatdar, Visnagar",
-        "hi": "मामलतदार, Visnagar"
+        "hi": "मामलतदार, विसनगर"
       },
       "officeName": "Mamlatdar Office, Visnagar",
       "districtId": "gj-mehsana",
@@ -1211,9 +1211,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Becharaji",
+        "gu": "મામલતદાર, બહુચરાજી",
         "en": "Mamlatdar, Becharaji",
-        "hi": "मामलतदार, Becharaji"
+        "hi": "मामलतदार, बहुचराजी"
       },
       "officeName": "Mamlatdar Office, Becharaji",
       "districtId": "gj-mehsana",
@@ -1233,9 +1233,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Unjha",
+        "gu": "મામલતદાર, ઊંઝા",
         "en": "Mamlatdar, Unjha",
-        "hi": "मामलतदार, Unjha"
+        "hi": "मामलतदार, ऊंझा"
       },
       "officeName": "Mamlatdar Office, Unjha",
       "districtId": "gj-mehsana",
@@ -1255,9 +1255,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Vadnagar",
+        "gu": "મામલતદાર, વડનગર",
         "en": "Mamlatdar, Vadnagar",
-        "hi": "मामलतदार, Vadnagar"
+        "hi": "मामलतदार, वडनगर"
       },
       "officeName": "Mamlatdar Office, Vadnagar",
       "districtId": "gj-mehsana",
@@ -1277,9 +1277,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Satlasana",
+        "gu": "મામલતદાર, સતલાસણા",
         "en": "Mamlatdar, Satlasana",
-        "hi": "मामलतदार, Satlasana"
+        "hi": "मामलतदार, सतलासणा"
       },
       "officeName": "Mamlatdar Office, Satlasana",
       "districtId": "gj-mehsana",
@@ -1299,9 +1299,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Jotana",
+        "gu": "મામલતદાર, જોટાણા",
         "en": "Mamlatdar, Jotana",
-        "hi": "मामलतदार, Jotana"
+        "hi": "मामलतदार, जोटाणा"
       },
       "officeName": "Mamlatdar Office, Jotana",
       "districtId": "gj-mehsana",
@@ -1323,9 +1323,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Kheralu",
+        "gu": "મામલતદાર, ખેરાલુ",
         "en": "Mamlatdar, Kheralu",
-        "hi": "मामलतदार, Kheralu"
+        "hi": "मामलतदार, खेरालु"
       },
       "officeName": "Mamlatdar Office, Kheralu",
       "districtId": "gj-mehsana",
@@ -1347,9 +1347,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Mehsana",
+        "gu": "પ્રાંત અધિકારી અને SDM, મહેસાણા",
         "en": "Prant Officer & SDM, Mehsana",
-        "hi": "प्रांत अधिकारी एवं SDM, Mehsana"
+        "hi": "प्रांत अधिकारी एवं SDM, महेसाणा"
       },
       "officeName": "Prant Office, Mehsana",
       "districtId": "gj-mehsana",
@@ -1371,9 +1371,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Kadi",
+        "gu": "પ્રાંત અધિકારી અને SDM, કડી",
         "en": "Prant Officer & SDM, Kadi",
-        "hi": "प्रांत अधिकारी एवं SDM, Kadi"
+        "hi": "प्रांत अधिकारी एवं SDM, कडी"
       },
       "officeName": "Prant Office, Kadi",
       "districtId": "gj-mehsana",
@@ -1395,9 +1395,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Visnagar",
+        "gu": "પ્રાંત અધિકારી અને SDM, વિસનગર",
         "en": "Prant Officer & SDM, Visnagar",
-        "hi": "प्रांत अधिकारी एवं SDM, Visnagar"
+        "hi": "प्रांत अधिकारी एवं SDM, विसनगर"
       },
       "officeName": "Prant Office, Visnagar",
       "districtId": "gj-mehsana",
@@ -1419,9 +1419,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Mehsana",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), મહેસાણા",
         "en": "Taluka Development Officer (TDO), Mehsana",
-        "hi": "तालुका विकास अधिकारी (TDO), Mehsana"
+        "hi": "तालुका विकास अधिकारी (TDO), महेसाणा"
       },
       "officeName": "Taluka Panchayat, Mehsana",
       "districtId": "gj-mehsana",
@@ -1443,9 +1443,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Kadi",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), કડી",
         "en": "Taluka Development Officer (TDO), Kadi",
-        "hi": "तालुका विकास अधिकारी (TDO), Kadi"
+        "hi": "तालुका विकास अधिकारी (TDO), कडी"
       },
       "officeName": "Taluka Panchayat, Kadi",
       "districtId": "gj-mehsana",
@@ -1466,9 +1466,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Vijapur",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), વિજાપુર",
         "en": "Taluka Development Officer (TDO), Vijapur",
-        "hi": "तालुका विकास अधिकारी (TDO), Vijapur"
+        "hi": "तालुका विकास अधिकारी (TDO), विजापुर"
       },
       "officeName": "Taluka Panchayat, Vijapur",
       "districtId": "gj-mehsana",
@@ -1491,9 +1491,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Visnagar",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), વિસનગર",
         "en": "Taluka Development Officer (TDO), Visnagar",
-        "hi": "तालुका विकास अधिकारी (TDO), Visnagar"
+        "hi": "तालुका विकास अधिकारी (TDO), विसनगर"
       },
       "officeName": "Taluka Panchayat, Visnagar",
       "districtId": "gj-mehsana",
@@ -1512,35 +1512,13 @@
       "sourceRef": "https://mehsanadp.gujarat.gov.in/gu/taluka/Visnagar/About-TDO"
     },
     {
-      "id": "meh-tdo-becharaji",
-      "level": "taluka",
-      "department": "tdo",
-      "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Becharaji",
-        "en": "Taluka Development Officer (TDO), Becharaji",
-        "hi": "तालुका विकास अधिकारी (TDO), Becharaji"
-      },
-      "officeName": "Taluka Panchayat, Becharaji",
-      "districtId": "gj-mehsana",
-      "talukaId": "becharaji",
-      "phones": [
-        "9408608316"
-      ],
-      "emails": [],
-      "address": null,
-      "acceptsAnonymous": false,
-      "lastVerifiedDate": "2026-12-24",
-      "verificationStatus": "verified",
-      "sourceRef": "https://mehsanadp.gujarat.gov.in/gu/taluka/Becharaji/About-TDO"
-    },
-    {
       "id": "meh-tdo-unjha",
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Unjha",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ઊંઝા",
         "en": "Taluka Development Officer (TDO), Unjha",
-        "hi": "तालुका विकास अधिकारी (TDO), Unjha"
+        "hi": "तालुका विकास अधिकारी (TDO), ऊंझा"
       },
       "officeName": "Taluka Panchayat, Unjha",
       "districtId": "gj-mehsana",
@@ -1560,9 +1538,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Vadnagar",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), વડનગર",
         "en": "Taluka Development Officer (TDO), Vadnagar",
-        "hi": "तालुका विकास अधिकारी (TDO), Vadnagar"
+        "hi": "तालुका विकास अधिकारी (TDO), वडनगर"
       },
       "officeName": "Taluka Panchayat, Vadnagar",
       "districtId": "gj-mehsana",
@@ -1583,9 +1561,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Satlasana",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), સતલાસણા",
         "en": "Taluka Development Officer (TDO), Satlasana",
-        "hi": "तालुका विकास अधिकारी (TDO), Satlasana"
+        "hi": "तालुका विकास अधिकारी (TDO), सतलासणा"
       },
       "officeName": "Taluka Panchayat, Satlasana",
       "districtId": "gj-mehsana",
@@ -1607,9 +1585,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Jotana",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), જોટાણા",
         "en": "Taluka Development Officer (TDO), Jotana",
-        "hi": "तालुका विकास अधिकारी (TDO), Jotana"
+        "hi": "तालुका विकास अधिकारी (TDO), जोटाणा"
       },
       "officeName": "Taluka Panchayat, Jotana",
       "districtId": "gj-mehsana",
@@ -1632,9 +1610,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Kheralu",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ખેરાલુ",
         "en": "Taluka Development Officer (TDO), Kheralu",
-        "hi": "तालुका विकास अधिकारी (TDO), Kheralu"
+        "hi": "तालुका विकास अधिकारी (TDO), खेरालु"
       },
       "officeName": "Taluka Panchayat, Kheralu",
       "districtId": "gj-mehsana",

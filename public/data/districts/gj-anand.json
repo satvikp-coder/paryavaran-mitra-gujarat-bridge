@@ -718,9 +718,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Anand",
+        "gu": "જિલ્લા કલેક્ટર, આણંદ",
         "en": "District Collector, Anand",
-        "hi": "ज़िला कलेक्टर, Anand"
+        "hi": "ज़िला कलेक्टर, आणंद"
       },
       "officeName": "Anand Collector Office",
       "districtId": "gj-anand",
@@ -742,9 +742,9 @@
       "level": "district",
       "department": "ddo",
       "designation": {
-        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Anand",
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), આણંદ",
         "en": "District Development Officer (DDO), Anand",
-        "hi": "ज़िला विकास अधिकारी (DDO), Anand"
+        "hi": "ज़िला विकास अधिकारी (DDO), आणंद"
       },
       "officeName": "Anand District Panchayat",
       "districtId": "gj-anand",
@@ -766,9 +766,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Anand City",
+        "gu": "મામલતદાર, આણંદ શહેર",
         "en": "Mamlatdar, Anand City",
-        "hi": "मामलतदार, Anand City"
+        "hi": "मामलतदार, आणंद शहेर"
       },
       "officeName": "Mamlatdar Office, Anand City",
       "districtId": "gj-anand",
@@ -790,9 +790,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Anand",
+        "gu": "મામલતદાર, આણંદ",
         "en": "Mamlatdar, Anand",
-        "hi": "मामलतदार, Anand"
+        "hi": "मामलतदार, आणंद"
       },
       "officeName": "Mamlatdar Office, Anand",
       "districtId": "gj-anand",
@@ -814,9 +814,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Anklav",
+        "gu": "મામલતદાર, આંકલાવ",
         "en": "Mamlatdar, Anklav",
-        "hi": "मामलतदार, Anklav"
+        "hi": "मामलतदार, आंकलाव"
       },
       "officeName": "Mamlatdar Office, Anklav",
       "districtId": "gj-anand",
@@ -838,9 +838,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Borsad",
+        "gu": "મામલતદાર, બોરસદ",
         "en": "Mamlatdar, Borsad",
-        "hi": "मामलतदार, Borsad"
+        "hi": "मामलतदार, बोरसद"
       },
       "officeName": "Mamlatdar Office, Borsad",
       "districtId": "gj-anand",
@@ -862,9 +862,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Khambhat",
+        "gu": "મામલતદાર, ખંભાત",
         "en": "Mamlatdar, Khambhat",
-        "hi": "मामलतदार, Khambhat"
+        "hi": "मामलतदार, खंभात"
       },
       "officeName": "Mamlatdar Office, Khambhat",
       "districtId": "gj-anand",
@@ -886,9 +886,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Petlad",
+        "gu": "મામલતદાર, પેટલાદ",
         "en": "Mamlatdar, Petlad",
-        "hi": "मामलतदार, Petlad"
+        "hi": "मामलतदार, पेटलाद"
       },
       "officeName": "Mamlatdar Office, Petlad",
       "districtId": "gj-anand",
@@ -910,9 +910,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Sojitra",
+        "gu": "મામલતદાર, સોજીત્રા",
         "en": "Mamlatdar, Sojitra",
-        "hi": "मामलतदार, Sojitra"
+        "hi": "मामलतदार, सोजीत्रा"
       },
       "officeName": "Mamlatdar Office, Sojitra",
       "districtId": "gj-anand",
@@ -934,9 +934,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Tarapur",
+        "gu": "મામલતદાર, તારાપુર",
         "en": "Mamlatdar, Tarapur",
-        "hi": "मामलतदार, Tarapur"
+        "hi": "मामलतदार, तारापुर"
       },
       "officeName": "Mamlatdar Office, Tarapur",
       "districtId": "gj-anand",
@@ -958,9 +958,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Umreth",
+        "gu": "મામલતદાર, ઉમરેઠ",
         "en": "Mamlatdar, Umreth",
-        "hi": "मामलतदार, Umreth"
+        "hi": "मामलतदार, उमरेठ"
       },
       "officeName": "Mamlatdar Office, Umreth",
       "districtId": "gj-anand",
@@ -982,9 +982,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Anand",
+        "gu": "પ્રાંત અધિકારી અને SDM, આણંદ",
         "en": "Prant Officer & SDM, Anand",
-        "hi": "प्रांत अधिकारी एवं SDM, Anand"
+        "hi": "प्रांत अधिकारी एवं SDM, आणंद"
       },
       "officeName": "Prant Office, Anand",
       "districtId": "gj-anand",
@@ -1006,9 +1006,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Borsad",
+        "gu": "પ્રાંત અધિકારી અને SDM, બોરસદ",
         "en": "Prant Officer & SDM, Borsad",
-        "hi": "प्रांत अधिकारी एवं SDM, Borsad"
+        "hi": "प्रांत अधिकारी एवं SDM, बोरसद"
       },
       "officeName": "Prant Office, Borsad",
       "districtId": "gj-anand",
@@ -1030,9 +1030,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Petlad",
+        "gu": "પ્રાંત અધિકારી અને SDM, પેટલાદ",
         "en": "Prant Officer & SDM, Petlad",
-        "hi": "प्रांत अधिकारी एवं SDM, Petlad"
+        "hi": "प्रांत अधिकारी एवं SDM, पेटलाद"
       },
       "officeName": "Prant Office, Petlad",
       "districtId": "gj-anand",
@@ -1054,9 +1054,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Khambhat",
+        "gu": "પ્રાંત અધિકારી અને SDM, ખંભાત",
         "en": "Prant Officer & SDM, Khambhat",
-        "hi": "प्रांत अधिकारी एवं SDM, Khambhat"
+        "hi": "प्रांत अधिकारी एवं SDM, खंभात"
       },
       "officeName": "Prant Office, Khambhat",
       "districtId": "gj-anand",
@@ -1078,9 +1078,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Anand",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), આણંદ",
         "en": "Taluka Development Officer (TDO), Anand",
-        "hi": "तालुका विकास अधिकारी (TDO), Anand"
+        "hi": "तालुका विकास अधिकारी (TDO), आणंद"
       },
       "officeName": "Taluka Panchayat, Anand",
       "districtId": "gj-anand",
@@ -1102,9 +1102,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Anklav",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), આંકલાવ",
         "en": "Taluka Development Officer (TDO), Anklav",
-        "hi": "तालुका विकास अधिकारी (TDO), Anklav"
+        "hi": "तालुका विकास अधिकारी (TDO), आंकलाव"
       },
       "officeName": "Taluka Panchayat, Anklav",
       "districtId": "gj-anand",
@@ -1127,9 +1127,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Borsad",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), બોરસદ",
         "en": "Taluka Development Officer (TDO), Borsad",
-        "hi": "तालुका विकास अधिकारी (TDO), Borsad"
+        "hi": "तालुका विकास अधिकारी (TDO), बोरसद"
       },
       "officeName": "Taluka Panchayat, Borsad",
       "districtId": "gj-anand",
@@ -1149,9 +1149,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Khambhat",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ખંભાત",
         "en": "Taluka Development Officer (TDO), Khambhat",
-        "hi": "तालुका विकास अधिकारी (TDO), Khambhat"
+        "hi": "तालुका विकास अधिकारी (TDO), खंभात"
       },
       "officeName": "Taluka Panchayat, Khambhat",
       "districtId": "gj-anand",
@@ -1174,9 +1174,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Petlad",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), પેટલાદ",
         "en": "Taluka Development Officer (TDO), Petlad",
-        "hi": "तालुका विकास अधिकारी (TDO), Petlad"
+        "hi": "तालुका विकास अधिकारी (TDO), पेटलाद"
       },
       "officeName": "Taluka Panchayat, Petlad",
       "districtId": "gj-anand",
@@ -1198,9 +1198,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Tarapur",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), તારાપુર",
         "en": "Taluka Development Officer (TDO), Tarapur",
-        "hi": "तालुका विकास अधिकारी (TDO), Tarapur"
+        "hi": "तालुका विकास अधिकारी (TDO), तारापुर"
       },
       "officeName": "Taluka Panchayat, Tarapur",
       "districtId": "gj-anand",
@@ -1224,9 +1224,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Umreth",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ઉમરેઠ",
         "en": "Taluka Development Officer (TDO), Umreth",
-        "hi": "तालुका विकास अधिकारी (TDO), Umreth"
+        "hi": "तालुका विकास अधिकारी (TDO), उमरेठ"
       },
       "officeName": "Taluka Panchayat, Umreth",
       "districtId": "gj-anand",

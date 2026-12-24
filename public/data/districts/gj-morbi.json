@@ -3913,9 +3913,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Morbi",
+        "gu": "જિલ્લા કલેક્ટર, મોરબી",
         "en": "District Collector, Morbi",
-        "hi": "ज़िला कलेक्टर, Morbi"
+        "hi": "ज़िला कलेक्टर, मोरबी"
       },
       "officeName": "Morbi Collector Office",
       "districtId": "gj-morbi",
@@ -3937,9 +3937,9 @@
       "level": "district",
       "department": "ddo",
       "designation": {
-        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Morbi",
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), મોરબી",
         "en": "District Development Officer (DDO), Morbi",
-        "hi": "ज़िला विकास अधिकारी (DDO), Morbi"
+        "hi": "ज़िला विकास अधिकारी (DDO), मोरबी"
       },
       "officeName": "Morbi District Panchayat",
       "districtId": "gj-morbi",
@@ -3958,9 +3958,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Morbi",
+        "gu": "મામલતદાર, મોરબી",
         "en": "Mamlatdar, Morbi",
-        "hi": "मामलतदार, Morbi"
+        "hi": "मामलतदार, मोरबी"
       },
       "officeName": "Mamlatdar Office, Morbi",
       "districtId": "gj-morbi",
@@ -3982,9 +3982,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Wankaner",
+        "gu": "મામલતદાર, વાંકાનેર",
         "en": "Mamlatdar, Wankaner",
-        "hi": "मामलतदार, Wankaner"
+        "hi": "मामलतदार, वांकानेर"
       },
       "officeName": "Mamlatdar Office, Wankaner",
       "districtId": "gj-morbi",
@@ -4006,9 +4006,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Halvad",
+        "gu": "મામલતદાર, હળવદ",
         "en": "Mamlatdar, Halvad",
-        "hi": "मामलतदार, Halvad"
+        "hi": "मामलतदार, हळवद"
       },
       "officeName": "Mamlatdar Office, Halvad",
       "districtId": "gj-morbi",
@@ -4030,9 +4030,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Tankara",
+        "gu": "મામલતદાર, ટંકારા",
         "en": "Mamlatdar, Tankara",
-        "hi": "मामलतदार, Tankara"
+        "hi": "मामलतदार, टंकारा"
       },
       "officeName": "Mamlatdar Office, Tankara",
       "districtId": "gj-morbi",
@@ -4054,9 +4054,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Maliya Miyana",
+        "gu": "મામલતદાર, માળીયા મિયાણા",
         "en": "Mamlatdar, Maliya Miyana",
-        "hi": "मामलतदार, Maliya Miyana"
+        "hi": "मामलतदार, माळीया मियाणा"
       },
       "officeName": "Mamlatdar Office, Maliya Miyana",
       "districtId": "gj-morbi",
@@ -4077,9 +4077,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Halvad",
+        "gu": "પ્રાંત અધિકારી અને SDM, હળવદ",
         "en": "Prant Officer & SDM, Halvad",
-        "hi": "प्रांत अधिकारी एवं SDM, Halvad"
+        "hi": "प्रांत अधिकारी एवं SDM, हळवद"
       },
       "officeName": "Prant Office, Halvad",
       "districtId": "gj-morbi",
@@ -4099,9 +4099,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Wankaner",
+        "gu": "પ્રાંત અધિકારી અને SDM, વાંકાનેર",
         "en": "Prant Officer & SDM, Wankaner",
-        "hi": "प्रांत अधिकारी एवं SDM, Wankaner"
+        "hi": "प्रांत अधिकारी एवं SDM, वांकानेर"
       },
       "officeName": "Prant Office, Wankaner",
       "districtId": "gj-morbi",
@@ -4123,9 +4123,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Morbi",
+        "gu": "પ્રાંત અધિકારી અને SDM, મોરબી",
         "en": "Prant Officer & SDM, Morbi",
-        "hi": "प्रांत अधिकारी एवं SDM, Morbi"
+        "hi": "प्रांत अधिकारी एवं SDM, मोरबी"
       },
       "officeName": "Prant Office, Morbi",
       "districtId": "gj-morbi",
@@ -4147,9 +4147,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Morbi",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), મોરબી",
         "en": "Taluka Development Officer (TDO), Morbi",
-        "hi": "तालुका विकास अधिकारी (TDO), Morbi"
+        "hi": "तालुका विकास अधिकारी (TDO), मोरबी"
       },
       "officeName": "Taluka Panchayat, Morbi",
       "districtId": "gj-morbi",
@@ -4171,9 +4171,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Halvad",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), હળવદ",
         "en": "Taluka Development Officer (TDO), Halvad",
-        "hi": "तालुका विकास अधिकारी (TDO), Halvad"
+        "hi": "तालुका विकास अधिकारी (TDO), हळवद"
       },
       "officeName": "Taluka Panchayat, Halvad",
       "districtId": "gj-morbi",
@@ -4193,9 +4193,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Tankara",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ટંકારા",
         "en": "Taluka Development Officer (TDO), Tankara",
-        "hi": "तालुका विकास अधिकारी (TDO), Tankara"
+        "hi": "तालुका विकास अधिकारी (TDO), टंकारा"
       },
       "officeName": "Taluka Panchayat, Tankara",
       "districtId": "gj-morbi",
@@ -4217,9 +4217,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Maliya Miyana",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), માળીયા મિયાણા",
         "en": "Taluka Development Officer (TDO), Maliya Miyana",
-        "hi": "तालुका विकास अधिकारी (TDO), Maliya Miyana"
+        "hi": "तालुका विकास अधिकारी (TDO), माळीया मियाणा"
       },
       "officeName": "Taluka Panchayat, Maliya Miyana",
       "districtId": "gj-morbi",

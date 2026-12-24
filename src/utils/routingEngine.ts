@@ -211,6 +211,9 @@ export function resolveSubmissionGuide(authority: AuthorityRecord): SubmissionGu
   return id ? getGuideById(id) : undefined;
 }
 
+/** Municipal Corporations whose town has no separate city taluka. */
+const CORPORATION_TOWN: Record<string, string> = { 'gj-surendranagar': 'wadhwan' };
+
 const isCity = (taluka: TalukaRecord) =>
   taluka.type === 'urban' || taluka.id === 'ahd-east' || taluka.id === 'ahd-west';
 
@@ -237,10 +240,9 @@ export function needsOfficeChoice(authority: AuthorityRecord, offered: Authority
   return offered.filter((a) => a.department === authority.department).length > 1;
 }
 
-/** The taluka the studio starts on: none where picking one would also pick a regional office. */
+/** No taluka is chosen for the citizen: a letter must not assert a place they never picked. */
 export function defaultTalukaId(district: DistrictRecord | undefined): string | undefined {
-  if (!district) return undefined;
-  return TOWN_OFFICES[district.id] ? '' : district.talukas[0]?.id;
+  return district ? '' : undefined;
 }
 
 /** A town body without a listed office: named, with no contact invented for it. */
@@ -284,9 +286,10 @@ function matchAuthoritiesForDepartment(
   if (deptKey === 'gram-panchayat') {
     return taluka && isCity(taluka) ? [] : [buildGramPanchayatDesk(district, taluka)];
   }
-  // City civic desks do not serve rural talukas.
+  // City civic desks do not serve rural talukas, except where a corporation's own town sits in one.
   // The ACP noise officer is a city police post.
-  if ((deptKey === 'municipal' || deptKey === 'noise-police') && taluka && !isCity(taluka)) return [];
+  const corporationTown = deptKey === 'municipal' && taluka?.id === CORPORATION_TOWN[district.id];
+  if ((deptKey === 'municipal' || deptKey === 'noise-police') && taluka && !isCity(taluka) && !corporationTown) return [];
 
   // The district's own records: its file, plus state-file entries scoped to it (GPCB ROs).
   const districtPool = [

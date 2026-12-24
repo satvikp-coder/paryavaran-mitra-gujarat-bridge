@@ -108,8 +108,9 @@ test('appends EPA 1986 Section 19 60-day prior notice clause when toggled on', (
     authority,
     issue
   );
-  assert.ok(letter.bodyText.includes('Section 19(b) of the Environment (Protection) Act, 1986'));
-  assert.ok(letter.bodyText.includes('૬૦ દિવસની પૂર્વ કાનૂની નોટિસ'));
+  assert.ok(letter.bodyText.includes('sixty (60) days notice under Section 19(b) in Form IV'));
+  assert.ok(letter.bodyText.includes('૬૦ દિવસની નોટિસ ફોર્મ IV'));
+  assert.ok(letter.bodyText.includes('by registered post acknowledgement due'));
   assert.ok(letter.legalActsCited.includes('EPA 1986 Section 19 (60-Day Notice)'));
   assert.equal(supportsEpaSec19Notice('industrial-pollution'), true);
   assert.equal(supportsEpaSec19Notice('noise-pollution'), false);

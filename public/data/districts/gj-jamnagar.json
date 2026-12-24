@@ -1188,9 +1188,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Jamnagar",
+        "gu": "જિલ્લા કલેક્ટર, જામનગર",
         "en": "District Collector, Jamnagar",
-        "hi": "ज़िला कलेक्टर, Jamnagar"
+        "hi": "ज़िला कलेक्टर, जामनगर"
       },
       "officeName": "Jamnagar Collector Office",
       "districtId": "gj-jamnagar",
@@ -1212,9 +1212,9 @@
       "level": "district",
       "department": "ddo",
       "designation": {
-        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Jamnagar",
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), જામનગર",
         "en": "District Development Officer (DDO), Jamnagar",
-        "hi": "ज़िला विकास अधिकारी (DDO), Jamnagar"
+        "hi": "ज़िला विकास अधिकारी (DDO), जामनगर"
       },
       "officeName": "Jamnagar District Panchayat",
       "districtId": "gj-jamnagar",
@@ -1258,9 +1258,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Jamnagar City",
+        "gu": "મામલતદાર, જામનગર શહેર",
         "en": "Mamlatdar, Jamnagar City",
-        "hi": "मामलतदार, Jamnagar City"
+        "hi": "मामलतदार, जामनगर शहेर"
       },
       "officeName": "Mamlatdar Office, Jamnagar City",
       "districtId": "gj-jamnagar",
@@ -1282,9 +1282,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Jamnagar",
+        "gu": "મામલતદાર, જામનગર",
         "en": "Mamlatdar, Jamnagar",
-        "hi": "मामलतदार, Jamnagar"
+        "hi": "मामलतदार, जामनगर"
       },
       "officeName": "Mamlatdar Office, Jamnagar",
       "districtId": "gj-jamnagar",
@@ -1306,9 +1306,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Kalavad",
+        "gu": "મામલતદાર, કાલાવડ",
         "en": "Mamlatdar, Kalavad",
-        "hi": "मामलतदार, Kalavad"
+        "hi": "मामलतदार, कालावड"
       },
       "officeName": "Mamlatdar Office, Kalavad",
       "districtId": "gj-jamnagar",
@@ -1330,9 +1330,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Dhrol",
+        "gu": "મામલતદાર, ધ્રોલ",
         "en": "Mamlatdar, Dhrol",
-        "hi": "मामलतदार, Dhrol"
+        "hi": "मामलतदार, ध्रोल"
       },
       "officeName": "Mamlatdar Office, Dhrol",
       "districtId": "gj-jamnagar",
@@ -1354,9 +1354,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Jodiya",
+        "gu": "મામલતદાર, જોડિયા",
         "en": "Mamlatdar, Jodiya",
-        "hi": "मामलतदार, Jodiya"
+        "hi": "मामलतदार, जोडिया"
       },
       "officeName": "Mamlatdar Office, Jodiya",
       "districtId": "gj-jamnagar",
@@ -1377,9 +1377,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Lalpur",
+        "gu": "મામલતદાર, લાલપુર",
         "en": "Mamlatdar, Lalpur",
-        "hi": "मामलतदार, Lalpur"
+        "hi": "मामलतदार, लालपुर"
       },
       "officeName": "Mamlatdar Office, Lalpur",
       "districtId": "gj-jamnagar",
@@ -1400,9 +1400,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Jamjodhpur",
+        "gu": "મામલતદાર, જામજોધપુર",
         "en": "Mamlatdar, Jamjodhpur",
-        "hi": "मामलतदार, Jamjodhpur"
+        "hi": "मामलतदार, जामजोधपुर"
       },
       "officeName": "Mamlatdar Office, Jamjodhpur",
       "districtId": "gj-jamnagar",
@@ -1424,9 +1424,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Jamnagar",
+        "gu": "પ્રાંત અધિકારી અને SDM, જામનગર",
         "en": "Prant Officer & SDM, Jamnagar",
-        "hi": "प्रांत अधिकारी एवं SDM, Jamnagar"
+        "hi": "प्रांत अधिकारी एवं SDM, जामनगर"
       },
       "officeName": "Prant Office, Jamnagar",
       "districtId": "gj-jamnagar",
@@ -1448,9 +1448,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Dhrol",
+        "gu": "પ્રાંત અધિકારી અને SDM, ધ્રોલ",
         "en": "Prant Officer & SDM, Dhrol",
-        "hi": "प्रांत अधिकारी एवं SDM, Dhrol"
+        "hi": "प्रांत अधिकारी एवं SDM, ध्रोल"
       },
       "officeName": "Prant Office, Dhrol",
       "districtId": "gj-jamnagar",
@@ -1472,9 +1472,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Lalpur",
+        "gu": "પ્રાંત અધિકારી અને SDM, લાલપુર",
         "en": "Prant Officer & SDM, Lalpur",
-        "hi": "प्रांत अधिकारी एवं SDM, Lalpur"
+        "hi": "प्रांत अधिकारी एवं SDM, लालपुर"
       },
       "officeName": "Prant Office, Lalpur",
       "districtId": "gj-jamnagar",
@@ -1544,9 +1544,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Jamnagar",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), જામનગર",
         "en": "Taluka Development Officer (TDO), Jamnagar",
-        "hi": "तालुका विकास अधिकारी (TDO), Jamnagar"
+        "hi": "तालुका विकास अधिकारी (TDO), जामनगर"
       },
       "officeName": "Taluka Panchayat, Jamnagar",
       "districtId": "gj-jamnagar",
@@ -1569,9 +1569,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Kalavad",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), કાલાવડ",
         "en": "Taluka Development Officer (TDO), Kalavad",
-        "hi": "तालुका विकास अधिकारी (TDO), Kalavad"
+        "hi": "तालुका विकास अधिकारी (TDO), कालावड"
       },
       "officeName": "Taluka Panchayat, Kalavad",
       "districtId": "gj-jamnagar",
@@ -1592,9 +1592,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Dhrol",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ધ્રોલ",
         "en": "Taluka Development Officer (TDO), Dhrol",
-        "hi": "तालुका विकास अधिकारी (TDO), Dhrol"
+        "hi": "तालुका विकास अधिकारी (TDO), ध्रोल"
       },
       "officeName": "Taluka Panchayat, Dhrol",
       "districtId": "gj-jamnagar",
@@ -1618,9 +1618,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Jodiya",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), જોડિયા",
         "en": "Taluka Development Officer (TDO), Jodiya",
-        "hi": "तालुका विकास अधिकारी (TDO), Jodiya"
+        "hi": "तालुका विकास अधिकारी (TDO), जोडिया"
       },
       "officeName": "Taluka Panchayat, Jodiya",
       "districtId": "gj-jamnagar",
@@ -1640,9 +1640,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Lalpur",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), લાલપુર",
         "en": "Taluka Development Officer (TDO), Lalpur",
-        "hi": "तालुका विकास अधिकारी (TDO), Lalpur"
+        "hi": "तालुका विकास अधिकारी (TDO), लालपुर"
       },
       "officeName": "Taluka Panchayat, Lalpur",
       "districtId": "gj-jamnagar",
@@ -1665,9 +1665,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Jamjodhpur",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), જામજોધપુર",
         "en": "Taluka Development Officer (TDO), Jamjodhpur",
-        "hi": "तालुका विकास अधिकारी (TDO), Jamjodhpur"
+        "hi": "तालुका विकास अधिकारी (TDO), जामजोधपुर"
       },
       "officeName": "Taluka Panchayat, Jamjodhpur",
       "districtId": "gj-jamnagar",

@@ -2089,9 +2089,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Patan",
+        "gu": "જિલ્લા કલેક્ટર, પાટણ",
         "en": "District Collector, Patan",
-        "hi": "ज़िला कलेक्टर, Patan"
+        "hi": "ज़िला कलेक्टर, पाटण"
       },
       "officeName": "Patan Collector Office",
       "districtId": "gj-patan",
@@ -2113,9 +2113,9 @@
       "level": "district",
       "department": "ddo",
       "designation": {
-        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Patan",
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), પાટણ",
         "en": "District Development Officer (DDO), Patan",
-        "hi": "ज़िला विकास अधिकारी (DDO), Patan"
+        "hi": "ज़िला विकास अधिकारी (DDO), पाटण"
       },
       "officeName": "Patan District Panchayat",
       "districtId": "gj-patan",
@@ -2159,9 +2159,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Patan City",
+        "gu": "મામલતદાર, પાટણ શહેર",
         "en": "Mamlatdar, Patan City",
-        "hi": "मामलतदार, Patan City"
+        "hi": "मामलतदार, पाटण शहेर"
       },
       "officeName": "Mamlatdar Office, Patan City",
       "districtId": "gj-patan",
@@ -2182,9 +2182,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Patan",
+        "gu": "મામલતદાર, પાટણ",
         "en": "Mamlatdar, Patan",
-        "hi": "मामलतदार, Patan"
+        "hi": "मामलतदार, पाटण"
       },
       "officeName": "Mamlatdar Office, Patan",
       "districtId": "gj-patan",
@@ -2205,9 +2205,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Sidhpur",
+        "gu": "મામલતદાર, સિદ્ધપુર",
         "en": "Mamlatdar, Sidhpur",
-        "hi": "मामलतदार, Sidhpur"
+        "hi": "मामलतदार, सिद्धपुर"
       },
       "officeName": "Mamlatdar Office, Sidhpur",
       "districtId": "gj-patan",
@@ -2229,9 +2229,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Saraswati",
+        "gu": "મામલતદાર, સરસ્વતી",
         "en": "Mamlatdar, Saraswati",
-        "hi": "मामलतदार, Saraswati"
+        "hi": "मामलतदार, सरस्वती"
       },
       "officeName": "Mamlatdar Office, Saraswati",
       "districtId": "gj-patan",
@@ -2253,9 +2253,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Chanasma",
+        "gu": "મામલતદાર, ચાણસ્મા",
         "en": "Mamlatdar, Chanasma",
-        "hi": "मामलतदार, Chanasma"
+        "hi": "मामलतदार, चाणस्मा"
       },
       "officeName": "Mamlatdar Office, Chanasma",
       "districtId": "gj-patan",
@@ -2277,9 +2277,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Harij",
+        "gu": "મામલતદાર, હારીજ",
         "en": "Mamlatdar, Harij",
-        "hi": "मामलतदार, Harij"
+        "hi": "मामलतदार, हारीज"
       },
       "officeName": "Mamlatdar Office, Harij",
       "districtId": "gj-patan",
@@ -2301,9 +2301,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Sami",
+        "gu": "મામલતદાર, સમી",
         "en": "Mamlatdar, Sami",
-        "hi": "मामलतदार, Sami"
+        "hi": "मामलतदार, समी"
       },
       "officeName": "Mamlatdar Office, Sami",
       "districtId": "gj-patan",
@@ -2325,9 +2325,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Shankheshwar",
+        "gu": "મામલતદાર, શંખેશ્વર",
         "en": "Mamlatdar, Shankheshwar",
-        "hi": "मामलतदार, Shankheshwar"
+        "hi": "मामलतदार, शंखेश्वर"
       },
       "officeName": "Mamlatdar Office, Shankheshwar",
       "districtId": "gj-patan",
@@ -2349,9 +2349,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Radhanpur",
+        "gu": "મામલતદાર, રાધનપુર",
         "en": "Mamlatdar, Radhanpur",
-        "hi": "मामलतदार, Radhanpur"
+        "hi": "मामलतदार, राधनपुर"
       },
       "officeName": "Mamlatdar Office, Radhanpur",
       "districtId": "gj-patan",
@@ -2373,9 +2373,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Santalpur",
+        "gu": "મામલતદાર, સાંતલપુર",
         "en": "Mamlatdar, Santalpur",
-        "hi": "मामलतदार, Santalpur"
+        "hi": "मामलतदार, सांतलपुर"
       },
       "officeName": "Mamlatdar Office, Santalpur",
       "districtId": "gj-patan",
@@ -2397,9 +2397,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Patan",
+        "gu": "પ્રાંત અધિકારી અને SDM, પાટણ",
         "en": "Prant Officer & SDM, Patan",
-        "hi": "प्रांत अधिकारी एवं SDM, Patan"
+        "hi": "प्रांत अधिकारी एवं SDM, पाटण"
       },
       "officeName": "Prant Office, Patan",
       "districtId": "gj-patan",
@@ -2421,9 +2421,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Sami",
+        "gu": "પ્રાંત અધિકારી અને SDM, સમી",
         "en": "Prant Officer & SDM, Sami",
-        "hi": "प्रांत अधिकारी एवं SDM, Sami"
+        "hi": "प्रांत अधिकारी एवं SDM, समी"
       },
       "officeName": "Prant Office, Sami",
       "districtId": "gj-patan",
@@ -2445,9 +2445,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Radhanpur",
+        "gu": "પ્રાંત અધિકારી અને SDM, રાધનપુર",
         "en": "Prant Officer & SDM, Radhanpur",
-        "hi": "प्रांत अधिकारी एवं SDM, Radhanpur"
+        "hi": "प्रांत अधिकारी एवं SDM, राधनपुर"
       },
       "officeName": "Prant Office, Radhanpur",
       "districtId": "gj-patan",
@@ -2469,9 +2469,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Sidhpur",
+        "gu": "પ્રાંત અધિકારી અને SDM, સિદ્ધપુર",
         "en": "Prant Officer & SDM, Sidhpur",
-        "hi": "प्रांत अधिकारी एवं SDM, Sidhpur"
+        "hi": "प्रांत अधिकारी एवं SDM, सिद्धपुर"
       },
       "officeName": "Prant Office, Sidhpur",
       "districtId": "gj-patan",
@@ -2493,9 +2493,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Patan",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), પાટણ",
         "en": "Taluka Development Officer (TDO), Patan",
-        "hi": "तालुका विकास अधिकारी (TDO), Patan"
+        "hi": "तालुका विकास अधिकारी (TDO), पाटण"
       },
       "officeName": "Taluka Panchayat, Patan",
       "districtId": "gj-patan",
@@ -2516,9 +2516,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Sidhpur",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), સિદ્ધપુર",
         "en": "Taluka Development Officer (TDO), Sidhpur",
-        "hi": "तालुका विकास अधिकारी (TDO), Sidhpur"
+        "hi": "तालुका विकास अधिकारी (TDO), सिद्धपुर"
       },
       "officeName": "Taluka Panchayat, Sidhpur",
       "districtId": "gj-patan",
@@ -2539,9 +2539,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Saraswati",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), સરસ્વતી",
         "en": "Taluka Development Officer (TDO), Saraswati",
-        "hi": "तालुका विकास अधिकारी (TDO), Saraswati"
+        "hi": "तालुका विकास अधिकारी (TDO), सरस्वती"
       },
       "officeName": "Taluka Panchayat, Saraswati",
       "districtId": "gj-patan",
@@ -2564,9 +2564,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Chanasma",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ચાણસ્મા",
         "en": "Taluka Development Officer (TDO), Chanasma",
-        "hi": "तालुका विकास अधिकारी (TDO), Chanasma"
+        "hi": "तालुका विकास अधिकारी (TDO), चाणस्मा"
       },
       "officeName": "Taluka Panchayat, Chanasma",
       "districtId": "gj-patan",
@@ -2588,9 +2588,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Harij",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), હારીજ",
         "en": "Taluka Development Officer (TDO), Harij",
-        "hi": "तालुका विकास अधिकारी (TDO), Harij"
+        "hi": "तालुका विकास अधिकारी (TDO), हारीज"
       },
       "officeName": "Taluka Panchayat, Harij",
       "districtId": "gj-patan",
@@ -2613,9 +2613,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Sami",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), સમી",
         "en": "Taluka Development Officer (TDO), Sami",
-        "hi": "तालुका विकास अधिकारी (TDO), Sami"
+        "hi": "तालुका विकास अधिकारी (TDO), समी"
       },
       "officeName": "Taluka Panchayat, Sami",
       "districtId": "gj-patan",
@@ -2639,9 +2639,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Shankheshwar",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), શંખેશ્વર",
         "en": "Taluka Development Officer (TDO), Shankheshwar",
-        "hi": "तालुका विकास अधिकारी (TDO), Shankheshwar"
+        "hi": "तालुका विकास अधिकारी (TDO), शंखेश्वर"
       },
       "officeName": "Taluka Panchayat, Shankheshwar",
       "districtId": "gj-patan",
@@ -2664,9 +2664,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Radhanpur",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), રાધનપુર",
         "en": "Taluka Development Officer (TDO), Radhanpur",
-        "hi": "तालुका विकास अधिकारी (TDO), Radhanpur"
+        "hi": "तालुका विकास अधिकारी (TDO), राधनपुर"
       },
       "officeName": "Taluka Panchayat, Radhanpur",
       "districtId": "gj-patan",
@@ -2686,9 +2686,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Santalpur",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), સાંતલપુર",
         "en": "Taluka Development Officer (TDO), Santalpur",
-        "hi": "तालुका विकास अधिकारी (TDO), Santalpur"
+        "hi": "तालुका विकास अधिकारी (TDO), सांतलपुर"
       },
       "officeName": "Taluka Panchayat, Santalpur",
       "districtId": "gj-patan",

@@ -2118,9 +2118,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Narmada",
+        "gu": "જિલ્લા કલેક્ટર, નર્મદા",
         "en": "District Collector, Narmada",
-        "hi": "ज़िला कलेक्टर, Narmada"
+        "hi": "ज़िला कलेक्टर, नर्मदा"
       },
       "officeName": "Narmada Collector Office",
       "districtId": "gj-narmada",
@@ -2142,9 +2142,9 @@
       "level": "district",
       "department": "ddo",
       "designation": {
-        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Narmada",
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), નર્મદા",
         "en": "District Development Officer (DDO), Narmada",
-        "hi": "ज़िला विकास अधिकारी (DDO), Narmada"
+        "hi": "ज़िला विकास अधिकारी (DDO), नर्मदा"
       },
       "officeName": "Narmada District Panchayat",
       "districtId": "gj-narmada",
@@ -2188,9 +2188,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Nandod",
+        "gu": "મામલતદાર, નાંદોદ",
         "en": "Mamlatdar, Nandod",
-        "hi": "मामलतदार, Nandod"
+        "hi": "मामलतदार, नांदोद"
       },
       "officeName": "Mamlatdar Office, Nandod",
       "districtId": "gj-narmada",
@@ -2210,9 +2210,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Garudeshwar",
+        "gu": "મામલતદાર, ગરુડેશ્વર",
         "en": "Mamlatdar, Garudeshwar",
-        "hi": "मामलतदार, Garudeshwar"
+        "hi": "मामलतदार, गरुडेश्वर"
       },
       "officeName": "Mamlatdar Office, Garudeshwar",
       "districtId": "gj-narmada",
@@ -2232,9 +2232,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Tilakwada",
+        "gu": "મામલતદાર, તિલકવાડા",
         "en": "Mamlatdar, Tilakwada",
-        "hi": "मामलतदार, Tilakwada"
+        "hi": "मामलतदार, तिलकवाडा"
       },
       "officeName": "Mamlatdar Office, Tilakwada",
       "districtId": "gj-narmada",
@@ -2254,9 +2254,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Sagbara",
+        "gu": "મામલતદાર, સાગબારા",
         "en": "Mamlatdar, Sagbara",
-        "hi": "मामलतदार, Sagbara"
+        "hi": "मामलतदार, सागबारा"
       },
       "officeName": "Mamlatdar Office, Sagbara",
       "districtId": "gj-narmada",
@@ -2276,9 +2276,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Dediapada",
+        "gu": "પ્રાંત અધિકારી અને SDM, ડેડીયાપાડા",
         "en": "Prant Officer & SDM, Dediapada",
-        "hi": "प्रांत अधिकारी एवं SDM, Dediapada"
+        "hi": "प्रांत अधिकारी एवं SDM, डेडीयापाडा"
       },
       "officeName": "Prant Office, Dediapada",
       "districtId": "gj-narmada",
@@ -2300,9 +2300,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Nandod",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), નાંદોદ",
         "en": "Taluka Development Officer (TDO), Nandod",
-        "hi": "तालुका विकास अधिकारी (TDO), Nandod"
+        "hi": "तालुका विकास अधिकारी (TDO), नांदोद"
       },
       "officeName": "Taluka Panchayat, Nandod",
       "districtId": "gj-narmada",
@@ -2324,9 +2324,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Garudeshwar",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ગરુડેશ્વર",
         "en": "Taluka Development Officer (TDO), Garudeshwar",
-        "hi": "तालुका विकास अधिकारी (TDO), Garudeshwar"
+        "hi": "तालुका विकास अधिकारी (TDO), गरुडेश्वर"
       },
       "officeName": "Taluka Panchayat, Garudeshwar",
       "districtId": "gj-narmada",
@@ -2348,9 +2348,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Tilakwada",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), તિલકવાડા",
         "en": "Taluka Development Officer (TDO), Tilakwada",
-        "hi": "तालुका विकास अधिकारी (TDO), Tilakwada"
+        "hi": "तालुका विकास अधिकारी (TDO), तिलकवाडा"
       },
       "officeName": "Taluka Panchayat, Tilakwada",
       "districtId": "gj-narmada",
@@ -2370,9 +2370,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Dediapada",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ડેડીયાપાડા",
         "en": "Taluka Development Officer (TDO), Dediapada",
-        "hi": "तालुका विकास अधिकारी (TDO), Dediapada"
+        "hi": "तालुका विकास अधिकारी (TDO), डेडीयापाडा"
       },
       "officeName": "Taluka Panchayat, Dediapada",
       "districtId": "gj-narmada",
@@ -2394,9 +2394,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Sagbara",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), સાગબારા",
         "en": "Taluka Development Officer (TDO), Sagbara",
-        "hi": "तालुका विकास अधिकारी (TDO), Sagbara"
+        "hi": "तालुका विकास अधिकारी (TDO), सागबारा"
       },
       "officeName": "Taluka Panchayat, Sagbara",
       "districtId": "gj-narmada",

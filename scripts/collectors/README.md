@@ -19,3 +19,6 @@ Run from the repository root with `python -I`.
 
 After any run: `npm run validate:data` and `npm test`.
 Never fill a gap by guessing. Leave the field empty or mark the record `needs_review`.
+
+`audit_fixes.py <repo>` applies the statewide audit's verdicts (values printed on official pages that
+cannot be right). Run it after any collector, then `npm run validate:data` and `npm run audit:data`.

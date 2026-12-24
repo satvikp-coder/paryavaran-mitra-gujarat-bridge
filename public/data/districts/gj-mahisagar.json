@@ -3740,9 +3740,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Mahisagar",
+        "gu": "જિલ્લા કલેક્ટર, મહીસાગર",
         "en": "District Collector, Mahisagar",
-        "hi": "ज़िला कलेक्टर, Mahisagar"
+        "hi": "ज़िला कलेक्टर, महीसागर"
       },
       "officeName": "Mahisagar Collector Office",
       "districtId": "gj-mahisagar",
@@ -3764,9 +3764,9 @@
       "level": "district",
       "department": "ddo",
       "designation": {
-        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Mahisagar",
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), મહીસાગર",
         "en": "District Development Officer (DDO), Mahisagar",
-        "hi": "ज़िला विकास अधिकारी (DDO), Mahisagar"
+        "hi": "ज़िला विकास अधिकारी (DDO), महीसागर"
       },
       "officeName": "Mahisagar District Panchayat",
       "districtId": "gj-mahisagar",
@@ -3788,9 +3788,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Lunawada",
+        "gu": "પ્રાંત અધિકારી અને SDM, લુણાવાડા",
         "en": "Prant Officer & SDM, Lunawada",
-        "hi": "प्रांत अधिकारी एवं SDM, Lunawada"
+        "hi": "प्रांत अधिकारी एवं SDM, लुणावाडा"
       },
       "officeName": "Prant Office, Lunawada",
       "districtId": "gj-mahisagar",
@@ -3812,9 +3812,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Balasinor",
+        "gu": "પ્રાંત અધિકારી અને SDM, બાલાસિનોર",
         "en": "Prant Officer & SDM, Balasinor",
-        "hi": "प्रांत अधिकारी एवं SDM, Balasinor"
+        "hi": "प्रांत अधिकारी एवं SDM, बालासिनोर"
       },
       "officeName": "Prant Office, Balasinor",
       "districtId": "gj-mahisagar",
@@ -3836,9 +3836,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Santrampur",
+        "gu": "પ્રાંત અધિકારી અને SDM, સંતરામપુર",
         "en": "Prant Officer & SDM, Santrampur",
-        "hi": "प्रांत अधिकारी एवं SDM, Santrampur"
+        "hi": "प्रांत अधिकारी एवं SDM, संतरामपुर"
       },
       "officeName": "Prant Office, Santrampur",
       "districtId": "gj-mahisagar",
@@ -3860,9 +3860,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Lunawada",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), લુણાવાડા",
         "en": "Taluka Development Officer (TDO), Lunawada",
-        "hi": "तालुका विकास अधिकारी (TDO), Lunawada"
+        "hi": "तालुका विकास अधिकारी (TDO), लुणावाडा"
       },
       "officeName": "Taluka Panchayat, Lunawada",
       "districtId": "gj-mahisagar",
@@ -3884,9 +3884,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Santrampur",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), સંતરામપુર",
         "en": "Taluka Development Officer (TDO), Santrampur",
-        "hi": "तालुका विकास अधिकारी (TDO), Santrampur"
+        "hi": "तालुका विकास अधिकारी (TDO), संतरामपुर"
       },
       "officeName": "Taluka Panchayat, Santrampur",
       "districtId": "gj-mahisagar",
@@ -3906,9 +3906,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Balasinor",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), બાલાસિનોર",
         "en": "Taluka Development Officer (TDO), Balasinor",
-        "hi": "तालुका विकास अधिकारी (TDO), Balasinor"
+        "hi": "तालुका विकास अधिकारी (TDO), बालासिनोर"
       },
       "officeName": "Taluka Panchayat, Balasinor",
       "districtId": "gj-mahisagar",
@@ -3928,9 +3928,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Khanpur",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ખાનપુર",
         "en": "Taluka Development Officer (TDO), Khanpur",
-        "hi": "तालुका विकास अधिकारी (TDO), Khanpur"
+        "hi": "तालुका विकास अधिकारी (TDO), खानपुर"
       },
       "officeName": "Taluka Panchayat, Khanpur",
       "districtId": "gj-mahisagar",
@@ -3952,9 +3952,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Kadana",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), કડાણા",
         "en": "Taluka Development Officer (TDO), Kadana",
-        "hi": "तालुका विकास अधिकारी (TDO), Kadana"
+        "hi": "तालुका विकास अधिकारी (TDO), कडाणा"
       },
       "officeName": "Taluka Panchayat, Kadana",
       "districtId": "gj-mahisagar",
@@ -3974,9 +3974,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Virpur",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), વીરપુર",
         "en": "Taluka Development Officer (TDO), Virpur",
-        "hi": "तालुका विकास अधिकारी (TDO), Virpur"
+        "hi": "तालुका विकास अधिकारी (TDO), वीरपुर"
       },
       "officeName": "Taluka Panchayat, Virpur",
       "districtId": "gj-mahisagar",

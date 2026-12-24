@@ -71,17 +71,6 @@
           "type": "ward",
           "pincode": null,
           "verificationStatus": "needs_review"
-        },
-        {
-          "id": "vatva-gidc",
-          "name": {
-            "en": "Vatva GIDC",
-            "gu": "વટવા GIDC",
-            "hi": "वटवा GIDC"
-          },
-          "type": "ward",
-          "pincode": null,
-          "verificationStatus": "needs_review"
         }
       ]
     },
@@ -138,6 +127,17 @@
             "hi": "वस्त्राल"
           },
           "type": "locality",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "vatva-gidc",
+          "name": {
+            "en": "Vatva GIDC",
+            "gu": "વટવા GIDC",
+            "hi": "वटवा GIDC"
+          },
+          "type": "ward",
           "pincode": null,
           "verificationStatus": "needs_review"
         }
@@ -3376,9 +3376,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Daskroi",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), દસ્ક્રોઈ",
         "en": "Taluka Development Officer (TDO), Daskroi",
-        "hi": "तालुका विकास अधिकारी (TDO), Daskroi"
+        "hi": "तालुका विकास अधिकारी (TDO), दस्क्रोई"
       },
       "officeName": "Taluka Panchayat, Daskroi",
       "districtId": "gj-ahmedabad",
@@ -3400,9 +3400,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Dholka",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ધોળકા",
         "en": "Taluka Development Officer (TDO), Dholka",
-        "hi": "तालुका विकास अधिकारी (TDO), Dholka"
+        "hi": "तालुका विकास अधिकारी (TDO), धोलका"
       },
       "officeName": "Taluka Panchayat, Dholka",
       "districtId": "gj-ahmedabad",
@@ -3424,9 +3424,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Detroj",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), દેત્રોજ-રામપુરા",
         "en": "Taluka Development Officer (TDO), Detroj",
-        "hi": "तालुका विकास अधिकारी (TDO), Detroj"
+        "hi": "तालुका विकास अधिकारी (TDO), देत्रोज-रामपुरा"
       },
       "officeName": "Taluka Panchayat, Detroj",
       "districtId": "gj-ahmedabad",
@@ -3449,9 +3449,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Mandal",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), માંડલ",
         "en": "Taluka Development Officer (TDO), Mandal",
-        "hi": "तालुका विकास अधिकारी (TDO), Mandal"
+        "hi": "तालुका विकास अधिकारी (TDO), मांडल"
       },
       "officeName": "Taluka Panchayat, Mandal",
       "districtId": "gj-ahmedabad",
@@ -3473,9 +3473,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Viramgam",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), વિરમગામ",
         "en": "Taluka Development Officer (TDO), Viramgam",
-        "hi": "तालुका विकास अधिकारी (TDO), Viramgam"
+        "hi": "तालुका विकास अधिकारी (TDO), विरमगाम"
       },
       "officeName": "Taluka Panchayat, Viramgam",
       "districtId": "gj-ahmedabad",
@@ -3498,9 +3498,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Dhandhuka",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ધંધુકા",
         "en": "Taluka Development Officer (TDO), Dhandhuka",
-        "hi": "तालुका विकास अधिकारी (TDO), Dhandhuka"
+        "hi": "तालुका विकास अधिकारी (TDO), धंधुका"
       },
       "officeName": "Taluka Panchayat, Dhandhuka",
       "districtId": "gj-ahmedabad",
@@ -3522,9 +3522,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Bavla",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), બાવળા",
         "en": "Taluka Development Officer (TDO), Bavla",
-        "hi": "तालुका विकास अधिकारी (TDO), Bavla"
+        "hi": "तालुका विकास अधिकारी (TDO), बावळा"
       },
       "officeName": "Taluka Panchayat, Bavla",
       "districtId": "gj-ahmedabad",
@@ -3547,9 +3547,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Dholera",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ધોલેરા",
         "en": "Taluka Development Officer (TDO), Dholera",
-        "hi": "तालुका विकास अधिकारी (TDO), Dholera"
+        "hi": "तालुका विकास अधिकारी (TDO), धोलेरा"
       },
       "officeName": "Taluka Panchayat, Dholera",
       "districtId": "gj-ahmedabad",
@@ -3569,9 +3569,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Daskroi",
+        "gu": "મામલતદાર, દસ્ક્રોઈ",
         "en": "Mamlatdar, Daskroi",
-        "hi": "मामलतदार, Daskroi"
+        "hi": "मामलतदार, दस्क्रोई"
       },
       "officeName": "Mamlatdar Office, Daskroi",
       "districtId": "gj-ahmedabad",
@@ -3593,9 +3593,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Mandal",
+        "gu": "મામલતદાર, માંડલ",
         "en": "Mamlatdar, Mandal",
-        "hi": "मामलतदार, Mandal"
+        "hi": "मामलतदार, मांडल"
       },
       "officeName": "Mamlatdar Office, Mandal",
       "districtId": "gj-ahmedabad",
@@ -3617,9 +3617,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Sanand",
+        "gu": "મામલતદાર, સાણંદ",
         "en": "Mamlatdar, Sanand",
-        "hi": "मामलतदार, Sanand"
+        "hi": "मामलतदार, साणंद"
       },
       "officeName": "Mamlatdar Office, Sanand",
       "districtId": "gj-ahmedabad",
@@ -3641,9 +3641,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Bavla",
+        "gu": "મામલતદાર, બાવળા",
         "en": "Mamlatdar, Bavla",
-        "hi": "मामलतदार, Bavla"
+        "hi": "मामलतदार, बावळा"
       },
       "officeName": "Mamlatdar Office, Bavla",
       "districtId": "gj-ahmedabad",
@@ -3665,9 +3665,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Dhandhuka",
+        "gu": "મામલતદાર, ધંધુકા",
         "en": "Mamlatdar, Dhandhuka",
-        "hi": "मामलतदार, Dhandhuka"
+        "hi": "मामलतदार, धंधुका"
       },
       "officeName": "Mamlatdar Office, Dhandhuka",
       "districtId": "gj-ahmedabad",
@@ -3689,9 +3689,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Dholera",
+        "gu": "મામલતદાર, ધોલેરા",
         "en": "Mamlatdar, Dholera",
-        "hi": "मामलतदार, Dholera"
+        "hi": "मामलतदार, धोलेरा"
       },
       "officeName": "Mamlatdar Office, Dholera",
       "districtId": "gj-ahmedabad",
@@ -3713,9 +3713,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Viramgam",
+        "gu": "મામલતદાર, વિરમગામ",
         "en": "Mamlatdar, Viramgam",
-        "hi": "मामलतदार, Viramgam"
+        "hi": "मामलतदार, विरमगाम"
       },
       "officeName": "Mamlatdar Office, Viramgam",
       "districtId": "gj-ahmedabad",
@@ -3737,9 +3737,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Dholka",
+        "gu": "મામલતદાર, ધોળકા",
         "en": "Mamlatdar, Dholka",
-        "hi": "मामलतदार, Dholka"
+        "hi": "मामलतदार, धोलका"
       },
       "officeName": "Mamlatdar Office, Dholka",
       "districtId": "gj-ahmedabad",
@@ -3761,9 +3761,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Detroj-Rampura",
+        "gu": "મામલતદાર, દેત્રોજ-રામપુરા",
         "en": "Mamlatdar, Detroj-Rampura",
-        "hi": "मामलतदार, Detroj-Rampura"
+        "hi": "मामलतदार, देत्रोज-रामपुरा"
       },
       "officeName": "Mamlatdar Office, Detroj-Rampura",
       "districtId": "gj-ahmedabad",
@@ -3785,9 +3785,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Dhandhuka",
+        "gu": "પ્રાંત અધિકારી અને SDM, ધંધુકા",
         "en": "Prant Officer & SDM, Dhandhuka",
-        "hi": "प्रांत अधिकारी एवं SDM, Dhandhuka"
+        "hi": "प्रांत अधिकारी एवं SDM, धंधुका"
       },
       "officeName": "Prant Office, Dhandhuka",
       "districtId": "gj-ahmedabad",
@@ -3809,9 +3809,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Dholka",
+        "gu": "પ્રાંત અધિકારી અને SDM, ધોળકા",
         "en": "Prant Officer & SDM, Dholka",
-        "hi": "प्रांत अधिकारी एवं SDM, Dholka"
+        "hi": "प्रांत अधिकारी एवं SDM, धोलका"
       },
       "officeName": "Prant Office, Dholka",
       "districtId": "gj-ahmedabad",
@@ -3833,9 +3833,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Viramgam",
+        "gu": "પ્રાંત અધિકારી અને SDM, વિરમગામ",
         "en": "Prant Officer & SDM, Viramgam",
-        "hi": "प्रांत अधिकारी एवं SDM, Viramgam"
+        "hi": "प्रांत अधिकारी एवं SDM, विरमगाम"
       },
       "officeName": "Prant Office, Viramgam",
       "districtId": "gj-ahmedabad",

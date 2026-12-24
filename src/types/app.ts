@@ -175,6 +175,8 @@ export interface IssueCategoryRecord {
   title: LocalizedText;
   shortDesc: LocalizedText;
   acts: string[];
+  /** Same citations in Gujarati, for the Gujarati letter. */
+  actsGu?: string[];
   /** Phone helplines for the category; kept apart from statutes so letters never cite them. */
   helplines: string[];
   /** Official routes outside the escalation ladder, e.g. RTI. */

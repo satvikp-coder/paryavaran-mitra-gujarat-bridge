@@ -7840,13 +7840,13 @@
         {
           "id": "kamrej-v-choryasi",
           "name": {
-            "gu": "ચોર્ાાસી",
+            "gu": "Choryasi",
             "en": "Choryasi",
-            "hi": "चोर्ाासी"
+            "hi": "Choryasi"
           },
           "type": "village",
           "pincode": null,
-          "verificationStatus": "verified"
+          "verificationStatus": "needs_review"
         },
         {
           "id": "kamrej-v-delad",
@@ -9070,9 +9070,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Choryasi",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ચોર્યાસી",
         "en": "Taluka Development Officer (TDO), Choryasi",
-        "hi": "तालुका विकास अधिकारी (TDO), Choryasi"
+        "hi": "तालुका विकास अधिकारी (TDO), चोर्यासी"
       },
       "officeName": "Taluka Panchayat, Choryasi",
       "districtId": "gj-surat",
@@ -9092,9 +9092,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Palsana",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), પલસાણા",
         "en": "Taluka Development Officer (TDO), Palsana",
-        "hi": "तालुका विकास अधिकारी (TDO), Palsana"
+        "hi": "तालुका विकास अधिकारी (TDO), पलसाणा"
       },
       "officeName": "Taluka Panchayat, Palsana",
       "districtId": "gj-surat",
@@ -9117,9 +9117,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Mahuva",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), મહુવા",
         "en": "Taluka Development Officer (TDO), Mahuva",
-        "hi": "तालुका विकास अधिकारी (TDO), Mahuva"
+        "hi": "तालुका विकास अधिकारी (TDO), महुवा"
       },
       "officeName": "Taluka Panchayat, Mahuva",
       "districtId": "gj-surat",
@@ -9142,9 +9142,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Mangrol",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), માંગરોળ",
         "en": "Taluka Development Officer (TDO), Mangrol",
-        "hi": "तालुका विकास अधिकारी (TDO), Mangrol"
+        "hi": "तालुका विकास अधिकारी (TDO), मांगरोळ"
       },
       "officeName": "Taluka Panchayat, Mangrol",
       "districtId": "gj-surat",
@@ -9168,9 +9168,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Kamrej",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), કામરેજ",
         "en": "Taluka Development Officer (TDO), Kamrej",
-        "hi": "तालुका विकास अधिकारी (TDO), Kamrej"
+        "hi": "तालुका विकास अधिकारी (TDO), कामरेज"
       },
       "officeName": "Taluka Panchayat, Kamrej",
       "districtId": "gj-surat",
@@ -9192,9 +9192,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Mandvi",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), માંડવી",
         "en": "Taluka Development Officer (TDO), Mandvi",
-        "hi": "तालुका विकास अधिकारी (TDO), Mandvi"
+        "hi": "तालुका विकास अधिकारी (TDO), मांडवी"
       },
       "officeName": "Taluka Panchayat, Mandvi",
       "districtId": "gj-surat",
@@ -9217,9 +9217,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Olpad",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ઓલપાડ",
         "en": "Taluka Development Officer (TDO), Olpad",
-        "hi": "तालुका विकास अधिकारी (TDO), Olpad"
+        "hi": "तालुका विकास अधिकारी (TDO), ओलपाड"
       },
       "officeName": "Taluka Panchayat, Olpad",
       "districtId": "gj-surat",
@@ -9242,9 +9242,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Umarpada",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ઉમરપાડા",
         "en": "Taluka Development Officer (TDO), Umarpada",
-        "hi": "तालुका विकास अधिकारी (TDO), Umarpada"
+        "hi": "तालुका विकास अधिकारी (TDO), उमरपाडा"
       },
       "officeName": "Taluka Panchayat, Umarpada",
       "districtId": "gj-surat",
@@ -9268,9 +9268,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Bardoli",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), બારડોલી",
         "en": "Taluka Development Officer (TDO), Bardoli",
-        "hi": "तालुका विकास अधिकारी (TDO), Bardoli"
+        "hi": "तालुका विकास अधिकारी (TDO), बारडोली"
       },
       "officeName": "Taluka Panchayat, Bardoli",
       "districtId": "gj-surat",
@@ -9292,9 +9292,9 @@
       "level": "district",
       "department": "ddo",
       "designation": {
-        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Surat",
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), સુરત",
         "en": "District Development Officer (DDO), Surat",
-        "hi": "ज़िला विकास अधिकारी (DDO), Surat"
+        "hi": "ज़िला विकास अधिकारी (DDO), सूरत"
       },
       "officeName": "Surat District Panchayat",
       "districtId": "gj-surat",
@@ -9316,9 +9316,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Surat",
+        "gu": "જિલ્લા કલેક્ટર, સુરત",
         "en": "District Collector, Surat",
-        "hi": "ज़िला कलेक्टर, Surat"
+        "hi": "ज़िला कलेक्टर, सूरत"
       },
       "officeName": "Surat Collector Office",
       "districtId": "gj-surat",
@@ -9340,16 +9340,14 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Majura",
+        "gu": "મામલતદાર, મજુરા",
         "en": "Mamlatdar, Majura",
-        "hi": "मामलतदार, Majura"
+        "hi": "मामलतदार, मजुरा"
       },
       "officeName": "Mamlatdar Office, Majura",
       "districtId": "gj-surat",
       "talukaId": "majura",
-      "phones": [
-        "0261-2650335"
-      ],
+      "phones": [],
       "emails": [
         "01.mammajura@gmail.com"
       ],
@@ -9357,23 +9355,22 @@
       "acceptsAnonymous": false,
       "lastVerifiedDate": "2026-12-24",
       "verificationStatus": "verified",
-      "sourceRef": "https://surat.nic.in/taluka/"
+      "sourceRef": "https://surat.nic.in/taluka/",
+      "verificationNote": "A phone number is left out: the source lists it for more than one taluka."
     },
     {
       "id": "sur-mam-udhna",
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Udhna",
+        "gu": "મામલતદાર, ઉધના",
         "en": "Mamlatdar, Udhna",
-        "hi": "मामलतदार, Udhna"
+        "hi": "मामलतदार, उधना"
       },
       "officeName": "Mamlatdar Office, Udhna",
       "districtId": "gj-surat",
       "talukaId": "udhna",
-      "phones": [
-        "0261-2650335"
-      ],
+      "phones": [],
       "emails": [
         "02.mamudhna@gmail.com"
       ],
@@ -9381,16 +9378,17 @@
       "acceptsAnonymous": false,
       "lastVerifiedDate": "2026-12-24",
       "verificationStatus": "verified",
-      "sourceRef": "https://surat.nic.in/taluka/"
+      "sourceRef": "https://surat.nic.in/taluka/",
+      "verificationNote": "A phone number is left out: the source lists it for more than one taluka."
     },
     {
       "id": "sur-mam-katargam",
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Katargam",
+        "gu": "મામલતદાર, કતારગામ",
         "en": "Mamlatdar, Katargam",
-        "hi": "मामलतदार, Katargam"
+        "hi": "मामलतदार, कतारगाम"
       },
       "officeName": "Mamlatdar Office, Katargam",
       "districtId": "gj-surat",
@@ -9412,9 +9410,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Puna",
+        "gu": "મામલતદાર, પુણા",
         "en": "Mamlatdar, Puna",
-        "hi": "मामलतदार, Puna"
+        "hi": "मामलतदार, पुणा"
       },
       "officeName": "Mamlatdar Office, Puna",
       "districtId": "gj-surat",
@@ -9436,9 +9434,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Adajan",
+        "gu": "મામલતદાર, અડાજણ",
         "en": "Mamlatdar, Adajan",
-        "hi": "मामलतदार, Adajan"
+        "hi": "मामलतदार, अडाजण"
       },
       "officeName": "Mamlatdar Office, Adajan",
       "districtId": "gj-surat",
@@ -9458,9 +9456,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Chorasi",
+        "gu": "મામલતદાર, ચોર્યાસી",
         "en": "Mamlatdar, Chorasi",
-        "hi": "मामलतदार, Chorasi"
+        "hi": "मामलतदार, चोर्यासी"
       },
       "officeName": "Mamlatdar Office, Chorasi",
       "districtId": "gj-surat",
@@ -9482,9 +9480,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Olpad",
+        "gu": "મામલતદાર, ઓલપાડ",
         "en": "Mamlatdar, Olpad",
-        "hi": "मामलतदार, Olpad"
+        "hi": "मामलतदार, ओलपाड"
       },
       "officeName": "Mamlatdar Office, Olpad",
       "districtId": "gj-surat",
@@ -9506,9 +9504,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Mangrol",
+        "gu": "મામલતદાર, માંગરોળ",
         "en": "Mamlatdar, Mangrol",
-        "hi": "मामलतदार, Mangrol"
+        "hi": "मामलतदार, मांगरोळ"
       },
       "officeName": "Mamlatdar Office, Mangrol",
       "districtId": "gj-surat",
@@ -9516,23 +9514,22 @@
       "phones": [
         "02629-220227"
       ],
-      "emails": [
-        "mam-mangrol@gujarat.gov.in"
-      ],
+      "emails": [],
       "address": null,
       "acceptsAnonymous": false,
       "lastVerifiedDate": "2026-12-24",
       "verificationStatus": "verified",
-      "sourceRef": "https://surat.nic.in/taluka/"
+      "sourceRef": "https://surat.nic.in/taluka/",
+      "verificationNote": "An email is left out: offices in two districts are listed with the same mailbox."
     },
     {
       "id": "sur-mam-umarpada",
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Umarpada",
+        "gu": "મામલતદાર, ઉમરપાડા",
         "en": "Mamlatdar, Umarpada",
-        "hi": "मामलतदार, Umarpada"
+        "hi": "मामलतदार, उमरपाडा"
       },
       "officeName": "Mamlatdar Office, Umarpada",
       "districtId": "gj-surat",
@@ -9554,9 +9551,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Mandvi",
+        "gu": "મામલતદાર, માંડવી",
         "en": "Mamlatdar, Mandvi",
-        "hi": "मामलतदार, Mandvi"
+        "hi": "मामलतदार, मांडवी"
       },
       "officeName": "Mamlatdar Office, Mandvi",
       "districtId": "gj-surat",
@@ -9578,9 +9575,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Bardoli",
+        "gu": "મામલતદાર, બારડોલી",
         "en": "Mamlatdar, Bardoli",
-        "hi": "मामलतदार, Bardoli"
+        "hi": "मामलतदार, बारडोली"
       },
       "officeName": "Mamlatdar Office, Bardoli",
       "districtId": "gj-surat",
@@ -9602,9 +9599,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Mahuva",
+        "gu": "મામલતદાર, મહુવા",
         "en": "Mamlatdar, Mahuva",
-        "hi": "मामलतदार, Mahuva"
+        "hi": "मामलतदार, महुवा"
       },
       "officeName": "Mamlatdar Office, Mahuva",
       "districtId": "gj-surat",
@@ -9626,9 +9623,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Kamrej",
+        "gu": "મામલતદાર, કામરેજ",
         "en": "Mamlatdar, Kamrej",
-        "hi": "मामलतदार, Kamrej"
+        "hi": "मामलतदार, कामरेज"
       },
       "officeName": "Mamlatdar Office, Kamrej",
       "districtId": "gj-surat",
@@ -9648,9 +9645,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Palsana",
+        "gu": "મામલતદાર, પલસાણા",
         "en": "Mamlatdar, Palsana",
-        "hi": "मामलतदार, Palsana"
+        "hi": "मामलतदार, पलसाणा"
       },
       "officeName": "Mamlatdar Office, Palsana",
       "districtId": "gj-surat",
@@ -9672,9 +9669,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Areth",
+        "gu": "મામલતદાર, અરેઠ",
         "en": "Mamlatdar, Areth",
-        "hi": "मामलतदार, Areth"
+        "hi": "मामलतदार, अरेठ"
       },
       "officeName": "Mamlatdar Office, Areth",
       "districtId": "gj-surat",
@@ -9696,16 +9693,14 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Surat (South), Majura",
+        "gu": "પ્રાંત અધિકારી અને SDM, સુરત (દક્ષિણ), મજુરા",
         "en": "Prant Officer & SDM, Surat (South), Majura",
-        "hi": "प्रांत अधिकारी एवं SDM, Surat (South), Majura"
+        "hi": "प्रांत अधिकारी एवं SDM, सूरत (दक्षिण), मजुरा"
       },
       "officeName": "Prant Office, Surat (South), Majura",
       "districtId": "gj-surat",
       "talukaId": "majura",
-      "phones": [
-        "0261-2665800"
-      ],
+      "phones": [],
       "emails": [
         "15.prantcity@gmail.com"
       ],
@@ -9713,23 +9708,22 @@
       "acceptsAnonymous": false,
       "lastVerifiedDate": "2026-12-24",
       "verificationStatus": "verified",
-      "sourceRef": "https://surat.nic.in/whos-who/"
+      "sourceRef": "https://surat.nic.in/whos-who/",
+      "verificationNote": "A phone number is left out: the source lists it for more than one taluka."
     },
     {
       "id": "sur-sdm-adajan",
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Surat (North), Adajan",
+        "gu": "પ્રાંત અધિકારી અને SDM, સુરત (ઉત્તર), અડાજણ",
         "en": "Prant Officer & SDM, Surat (North), Adajan",
-        "hi": "प्रांत अधिकारी एवं SDM, Surat (North), Adajan"
+        "hi": "प्रांत अधिकारी एवं SDM, सूरत (उत्तर), अडाजण"
       },
       "officeName": "Prant Office, Surat (North), Adajan",
       "districtId": "gj-surat",
       "talukaId": "adajan",
-      "phones": [
-        "0261-2665800"
-      ],
+      "phones": [],
       "emails": [
         "68.cityprantnorth@gmail.com"
       ],
@@ -9737,16 +9731,17 @@
       "acceptsAnonymous": false,
       "lastVerifiedDate": "2026-12-24",
       "verificationStatus": "verified",
-      "sourceRef": "https://surat.nic.in/whos-who/"
+      "sourceRef": "https://surat.nic.in/whos-who/",
+      "verificationNote": "A phone number is left out: the source lists it for more than one taluka."
     },
     {
       "id": "sur-sdm-mandvi-sur",
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Mandvi",
+        "gu": "પ્રાંત અધિકારી અને SDM, માંડવી",
         "en": "Prant Officer & SDM, Mandvi",
-        "hi": "प्रांत अधिकारी एवं SDM, Mandvi"
+        "hi": "प्रांत अधिकारी एवं SDM, मांडवी"
       },
       "officeName": "Prant Office, Mandvi",
       "districtId": "gj-surat",
@@ -9766,9 +9761,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Bardoli",
+        "gu": "પ્રાંત અધિકારી અને SDM, બારડોલી",
         "en": "Prant Officer & SDM, Bardoli",
-        "hi": "प्रांत अधिकारी एवं SDM, Bardoli"
+        "hi": "प्रांत अधिकारी एवं SDM, बारडोली"
       },
       "officeName": "Prant Office, Bardoli",
       "districtId": "gj-surat",
@@ -9788,9 +9783,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Kamrej",
+        "gu": "પ્રાંત અધિકારી અને SDM, કામરેજ",
         "en": "Prant Officer & SDM, Kamrej",
-        "hi": "प्रांत अधिकारी एवं SDM, Kamrej"
+        "hi": "प्रांत अधिकारी एवं SDM, कामरेज"
       },
       "officeName": "Prant Office, Kamrej",
       "districtId": "gj-surat",
@@ -9810,9 +9805,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Olpad",
+        "gu": "પ્રાંત અધિકારી અને SDM, ઓલપાડ",
         "en": "Prant Officer & SDM, Olpad",
-        "hi": "प्रांत अधिकारी एवं SDM, Olpad"
+        "hi": "प्रांत अधिकारी एवं SDM, ओलपाड"
       },
       "officeName": "Prant Office, Olpad",
       "districtId": "gj-surat",

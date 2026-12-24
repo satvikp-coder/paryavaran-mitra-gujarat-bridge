@@ -41,9 +41,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Dang",
+        "gu": "જિલ્લા કલેક્ટર, ડાંગ",
         "en": "District Collector, Dang",
-        "hi": "ज़िला कलेक्टर, Dang"
+        "hi": "ज़िला कलेक्टर, डांग"
       },
       "officeName": "Dang Collector Office",
       "districtId": "gj-dang",
@@ -65,9 +65,9 @@
       "level": "district",
       "department": "ddo",
       "designation": {
-        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Dang",
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), ડાંગ",
         "en": "District Development Officer (DDO), Dang",
-        "hi": "ज़िला विकास अधिकारी (DDO), Dang"
+        "hi": "ज़िला विकास अधिकारी (DDO), डांग"
       },
       "officeName": "Dang District Panchayat",
       "districtId": "gj-dang",
@@ -89,9 +89,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Ahwa",
+        "gu": "મામલતદાર, આહવા",
         "en": "Mamlatdar, Ahwa",
-        "hi": "मामलतदार, Ahwa"
+        "hi": "मामलतदार, आहवा"
       },
       "officeName": "Mamlatdar Office, Ahwa",
       "districtId": "gj-dang",
@@ -113,9 +113,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Waghai",
+        "gu": "મામલતદાર, વઘઈ",
         "en": "Mamlatdar, Waghai",
-        "hi": "मामलतदार, Waghai"
+        "hi": "मामलतदार, वघई"
       },
       "officeName": "Mamlatdar Office, Waghai",
       "districtId": "gj-dang",
@@ -137,9 +137,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Subir",
+        "gu": "મામલતદાર, સુબીર",
         "en": "Mamlatdar, Subir",
-        "hi": "मामलतदार, Subir"
+        "hi": "मामलतदार, सुबीर"
       },
       "officeName": "Mamlatdar Office, Subir",
       "districtId": "gj-dang",
@@ -159,9 +159,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Ahwa",
+        "gu": "પ્રાંત અધિકારી અને SDM, આહવા",
         "en": "Prant Officer & SDM, Ahwa",
-        "hi": "प्रांत अधिकारी एवं SDM, Ahwa"
+        "hi": "प्रांत अधिकारी एवं SDM, आहवा"
       },
       "officeName": "Prant Office, Ahwa",
       "districtId": "gj-dang",
@@ -183,9 +183,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Ahwa",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), આહવા",
         "en": "Taluka Development Officer (TDO), Ahwa",
-        "hi": "तालुका विकास अधिकारी (TDO), Ahwa"
+        "hi": "तालुका विकास अधिकारी (TDO), आहवा"
       },
       "officeName": "Taluka Panchayat, Ahwa",
       "districtId": "gj-dang",
@@ -208,9 +208,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Waghai",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), વઘઈ",
         "en": "Taluka Development Officer (TDO), Waghai",
-        "hi": "तालुका विकास अधिकारी (TDO), Waghai"
+        "hi": "तालुका विकास अधिकारी (TDO), वघई"
       },
       "officeName": "Taluka Panchayat, Waghai",
       "districtId": "gj-dang",

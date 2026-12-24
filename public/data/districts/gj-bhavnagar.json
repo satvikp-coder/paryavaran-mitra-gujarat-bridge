@@ -2352,9 +2352,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Bhavnagar",
+        "gu": "જિલ્લા કલેક્ટર, ભાવનગર",
         "en": "District Collector, Bhavnagar",
-        "hi": "ज़िला कलेक्टर, Bhavnagar"
+        "hi": "ज़िला कलेक्टर, भावनगर"
       },
       "officeName": "Bhavnagar Collector Office",
       "districtId": "gj-bhavnagar",
@@ -2376,9 +2376,9 @@
       "level": "district",
       "department": "ddo",
       "designation": {
-        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Bhavnagar",
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), ભાવનગર",
         "en": "District Development Officer (DDO), Bhavnagar",
-        "hi": "ज़िला विकास अधिकारी (DDO), Bhavnagar"
+        "hi": "ज़िला विकास अधिकारी (DDO), भावनगर"
       },
       "officeName": "Bhavnagar District Panchayat",
       "districtId": "gj-bhavnagar",
@@ -2400,9 +2400,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Bhavnagar City",
+        "gu": "મામલતદાર, ભાવનગર શહેર",
         "en": "Mamlatdar, Bhavnagar City",
-        "hi": "मामलतदार, Bhavnagar City"
+        "hi": "मामलतदार, भावनगर शहेर"
       },
       "officeName": "Mamlatdar Office, Bhavnagar City",
       "districtId": "gj-bhavnagar",
@@ -2422,9 +2422,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Bhavnagar",
+        "gu": "મામલતદાર, ભાવનગર",
         "en": "Mamlatdar, Bhavnagar",
-        "hi": "मामलतदार, Bhavnagar"
+        "hi": "मामलतदार, भावनगर"
       },
       "officeName": "Mamlatdar Office, Bhavnagar",
       "districtId": "gj-bhavnagar",
@@ -2444,9 +2444,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Gariadhar",
+        "gu": "મામલતદાર, ગારિયાધાર",
         "en": "Mamlatdar, Gariadhar",
-        "hi": "मामलतदार, Gariadhar"
+        "hi": "मामलतदार, गारियाधार"
       },
       "officeName": "Mamlatdar Office, Gariadhar",
       "districtId": "gj-bhavnagar",
@@ -2466,9 +2466,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Ghogha",
+        "gu": "મામલતદાર, ઘોઘા",
         "en": "Mamlatdar, Ghogha",
-        "hi": "मामलतदार, Ghogha"
+        "hi": "मामलतदार, घोघा"
       },
       "officeName": "Mamlatdar Office, Ghogha",
       "districtId": "gj-bhavnagar",
@@ -2488,9 +2488,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Jesar",
+        "gu": "મામલતદાર, જેસર",
         "en": "Mamlatdar, Jesar",
-        "hi": "मामलतदार, Jesar"
+        "hi": "मामलतदार, जेसर"
       },
       "officeName": "Mamlatdar Office, Jesar",
       "districtId": "gj-bhavnagar",
@@ -2510,9 +2510,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Mahuva",
+        "gu": "મામલતદાર, મહુવા",
         "en": "Mamlatdar, Mahuva",
-        "hi": "मामलतदार, Mahuva"
+        "hi": "मामलतदार, महुवा"
       },
       "officeName": "Mamlatdar Office, Mahuva",
       "districtId": "gj-bhavnagar",
@@ -2532,9 +2532,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Palitana",
+        "gu": "મામલતદાર, પાલીતાણા",
         "en": "Mamlatdar, Palitana",
-        "hi": "मामलतदार, Palitana"
+        "hi": "मामलतदार, पालीताणा"
       },
       "officeName": "Mamlatdar Office, Palitana",
       "districtId": "gj-bhavnagar",
@@ -2554,9 +2554,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Sihor",
+        "gu": "મામલતદાર, સિહોર",
         "en": "Mamlatdar, Sihor",
-        "hi": "मामलतदार, Sihor"
+        "hi": "मामलतदार, सिहोर"
       },
       "officeName": "Mamlatdar Office, Sihor",
       "districtId": "gj-bhavnagar",
@@ -2576,9 +2576,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Talaja",
+        "gu": "મામલતદાર, તળાજા",
         "en": "Mamlatdar, Talaja",
-        "hi": "मामलतदार, Talaja"
+        "hi": "मामलतदार, तळाजा"
       },
       "officeName": "Mamlatdar Office, Talaja",
       "districtId": "gj-bhavnagar",
@@ -2598,9 +2598,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Umrala",
+        "gu": "મામલતદાર, ઉમરાળા",
         "en": "Mamlatdar, Umrala",
-        "hi": "मामलतदार, Umrala"
+        "hi": "मामलतदार, उमराळा"
       },
       "officeName": "Mamlatdar Office, Umrala",
       "districtId": "gj-bhavnagar",
@@ -2620,9 +2620,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Vallabhipur",
+        "gu": "મામલતદાર, વલ્લભીપુર",
         "en": "Mamlatdar, Vallabhipur",
-        "hi": "मामलतदार, Vallabhipur"
+        "hi": "मामलतदार, वल्लभीपुर"
       },
       "officeName": "Mamlatdar Office, Vallabhipur",
       "districtId": "gj-bhavnagar",
@@ -2642,9 +2642,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Gariadhar",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ગારિયાધાર",
         "en": "Taluka Development Officer (TDO), Gariadhar",
-        "hi": "तालुका विकास अधिकारी (TDO), Gariadhar"
+        "hi": "तालुका विकास अधिकारी (TDO), गारियाधार"
       },
       "officeName": "Taluka Panchayat, Gariadhar",
       "districtId": "gj-bhavnagar",
@@ -2667,9 +2667,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Ghogha",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ઘોઘા",
         "en": "Taluka Development Officer (TDO), Ghogha",
-        "hi": "तालुका विकास अधिकारी (TDO), Ghogha"
+        "hi": "तालुका विकास अधिकारी (TDO), घोघा"
       },
       "officeName": "Taluka Panchayat, Ghogha",
       "districtId": "gj-bhavnagar",
@@ -2692,9 +2692,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Jesar",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), જેસર",
         "en": "Taluka Development Officer (TDO), Jesar",
-        "hi": "तालुका विकास अधिकारी (TDO), Jesar"
+        "hi": "तालुका विकास अधिकारी (TDO), जेसर"
       },
       "officeName": "Taluka Panchayat, Jesar",
       "districtId": "gj-bhavnagar",
@@ -2716,9 +2716,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Mahuva",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), મહુવા",
         "en": "Taluka Development Officer (TDO), Mahuva",
-        "hi": "तालुका विकास अधिकारी (TDO), Mahuva"
+        "hi": "तालुका विकास अधिकारी (TDO), महुवा"
       },
       "officeName": "Taluka Panchayat, Mahuva",
       "districtId": "gj-bhavnagar",
@@ -2742,9 +2742,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Palitana",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), પાલીતાણા",
         "en": "Taluka Development Officer (TDO), Palitana",
-        "hi": "तालुका विकास अधिकारी (TDO), Palitana"
+        "hi": "तालुका विकास अधिकारी (TDO), पालीताणा"
       },
       "officeName": "Taluka Panchayat, Palitana",
       "districtId": "gj-bhavnagar",
@@ -2767,9 +2767,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Sihor",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), સિહોર",
         "en": "Taluka Development Officer (TDO), Sihor",
-        "hi": "तालुका विकास अधिकारी (TDO), Sihor"
+        "hi": "तालुका विकास अधिकारी (TDO), सिहोर"
       },
       "officeName": "Taluka Panchayat, Sihor",
       "districtId": "gj-bhavnagar",
@@ -2791,9 +2791,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Talaja",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), તળાજા",
         "en": "Taluka Development Officer (TDO), Talaja",
-        "hi": "तालुका विकास अधिकारी (TDO), Talaja"
+        "hi": "तालुका विकास अधिकारी (TDO), तळाजा"
       },
       "officeName": "Taluka Panchayat, Talaja",
       "districtId": "gj-bhavnagar",
@@ -2815,9 +2815,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Umrala",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ઉમરાળા",
         "en": "Taluka Development Officer (TDO), Umrala",
-        "hi": "तालुका विकास अधिकारी (TDO), Umrala"
+        "hi": "तालुका विकास अधिकारी (TDO), उमराळा"
       },
       "officeName": "Taluka Panchayat, Umrala",
       "districtId": "gj-bhavnagar",
@@ -2840,9 +2840,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Vallabhipur",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), વલ્લભીપુર",
         "en": "Taluka Development Officer (TDO), Vallabhipur",
-        "hi": "तालुका विकास अधिकारी (TDO), Vallabhipur"
+        "hi": "तालुका विकास अधिकारी (TDO), वल्लभीपुर"
       },
       "officeName": "Taluka Panchayat, Vallabhipur",
       "districtId": "gj-bhavnagar",

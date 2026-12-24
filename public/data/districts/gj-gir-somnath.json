@@ -74,9 +74,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Gir Somnath",
+        "gu": "જિલ્લા કલેક્ટર, ગીર સોમનાથ",
         "en": "District Collector, Gir Somnath",
-        "hi": "ज़िला कलेक्टर, Gir Somnath"
+        "hi": "ज़िला कलेक्टर, गिर सोमनाथ"
       },
       "officeName": "Gir Somnath Collector Office",
       "districtId": "gj-gir-somnath",
@@ -98,9 +98,9 @@
       "level": "district",
       "department": "ddo",
       "designation": {
-        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Gir Somnath",
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), ગીર સોમનાથ",
         "en": "District Development Officer (DDO), Gir Somnath",
-        "hi": "ज़िला विकास अधिकारी (DDO), Gir Somnath"
+        "hi": "ज़िला विकास अधिकारी (DDO), गिर सोमनाथ"
       },
       "officeName": "Gir Somnath District Panchayat",
       "districtId": "gj-gir-somnath",
@@ -122,9 +122,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Veraval",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), વેરાવળ",
         "en": "Taluka Development Officer (TDO), Veraval",
-        "hi": "तालुका विकास अधिकारी (TDO), Veraval"
+        "hi": "तालुका विकास अधिकारी (TDO), वेरावळ"
       },
       "officeName": "Taluka Panchayat, Veraval",
       "districtId": "gj-gir-somnath",
@@ -146,9 +146,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Talala",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), તાલાલા",
         "en": "Taluka Development Officer (TDO), Talala",
-        "hi": "तालुका विकास अधिकारी (TDO), Talala"
+        "hi": "तालुका विकास अधिकारी (TDO), तालाला"
       },
       "officeName": "Taluka Panchayat, Talala",
       "districtId": "gj-gir-somnath",
@@ -171,9 +171,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Sutrapada",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), સુત્રાપાડા",
         "en": "Taluka Development Officer (TDO), Sutrapada",
-        "hi": "तालुका विकास अधिकारी (TDO), Sutrapada"
+        "hi": "तालुका विकास अधिकारी (TDO), सुत्रापाडा"
       },
       "officeName": "Taluka Panchayat, Sutrapada",
       "districtId": "gj-gir-somnath",
@@ -195,9 +195,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Kodinar",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), કોડીનાર",
         "en": "Taluka Development Officer (TDO), Kodinar",
-        "hi": "तालुका विकास अधिकारी (TDO), Kodinar"
+        "hi": "तालुका विकास अधिकारी (TDO), कोडीनार"
       },
       "officeName": "Taluka Panchayat, Kodinar",
       "districtId": "gj-gir-somnath",
@@ -219,9 +219,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Una",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ઉના",
         "en": "Taluka Development Officer (TDO), Una",
-        "hi": "तालुका विकास अधिकारी (TDO), Una"
+        "hi": "तालुका विकास अधिकारी (TDO), उना"
       },
       "officeName": "Taluka Panchayat, Una",
       "districtId": "gj-gir-somnath",
@@ -244,9 +244,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Gir Gadhada",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ગીર ગઢડા",
         "en": "Taluka Development Officer (TDO), Gir Gadhada",
-        "hi": "तालुका विकास अधिकारी (TDO), Gir Gadhada"
+        "hi": "तालुका विकास अधिकारी (TDO), गीर गढडा"
       },
       "officeName": "Taluka Panchayat, Gir Gadhada",
       "districtId": "gj-gir-somnath",

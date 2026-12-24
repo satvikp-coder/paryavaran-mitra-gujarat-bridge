@@ -3623,9 +3623,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Gondal",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ગોંડલ",
         "en": "Taluka Development Officer (TDO), Gondal",
-        "hi": "तालुका विकास अधिकारी (TDO), Gondal"
+        "hi": "तालुका विकास अधिकारी (TDO), गोंडल"
       },
       "officeName": "Taluka Panchayat, Gondal",
       "districtId": "gj-rajkot",
@@ -3648,9 +3648,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Jamkandorna",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), જામકંડોરણા",
         "en": "Taluka Development Officer (TDO), Jamkandorna",
-        "hi": "तालुका विकास अधिकारी (TDO), Jamkandorna"
+        "hi": "तालुका विकास अधिकारी (TDO), जामकंडोरणा"
       },
       "officeName": "Taluka Panchayat, Jamkandorna",
       "districtId": "gj-rajkot",
@@ -3673,9 +3673,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Lodhika",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), લોધિકા",
         "en": "Taluka Development Officer (TDO), Lodhika",
-        "hi": "तालुका विकास अधिकारी (TDO), Lodhika"
+        "hi": "तालुका विकास अधिकारी (TDO), लोधिका"
       },
       "officeName": "Taluka Panchayat, Lodhika",
       "districtId": "gj-rajkot",
@@ -3698,9 +3698,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Vinchhiya",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), વિંછીયા",
         "en": "Taluka Development Officer (TDO), Vinchhiya",
-        "hi": "तालुका विकास अधिकारी (TDO), Vinchhiya"
+        "hi": "तालुका विकास अधिकारी (TDO), विंछीया"
       },
       "officeName": "Taluka Panchayat, Vinchhiya",
       "districtId": "gj-rajkot",
@@ -3720,9 +3720,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Paddhari",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), પડધરી",
         "en": "Taluka Development Officer (TDO), Paddhari",
-        "hi": "तालुका विकास अधिकारी (TDO), Paddhari"
+        "hi": "तालुका विकास अधिकारी (TDO), पडधरी"
       },
       "officeName": "Taluka Panchayat, Paddhari",
       "districtId": "gj-rajkot",
@@ -3745,9 +3745,9 @@
       "level": "district",
       "department": "ddo",
       "designation": {
-        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Rajkot",
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), રાજકોટ",
         "en": "District Development Officer (DDO), Rajkot",
-        "hi": "ज़िला विकास अधिकारी (DDO), Rajkot"
+        "hi": "ज़िला विकास अधिकारी (DDO), राजकोट"
       },
       "officeName": "Rajkot District Panchayat",
       "districtId": "gj-rajkot",
@@ -3766,9 +3766,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Rajkot",
+        "gu": "જિલ્લા કલેક્ટર, રાજકોટ",
         "en": "District Collector, Rajkot",
-        "hi": "ज़िला कलेक्टर, Rajkot"
+        "hi": "ज़िला कलेक्टर, राजकोट"
       },
       "officeName": "Rajkot Collector Office",
       "districtId": "gj-rajkot",
@@ -3790,9 +3790,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Rajkot City (East)",
+        "gu": "મામલતદાર, રાજકોટ શહેર (RMC) (પૂર્વ)",
         "en": "Mamlatdar, Rajkot City (East)",
-        "hi": "मामलतदार, Rajkot City (East)"
+        "hi": "मामलतदार, राजकोट शहर (RMC) (पूर्व)"
       },
       "officeName": "Mamlatdar Office, Rajkot City (East)",
       "districtId": "gj-rajkot",
@@ -3814,9 +3814,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Dhoraji",
+        "gu": "પ્રાંત અધિકારી અને SDM, ધોરાજી",
         "en": "Prant Officer & SDM, Dhoraji",
-        "hi": "प्रांत अधिकारी एवं SDM, Dhoraji"
+        "hi": "प्रांत अधिकारी एवं SDM, धोराजी"
       },
       "officeName": "Prant Office, Dhoraji",
       "districtId": "gj-rajkot",
@@ -3838,9 +3838,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Rajkot Rural",
+        "gu": "પ્રાંત અધિકારી અને SDM, રાજકોટ ગ્રામ્ય",
         "en": "Prant Officer & SDM, Rajkot Rural",
-        "hi": "प्रांत अधिकारी एवं SDM, Rajkot Rural"
+        "hi": "प्रांत अधिकारी एवं SDM, राजकोट ग्राम्य"
       },
       "officeName": "Prant Office, Rajkot Rural",
       "districtId": "gj-rajkot",
@@ -3862,9 +3862,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Rajkot City (West)",
+        "gu": "મામલતદાર, રાજકોટ શહેર (RMC) (પશ્ચિમ)",
         "en": "Mamlatdar, Rajkot City (West)",
-        "hi": "मामलतदार, Rajkot City (West)"
+        "hi": "मामलतदार, राजकोट शहर (RMC) (पश्चिम)"
       },
       "officeName": "Mamlatdar Office, Rajkot City (West)",
       "districtId": "gj-rajkot",
@@ -3884,9 +3884,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Rajkot City (South)",
+        "gu": "મામલતદાર, રાજકોટ શહેર (RMC) (દક્ષિણ)",
         "en": "Mamlatdar, Rajkot City (South)",
-        "hi": "मामलतदार, Rajkot City (South)"
+        "hi": "मामलतदार, राजकोट शहर (RMC) (दक्षिण)"
       },
       "officeName": "Mamlatdar Office, Rajkot City (South)",
       "districtId": "gj-rajkot",

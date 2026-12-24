@@ -18,6 +18,18 @@ export function supportsEpaSec19Notice(issueCategoryId: string): boolean {
   return ENVIRONMENTAL_ISSUE_IDS.has(issueCategoryId);
 }
 
+/** A notice needs a named giver and goes to the pollution board, never to a local body or anonymously. */
+export function canAddEpaSec19Notice(issueCategoryId: string, department: string, anonymous: boolean): boolean {
+  return supportsEpaSec19Notice(issueCategoryId) && department === 'gpcb-ro' && !anonymous;
+}
+
+/** Today on the citizen's clock; the UTC date is still yesterday early in the Indian morning. */
+function localToday(): string {
+  const now = new Date();
+  const two = (n: number) => String(n).padStart(2, '0');
+  return `${now.getFullYear()}-${two(now.getMonth() + 1)}-${two(now.getDate())}`;
+}
+
 const SAMPLE_DESCRIPTIONS: Record<string, { en: string; gu: string; hi: string }> = {
   'industrial-pollution': {
     en: 'For the past several weeks, thick dark chemical smoke and untreated reddish effluent have been released from nearby industrial units during late evening and early morning hours, contaminating the village stream and causing breathing discomfort to nearby residents and schoolchildren.',
@@ -74,6 +86,11 @@ export function isUneditedSample(description: string): boolean {
   return Object.values(SAMPLE_DESCRIPTIONS).some((entry) => text === entry.en || text === entry.gu || text === entry.hi);
 }
 
+/** Evidence is ticked in the screen language; each letter section quotes it in its own. */
+function evidenceFor(selected: string[], issue: IssueCategoryRecord, lang: 'gu' | 'en'): string[] {
+  return selected.map((item) => issue.evidenceChecklist.find((e) => e.gu === item || e.en === item || e.hi === item)?.[lang] ?? item);
+}
+
 function getSuggestedEscalationDays(issue: IssueCategoryRecord): number {
   // Blueprint section 04 gives the Gram Panchayat 30 days on encroachment.
   if (issue.id === 'gauchar-encroachment') return 30;
@@ -86,11 +103,8 @@ function getSuggestedEscalationDays(issue: IssueCategoryRecord): number {
 
 function formatReadableDate(isoDate: string): string {
   const trimmed = isoDate.trim();
-  if (!trimmed) {
-    const today = new Date();
-    return today.toISOString().slice(0, 10);
-  }
-  return trimmed;
+  // A cleared date stays a blank to fill in; today's date would be asserted as fact.
+  return trimmed || '____-__-__';
 }
 
 function buildEnglishSection(
@@ -132,7 +146,7 @@ function buildEnglishSection(
 
   const evidenceLines =
     values.selectedEvidence.length > 0
-      ? values.selectedEvidence.map((item, idx) => `   ${idx + 1}. ${item}`)
+      ? evidenceFor(values.selectedEvidence, issue, 'en').map((item, idx) => `   ${idx + 1}. ${item}`)
       : ['   1. Site photographs / factual notes (to be attached)'];
 
   const applicantLines = values.isAnonymous
@@ -151,13 +165,13 @@ function buildEnglishSection(
   const statutoryParagraph = values.includeEpaSec19Notice
     ? [
         '',
-        'STATUTORY 60-DAY PRIOR NOTICE — SECTION 19, ENVIRONMENT (PROTECTION) ACT, 1986:',
-        'Please treat this representation also as a formal sixty (60) days notice of the alleged environmental offence(s) under Section 19(b) of the Environment (Protection) Act, 1986, read with the applicable rules cited above. In the event of continued inaction after 60 days, the undersigned/concerned citizens reserve the right to move the competent court or the National Green Tribunal (Western Zonal Bench, Pune).',
+        'INTENDED 60-DAY NOTICE — SECTION 19, ENVIRONMENT (PROTECTION) ACT, 1986:',
+        'If no lawful action is taken, I intend to give the sixty (60) days notice under Section 19(b) in Form IV (Rule 11, Environment (Protection) Rules, 1986), by registered post acknowledgement due, to the State Pollution Control Board, the Government of Gujarat (Secretary in charge of environment) and the Ministry of Environment (Secretary to the Government of India), before moving the competent court.',
       ].join('\n')
     : '';
 
   const bodyLines = [
-    `Date: ${new Date().toISOString().slice(0, 10)}`,
+    `Date: ${localToday()}`,
     ...(values.priorRefNo.trim()
       ? [`Prior Reference / Inward No.: ${values.priorRefNo.trim()}`]
       : []),
@@ -221,13 +235,12 @@ function buildGujaratiSection(
     .join(', ');
 
   const dateLine = formatReadableDate(values.incidentDate);
-  const actsList = issue.acts.join('; ');
+  const actsList = (issue.actsGu ?? issue.acts).join('; ');
   const subject = `પર્યાવરણ અને નાગરિક ફરિયાદ રજૂઆત: ${issue.title.gu} — ${values.villageOrLandmark.trim() || district.name.gu}`;
 
   const toLines = [
     'પ્રતિ,',
-    authority.designation.gu,
-    authority.officeName,
+    authority.designation.gu, // names the office; officeName is English only
     ...(authority.address ? [authority.address] : []),
   ];
   if (authority.emails.length > 0) {
@@ -236,14 +249,14 @@ function buildGujaratiSection(
 
   const ccLines = [
     'નકલ રવાના (જાણ અને દેખરેખ અર્થે):',
-    `૧. માનનીય જિલ્લા કલેક્ટરશ્રી, ${district.name.gu} (${district.hq})`,
+    `૧. માનનીય જિલ્લા કલેક્ટરશ્રી, ${district.name.gu}`,
     '૨. સભ્ય સચિવશ્રી, ગુજરાત પ્રદૂષણ નિયંત્રણ બોર્ડ, ગાંધીનગર',
     '૩. કાનૂની માર્ગદર્શન ડેસ્ક, પર્યાવરણ મિત્ર, અમદાવાદ (paryavaranmitra@yahoo.com)',
   ];
 
   const evidenceLines =
     values.selectedEvidence.length > 0
-      ? values.selectedEvidence.map((item, idx) => `   ${idx + 1}. ${item}`)
+      ? evidenceFor(values.selectedEvidence, issue, 'gu').map((item, idx) => `   ${idx + 1}. ${item}`)
       : ['   ૧. સ્થળના ફોટોગ્રાફ / હકીકતની નોંધ (બિડેલ / રજૂ કરવાની)'];
 
   const applicantLines = values.isAnonymous
@@ -262,13 +275,13 @@ function buildGujaratiSection(
   const statutoryParagraph = values.includeEpaSec19Notice
     ? [
         '',
-        'સૂચના / કાયદાકીય નોટિસ — પર્યાવરણ (સંરક્ષણ) અધિનિયમ, ૧૯૮૬ની કલમ ૧૯ હેઠળ ૬૦ દિવસની પૂર્વ નોટિસ:',
-        'આ અરજીને પર્યાવરણ (સંરક્ષણ) અધિનિયમ, ૧૯૮૬ની કલમ ૧૯(b) હેઠળ ૬૦ દિવસની પૂર્વ કાનૂની નોટિસ તરીકે પણ ગણવા વિનંતી છે. જો ૬૦ દિવસમાં યોગ્ય કાયદેસર કાર્યવાહી કરવામાં નહીં આવે, તો સક્ષમ અદાલત અથવા નેશનલ ગ્રીન ટ્રિબ્યુનલ (પશ્ચિમ ઝોનલ બેંચ, પુણે) સમક્ષ રજૂઆત કરવાનો અમારો અધિકાર અબાધિત રહેશે.',
+        '૬૦ દિવસની નોટિસ આપવાનો ઇરાદો — પર્યાવરણ (સંરક્ષણ) અધિનિયમ, ૧૯૮૬ની કલમ ૧૯:',
+        'જો કાયદેસર કાર્યવાહી નહીં થાય, તો સક્ષમ અદાલતમાં જતા પહેલાં કલમ ૧૯(b) હેઠળ ૬૦ દિવસની નોટિસ ફોર્મ IV માં (પર્યાવરણ (સંરક્ષણ) નિયમો, ૧૯૮૬નો નિયમ ૧૧) રજિસ્ટર્ડ પોસ્ટ એ.ડી.થી રાજ્ય પ્રદૂષણ નિયંત્રણ બોર્ડ, ગુજરાત સરકાર (પર્યાવરણ વિભાગના સચિવ) અને કેન્દ્રીય પર્યાવરણ મંત્રાલય (ભારત સરકારના સચિવ) ને આપવાનો મારો ઇરાદો છે.',
       ].join('\n')
     : '';
 
   const bodyLines = [
-    `તારીખ: ${new Date().toISOString().slice(0, 10)}`,
+    `તારીખ: ${localToday()}`,
     ...(values.priorRefNo.trim()
       ? [`સંદર્ભ / અગાઉનો ઇનવર્ડ નંબર: ${values.priorRefNo.trim()}`]
       : []),
@@ -291,7 +304,7 @@ function buildGujaratiSection(
     '',
     '૪. માંગણી:',
     '   (અ) ઉપરોક્ત સ્થળની તાત્કાલિક સ્થળ તપાસ અને પંચનામું કરવામાં આવે.',
-    `   (બ) ${issue.acts[0]} મુજબ જવાબદાર એકમ/ખામી સામે તાત્કાલિક કાયદેસર કાર્યવાહી કરવામાં આવે.`,
+    `   (બ) ${(issue.actsGu ?? issue.acts)[0]} મુજબ જવાબદાર એકમ/ખામી સામે તાત્કાલિક કાયદેસર કાર્યવાહી કરવામાં આવે.`,
     `   (ક) લેવાયેલા પગલાંનો લેખિત અહેવાલ (ATR) અને ઇનવર્ડ નંબર ${getSuggestedEscalationDays(issue)} દિવસમાં આપવામાં આવે.`,
     statutoryParagraph,
     '',
@@ -325,6 +338,11 @@ export function generateComplaintLetter(
   authority: AuthorityRecord,
   issue: IssueCategoryRecord
 ): GeneratedComplaintLetter {
+  values = {
+    ...values,
+    includeEpaSec19Notice:
+      values.includeEpaSec19Notice && canAddEpaSec19Notice(issue.id, authority.department, values.isAnonymous),
+  };
   const suggestedEscalationDays = getSuggestedEscalationDays(issue);
   const legalActsCited = values.includeEpaSec19Notice
     ? [...issue.acts, 'EPA 1986 Section 19 (60-Day Notice)']

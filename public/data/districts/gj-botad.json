@@ -2055,9 +2055,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Botad",
+        "gu": "જિલ્લા કલેક્ટર, બોટાદ",
         "en": "District Collector, Botad",
-        "hi": "ज़िला कलेक्टर, Botad"
+        "hi": "ज़िला कलेक्टर, बोटाद"
       },
       "officeName": "Botad Collector Office",
       "districtId": "gj-botad",
@@ -2079,9 +2079,9 @@
       "level": "district",
       "department": "ddo",
       "designation": {
-        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Botad",
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), બોટાદ",
         "en": "District Development Officer (DDO), Botad",
-        "hi": "ज़िला विकास अधिकारी (DDO), Botad"
+        "hi": "ज़िला विकास अधिकारी (DDO), बोटाद"
       },
       "officeName": "Botad District Panchayat",
       "districtId": "gj-botad",
@@ -2101,9 +2101,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Botad",
+        "gu": "મામલતદાર, બોટાદ",
         "en": "Mamlatdar, Botad",
-        "hi": "मामलतदार, Botad"
+        "hi": "मामलतदार, बोटाद"
       },
       "officeName": "Mamlatdar Office, Botad",
       "districtId": "gj-botad",
@@ -2123,9 +2123,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Gadhada",
+        "gu": "મામલતદાર, ગઢડા",
         "en": "Mamlatdar, Gadhada",
-        "hi": "मामलतदार, Gadhada"
+        "hi": "मामलतदार, गढडा"
       },
       "officeName": "Mamlatdar Office, Gadhada",
       "districtId": "gj-botad",
@@ -2145,9 +2145,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Ranpur",
+        "gu": "મામલતદાર, રાણપુર",
         "en": "Mamlatdar, Ranpur",
-        "hi": "मामलतदार, Ranpur"
+        "hi": "मामलतदार, राणपुर"
       },
       "officeName": "Mamlatdar Office, Ranpur",
       "districtId": "gj-botad",
@@ -2167,9 +2167,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Barwala",
+        "gu": "મામલતદાર, બરવાળા",
         "en": "Mamlatdar, Barwala",
-        "hi": "मामलतदार, Barwala"
+        "hi": "मामलतदार, बरवाळा"
       },
       "officeName": "Mamlatdar Office, Barwala",
       "districtId": "gj-botad",
@@ -2189,9 +2189,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Botad",
+        "gu": "પ્રાંત અધિકારી અને SDM, બોટાદ",
         "en": "Prant Officer & SDM, Botad",
-        "hi": "प्रांत अधिकारी एवं SDM, Botad"
+        "hi": "प्रांत अधिकारी एवं SDM, बोटाद"
       },
       "officeName": "Prant Office, Botad",
       "districtId": "gj-botad",
@@ -2212,9 +2212,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Botad",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), બોટાદ",
         "en": "Taluka Development Officer (TDO), Botad",
-        "hi": "तालुका विकास अधिकारी (TDO), Botad"
+        "hi": "तालुका विकास अधिकारी (TDO), बोटाद"
       },
       "officeName": "Taluka Panchayat, Botad",
       "districtId": "gj-botad",
@@ -2237,9 +2237,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Gadhada",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ગઢડા",
         "en": "Taluka Development Officer (TDO), Gadhada",
-        "hi": "तालुका विकास अधिकारी (TDO), Gadhada"
+        "hi": "तालुका विकास अधिकारी (TDO), गढडा"
       },
       "officeName": "Taluka Panchayat, Gadhada",
       "districtId": "gj-botad",
@@ -2261,9 +2261,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Ranpur",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), રાણપુર",
         "en": "Taluka Development Officer (TDO), Ranpur",
-        "hi": "तालुका विकास अधिकारी (TDO), Ranpur"
+        "hi": "तालुका विकास अधिकारी (TDO), राणपुर"
       },
       "officeName": "Taluka Panchayat, Ranpur",
       "districtId": "gj-botad",
@@ -2286,9 +2286,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Barwala",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), બરવાળા",
         "en": "Taluka Development Officer (TDO), Barwala",
-        "hi": "तालुका विकास अधिकारी (TDO), Barwala"
+        "hi": "तालुका विकास अधिकारी (TDO), बरवाळा"
       },
       "officeName": "Taluka Panchayat, Barwala",
       "districtId": "gj-botad",

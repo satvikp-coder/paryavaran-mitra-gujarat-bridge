@@ -108,9 +108,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Aravalli",
+        "gu": "જિલ્લા કલેક્ટર, અરવલ્લી",
         "en": "District Collector, Aravalli",
-        "hi": "ज़िला कलेक्टर, Aravalli"
+        "hi": "ज़िला कलेक्टर, अरवल्ली"
       },
       "officeName": "Aravalli Collector Office",
       "districtId": "gj-aravalli",
@@ -132,9 +132,9 @@
       "level": "district",
       "department": "ddo",
       "designation": {
-        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Aravalli",
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), અરવલ્લી",
         "en": "District Development Officer (DDO), Aravalli",
-        "hi": "ज़िला विकास अधिकारी (DDO), Aravalli"
+        "hi": "ज़िला विकास अधिकारी (DDO), अरवल्ली"
       },
       "officeName": "Aravalli District Panchayat",
       "districtId": "gj-aravalli",
@@ -178,9 +178,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Modasa",
+        "gu": "મામલતદાર, મોડાસા",
         "en": "Mamlatdar, Modasa",
-        "hi": "मामलतदार, Modasa"
+        "hi": "मामलतदार, मोडासा"
       },
       "officeName": "Mamlatdar Office, Modasa",
       "districtId": "gj-aravalli",
@@ -202,9 +202,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Malpur",
+        "gu": "મામલતદાર, માલપુર",
         "en": "Mamlatdar, Malpur",
-        "hi": "मामलतदार, Malpur"
+        "hi": "मामलतदार, मालपुर"
       },
       "officeName": "Mamlatdar Office, Malpur",
       "districtId": "gj-aravalli",
@@ -226,9 +226,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Meghraj",
+        "gu": "મામલતદાર, મેઘરજ",
         "en": "Mamlatdar, Meghraj",
-        "hi": "मामलतदार, Meghraj"
+        "hi": "मामलतदार, मेघरज"
       },
       "officeName": "Mamlatdar Office, Meghraj",
       "districtId": "gj-aravalli",
@@ -250,9 +250,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Dhansura",
+        "gu": "મામલતદાર, ધનસુરા",
         "en": "Mamlatdar, Dhansura",
-        "hi": "मामलतदार, Dhansura"
+        "hi": "मामलतदार, धनसुरा"
       },
       "officeName": "Mamlatdar Office, Dhansura",
       "districtId": "gj-aravalli",
@@ -274,9 +274,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Bayad",
+        "gu": "મામલતદાર, બાયડ",
         "en": "Mamlatdar, Bayad",
-        "hi": "मामलतदार, Bayad"
+        "hi": "मामलतदार, बायड"
       },
       "officeName": "Mamlatdar Office, Bayad",
       "districtId": "gj-aravalli",
@@ -298,9 +298,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Bhiloda",
+        "gu": "મામલતદાર, ભિલોડા",
         "en": "Mamlatdar, Bhiloda",
-        "hi": "मामलतदार, Bhiloda"
+        "hi": "मामलतदार, भिलोडा"
       },
       "officeName": "Mamlatdar Office, Bhiloda",
       "districtId": "gj-aravalli",
@@ -322,9 +322,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Shamlaji",
+        "gu": "મામલતદાર, શામળાજી",
         "en": "Mamlatdar, Shamlaji",
-        "hi": "मामलतदार, Shamlaji"
+        "hi": "मामलतदार, शामळाजी"
       },
       "officeName": "Mamlatdar Office, Shamlaji",
       "districtId": "gj-aravalli",
@@ -346,9 +346,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Sathamba",
+        "gu": "મામલતદાર, સાઠંબા",
         "en": "Mamlatdar, Sathamba",
-        "hi": "मामलतदार, Sathamba"
+        "hi": "मामलतदार, साठंबा"
       },
       "officeName": "Mamlatdar Office, Sathamba",
       "districtId": "gj-aravalli",
@@ -370,9 +370,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Modasa",
+        "gu": "પ્રાંત અધિકારી અને SDM, મોડાસા",
         "en": "Prant Officer & SDM, Modasa",
-        "hi": "प्रांत अधिकारी एवं SDM, Modasa"
+        "hi": "प्रांत अधिकारी एवं SDM, मोडासा"
       },
       "officeName": "Prant Office, Modasa",
       "districtId": "gj-aravalli",
@@ -394,9 +394,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Bayad",
+        "gu": "પ્રાંત અધિકારી અને SDM, બાયડ",
         "en": "Prant Officer & SDM, Bayad",
-        "hi": "प्रांत अधिकारी एवं SDM, Bayad"
+        "hi": "प्रांत अधिकारी एवं SDM, बायड"
       },
       "officeName": "Prant Office, Bayad",
       "districtId": "gj-aravalli",
@@ -418,9 +418,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Modasa",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), મોડાસા",
         "en": "Taluka Development Officer (TDO), Modasa",
-        "hi": "तालुका विकास अधिकारी (TDO), Modasa"
+        "hi": "तालुका विकास अधिकारी (TDO), मोडासा"
       },
       "officeName": "Taluka Panchayat, Modasa",
       "districtId": "gj-aravalli",
@@ -444,9 +444,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Dhansura",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ધનસુરા",
         "en": "Taluka Development Officer (TDO), Dhansura",
-        "hi": "तालुका विकास अधिकारी (TDO), Dhansura"
+        "hi": "तालुका विकास अधिकारी (TDO), धनसुरा"
       },
       "officeName": "Taluka Panchayat, Dhansura",
       "districtId": "gj-aravalli",
@@ -467,9 +467,9 @@
       "level": "taluka",
       "department": "tdo",
       "designation": {
-        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Bhiloda",
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), ભિલોડા",
         "en": "Taluka Development Officer (TDO), Bhiloda",
-        "hi": "तालुका विकास अधिकारी (TDO), Bhiloda"
+        "hi": "तालुका विकास अधिकारी (TDO), भिलोडा"
       },
       "officeName": "Taluka Panchayat, Bhiloda",
       "districtId": "gj-aravalli",

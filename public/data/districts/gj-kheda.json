@@ -5906,9 +5906,9 @@
       "level": "district",
       "department": "collector",
       "designation": {
-        "gu": "જિલ્લા કલેક્ટર, Kheda",
+        "gu": "જિલ્લા કલેક્ટર, ખેડા",
         "en": "District Collector, Kheda",
-        "hi": "ज़िला कलेक्टर, Kheda"
+        "hi": "ज़िला कलेक्टर, खेड़ा"
       },
       "officeName": "Kheda Collector Office",
       "districtId": "gj-kheda",
@@ -5930,9 +5930,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Nadiad City",
+        "gu": "મામલતદાર, નડિયાદ શહેર",
         "en": "Mamlatdar, Nadiad City",
-        "hi": "मामलतदार, Nadiad City"
+        "hi": "मामलतदार, नडियाद शहेर"
       },
       "officeName": "Mamlatdar Office, Nadiad City",
       "districtId": "gj-kheda",
@@ -5954,9 +5954,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Nadiad",
+        "gu": "મામલતદાર, નડિયાદ",
         "en": "Mamlatdar, Nadiad",
-        "hi": "मामलतदार, Nadiad"
+        "hi": "मामलतदार, नडियाद"
       },
       "officeName": "Mamlatdar Office, Nadiad",
       "districtId": "gj-kheda",
@@ -5978,9 +5978,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Kheda",
+        "gu": "મામલતદાર, ખેડા",
         "en": "Mamlatdar, Kheda",
-        "hi": "मामलतदार, Kheda"
+        "hi": "मामलतदार, खेडा"
       },
       "officeName": "Mamlatdar Office, Kheda",
       "districtId": "gj-kheda",
@@ -6002,9 +6002,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Matar",
+        "gu": "મામલતદાર, માતર",
         "en": "Mamlatdar, Matar",
-        "hi": "मामलतदार, Matar"
+        "hi": "मामलतदार, मातर"
       },
       "officeName": "Mamlatdar Office, Matar",
       "districtId": "gj-kheda",
@@ -6026,9 +6026,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Mehmdabad",
+        "gu": "મામલતદાર, મહેમદાવાદ",
         "en": "Mamlatdar, Mehmdabad",
-        "hi": "मामलतदार, Mehmdabad"
+        "hi": "मामलतदार, महेमदावाद"
       },
       "officeName": "Mamlatdar Office, Mehmdabad",
       "districtId": "gj-kheda",
@@ -6050,9 +6050,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Mahudha",
+        "gu": "મામલતદાર, મહુધા",
         "en": "Mamlatdar, Mahudha",
-        "hi": "मामलतदार, Mahudha"
+        "hi": "मामलतदार, महुधा"
       },
       "officeName": "Mamlatdar Office, Mahudha",
       "districtId": "gj-kheda",
@@ -6074,9 +6074,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Kathlal",
+        "gu": "મામલતદાર, કઠલાલ",
         "en": "Mamlatdar, Kathlal",
-        "hi": "मामलतदार, Kathlal"
+        "hi": "मामलतदार, कठलाल"
       },
       "officeName": "Mamlatdar Office, Kathlal",
       "districtId": "gj-kheda",
@@ -6098,9 +6098,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Kapadvanj",
+        "gu": "મામલતદાર, કપડવંજ",
         "en": "Mamlatdar, Kapadvanj",
-        "hi": "मामलतदार, Kapadvanj"
+        "hi": "मामलतदार, कपडवंज"
       },
       "officeName": "Mamlatdar Office, Kapadvanj",
       "districtId": "gj-kheda",
@@ -6122,9 +6122,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Thasra",
+        "gu": "મામલતદાર, ઠાસરા",
         "en": "Mamlatdar, Thasra",
-        "hi": "मामलतदार, Thasra"
+        "hi": "मामलतदार, ठासरा"
       },
       "officeName": "Mamlatdar Office, Thasra",
       "districtId": "gj-kheda",
@@ -6146,9 +6146,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Galteshwar",
+        "gu": "મામલતદાર, ગળતેશ્વર",
         "en": "Mamlatdar, Galteshwar",
-        "hi": "मामलतदार, Galteshwar"
+        "hi": "मामलतदार, गळतेश्वर"
       },
       "officeName": "Mamlatdar Office, Galteshwar",
       "districtId": "gj-kheda",
@@ -6170,9 +6170,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Vaso",
+        "gu": "મામલતદાર, વસો",
         "en": "Mamlatdar, Vaso",
-        "hi": "मामलतदार, Vaso"
+        "hi": "मामलतदार, वसो"
       },
       "officeName": "Mamlatdar Office, Vaso",
       "districtId": "gj-kheda",
@@ -6194,9 +6194,9 @@
       "level": "taluka",
       "department": "mamlatdar",
       "designation": {
-        "gu": "મામલતદાર, Fagvel",
+        "gu": "મામલતદાર, ફાગવેલ",
         "en": "Mamlatdar, Fagvel",
-        "hi": "मामलतदार, Fagvel"
+        "hi": "मामलतदार, फागवेल"
       },
       "officeName": "Mamlatdar Office, Fagvel",
       "districtId": "gj-kheda",
@@ -6216,9 +6216,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Kheda",
+        "gu": "પ્રાંત અધિકારી અને SDM, ખેડા",
         "en": "Prant Officer & SDM, Kheda",
-        "hi": "प्रांत अधिकारी एवं SDM, Kheda"
+        "hi": "प्रांत अधिकारी एवं SDM, खेडा"
       },
       "officeName": "Prant Office, Kheda",
       "districtId": "gj-kheda",
@@ -6240,9 +6240,9 @@
       "level": "taluka",
       "department": "sdm",
       "designation": {
-        "gu": "પ્રાંત અધિકારી અને SDM, Nadiad",
+        "gu": "પ્રાંત અધિકારી અને SDM, નડિયાદ",
         "en": "Prant Officer & SDM, Nadiad",
-        "hi": "प्रांत अधिकारी एवं SDM, Nadiad"
+        "hi": "प्रांत अधिकारी एवं SDM, नडियाद"
       },
       "officeName": "Prant Office, Nadiad",
       "districtId": "gj-kheda",

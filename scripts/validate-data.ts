@@ -5,6 +5,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { auditData } from './audit-data';
 
 const EXPECTED_DISTRICTS = 34;
 const EXPECTED_ISSUES = 7;
@@ -227,6 +228,7 @@ export function validateData(dataDir: string): string[] {
     if (!issue.acts?.length || !issue.evidenceChecklist?.length || !issue.anonymityAdvice) {
       fail(`${at}: acts, evidenceChecklist and anonymityAdvice required`);
     }
+    if (issue.actsGu?.length !== issue.acts?.length) fail(`${at}: actsGu must translate every act`);
     if (!Array.isArray(issue.helplines)) fail(`${at}: helplines[] is required`);
     if ((issue.acts ?? []).some((act: string) => /helpline|CCRS/i.test(act))) fail(`${at}: acts[] must hold laws only`);
     if ((issue.tiers ?? []).map((t: any) => t.level).join() !== '1,2,3') fail(`${at}: tiers must be 1,2,3`);
@@ -244,6 +246,9 @@ export function validateData(dataDir: string): string[] {
     if (!taluka) fail(`${at}: unknown talukaId ${entry.talukaId}`);
     else if (!taluka.pincodes?.includes(pin)) fail(`${at}: taluka ${entry.talukaId} does not list this PIN`);
   }
+
+  // Record-level checks (phone length, shared contacts, broken script) once the shape is sound.
+  if (!errors.length) errors.push(...auditData(dataDir).errors);
 
   return errors;
 }
