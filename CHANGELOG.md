@@ -11,3 +11,7 @@
 ### Added
 - `npm run validate:data` schema validator, and tests for the loader and data integrity.
 - Loading skeleton and offline retry card.
+
+### Security
+- Anonymity is no longer switched off silently when the recipient office requires identity.
+- CSV export of outdated-contact flags neutralises spreadsheet formulas.

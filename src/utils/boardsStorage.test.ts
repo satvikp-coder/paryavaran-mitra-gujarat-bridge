@@ -148,3 +148,18 @@ test('deleteStaleReport and formatStaleReportsForSheetsCsv handle CSV escaping p
     assert.equal(remaining[0].id, r2.id);
   });
 });
+
+test('CSV export keeps spreadsheet formulas inert', () => {
+  const csv = formatStaleReportsForSheetsCsv(
+    ['=HYPERLINK("x")', '+1', '-1', '@SUM(A1)', ' =1'].map((note, i) => ({
+      id: `r${i}`,
+      authorityId: 'a',
+      authorityName: 'n',
+      issueType: 'wrong_phone' as const,
+      note,
+      createdAt: '2026-12-23',
+    }))
+  );
+  assert.ok(csv.includes(`"'=HYPERLINK(""x"")"`));
+  for (const cell of [",'+1,", ",'-1,", ",'@SUM(A1),", ",' =1,"]) assert.ok(csv.includes(cell), cell);
+});

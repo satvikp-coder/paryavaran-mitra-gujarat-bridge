@@ -74,6 +74,9 @@ const STUDIO_COPY = {
     anonymousToggle: 'Submit as Anonymous Public-Interest Representation',
     anonymousAllowedNote:
       'This authority accepts anonymous factual complaints with photo/location proof.',
+    anonymousKeptNote:
+      'Your letter is still anonymous and this office may not act on it. Choose another recipient, or add your details.',
+    includeIdentityBtn: 'Include my name and contact',
     anonymousBlockedNote:
       'Formal filings to this office (e.g., SWAGAT / CPGRAMS / Revenue) require applicant identity. If you fear retaliation, consider routing via the Paryavaran Mitra Desk below.',
 
@@ -143,6 +146,9 @@ const STUDIO_COPY = {
     anonymousToggle: 'જાહેર હિતમાં અનામી અરજી તરીકે રજૂ કરો',
     anonymousAllowedNote:
       'આ કચેરી પુરાવા સાથેની અનામી હકીકતલક્ષી ફરિયાદ સ્વીકારે છે.',
+    anonymousKeptNote:
+      'તમારો પત્ર હજી અનામી છે અને આ કચેરી તેના પર કાર્યવાહી ન પણ કરે. બીજી કચેરી પસંદ કરો અથવા તમારી વિગત ઉમેરો.',
+    includeIdentityBtn: 'મારું નામ અને સંપર્ક ઉમેરો',
     anonymousBlockedNote:
       'આ કચેરી (જેમ કે સ્વાગત / CPGRAMS / મહેસૂલ) માં અરજદારનું નામ જરૂરી છે. સલામતીની ચિંતા હોય તો નીચે પર્યાવરણ મિત્ર ડેસ્કનો સંપર્ક કરો.',
 
@@ -212,6 +218,9 @@ const STUDIO_COPY = {
     anonymousToggle: 'जनहित में अनाम आवेदन के रूप में भेजें',
     anonymousAllowedNote:
       'यह कार्यालय प्रमाण सहित अनाम तथ्यात्मक शिकायत स्वीकार करता है।',
+    anonymousKeptNote:
+      'आपका पत्र अभी भी अनाम है और यह कार्यालय उस पर कार्रवाई न भी करे। दूसरा कार्यालय चुनें या अपना विवरण जोड़ें।',
+    includeIdentityBtn: 'मेरा नाम और संपर्क जोड़ें',
     anonymousBlockedNote:
       'इस कार्यालय (स्वागत / CPGRAMS / राजस्व) हेतु आवेदक का नाम आवश्यक है। सुरक्षा संबंधी चिंता होने पर नीचे पर्यावरण मित्र डेस्क से संपर्क करें।',
 
@@ -364,17 +373,13 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
     );
   }, [availableAuthorities, values.authorityId]);
 
-  // Keep authorityId valid & reset anonymity if the selected office disallows it
+  // Keep authorityId valid. Anonymity is the citizen's choice: it is never switched off for
+  // them, because that would put their name back into the letter without their noticing.
   useEffect(() => {
     if (!activeAuthority) return;
-    setValues((prev) => {
-      const nextAuthId = prev.authorityId === activeAuthority.id ? prev.authorityId : activeAuthority.id;
-      const nextAnon = activeAuthority.acceptsAnonymous ? prev.isAnonymous : false;
-      if (nextAuthId === prev.authorityId && nextAnon === prev.isAnonymous) {
-        return prev;
-      }
-      return { ...prev, authorityId: nextAuthId, isAnonymous: nextAnon };
-    });
+    setValues((prev) =>
+      prev.authorityId === activeAuthority.id ? prev : { ...prev, authorityId: activeAuthority.id }
+    );
   }, [activeAuthority]);
 
   // Keep EPA Sec. 19 toggle off for non-environmental categories
@@ -718,7 +723,21 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
             ) : (
               <div className="flex items-start gap-2.5 rounded-xl border border-[#c87965]/35 bg-[#faf9f6] p-3.5 text-xs leading-relaxed text-[#4a5c4a]">
                 <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-[#a45643]" aria-hidden="true" />
-                <span>{copy.anonymousBlockedNote}</span>
+                <div>
+                  <span>{copy.anonymousBlockedNote}</span>
+                  {values.isAnonymous && (
+                    <div className="mt-2.5">
+                      <p className="font-medium text-[#8c4332]">{copy.anonymousKeptNote}</p>
+                      <button
+                        type="button"
+                        onClick={() => setValues((p) => ({ ...p, isAnonymous: false }))}
+                        className="mt-2 inline-flex min-h-[48px] items-center rounded-full border border-[#c87965]/45 px-4 text-xs font-medium text-[#8c4332] transition-colors hover:bg-[#c87965]/12 cursor-pointer"
+                      >
+                        {copy.includeIdentityBtn}
+                      </button>
+                    </div>
+                  )}
+                </div>
               </div>
             )}
           </div>
