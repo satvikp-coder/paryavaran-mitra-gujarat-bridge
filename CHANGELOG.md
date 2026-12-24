@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+### Village picker and Batch 2
+- Searchable village field in the Authority Router (English, Gujarati and Hindi names; free text always allowed).
+- 13 Central, North Gujarat and Kutch districts populated from official pages.
+- A blank description now gives a placeholder and keeps print, copy, email, share and save off.
+- Ranjitnagar listed under Ghoghamba only; the last `wa.me` link to a Paryavaran Mitra number removed.
+
 ### Batch 1 districts and submission guidance
 - Panchmahal, Ahmedabad, Vadodara, Surat, Rajkot, Gandhinagar and Vav-Tharad populated from official pages (talukas, offices, PINs, village lists where published).
 - "Where and how to submit" guidance on authority cards and the letter preview; Gujarat (₹20) and Central (₹10) RTI kept apart.

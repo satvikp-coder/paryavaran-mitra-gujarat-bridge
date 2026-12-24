@@ -11,6 +11,7 @@ Run from the repository root with `python -I`.
 | `common.py` | Shared helpers: record builders, village rows, Gujarati transliteration |
 | `verify.py <repo>` | Check every phone, email and address appears on its cited page |
 | `batch2.py <repo>` | 13 Central, North Gujarat and Kutch districts; merges into current data |
+| `register.py <repo>` | Add new Batch 2 sources to `dataIntegrity.test.ts` |
 | `batch1_build.py`, `batch1_curate.py` | Record of how Batch 1 was made. They expect the data as of commit `a8d850a`, so do not run them on current data |
 
 After any run: `npm run validate:data` and `npm test`.

@@ -41,12 +41,12 @@ def gu_to_en(s):
             if c in CONS:
                 out.append(CONS[c]); out.append('a'); inherent.append(len(out) - 1)
             elif c in SIGN:
-                if out and out[-1] == 'a':
+                if inherent and inherent[-1] == len(out) - 1:
                     out[-1] = SIGN[c]; inherent.pop()
                 else:
                     out.append(SIGN[c])
             elif c == '્':
-                if out and out[-1] == 'a':
+                if inherent and inherent[-1] == len(out) - 1:
                     out.pop(); inherent.pop()
             elif c in VOW:
                 out.append(VOW[c])
@@ -98,6 +98,8 @@ def add_village(tid, src, en=None, gu=None):
         en = title(en)
     if gu:
         gu = re.sub(r'(?<=[\u0A85-\u0ACD])૫|૫(?=[\u0A85-\u0ACD])', 'પ', clean(gu))  # digit 5 typed for PA
+    if (en or '').lower() in ('total', 'kul') or gu in ('કુલ', 'ટોટલ'):
+        return  # summary row of the source table
     if not (en or gu) or len(en or gu) < 2 or re.fullmatch(r'[\W\d૦-૯]+', en or gu):
         return
     if en and gu:
@@ -120,10 +122,18 @@ def phone_list(*raw):
         p = clean((p or '').translate(GU_DIGITS).replace('(', '').replace(')', ' '))
         p = re.sub(r'\s*-\s*', '-', p)
         p = re.sub(r'^\+?91[- ](?=\d{2,3}-?\d{6})', '0', p)
+        p = p.replace('ઓફિસ', '').strip()
         digits = re.sub(r'\D', '', p)
-        if 10 <= len(digits) <= 11 and p not in out:
+        # Letters inside a number (ર typed for 2) make it unusable; drop it rather than interpret it.
+        if re.fullmatch(r'[\d +-]+', p) and 10 <= len(digits) <= 11 and p not in out:
             out.append(p)
     return out
+
+
+def misspelt_domain(email):
+    """A typo on the source page could deliver a citizen's letter to a stranger; drop, never correct."""
+    domain = email.split('@')[-1].lower()
+    return domain == 'gmai.com' or (bool(re.fullmatch(r'gu[a-z]*\.gov\.in', domain)) and domain not in ('gujarat.gov.in', 'guj.gov.in'))
 
 
 def mail(*raw):
@@ -131,7 +141,7 @@ def mail(*raw):
     for e in raw:
         e = (e or '').replace('[at]', '@').replace('[dot]', '.').replace('[hyphen]', '-').strip().strip('.,')
         e = e[:1].lower() + e[1:]
-        if re.fullmatch(r'[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}', e) and e not in out:
+        if re.fullmatch(r'[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}', e) and e not in out and not misspelt_domain(e):
             out.append(e)
     return out
 

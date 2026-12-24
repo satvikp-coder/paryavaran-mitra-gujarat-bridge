@@ -211,3 +211,24 @@ test('formatAuthorityForClipboard includes name, phone, email, and address', () 
   assert.ok(formatted.includes('Halol GIDC'));
   assert.ok(formatted.includes('ro-gpcb-godh@gujarat.gov.in'));
 });
+
+test('Kutch and Bharuch map only an office\'s own town; elsewhere both offices are offered', () => {
+  const offices = (district: string, issue: string, taluka: string, dept: string) =>
+    resolveEscalationLadder(district, issue, taluka)!
+      .tiers.flatMap((t) => t.authorities)
+      .filter((a) => a.department === dept)
+      .map((a) => a.id)
+      .sort();
+  assert.deepEqual(offices('gj-kutch', 'industrial-pollution', 'bhuj', 'gpcb-ro'), ['kut-gpcb-ro-west']);
+  assert.deepEqual(offices('gj-kutch', 'noise-pollution', 'gandhidham', 'sp-police'), ['kut-sp-east']);
+  assert.equal(offices('gj-kutch', 'industrial-pollution', 'rapar', 'gpcb-ro').length, 2);
+  assert.equal(offices('gj-bharuch', 'industrial-pollution', 'jhagadia', 'gpcb-ro').length, 2);
+  assert.deepEqual(offices('gj-bharuch', 'industrial-pollution', 'ankleshwar', 'gpcb-ro'), ['bha-gpcb-ro-ankleshwar']);
+});
+
+test('a city taluka without a municipal record still gets a contact-free municipal desk', () => {
+  const desks = resolveEscalationLadder('gj-anand', 'village-civic-infra', 'anand-city')!
+    .tiers[0].authorities.filter((a) => a.department === 'municipal');
+  assert.equal(desks.length, 1);
+  assert.deepEqual([desks[0].phones, desks[0].emails], [[], []]);
+});

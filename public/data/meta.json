@@ -3,7 +3,7 @@
   "lastSyncedAt": "2026-12-24T00:00:00Z",
   "igodPortalUrl": "https://igod.gov.in/sg/GJ/E042/organizations",
   "directoryStats": {
-    "verified": 141,
+    "verified": 388,
     "needsReview": 8
   },
   "districts": [
@@ -81,10 +81,10 @@
       },
       "hq": "Anand",
       "portalUrl": "https://anand.nic.in/",
-      "portalStatus": "needs_review",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-anand.json"
     },
     {
@@ -97,10 +97,10 @@
       },
       "hq": "Modasa",
       "portalUrl": "https://arvalli.nic.in/",
-      "portalStatus": "needs_review",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-aravalli.json"
     },
     {
@@ -113,10 +113,10 @@
       },
       "hq": "Palanpur",
       "portalUrl": "https://banaskantha.nic.in/",
-      "portalStatus": "needs_review",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-banaskantha.json"
     },
     {
@@ -129,10 +129,10 @@
       },
       "hq": "Bharuch",
       "portalUrl": "https://bharuch.nic.in/",
-      "portalStatus": "needs_review",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-bharuch.json"
     },
     {
@@ -177,10 +177,10 @@
       },
       "hq": "Chhota Udepur",
       "portalUrl": "https://chhotaudepur.nic.in/",
-      "portalStatus": "needs_review",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-chhota-udepur.json"
     },
     {
@@ -193,10 +193,10 @@
       },
       "hq": "Dahod",
       "portalUrl": "https://dahod.nic.in/",
-      "portalStatus": "needs_review",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-dahod.json"
     },
     {
@@ -305,10 +305,10 @@
       },
       "hq": "Nadiad",
       "portalUrl": "https://kheda.nic.in/",
-      "portalStatus": "needs_review",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-kheda.json"
     },
     {
@@ -321,10 +321,10 @@
       },
       "hq": "Bhuj",
       "portalUrl": "https://kachchh.nic.in/",
-      "portalStatus": "needs_review",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-kutch.json"
     },
     {
@@ -337,10 +337,10 @@
       },
       "hq": "Lunawada",
       "portalUrl": "https://mahisagar.nic.in/",
-      "portalStatus": "needs_review",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-mahisagar.json"
     },
     {
@@ -353,10 +353,10 @@
       },
       "hq": "Mehsana",
       "portalUrl": "https://mahesana.nic.in/",
-      "portalStatus": "needs_review",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-mehsana.json"
     },
     {
@@ -385,10 +385,10 @@
       },
       "hq": "Rajpipla",
       "portalUrl": "https://narmada.nic.in/",
-      "portalStatus": "needs_review",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-narmada.json"
     },
     {
@@ -417,10 +417,10 @@
       },
       "hq": "Patan",
       "portalUrl": "https://patan.nic.in/",
-      "portalStatus": "needs_review",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-patan.json"
     },
     {
@@ -465,10 +465,10 @@
       },
       "hq": "Himatnagar",
       "portalUrl": "https://sabarkantha.nic.in/",
-      "portalStatus": "needs_review",
+      "portalStatus": "verified",
       "isPilot": false,
       "isNewlyFormed": false,
-      "hasAuthorities": false,
+      "hasAuthorities": true,
       "dataFile": "districts/gj-sabarkantha.json"
     },
     {

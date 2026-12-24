@@ -214,6 +214,36 @@ export function resolveSubmissionGuide(authority: AuthorityRecord): SubmissionGu
 const isCity = (taluka: TalukaRecord) =>
   taluka.type === 'urban' || taluka.id === 'ahd-east' || taluka.id === 'ahd-west';
 
+/**
+ * Districts with two offices and no published jurisdiction: only the office's own town is mapped.
+ * Every other taluka is shown both.
+ */
+const TOWN_OFFICES: Record<string, Record<string, Record<string, string>>> = {
+  'gj-kutch': {
+    'gpcb-ro': { bhuj: 'kut-gpcb-ro-west', 'bhuj-city': 'kut-gpcb-ro-west', gandhidham: 'kut-gpcb-ro-east' },
+    'sp-police': { bhuj: 'kut-sp-west', 'bhuj-city': 'kut-sp-west', gandhidham: 'kut-sp-east' },
+  },
+  'gj-bharuch': { 'gpcb-ro': { ankleshwar: 'bha-gpcb-ro-ankleshwar' } },
+};
+
+/** A town body without a listed office: named, with no contact invented for it. */
+function buildMunicipalDesk(district: DistrictRecord, taluka: TalukaRecord): AuthorityRecord {
+  return {
+    id: `${district.id}-municipal-office`,
+    level: 'taluka',
+    department: 'municipal',
+    districtId: district.id,
+    designation: { en: 'Chief Officer / Municipal Commissioner', gu: 'ચીફ ઓફિસર / મ્યુનિસિપલ કમિશનર', hi: 'मुख्य अधिकारी / नगर आयुक्त' },
+    officeName: `Municipal Office, ${taluka.name.en}`,
+    phones: [],
+    emails: [],
+    address: null,
+    acceptsAnonymous: false,
+    lastVerifiedDate: null,
+    verificationStatus: 'needs_review',
+  };
+}
+
 function matchAuthoritiesForDepartment(
   deptKey: string,
   district: DistrictRecord,
@@ -249,6 +279,9 @@ function matchAuthoritiesForDepartment(
 
   // A district with no listed office still gets an official route, never an invented one.
   if (districtPool.length === 0) {
+    if (deptKey === 'municipal' && taluka && district.hasAuthorities) {
+      return [buildMunicipalDesk(district, taluka)];
+    }
     if (deptKey === 'sp-police') {
       // Skip where a noise officer already covers this place.
       const hasNoiseOfficer =
@@ -266,6 +299,12 @@ function matchAuthoritiesForDepartment(
 
   if (districtPool.length === 0) {
     return [];
+  }
+
+  const townOffices = TOWN_OFFICES[district.id]?.[deptKey];
+  if (townOffices) {
+    const own = districtPool.filter((a) => a.id === townOffices[taluka?.id ?? '']);
+    return own.length > 0 ? own : districtPool;
   }
 
   if (taluka) {

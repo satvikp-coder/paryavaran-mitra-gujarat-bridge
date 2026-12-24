@@ -1,5 +1,488 @@
 {
   "id": "gj-aravalli",
-  "talukas": [],
-  "authorities": []
+  "talukas": [
+    {
+      "id": "modasa",
+      "name": {
+        "gu": "મોડાસા",
+        "en": "Modasa",
+        "hi": "मोडासा"
+      },
+      "type": "rural",
+      "pincodes": [
+        "383315"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "malpur",
+      "name": {
+        "gu": "માલપુર",
+        "en": "Malpur",
+        "hi": "मालपुर"
+      },
+      "type": "rural",
+      "pincodes": [
+        "383345"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "meghraj",
+      "name": {
+        "gu": "મેઘરજ",
+        "en": "Meghraj",
+        "hi": "मेघरज"
+      },
+      "type": "rural",
+      "pincodes": [
+        "383350"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "dhansura",
+      "name": {
+        "gu": "ધનસુરા",
+        "en": "Dhansura",
+        "hi": "धनसुरा"
+      },
+      "type": "rural",
+      "pincodes": [
+        "383310"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "bayad",
+      "name": {
+        "gu": "બાયડ",
+        "en": "Bayad",
+        "hi": "बायड"
+      },
+      "type": "rural",
+      "pincodes": [
+        "383325"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "bhiloda",
+      "name": {
+        "gu": "ભિલોડા",
+        "en": "Bhiloda",
+        "hi": "भिलोडा"
+      },
+      "type": "rural",
+      "pincodes": [
+        "383245"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "shamlaji",
+      "name": {
+        "gu": "શામળાજી",
+        "en": "Shamlaji",
+        "hi": "शामळाजी"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "sathamba",
+      "name": {
+        "gu": "સાઠંબા",
+        "en": "Sathamba",
+        "hi": "साठंबा"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    }
+  ],
+  "authorities": [
+    {
+      "id": "ara-collector",
+      "level": "district",
+      "department": "collector",
+      "designation": {
+        "gu": "જિલ્લા કલેક્ટર, Aravalli",
+        "en": "District Collector, Aravalli",
+        "hi": "ज़िला कलेक्टर, Aravalli"
+      },
+      "officeName": "Aravalli Collector Office",
+      "districtId": "gj-aravalli",
+      "phones": [
+        "02774-250200"
+      ],
+      "emails": [
+        "collector-arv@gujarat.gov.in"
+      ],
+      "address": "Jilla Seva Sadan Shamalaji Road,Modasa,Arvalli-383315",
+      "portalUrl": "https://arvalli.nic.in/about-district/whos-who/",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://arvalli.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "ara-ddo",
+      "level": "district",
+      "department": "ddo",
+      "designation": {
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Aravalli",
+        "en": "District Development Officer (DDO), Aravalli",
+        "hi": "ज़िला विकास अधिकारी (DDO), Aravalli"
+      },
+      "officeName": "Aravalli District Panchayat",
+      "districtId": "gj-aravalli",
+      "phones": [
+        "02774-240744"
+      ],
+      "emails": [
+        "ddo-arv@gujarat.gov.in"
+      ],
+      "address": "Jilla Seva Sadan, Shamalaji Road,Modasa,Arvalli-383315",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://arvalli.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "ara-sp",
+      "level": "district",
+      "department": "sp-police",
+      "designation": {
+        "gu": "પોલીસ અધિક્ષક, અરવલ્લી",
+        "en": "Superintendent of Police, Aravalli",
+        "hi": "पुलिस अधीक्षक, अरवल्ली"
+      },
+      "officeName": "SP Office, Aravalli",
+      "districtId": "gj-aravalli",
+      "phones": [
+        "02774-248888"
+      ],
+      "emails": [
+        "sp-arv@gujarat.gov.in"
+      ],
+      "address": "SP office, ITI Area, Malpur Road , Modasa, Arvalli-383315",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://arvalli.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "ara-mam-modasa",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Modasa",
+        "en": "Mamlatdar, Modasa",
+        "hi": "मामलतदार, Modasa"
+      },
+      "officeName": "Mamlatdar Office, Modasa",
+      "districtId": "gj-aravalli",
+      "talukaId": "modasa",
+      "phones": [
+        "02774-250225"
+      ],
+      "emails": [
+        "mam-modasa@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://arvalli.nic.in/taluka/"
+    },
+    {
+      "id": "ara-mam-malpur",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Malpur",
+        "en": "Mamlatdar, Malpur",
+        "hi": "मामलतदार, Malpur"
+      },
+      "officeName": "Mamlatdar Office, Malpur",
+      "districtId": "gj-aravalli",
+      "talukaId": "malpur",
+      "phones": [
+        "02773-223041"
+      ],
+      "emails": [
+        "mam-malpur@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://arvalli.nic.in/taluka/"
+    },
+    {
+      "id": "ara-mam-meghraj",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Meghraj",
+        "en": "Mamlatdar, Meghraj",
+        "hi": "मामलतदार, Meghraj"
+      },
+      "officeName": "Mamlatdar Office, Meghraj",
+      "districtId": "gj-aravalli",
+      "talukaId": "meghraj",
+      "phones": [
+        "02773-244328"
+      ],
+      "emails": [
+        "mam-meghraj@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://arvalli.nic.in/taluka/"
+    },
+    {
+      "id": "ara-mam-dhansura",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Dhansura",
+        "en": "Mamlatdar, Dhansura",
+        "hi": "मामलतदार, Dhansura"
+      },
+      "officeName": "Mamlatdar Office, Dhansura",
+      "districtId": "gj-aravalli",
+      "talukaId": "dhansura",
+      "phones": [
+        "02774-223932"
+      ],
+      "emails": [
+        "mam-dhansura@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://arvalli.nic.in/taluka/"
+    },
+    {
+      "id": "ara-mam-bayad",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Bayad",
+        "en": "Mamlatdar, Bayad",
+        "hi": "मामलतदार, Bayad"
+      },
+      "officeName": "Mamlatdar Office, Bayad",
+      "districtId": "gj-aravalli",
+      "talukaId": "bayad",
+      "phones": [
+        "02779-220006"
+      ],
+      "emails": [
+        "mam-bayad@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://arvalli.nic.in/taluka/"
+    },
+    {
+      "id": "ara-mam-bhiloda",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Bhiloda",
+        "en": "Mamlatdar, Bhiloda",
+        "hi": "मामलतदार, Bhiloda"
+      },
+      "officeName": "Mamlatdar Office, Bhiloda",
+      "districtId": "gj-aravalli",
+      "talukaId": "bhiloda",
+      "phones": [
+        "02771-234524"
+      ],
+      "emails": [
+        "mam-bhiloda@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://arvalli.nic.in/taluka/"
+    },
+    {
+      "id": "ara-mam-shamlaji",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Shamlaji",
+        "en": "Mamlatdar, Shamlaji",
+        "hi": "मामलतदार, Shamlaji"
+      },
+      "officeName": "Mamlatdar Office, Shamlaji",
+      "districtId": "gj-aravalli",
+      "talukaId": "shamlaji",
+      "phones": [
+        "02771-299101"
+      ],
+      "emails": [
+        "mam-shamlaji@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://arvalli.nic.in/taluka/"
+    },
+    {
+      "id": "ara-mam-sathamba",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Sathamba",
+        "en": "Mamlatdar, Sathamba",
+        "hi": "मामलतदार, Sathamba"
+      },
+      "officeName": "Mamlatdar Office, Sathamba",
+      "districtId": "gj-aravalli",
+      "talukaId": "sathamba",
+      "phones": [
+        "02779-299488"
+      ],
+      "emails": [
+        "mam-sathamba@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://arvalli.nic.in/taluka/"
+    },
+    {
+      "id": "ara-sdm-modasa",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Modasa",
+        "en": "Prant Officer & SDM, Modasa",
+        "hi": "प्रांत अधिकारी एवं SDM, Modasa"
+      },
+      "officeName": "Prant Office, Modasa",
+      "districtId": "gj-aravalli",
+      "talukaId": "modasa",
+      "phones": [
+        "02774-250175"
+      ],
+      "emails": [
+        "sdm-mod-sab@gujarat.gov.in"
+      ],
+      "address": "Jilla Seva Sadan Shamalaji Road,Modasa,Arvalli-383315",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://arvalli.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "ara-sdm-bayad",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Bayad",
+        "en": "Prant Officer & SDM, Bayad",
+        "hi": "प्रांत अधिकारी एवं SDM, Bayad"
+      },
+      "officeName": "Prant Office, Bayad",
+      "districtId": "gj-aravalli",
+      "talukaId": "bayad",
+      "phones": [
+        "02779-220426"
+      ],
+      "emails": [
+        "sdm-bayad-arv@gujarat.gov.in"
+      ],
+      "address": "Prant Office, Demai Road, Bayad, Arvalli-383325",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://arvalli.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "ara-tdo-modasa",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Modasa",
+        "en": "Taluka Development Officer (TDO), Modasa",
+        "hi": "तालुका विकास अधिकारी (TDO), Modasa"
+      },
+      "officeName": "Taluka Panchayat, Modasa",
+      "districtId": "gj-aravalli",
+      "talukaId": "modasa",
+      "phones": [
+        "02774-246251",
+        "9909676507"
+      ],
+      "emails": [
+        "tdo.modasa10@gmail.com",
+        "tdo-modasa@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://arvallidp.gujarat.gov.in/gu/taluka/Modasa/About-TDO"
+    },
+    {
+      "id": "ara-tdo-dhansura",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Dhansura",
+        "en": "Taluka Development Officer (TDO), Dhansura",
+        "hi": "तालुका विकास अधिकारी (TDO), Dhansura"
+      },
+      "officeName": "Taluka Panchayat, Dhansura",
+      "districtId": "gj-aravalli",
+      "talukaId": "dhansura",
+      "phones": [],
+      "emails": [
+        "tdo.dhansura10@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://arvallidp.gujarat.gov.in/gu/taluka/Dhansura/About-TDO",
+      "verificationNote": "A phone number is left out: the source lists it for more than one taluka."
+    },
+    {
+      "id": "ara-tdo-bhiloda",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Bhiloda",
+        "en": "Taluka Development Officer (TDO), Bhiloda",
+        "hi": "तालुका विकास अधिकारी (TDO), Bhiloda"
+      },
+      "officeName": "Taluka Panchayat, Bhiloda",
+      "districtId": "gj-aravalli",
+      "talukaId": "bhiloda",
+      "phones": [
+        "9409415652"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://arvallidp.gujarat.gov.in/gu/taluka/Bhiloda/About-TDO"
+    }
+  ]
 }

@@ -28,6 +28,7 @@ import {
   resolveEscalationLadder,
   getGuideById,
 } from '../utils/routingEngine';
+import { VillageCombobox } from '../components/VillageCombobox';
 
 export interface AuthorityRouterViewProps {
   /** Reserved & active handoff payload passed back to App and ComplaintStudioView. */
@@ -237,6 +238,7 @@ function RouterWorkspace({
   // Apply instant PIN match when a valid pilot PIN is typed
   useEffect(() => {
     if (lookupMode === 'pin' && pinEntry) {
+      if (pinEntry.talukaId !== talukaId) setVillageName('');
       setDistrictId(pinEntry.districtId);
       setTalukaId(pinEntry.talukaId);
     }
@@ -253,6 +255,7 @@ function RouterWorkspace({
   );
 
   const handleDistrictChange = (nextId: string) => {
+    setVillageName('');
     setDistrictId(nextId);
     const nextDist = orderedDistricts.find((d) => d.id === nextId);
     setTalukaId(nextDist?.talukas[0]?.id ?? '');
@@ -413,7 +416,10 @@ function RouterWorkspace({
                 value={talukaId}
                 disabled={activeDistrict.talukas.length === 0}
                 aria-busy={districtPending}
-                onChange={(e) => setTalukaId(e.target.value)}
+                onChange={(e) => {
+                  setTalukaId(e.target.value);
+                  setVillageName('');
+                }}
                 className="mt-1.5 w-full min-h-[48px] rounded-xl border border-[#d6ddd0] bg-[#faf9f6] px-3.5 text-sm text-[#2c362c] disabled:cursor-not-allowed disabled:bg-[#f0ebe1] disabled:text-[#4a5c4a] focus:border-[#3a5a40] focus:outline-none"
               >
                 <option value="">{copy.talukaAllOption}</option>
@@ -437,13 +443,14 @@ function RouterWorkspace({
               >
                 {copy.villageLabel}
               </label>
-              <input
+              <VillageCombobox
                 id="router-village-input"
-                type="text"
                 value={villageName}
-                onChange={(e) => setVillageName(e.target.value)}
+                onChange={setVillageName}
+                villages={activeDistrict.talukas.find((tk) => tk.id === talukaId)?.villagesOrWards ?? []}
+                language={language}
                 placeholder={copy.villagePlaceholder}
-                className="mt-1.5 w-full min-h-[48px] rounded-xl border border-[#d6ddd0] bg-[#faf9f6] px-3.5 text-sm text-[#2c362c] placeholder:text-[#7c8c7c] focus:border-[#3a5a40] focus:outline-none"
+                ready={!districtPending}
               />
             </div>
           </div>

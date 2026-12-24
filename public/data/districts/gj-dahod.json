@@ -1,5 +1,705 @@
 {
   "id": "gj-dahod",
-  "talukas": [],
-  "authorities": []
+  "talukas": [
+    {
+      "id": "dahod",
+      "name": {
+        "gu": "દાહોદ",
+        "en": "Dahod",
+        "hi": "दाहोद"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "devgadh-baria",
+      "name": {
+        "gu": "દેવગઢ બારિયા",
+        "en": "Devgadh Baria",
+        "hi": "देवगढ बारिया"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "dhanpur",
+      "name": {
+        "gu": "ધાનપુર",
+        "en": "Dhanpur",
+        "hi": "धानपुर"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "fatepura",
+      "name": {
+        "gu": "ફતેપુરા",
+        "en": "Fatepura",
+        "hi": "फतेपुरा"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "garbada",
+      "name": {
+        "gu": "ગરબાડા",
+        "en": "Garbada",
+        "hi": "गरबाडा"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "jhalod",
+      "name": {
+        "gu": "ઝાલોદ",
+        "en": "Jhalod",
+        "hi": "झालोद"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "limkheda",
+      "name": {
+        "gu": "લીમખેડા",
+        "en": "Limkheda",
+        "hi": "लीमखेडा"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "sanjeli",
+      "name": {
+        "gu": "સંજેલી",
+        "en": "Sanjeli",
+        "hi": "संजेली"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "singvad",
+      "name": {
+        "gu": "સિંગવડ",
+        "en": "Singvad",
+        "hi": "सिंगवड"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "sukhsar",
+      "name": {
+        "gu": "સુખસર",
+        "en": "Sukhsar",
+        "hi": "सुखसर"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "govind-guru-limdi",
+      "name": {
+        "gu": "ગોવિંદ ગુરુ લીમડી",
+        "en": "Govind Guru Limdi",
+        "hi": "गोविंद गुरु लीमडी"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    }
+  ],
+  "authorities": [
+    {
+      "id": "dah-collector",
+      "level": "district",
+      "department": "collector",
+      "designation": {
+        "gu": "જિલ્લા કલેક્ટર, Dahod",
+        "en": "District Collector, Dahod",
+        "hi": "ज़िला कलेक्टर, Dahod"
+      },
+      "officeName": "Dahod Collector Office",
+      "districtId": "gj-dahod",
+      "phones": [
+        "02673239001"
+      ],
+      "emails": [
+        "collector-dah@gujarat.gov.in"
+      ],
+      "address": "1st floor ,jilla seva sadan, Chapri ,Dahod",
+      "portalUrl": "https://dahod.nic.in/about-district/whos-who/",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dahod.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "dah-ddo",
+      "level": "district",
+      "department": "ddo",
+      "designation": {
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Dahod",
+        "en": "District Development Officer (DDO), Dahod",
+        "hi": "ज़िला विकास अधिकारी (DDO), Dahod"
+      },
+      "officeName": "Dahod District Panchayat",
+      "districtId": "gj-dahod",
+      "phones": [
+        "02673-239066",
+        "9978406232"
+      ],
+      "emails": [
+        "ddo-dah@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dahoddp.gujarat.gov.in/gu/About-DDO"
+    },
+    {
+      "id": "dah-mam-devgadh-baria",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Devgadh Baria",
+        "en": "Mamlatdar, Devgadh Baria",
+        "hi": "मामलतदार, Devgadh Baria"
+      },
+      "officeName": "Mamlatdar Office, Devgadh Baria",
+      "districtId": "gj-dahod",
+      "talukaId": "devgadh-baria",
+      "phones": [
+        "02678220222"
+      ],
+      "emails": [
+        "mam-devgadhbaria@gujarat.gov.in"
+      ],
+      "address": "mamlatdar office, Devgadhbaria",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dahod.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "dah-mam-dhanpur",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Dhanpur",
+        "en": "Mamlatdar, Dhanpur",
+        "hi": "मामलतदार, Dhanpur"
+      },
+      "officeName": "Mamlatdar Office, Dhanpur",
+      "districtId": "gj-dahod",
+      "talukaId": "dhanpur",
+      "phones": [
+        "02677237331"
+      ],
+      "emails": [
+        "mam-dhanpur@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar office ,Dhanpur",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dahod.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "dah-mam-fatepura",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Fatepura",
+        "en": "Mamlatdar, Fatepura",
+        "hi": "मामलतदार, Fatepura"
+      },
+      "officeName": "Mamlatdar Office, Fatepura",
+      "districtId": "gj-dahod",
+      "talukaId": "fatepura",
+      "phones": [
+        "02675233566"
+      ],
+      "emails": [
+        "mam-fatepura@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar office, Fatepura",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dahod.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "dah-mam-garbada",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Garbada",
+        "en": "Mamlatdar, Garbada",
+        "hi": "मामलतदार, Garbada"
+      },
+      "officeName": "Mamlatdar Office, Garbada",
+      "districtId": "gj-dahod",
+      "talukaId": "garbada",
+      "phones": [
+        "02673233480"
+      ],
+      "emails": [
+        "mam-garbada@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dahod.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "dah-mam-jhalod",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Jhalod",
+        "en": "Mamlatdar, Jhalod",
+        "hi": "मामलतदार, Jhalod"
+      },
+      "officeName": "Mamlatdar Office, Jhalod",
+      "districtId": "gj-dahod",
+      "talukaId": "jhalod",
+      "phones": [
+        "02679222621"
+      ],
+      "emails": [
+        "mam-jhalod@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dahod.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "dah-mam-limkheda",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Limkheda",
+        "en": "Mamlatdar, Limkheda",
+        "hi": "मामलतदार, Limkheda"
+      },
+      "officeName": "Mamlatdar Office, Limkheda",
+      "districtId": "gj-dahod",
+      "talukaId": "limkheda",
+      "phones": [],
+      "emails": [
+        "mam-limkheda@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar office ,Limkheda",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dahod.nic.in/about-district/whos-who/",
+      "verificationNote": "A phone number is left out: the source lists it for more than one taluka."
+    },
+    {
+      "id": "dah-mam-sanjeli",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Sanjeli",
+        "en": "Mamlatdar, Sanjeli",
+        "hi": "मामलतदार, Sanjeli"
+      },
+      "officeName": "Mamlatdar Office, Sanjeli",
+      "districtId": "gj-dahod",
+      "talukaId": "sanjeli",
+      "phones": [
+        "02679227550"
+      ],
+      "emails": [
+        "mam-sanjeli@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar office ,sanjeli",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dahod.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "dah-mam-singvad",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Singvad",
+        "en": "Mamlatdar, Singvad",
+        "hi": "मामलतदार, Singvad"
+      },
+      "officeName": "Mamlatdar Office, Singvad",
+      "districtId": "gj-dahod",
+      "talukaId": "singvad",
+      "phones": [],
+      "emails": [
+        "mam-singhvad@gmail.com"
+      ],
+      "address": "Mamltadar office , singvad",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dahod.nic.in/about-district/whos-who/",
+      "verificationNote": "A phone number is left out: the source lists it for more than one taluka."
+    },
+    {
+      "id": "dah-mam-sukhsar",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Sukhsar",
+        "en": "Mamlatdar, Sukhsar",
+        "hi": "मामलतदार, Sukhsar"
+      },
+      "officeName": "Mamlatdar Office, Sukhsar",
+      "districtId": "gj-dahod",
+      "talukaId": "sukhsar",
+      "phones": [],
+      "emails": [
+        "mam-sukhsar@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar Office, Sukhsar",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dahod.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "dah-sdm-jhalod",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Jhalod",
+        "en": "Prant Officer & SDM, Jhalod",
+        "hi": "प्रांत अधिकारी एवं SDM, Jhalod"
+      },
+      "officeName": "Prant Office, Jhalod",
+      "districtId": "gj-dahod",
+      "talukaId": "jhalod",
+      "phones": [
+        "02679220020"
+      ],
+      "emails": [
+        "sdm-jhalod@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dahod.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "dah-sdm-limkheda",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Limkheda",
+        "en": "Prant Officer & SDM, Limkheda",
+        "hi": "प्रांत अधिकारी एवं SDM, Limkheda"
+      },
+      "officeName": "Prant Office, Limkheda",
+      "districtId": "gj-dahod",
+      "talukaId": "limkheda",
+      "phones": [
+        "02677222121"
+      ],
+      "emails": [
+        "sdm.limkheda@gujarat.gov.in"
+      ],
+      "address": "Prant office ,Limkheda",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dahod.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "dah-sdm-dahod",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Dahod",
+        "en": "Prant Officer & SDM, Dahod",
+        "hi": "प्रांत अधिकारी एवं SDM, Dahod"
+      },
+      "officeName": "Prant Office, Dahod",
+      "districtId": "gj-dahod",
+      "talukaId": "dahod",
+      "phones": [
+        "02673220080"
+      ],
+      "emails": [
+        "po-dah@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dahod.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "dah-sdm-devgadh-baria",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Devgadh Baria",
+        "en": "Prant Officer & SDM, Devgadh Baria",
+        "hi": "प्रांत अधिकारी एवं SDM, Devgadh Baria"
+      },
+      "officeName": "Prant Office, Devgadh Baria",
+      "districtId": "gj-dahod",
+      "talukaId": "devgadh-baria",
+      "phones": [
+        "02678221075"
+      ],
+      "emails": [
+        "sdm-devba-dah@gujarat.gov.in"
+      ],
+      "address": "Prant office,Devgahbaria",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dahod.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "dah-tdo-dahod",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Dahod",
+        "en": "Taluka Development Officer (TDO), Dahod",
+        "hi": "तालुका विकास अधिकारी (TDO), Dahod"
+      },
+      "officeName": "Taluka Panchayat, Dahod",
+      "districtId": "gj-dahod",
+      "talukaId": "dahod",
+      "phones": [
+        "9624094221"
+      ],
+      "emails": [
+        "tdodahod1@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dahoddp.gujarat.gov.in/gu/taluka/Dahod/About-TDO",
+      "verificationNote": "A phone number is left out: the source lists it for more than one taluka."
+    },
+    {
+      "id": "dah-tdo-devgadh-baria",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Devgadh Baria",
+        "en": "Taluka Development Officer (TDO), Devgadh Baria",
+        "hi": "तालुका विकास अधिकारी (TDO), Devgadh Baria"
+      },
+      "officeName": "Taluka Panchayat, Devgadh Baria",
+      "districtId": "gj-dahod",
+      "talukaId": "devgadh-baria",
+      "phones": [
+        "9426533744"
+      ],
+      "emails": [
+        "tdodevgadhbaria1@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dahoddp.gujarat.gov.in/gu/taluka/DevgadhBaria/About-TDO",
+      "verificationNote": "A phone number is left out: the source lists it for more than one taluka."
+    },
+    {
+      "id": "dah-tdo-dhanpur",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Dhanpur",
+        "en": "Taluka Development Officer (TDO), Dhanpur",
+        "hi": "तालुका विकास अधिकारी (TDO), Dhanpur"
+      },
+      "officeName": "Taluka Panchayat, Dhanpur",
+      "districtId": "gj-dahod",
+      "talukaId": "dhanpur",
+      "phones": [
+        "9429545409"
+      ],
+      "emails": [
+        "dhanpurtdo@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dahoddp.gujarat.gov.in/gu/taluka/Dhanpur/About-TDO",
+      "verificationNote": "A phone number is left out: the source lists it for more than one taluka."
+    },
+    {
+      "id": "dah-tdo-fatepura",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Fatepura",
+        "en": "Taluka Development Officer (TDO), Fatepura",
+        "hi": "तालुका विकास अधिकारी (TDO), Fatepura"
+      },
+      "officeName": "Taluka Panchayat, Fatepura",
+      "districtId": "gj-dahod",
+      "talukaId": "fatepura",
+      "phones": [
+        "8866827075"
+      ],
+      "emails": [
+        "tdo-fatepura@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dahoddp.gujarat.gov.in/gu/taluka/Fatepura/About-TDO",
+      "verificationNote": "A phone number is left out: the source lists it for more than one taluka."
+    },
+    {
+      "id": "dah-tdo-garbada",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Garbada",
+        "en": "Taluka Development Officer (TDO), Garbada",
+        "hi": "तालुका विकास अधिकारी (TDO), Garbada"
+      },
+      "officeName": "Taluka Panchayat, Garbada",
+      "districtId": "gj-dahod",
+      "talukaId": "garbada",
+      "phones": [
+        "9408928092"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dahoddp.gujarat.gov.in/gu/taluka/Garbada/About-TDO",
+      "verificationNote": "A phone number is left out: the source lists it for more than one taluka."
+    },
+    {
+      "id": "dah-tdo-jhalod",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Jhalod",
+        "en": "Taluka Development Officer (TDO), Jhalod",
+        "hi": "तालुका विकास अधिकारी (TDO), Jhalod"
+      },
+      "officeName": "Taluka Panchayat, Jhalod",
+      "districtId": "gj-dahod",
+      "talukaId": "jhalod",
+      "phones": [
+        "02679-224134",
+        "02679-225333",
+        "9737293909"
+      ],
+      "emails": [
+        "tdojhalod1@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dahoddp.gujarat.gov.in/gu/taluka/Jalod/About-TDO"
+    },
+    {
+      "id": "dah-tdo-limkheda",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Limkheda",
+        "en": "Taluka Development Officer (TDO), Limkheda",
+        "hi": "तालुका विकास अधिकारी (TDO), Limkheda"
+      },
+      "officeName": "Taluka Panchayat, Limkheda",
+      "districtId": "gj-dahod",
+      "talukaId": "limkheda",
+      "phones": [
+        "9714646925"
+      ],
+      "emails": [
+        "tdolimkheda1@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dahoddp.gujarat.gov.in/gu/taluka/Limkheda/About-TDO",
+      "verificationNote": "A phone number is left out: its area code belongs to another taluka."
+    },
+    {
+      "id": "dah-tdo-sanjeli",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Sanjeli",
+        "en": "Taluka Development Officer (TDO), Sanjeli",
+        "hi": "तालुका विकास अधिकारी (TDO), Sanjeli"
+      },
+      "officeName": "Taluka Panchayat, Sanjeli",
+      "districtId": "gj-dahod",
+      "talukaId": "sanjeli",
+      "phones": [
+        "7900564444"
+      ],
+      "emails": [
+        "tdosanjeli1@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dahoddp.gujarat.gov.in/gu/taluka/Sanjeli/About-TDO",
+      "verificationNote": "A phone number is left out: the source lists it for more than one taluka."
+    },
+    {
+      "id": "dah-tdo-singvad",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Singvad",
+        "en": "Taluka Development Officer (TDO), Singvad",
+        "hi": "तालुका विकास अधिकारी (TDO), Singvad"
+      },
+      "officeName": "Taluka Panchayat, Singvad",
+      "districtId": "gj-dahod",
+      "talukaId": "singvad",
+      "phones": [
+        "9408414888"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://dahoddp.gujarat.gov.in/gu/taluka/Singvad/About-TDO"
+    }
+  ]
 }

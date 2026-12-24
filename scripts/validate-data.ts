@@ -124,6 +124,7 @@ export function validateData(dataDir: string): string[] {
       if (!Array.isArray(t.villagesOrWards)) fail(`${where}: villagesOrWards[] is required`);
       for (const v of t.villagesOrWards ?? []) {
         if (!v.id || !v.name || !STATUSES.includes(v.verificationStatus)) fail(`${where}: bad village ${v.id}`);
+        if (['કુલ', 'ટોટલ'].includes(v.name?.gu) || v.name?.en?.toLowerCase() === 'total') fail(`${where}: total row listed as village ${v.id}`);
       }
       for (const pin of t.pincodes ?? []) {
         if (!pins[pin]) fail(`${where}: PIN ${pin} missing from pincode-index.json`);
@@ -151,7 +152,13 @@ export function validateData(dataDir: string): string[] {
     if (!isIsoDate(a.lastVerifiedDate)) fail(`${at}: lastVerifiedDate must be a past YYYY-MM-DD`);
     if (!a.sourceRef) fail(`${at}: sourceRef is required`);
     if (a.address !== null && !String(a.address ?? '').trim()) fail(`${at}: address must be text or null`);
-    for (const email of a.emails ?? []) if (!EMAIL.test(email)) fail(`${at}: bad email "${email}"`);
+    for (const email of a.emails ?? []) {
+      if (!EMAIL.test(email)) fail(`${at}: bad email "${email}"`);
+      const domain = email.split('@')[1]?.toLowerCase() ?? '';
+      if (domain === 'gmai.com' || (/^gu[a-z]*\.gov\.in$/.test(domain) && !['gujarat.gov.in', 'guj.gov.in'].includes(domain))) {
+        fail(`${at}: misspelt email domain "${email}"`);
+      }
+    }
     for (const phone of [...(a.phones ?? []), ...(a.whatsapp ? [a.whatsapp] : [])]) {
       if (!PHONE.test(phone)) fail(`${at}: bad phone "${phone}"`);
     }

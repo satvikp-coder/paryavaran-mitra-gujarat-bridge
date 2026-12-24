@@ -1,5 +1,1678 @@
 {
   "id": "gj-mehsana",
-  "talukas": [],
-  "authorities": []
+  "talukas": [
+    {
+      "id": "mehsana",
+      "name": {
+        "gu": "મહેસાણા",
+        "en": "Mehsana",
+        "hi": "महेसाणा"
+      },
+      "type": "rural",
+      "pincodes": [
+        "384001"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "kadi",
+      "name": {
+        "gu": "કડી",
+        "en": "Kadi",
+        "hi": "कडी"
+      },
+      "type": "rural",
+      "pincodes": [
+        "382715"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "vijapur",
+      "name": {
+        "gu": "વિજાપુર",
+        "en": "Vijapur",
+        "hi": "विजापुर"
+      },
+      "type": "rural",
+      "pincodes": [
+        "382870"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "visnagar",
+      "name": {
+        "gu": "વિસનગર",
+        "en": "Visnagar",
+        "hi": "विसनगर"
+      },
+      "type": "rural",
+      "pincodes": [
+        "384315"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "becharaji",
+      "name": {
+        "gu": "બહુચરાજી",
+        "en": "Becharaji",
+        "hi": "बहुचराजी"
+      },
+      "type": "rural",
+      "pincodes": [
+        "384210"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "unjha",
+      "name": {
+        "gu": "ઊંઝા",
+        "en": "Unjha",
+        "hi": "ऊंझा"
+      },
+      "type": "rural",
+      "pincodes": [
+        "384170"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "vadnagar",
+      "name": {
+        "gu": "વડનગર",
+        "en": "Vadnagar",
+        "hi": "वडनगर"
+      },
+      "type": "rural",
+      "pincodes": [
+        "384355"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "satlasana",
+      "name": {
+        "gu": "સતલાસણા",
+        "en": "Satlasana",
+        "hi": "सतलासणा"
+      },
+      "type": "rural",
+      "pincodes": [
+        "384330"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "jotana",
+      "name": {
+        "gu": "જોટાણા",
+        "en": "Jotana",
+        "hi": "जोटाणा"
+      },
+      "type": "rural",
+      "pincodes": [
+        "384421"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "jotana-v-alamapur",
+          "name": {
+            "gu": "આલમપુર",
+            "en": "Alamapur",
+            "hi": "आलमपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-bhatasan",
+          "name": {
+            "gu": "ભટાસણ",
+            "en": "Bhatasan",
+            "hi": "भटासण"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-dholasan",
+          "name": {
+            "gu": "ધોળાસણ",
+            "en": "Dholasan",
+            "hi": "धोळासण"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-chalasan",
+          "name": {
+            "gu": "ચાલાસણ",
+            "en": "Chalasan",
+            "hi": "चालासण"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-chhalesara",
+          "name": {
+            "gu": "છાલેસરા",
+            "en": "Chhalesara",
+            "hi": "छालेसरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-dhandhalapur",
+          "name": {
+            "gu": "ધાંધલપુર",
+            "en": "Dhandhalapur",
+            "hi": "धांधलपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-digadi",
+          "name": {
+            "gu": "દીગડી",
+            "en": "Digadi",
+            "hi": "दीगडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-dhanali",
+          "name": {
+            "gu": "ધનાલી",
+            "en": "Dhanali",
+            "hi": "धनाली"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-moyan",
+          "name": {
+            "gu": "મોયણ",
+            "en": "Moyan",
+            "hi": "मोयण"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-suraj",
+          "name": {
+            "gu": "સુરજ",
+            "en": "Suraj",
+            "hi": "सुरज"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-katosan",
+          "name": {
+            "gu": "કટોસણ",
+            "en": "Katosan",
+            "hi": "कटोसण"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-dhanapura-katosan",
+          "name": {
+            "gu": "ધનપુરા (કટોસણ)",
+            "en": "Dhanapura (Katosan)",
+            "hi": "धनपुरा (कटोसण)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-maratoli",
+          "name": {
+            "gu": "મરતોલી",
+            "en": "Maratoli",
+            "hi": "मरतोली"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-gokalapura",
+          "name": {
+            "gu": "ગોકળપુરા",
+            "en": "Gokalapura",
+            "hi": "गोकळपुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-ajabapura",
+          "name": {
+            "gu": "અજબપુરા",
+            "en": "Ajabapura",
+            "hi": "अजबपुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-harasundal",
+          "name": {
+            "gu": "હરસુંડલ",
+            "en": "Harasundal",
+            "hi": "हरसुंडल"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-ijapura-jethaji",
+          "name": {
+            "gu": "ઈજપુરા (જેઠાજી)",
+            "en": "Ijapura (Jethaji)",
+            "hi": "ईजपुरा (जेठाजी)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-memadapur",
+          "name": {
+            "gu": "મેમદપુર",
+            "en": "Memadapur",
+            "hi": "मेमदपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-jakasana",
+          "name": {
+            "gu": "જાકાસણા",
+            "en": "Jakasana",
+            "hi": "जाकासणा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-sidosana",
+          "name": {
+            "gu": "સીડોસણા",
+            "en": "Sidosana",
+            "hi": "सीडोसणा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-jotana",
+          "name": {
+            "gu": "જોટાણા",
+            "en": "Jotana",
+            "hi": "जोटाणा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-kasalapura",
+          "name": {
+            "gu": "કસલપુરા",
+            "en": "Kasalapura",
+            "hi": "कसलपुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-modipur",
+          "name": {
+            "gu": "મોદીપુર",
+            "en": "Modipur",
+            "hi": "मोदीपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-khadalapur",
+          "name": {
+            "gu": "ખદલપુર",
+            "en": "Khadalapur",
+            "hi": "खदलपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-ranipura",
+          "name": {
+            "gu": "રાણીપુરા",
+            "en": "Ranipura",
+            "hi": "राणीपुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-mankanaj",
+          "name": {
+            "gu": "માંકણજ",
+            "en": "Mankanaj",
+            "hi": "मांकणज"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-mudarada",
+          "name": {
+            "gu": "મુદરડા",
+            "en": "Mudarada",
+            "hi": "मुदरडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-ramapura-katosan",
+          "name": {
+            "gu": "રામપુરા (કટોસણ)",
+            "en": "Ramapura (Katosan)",
+            "hi": "रामपुरा (कटोसण)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-kanapur",
+          "name": {
+            "gu": "કાનપુર",
+            "en": "Kanapur",
+            "hi": "कानपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-santhal",
+          "name": {
+            "gu": "સાંથલ",
+            "en": "Santhal",
+            "hi": "सांथल"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-tejapur",
+          "name": {
+            "gu": "તેજપુર",
+            "en": "Tejapur",
+            "hi": "तेजपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-virasoda",
+          "name": {
+            "gu": "વિરસોડા",
+            "en": "Virasoda",
+            "hi": "विरसोडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-bhatariya",
+          "name": {
+            "gu": "ભટારીયા",
+            "en": "Bhatariya",
+            "hi": "भटारीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-balasasan",
+          "name": {
+            "gu": "બાલસાસણ",
+            "en": "Balasasan",
+            "hi": "बालसासण"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "jotana-v-telavi",
+          "name": {
+            "gu": "તેલાવી",
+            "en": "Telavi",
+            "hi": "तेलावी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "kheralu",
+      "name": {
+        "gu": "ખેરાલુ",
+        "en": "Kheralu",
+        "hi": "खेरालु"
+      },
+      "type": "rural",
+      "pincodes": [
+        "384325"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "kheralu-v-stri",
+          "name": {
+            "gu": "સ્ત્રી",
+            "en": "Stri",
+            "hi": "स्त्री"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-amarapura",
+          "name": {
+            "gu": "અમરપુરા",
+            "en": "Amarapura",
+            "hi": "अमरपुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-anbavada",
+          "name": {
+            "gu": "અંબાવાડા",
+            "en": "Anbavada",
+            "hi": "अंबावाडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-arathi",
+          "name": {
+            "gu": "અરઠી",
+            "en": "Arathi",
+            "hi": "अरठी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-balad",
+          "name": {
+            "gu": "બળાદ",
+            "en": "Balad",
+            "hi": "बळाद"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-chachariya",
+          "name": {
+            "gu": "ચાચરીયા",
+            "en": "Chachariya",
+            "hi": "चाचरीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-chada",
+          "name": {
+            "gu": "ચાડા",
+            "en": "Chada",
+            "hi": "चाडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-chanasol",
+          "name": {
+            "gu": "ચાણસોલ",
+            "en": "Chanasol",
+            "hi": "चाणसोल"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-chotiya",
+          "name": {
+            "gu": "ચોટીયા",
+            "en": "Chotiya",
+            "hi": "चोटीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-dabhad",
+          "name": {
+            "gu": "ડભાડ",
+            "en": "Dabhad",
+            "hi": "डभाड"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-dabhoda",
+          "name": {
+            "gu": "ડભોડા",
+            "en": "Dabhoda",
+            "hi": "डभोडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-dalisana",
+          "name": {
+            "gu": "ડાલીસણા",
+            "en": "Dalisana",
+            "hi": "डालीसणा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-davol",
+          "name": {
+            "gu": "ડાવોલ",
+            "en": "Davol",
+            "hi": "डावोल"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-dedasan",
+          "name": {
+            "gu": "દેદાસણ",
+            "en": "Dedasan",
+            "hi": "देदासण"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-delavada",
+          "name": {
+            "gu": "દેલવાડા",
+            "en": "Delavada",
+            "hi": "देलवाडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-fatepura-khe",
+          "name": {
+            "gu": "ફતેપુરા(ખે)",
+            "en": "Fatepura(Khe)",
+            "hi": "फतेपुरा(खे)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-gajipur",
+          "name": {
+            "gu": "ગાજીપુર",
+            "en": "Gajipur",
+            "hi": "गाजीपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-gathaman",
+          "name": {
+            "gu": "ગઠામણ",
+            "en": "Gathaman",
+            "hi": "गठामण"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-gorisana",
+          "name": {
+            "gu": "ગોરીસણા",
+            "en": "Gorisana",
+            "hi": "गोरीसणा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-kuda",
+          "name": {
+            "gu": "કુડા",
+            "en": "Kuda",
+            "hi": "कुडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-lalavada",
+          "name": {
+            "gu": "લાલાવાડા",
+            "en": "Lalavada",
+            "hi": "लालावाडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-linmadi",
+          "name": {
+            "gu": "લીંમડી",
+            "en": "Linmadi",
+            "hi": "लींमडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-lunava",
+          "name": {
+            "gu": "લુણવા",
+            "en": "Lunava",
+            "hi": "लुणवा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-machhava",
+          "name": {
+            "gu": "મછાવા",
+            "en": "Machhava",
+            "hi": "मछावा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-mahekubapura",
+          "name": {
+            "gu": "મહેકુબપુરા",
+            "en": "Mahekubapura",
+            "hi": "महेकुबपुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-mahiyal",
+          "name": {
+            "gu": "મહિયલ",
+            "en": "Mahiyal",
+            "hi": "महियल"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-malarapura",
+          "name": {
+            "gu": "મલારપુરા",
+            "en": "Malarapura",
+            "hi": "मलारपुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-malekapur-khe",
+          "name": {
+            "gu": "મલેકપુર(ખે)",
+            "en": "Malekapur(Khe)",
+            "hi": "मलेकपुर(खे)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-mandali",
+          "name": {
+            "gu": "મંડાલી",
+            "en": "Mandali",
+            "hi": "मंडाली"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-mandropur",
+          "name": {
+            "gu": "મંદ્રોપુર",
+            "en": "Mandropur",
+            "hi": "मंद्रोपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-moti-hiravani",
+          "name": {
+            "gu": "મોટી હિરવાણી",
+            "en": "Moti Hiravani",
+            "hi": "मोटी हिरवाणी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-nalu",
+          "name": {
+            "gu": "નળુ",
+            "en": "Nalu",
+            "hi": "नळु"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-nandali-miyansana",
+          "name": {
+            "gu": "નંદાલી-મિયાંસણા",
+            "en": "Nandali-Miyansana",
+            "hi": "नंदाली-मियांसणा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-nani-hiravani",
+          "name": {
+            "gu": "નાની હિરવાણી",
+            "en": "Nani Hiravani",
+            "hi": "नानी हिरवाणी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-nanivada",
+          "name": {
+            "gu": "નાનીવાડા",
+            "en": "Nanivada",
+            "hi": "नानीवाडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-noratol",
+          "name": {
+            "gu": "નોરતોલ",
+            "en": "Noratol",
+            "hi": "नोरतोल"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-panchha",
+          "name": {
+            "gu": "પાન્છા",
+            "en": "Panchha",
+            "hi": "पान्छा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-rahemanapura",
+          "name": {
+            "gu": "રહેમાનપુરા",
+            "en": "Rahemanapura",
+            "hi": "रहेमानपुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-rasulapur",
+          "name": {
+            "gu": "રસુલપુર",
+            "en": "Rasulapur",
+            "hi": "रसुलपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-sadikapur",
+          "name": {
+            "gu": "સદિકપુર",
+            "en": "Sadikapur",
+            "hi": "सदिकपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-sakari",
+          "name": {
+            "gu": "સાકરી",
+            "en": "Sakari",
+            "hi": "साकरी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-samoja",
+          "name": {
+            "gu": "સમોજા",
+            "en": "Samoja",
+            "hi": "समोजा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-sagathala",
+          "name": {
+            "gu": "સાગથળા",
+            "en": "Sagathala",
+            "hi": "सागथळा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-shahapura-santokapura",
+          "name": {
+            "gu": "શાહપુરા (સંતોકપુરા)",
+            "en": "Shahapura (Santokapura)",
+            "hi": "शाहपुरा (संतोकपुरा)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-suvariya",
+          "name": {
+            "gu": "સુવરીયા",
+            "en": "Suvariya",
+            "hi": "सुवरीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-thangana",
+          "name": {
+            "gu": "થાંગણા",
+            "en": "Thangana",
+            "hi": "थांगणा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-vaghavadi",
+          "name": {
+            "gu": "વઘવાડી",
+            "en": "Vaghavadi",
+            "hi": "वघवाडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-varetha",
+          "name": {
+            "gu": "વરેઠા",
+            "en": "Varetha",
+            "hi": "वरेठा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-vovadi-khe",
+          "name": {
+            "gu": "વોવડી (ખે)",
+            "en": "Vovadi (Khe)",
+            "hi": "वोवडी (खे)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheralu-v-vithoda",
+          "name": {
+            "gu": "વિઠોડા",
+            "en": "Vithoda",
+            "hi": "विठोडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    }
+  ],
+  "authorities": [
+    {
+      "id": "meh-collector",
+      "level": "district",
+      "department": "collector",
+      "designation": {
+        "gu": "જિલ્લા કલેક્ટર, Mehsana",
+        "en": "District Collector, Mehsana",
+        "hi": "ज़िला कलेक्टर, Mehsana"
+      },
+      "officeName": "Mehsana Collector Office",
+      "districtId": "gj-mehsana",
+      "phones": [
+        "02762222200"
+      ],
+      "emails": [
+        "collector-meh@gujarat.gov.in"
+      ],
+      "address": "Jilla Seva Sadan, First Floor, Block No. 3, M.S. Building, Rajmahal Road, Mehsana",
+      "portalUrl": "https://mahesana.nic.in/about-district/whos-who/",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://mahesana.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "meh-ddo",
+      "level": "district",
+      "department": "ddo",
+      "designation": {
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Mehsana",
+        "en": "District Development Officer (DDO), Mehsana",
+        "hi": "ज़िला विकास अधिकारी (DDO), Mehsana"
+      },
+      "officeName": "Mehsana District Panchayat",
+      "districtId": "gj-mehsana",
+      "phones": [
+        "02762-222301",
+        "9978406239"
+      ],
+      "emails": [
+        "ddo-meh@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://mehsanadp.gujarat.gov.in/gu/About-DDO"
+    },
+    {
+      "id": "meh-mam-mehsana",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Mehsana",
+        "en": "Mamlatdar, Mehsana",
+        "hi": "मामलतदार, Mehsana"
+      },
+      "officeName": "Mamlatdar Office, Mehsana",
+      "districtId": "gj-mehsana",
+      "talukaId": "mehsana",
+      "phones": [
+        "02762-236386"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://mahesana.nic.in/tehsil/"
+    },
+    {
+      "id": "meh-mam-kadi",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Kadi",
+        "en": "Mamlatdar, Kadi",
+        "hi": "मामलतदार, Kadi"
+      },
+      "officeName": "Mamlatdar Office, Kadi",
+      "districtId": "gj-mehsana",
+      "talukaId": "kadi",
+      "phones": [
+        "02764-242355"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://mahesana.nic.in/tehsil/"
+    },
+    {
+      "id": "meh-mam-vijapur",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Vijapur",
+        "en": "Mamlatdar, Vijapur",
+        "hi": "मामलतदार, Vijapur"
+      },
+      "officeName": "Mamlatdar Office, Vijapur",
+      "districtId": "gj-mehsana",
+      "talukaId": "vijapur",
+      "phones": [
+        "02763-220027"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://mahesana.nic.in/tehsil/"
+    },
+    {
+      "id": "meh-mam-visnagar",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Visnagar",
+        "en": "Mamlatdar, Visnagar",
+        "hi": "मामलतदार, Visnagar"
+      },
+      "officeName": "Mamlatdar Office, Visnagar",
+      "districtId": "gj-mehsana",
+      "talukaId": "visnagar",
+      "phones": [
+        "02765-231351"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://mahesana.nic.in/tehsil/"
+    },
+    {
+      "id": "meh-mam-becharaji",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Becharaji",
+        "en": "Mamlatdar, Becharaji",
+        "hi": "मामलतदार, Becharaji"
+      },
+      "officeName": "Mamlatdar Office, Becharaji",
+      "districtId": "gj-mehsana",
+      "talukaId": "becharaji",
+      "phones": [
+        "02734-286622"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://mahesana.nic.in/tehsil/"
+    },
+    {
+      "id": "meh-mam-unjha",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Unjha",
+        "en": "Mamlatdar, Unjha",
+        "hi": "मामलतदार, Unjha"
+      },
+      "officeName": "Mamlatdar Office, Unjha",
+      "districtId": "gj-mehsana",
+      "talukaId": "unjha",
+      "phones": [
+        "02767-250970"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://mahesana.nic.in/tehsil/"
+    },
+    {
+      "id": "meh-mam-vadnagar",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Vadnagar",
+        "en": "Mamlatdar, Vadnagar",
+        "hi": "मामलतदार, Vadnagar"
+      },
+      "officeName": "Mamlatdar Office, Vadnagar",
+      "districtId": "gj-mehsana",
+      "talukaId": "vadnagar",
+      "phones": [
+        "02761-222150"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://mahesana.nic.in/tehsil/"
+    },
+    {
+      "id": "meh-mam-satlasana",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Satlasana",
+        "en": "Mamlatdar, Satlasana",
+        "hi": "मामलतदार, Satlasana"
+      },
+      "officeName": "Mamlatdar Office, Satlasana",
+      "districtId": "gj-mehsana",
+      "talukaId": "satlasana",
+      "phones": [
+        "02761-253333"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://mahesana.nic.in/tehsil/"
+    },
+    {
+      "id": "meh-mam-jotana",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Jotana",
+        "en": "Mamlatdar, Jotana",
+        "hi": "मामलतदार, Jotana"
+      },
+      "officeName": "Mamlatdar Office, Jotana",
+      "districtId": "gj-mehsana",
+      "talukaId": "jotana",
+      "phones": [
+        "02762-266167"
+      ],
+      "emails": [
+        "mam-jot-meh@gujarat.gov.in"
+      ],
+      "address": "Taluka Seva Sadan, Jotana, Dist : Mehsana",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://mahesana.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "meh-mam-kheralu",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Kheralu",
+        "en": "Mamlatdar, Kheralu",
+        "hi": "मामलतदार, Kheralu"
+      },
+      "officeName": "Mamlatdar Office, Kheralu",
+      "districtId": "gj-mehsana",
+      "talukaId": "kheralu",
+      "phones": [
+        "02761-230070"
+      ],
+      "emails": [
+        "mam-kheralu@gujarat.gov.in"
+      ],
+      "address": "Taluka Seva Sadan, Kheralu, Dist : Mehsana",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://mahesana.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "meh-sdm-mehsana",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Mehsana",
+        "en": "Prant Officer & SDM, Mehsana",
+        "hi": "प्रांत अधिकारी एवं SDM, Mehsana"
+      },
+      "officeName": "Prant Office, Mehsana",
+      "districtId": "gj-mehsana",
+      "talukaId": "mehsana",
+      "phones": [
+        "02762-222206"
+      ],
+      "emails": [
+        "po-meh@gujarat.gov.in"
+      ],
+      "address": "Office of Sub Divisional Magistrate and Prant Officer, 2nd Floor, Taluka Seva Sadan Mehsana, Opposite Vanikar Club, Mehsana",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://mahesana.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "meh-sdm-kadi",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Kadi",
+        "en": "Prant Officer & SDM, Kadi",
+        "hi": "प्रांत अधिकारी एवं SDM, Kadi"
+      },
+      "officeName": "Prant Office, Kadi",
+      "districtId": "gj-mehsana",
+      "talukaId": "kadi",
+      "phones": [
+        "02764240193"
+      ],
+      "emails": [
+        "po-kadi@gujarat.gov.in"
+      ],
+      "address": "Office of Prant Officer and SDM, Market Yard, Kadi",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://mahesana.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "meh-sdm-visnagar",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Visnagar",
+        "en": "Prant Officer & SDM, Visnagar",
+        "hi": "प्रांत अधिकारी एवं SDM, Visnagar"
+      },
+      "officeName": "Prant Office, Visnagar",
+      "districtId": "gj-mehsana",
+      "talukaId": "visnagar",
+      "phones": [
+        "02765223013"
+      ],
+      "emails": [
+        "po-visnagar@gujarat.gov.in"
+      ],
+      "address": "Taluka Seva Sadan Opp. Javahar Society Visnagar",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://mahesana.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "meh-tdo-mehsana",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Mehsana",
+        "en": "Taluka Development Officer (TDO), Mehsana",
+        "hi": "तालुका विकास अधिकारी (TDO), Mehsana"
+      },
+      "officeName": "Taluka Panchayat, Mehsana",
+      "districtId": "gj-mehsana",
+      "talukaId": "mehsana",
+      "phones": [
+        "7284860029"
+      ],
+      "emails": [
+        "tdo-mehsana@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://mehsanadp.gujarat.gov.in/gu/taluka/Mahesana/About-TDO"
+    },
+    {
+      "id": "meh-tdo-kadi",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Kadi",
+        "en": "Taluka Development Officer (TDO), Kadi",
+        "hi": "तालुका विकास अधिकारी (TDO), Kadi"
+      },
+      "officeName": "Taluka Panchayat, Kadi",
+      "districtId": "gj-mehsana",
+      "talukaId": "kadi",
+      "phones": [
+        "02764 242752",
+        "9427599230"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://mehsanadp.gujarat.gov.in/gu/taluka/Kadi/About-TDO"
+    },
+    {
+      "id": "meh-tdo-vijapur",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Vijapur",
+        "en": "Taluka Development Officer (TDO), Vijapur",
+        "hi": "तालुका विकास अधिकारी (TDO), Vijapur"
+      },
+      "officeName": "Taluka Panchayat, Vijapur",
+      "districtId": "gj-mehsana",
+      "talukaId": "vijapur",
+      "phones": [
+        "02763-224182"
+      ],
+      "emails": [
+        "tdo-vijapur@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://mehsanadp.gujarat.gov.in/gu/taluka/Vijapur/About-TDO",
+      "verificationNote": "A phone number is left out: the source lists it for more than one taluka."
+    },
+    {
+      "id": "meh-tdo-visnagar",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Visnagar",
+        "en": "Taluka Development Officer (TDO), Visnagar",
+        "hi": "तालुका विकास अधिकारी (TDO), Visnagar"
+      },
+      "officeName": "Taluka Panchayat, Visnagar",
+      "districtId": "gj-mehsana",
+      "talukaId": "visnagar",
+      "phones": [
+        "02765 230100",
+        "7567014339"
+      ],
+      "emails": [
+        "tdo-visisnagar@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://mehsanadp.gujarat.gov.in/gu/taluka/Visnagar/About-TDO"
+    },
+    {
+      "id": "meh-tdo-becharaji",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Becharaji",
+        "en": "Taluka Development Officer (TDO), Becharaji",
+        "hi": "तालुका विकास अधिकारी (TDO), Becharaji"
+      },
+      "officeName": "Taluka Panchayat, Becharaji",
+      "districtId": "gj-mehsana",
+      "talukaId": "becharaji",
+      "phones": [
+        "9408608316"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://mehsanadp.gujarat.gov.in/gu/taluka/Becharaji/About-TDO"
+    },
+    {
+      "id": "meh-tdo-unjha",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Unjha",
+        "en": "Taluka Development Officer (TDO), Unjha",
+        "hi": "तालुका विकास अधिकारी (TDO), Unjha"
+      },
+      "officeName": "Taluka Panchayat, Unjha",
+      "districtId": "gj-mehsana",
+      "talukaId": "unjha",
+      "phones": [
+        "9054773731"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://mehsanadp.gujarat.gov.in/gu/taluka/unjha/About-TDO"
+    },
+    {
+      "id": "meh-tdo-vadnagar",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Vadnagar",
+        "en": "Taluka Development Officer (TDO), Vadnagar",
+        "hi": "तालुका विकास अधिकारी (TDO), Vadnagar"
+      },
+      "officeName": "Taluka Panchayat, Vadnagar",
+      "districtId": "gj-mehsana",
+      "talukaId": "vadnagar",
+      "phones": [],
+      "emails": [
+        "tdo-vadnagar@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://mehsanadp.gujarat.gov.in/gu/taluka/Vadnagar/About-TDO",
+      "verificationNote": "A phone number is left out: the source lists it for more than one taluka."
+    },
+    {
+      "id": "meh-tdo-satlasana",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Satlasana",
+        "en": "Taluka Development Officer (TDO), Satlasana",
+        "hi": "तालुका विकास अधिकारी (TDO), Satlasana"
+      },
+      "officeName": "Taluka Panchayat, Satlasana",
+      "districtId": "gj-mehsana",
+      "talukaId": "satlasana",
+      "phones": [
+        "9726072132"
+      ],
+      "emails": [
+        "tdo-satlasana@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://mehsanadp.gujarat.gov.in/gu/taluka/Satalasana/About-TDO"
+    },
+    {
+      "id": "meh-tdo-jotana",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Jotana",
+        "en": "Taluka Development Officer (TDO), Jotana",
+        "hi": "तालुका विकास अधिकारी (TDO), Jotana"
+      },
+      "officeName": "Taluka Panchayat, Jotana",
+      "districtId": "gj-mehsana",
+      "talukaId": "jotana",
+      "phones": [
+        "02762265366",
+        "9712606069"
+      ],
+      "emails": [
+        "tdo-jotana@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://mehsanadp.gujarat.gov.in/gu/taluka/Jotana/About-TDO"
+    },
+    {
+      "id": "meh-tdo-kheralu",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Kheralu",
+        "en": "Taluka Development Officer (TDO), Kheralu",
+        "hi": "तालुका विकास अधिकारी (TDO), Kheralu"
+      },
+      "officeName": "Taluka Panchayat, Kheralu",
+      "districtId": "gj-mehsana",
+      "talukaId": "kheralu",
+      "phones": [
+        "9429196171"
+      ],
+      "emails": [
+        "tdo-kheralu@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://mehsanadp.gujarat.gov.in/gu/taluka/Kheralu/About-TDO"
+    },
+    {
+      "id": "meh-gpcb-ro",
+      "level": "district",
+      "department": "gpcb-ro",
+      "designation": {
+        "gu": "GPCB પ્રાદેશિક અધિકારી, મહેસાણા",
+        "en": "GPCB Regional Officer, Mehsana",
+        "hi": "GPCB क्षेत्रीय अधिकारी, महेसाणा"
+      },
+      "officeName": "GPCB Regional Office (Mehsana)",
+      "districtId": "gj-mehsana",
+      "phones": [
+        "02762-258106"
+      ],
+      "emails": [
+        "ro-gpcb-mehs@gujarat.gov.in"
+      ],
+      "address": "Plot No. H/3-A, GIDC–1 Nr. FCI Godown, Modhera Road, MEHSANA – 384002",
+      "acceptsAnonymous": true,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://gpcb.gujarat.gov.in/Home/RegionalOfficeContactUs"
+    }
+  ]
 }

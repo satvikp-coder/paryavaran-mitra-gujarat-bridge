@@ -1,5 +1,6286 @@
 {
   "id": "gj-kheda",
-  "talukas": [],
-  "authorities": []
+  "talukas": [
+    {
+      "id": "nadiad-city",
+      "name": {
+        "gu": "નડિયાદ શહેર",
+        "en": "Nadiad City",
+        "hi": "नडियाद शहेर"
+      },
+      "type": "urban",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "nadiad",
+      "name": {
+        "gu": "નડિયાદ",
+        "en": "Nadiad",
+        "hi": "नडियाद"
+      },
+      "type": "rural",
+      "pincodes": [
+        "387001",
+        "387002",
+        "387115",
+        "387230",
+        "387315",
+        "387320",
+        "387325",
+        "387345",
+        "387355",
+        "387360",
+        "387370",
+        "388440"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "nadiad-v-andhari-aamli",
+          "name": {
+            "gu": "Andhari Aamli",
+            "en": "Andhari Aamli",
+            "hi": "Andhari Aamli"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-boriya",
+          "name": {
+            "gu": "Boriya",
+            "en": "Boriya",
+            "hi": "Boriya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-aljada",
+          "name": {
+            "gu": "Aljada",
+            "en": "Aljada",
+            "hi": "Aljada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-chalali",
+          "name": {
+            "gu": "Chalali",
+            "en": "Chalali",
+            "hi": "Chalali"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-degam",
+          "name": {
+            "gu": "Degam",
+            "en": "Degam",
+            "hi": "Degam"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-fatepur",
+          "name": {
+            "gu": "Fatepur",
+            "en": "Fatepur",
+            "hi": "Fatepur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-gutal",
+          "name": {
+            "gu": "Gutal",
+            "en": "Gutal",
+            "hi": "Gutal"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-hathnoli",
+          "name": {
+            "gu": "Hathnoli",
+            "en": "Hathnoli",
+            "hi": "Hathnoli"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-navagam",
+          "name": {
+            "gu": "Navagam",
+            "en": "Navagam",
+            "hi": "Navagam"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-palaiya",
+          "name": {
+            "gu": "Palaiya",
+            "en": "Palaiya",
+            "hi": "Palaiya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-paldi",
+          "name": {
+            "gu": "Paldi",
+            "en": "Paldi",
+            "hi": "Paldi"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-surasamal",
+          "name": {
+            "gu": "Surasamal",
+            "en": "Surasamal",
+            "hi": "Surasamal"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-champaji-ni-muvadi-sodpur",
+          "name": {
+            "gu": "Champaji Ni Muvadi (Sodpur)",
+            "en": "Champaji Ni Muvadi (Sodpur)",
+            "hi": "Champaji Ni Muvadi (Sodpur)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-maholel",
+          "name": {
+            "gu": "Maholel",
+            "en": "Maholel",
+            "hi": "Maholel"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-manjipura-part",
+          "name": {
+            "gu": "Manjipura (Part)",
+            "en": "Manjipura (Part)",
+            "hi": "Manjipura (Part)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-marida",
+          "name": {
+            "gu": "Marida",
+            "en": "Marida",
+            "hi": "Marida"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-monghroli",
+          "name": {
+            "gu": "Monghroli",
+            "en": "Monghroli",
+            "hi": "Monghroli"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-nana-vaga",
+          "name": {
+            "gu": "Nana Vaga",
+            "en": "Nana Vaga",
+            "hi": "Nana Vaga"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-narsanda",
+          "name": {
+            "gu": "Narsanda",
+            "en": "Narsanda",
+            "hi": "Narsanda"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-piplag",
+          "name": {
+            "gu": "Piplag",
+            "en": "Piplag",
+            "hi": "Piplag"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-piplata",
+          "name": {
+            "gu": "Piplata",
+            "en": "Piplata",
+            "hi": "Piplata"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-rajnagar",
+          "name": {
+            "gu": "Rajnagar",
+            "en": "Rajnagar",
+            "hi": "Rajnagar"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-dabhan",
+          "name": {
+            "gu": "Dabhan",
+            "en": "Dabhan",
+            "hi": "Dabhan"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-davda",
+          "name": {
+            "gu": "Davda",
+            "en": "Davda",
+            "hi": "Davda"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-dawapura",
+          "name": {
+            "gu": "Dawapura",
+            "en": "Dawapura",
+            "hi": "Dawapura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-dumral",
+          "name": {
+            "gu": "Dumral",
+            "en": "Dumral",
+            "hi": "Dumral"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-hathaj",
+          "name": {
+            "gu": "Hathaj",
+            "en": "Hathaj",
+            "hi": "Hathaj"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-javol",
+          "name": {
+            "gu": "Javol",
+            "en": "Javol",
+            "hi": "Javol"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-kamla-part",
+          "name": {
+            "gu": "Kamla (Part)",
+            "en": "Kamla (Part)",
+            "hi": "Kamla (Part)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-kanjoda",
+          "name": {
+            "gu": "Kanjoda",
+            "en": "Kanjoda",
+            "hi": "Kanjoda"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-keriavi",
+          "name": {
+            "gu": "Keriavi",
+            "en": "Keriavi",
+            "hi": "Keriavi"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-salun-talpad",
+          "name": {
+            "gu": "Salun Talpad",
+            "en": "Salun Talpad",
+            "hi": "Salun Talpad"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-salun-vanto",
+          "name": {
+            "gu": "Salun Vanto",
+            "en": "Salun Vanto",
+            "hi": "Salun Vanto"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-silod",
+          "name": {
+            "gu": "Silod",
+            "en": "Silod",
+            "hi": "Silod"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-sodpur",
+          "name": {
+            "gu": "Sodpur",
+            "en": "Sodpur",
+            "hi": "Sodpur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-tundel",
+          "name": {
+            "gu": "Tundel",
+            "en": "Tundel",
+            "hi": "Tundel"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-uttarsanda",
+          "name": {
+            "gu": "Uttarsanda",
+            "en": "Uttarsanda",
+            "hi": "Uttarsanda"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-vadtal",
+          "name": {
+            "gu": "Vadtal",
+            "en": "Vadtal",
+            "hi": "Vadtal"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-valetva",
+          "name": {
+            "gu": "Valetva",
+            "en": "Valetva",
+            "hi": "Valetva"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-valla",
+          "name": {
+            "gu": "Valla",
+            "en": "Valla",
+            "hi": "Valla"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-vina",
+          "name": {
+            "gu": "Vina",
+            "en": "Vina",
+            "hi": "Vina"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-yoginagar",
+          "name": {
+            "gu": "Yoginagar",
+            "en": "Yoginagar",
+            "hi": "Yoginagar"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-akhdol",
+          "name": {
+            "gu": "Akhdol",
+            "en": "Akhdol",
+            "hi": "Akhdol"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-alindra",
+          "name": {
+            "gu": "Alindra",
+            "en": "Alindra",
+            "hi": "Alindra"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-andhaj",
+          "name": {
+            "gu": "Andhaj",
+            "en": "Andhaj",
+            "hi": "Andhaj"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-arajanpur-kot",
+          "name": {
+            "gu": "Arajanpur Kot",
+            "en": "Arajanpur Kot",
+            "hi": "Arajanpur Kot"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-arera",
+          "name": {
+            "gu": "Arera",
+            "en": "Arera",
+            "hi": "Arera"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-bhumel",
+          "name": {
+            "gu": "Bhumel",
+            "en": "Bhumel",
+            "hi": "Bhumel"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nadiad-v-bilodra",
+          "name": {
+            "gu": "Bilodra",
+            "en": "Bilodra",
+            "hi": "Bilodra"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "kheda",
+      "name": {
+        "gu": "ખેડા",
+        "en": "Kheda",
+        "hi": "खेडा"
+      },
+      "type": "rural",
+      "pincodes": [
+        "387130",
+        "387411",
+        "387550",
+        "387560",
+        "387570",
+        "387710",
+        "388430"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "kheda-v-jesvapura",
+          "name": {
+            "gu": "Jesvapura",
+            "en": "Jesvapura",
+            "hi": "Jesvapura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-govindpura",
+          "name": {
+            "gu": "Govindpura",
+            "en": "Govindpura",
+            "hi": "Govindpura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-kanera",
+          "name": {
+            "gu": "Kanera",
+            "en": "Kanera",
+            "hi": "Kanera"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-kathwada",
+          "name": {
+            "gu": "Kathwada",
+            "en": "Kathwada",
+            "hi": "Kathwada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-malarpura",
+          "name": {
+            "gu": "Malarpura",
+            "en": "Malarpura",
+            "hi": "Malarpura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-navagam",
+          "name": {
+            "gu": "Navagam",
+            "en": "Navagam",
+            "hi": "Navagam"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-pansoli",
+          "name": {
+            "gu": "Pansoli",
+            "en": "Pansoli",
+            "hi": "Pansoli"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-vadala",
+          "name": {
+            "gu": "Vadala",
+            "en": "Vadala",
+            "hi": "Vadala"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-lali",
+          "name": {
+            "gu": "Lali",
+            "en": "Lali",
+            "hi": "Lali"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-mahij",
+          "name": {
+            "gu": "Mahij",
+            "en": "Mahij",
+            "hi": "Mahij"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-naika",
+          "name": {
+            "gu": "Naika",
+            "en": "Naika",
+            "hi": "Naika"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-parsantaj",
+          "name": {
+            "gu": "Parsantaj",
+            "en": "Parsantaj",
+            "hi": "Parsantaj"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-pinglaj",
+          "name": {
+            "gu": "Pinglaj",
+            "en": "Pinglaj",
+            "hi": "Pinglaj"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-radhu",
+          "name": {
+            "gu": "Radhu",
+            "en": "Radhu",
+            "hi": "Radhu"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-rasikpura",
+          "name": {
+            "gu": "Rasikpura",
+            "en": "Rasikpura",
+            "hi": "Rasikpura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-khumarvad",
+          "name": {
+            "gu": "Khumarvad",
+            "en": "Khumarvad",
+            "hi": "Khumarvad"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-chalindra",
+          "name": {
+            "gu": "Chalindra",
+            "en": "Chalindra",
+            "hi": "Chalindra"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-chandna",
+          "name": {
+            "gu": "Chandna",
+            "en": "Chandna",
+            "hi": "Chandna"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-chitrasar",
+          "name": {
+            "gu": "Chitrasar",
+            "en": "Chitrasar",
+            "hi": "Chitrasar"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-dedarda",
+          "name": {
+            "gu": "Dedarda",
+            "en": "Dedarda",
+            "hi": "Dedarda"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-dharoda",
+          "name": {
+            "gu": "Dharoda",
+            "en": "Dharoda",
+            "hi": "Dharoda"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-dhathal",
+          "name": {
+            "gu": "Dhathal",
+            "en": "Dhathal",
+            "hi": "Dhathal"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-gobhalaj",
+          "name": {
+            "gu": "Gobhalaj",
+            "en": "Gobhalaj",
+            "hi": "Gobhalaj"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-hariyala",
+          "name": {
+            "gu": "Hariyala",
+            "en": "Hariyala",
+            "hi": "Hariyala"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-kajipura",
+          "name": {
+            "gu": "Kajipura",
+            "en": "Kajipura",
+            "hi": "Kajipura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-kaloli",
+          "name": {
+            "gu": "Kaloli",
+            "en": "Kaloli",
+            "hi": "Kaloli"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-samadra",
+          "name": {
+            "gu": "Samadra",
+            "en": "Samadra",
+            "hi": "Samadra"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-sankhej",
+          "name": {
+            "gu": "Sankhej",
+            "en": "Sankhej",
+            "hi": "Sankhej"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-sarsa",
+          "name": {
+            "gu": "Sarsa",
+            "en": "Sarsa",
+            "hi": "Sarsa"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-shetra",
+          "name": {
+            "gu": "Shetra",
+            "en": "Shetra",
+            "hi": "Shetra"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-umiyapura",
+          "name": {
+            "gu": "Umiyapura",
+            "en": "Umiyapura",
+            "hi": "Umiyapura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-varsang",
+          "name": {
+            "gu": "Varsang",
+            "en": "Varsang",
+            "hi": "Varsang"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-vasna-margiya",
+          "name": {
+            "gu": "Vasna Margiya",
+            "en": "Vasna Margiya",
+            "hi": "Vasna Margiya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-vasna-bujarg",
+          "name": {
+            "gu": "Vasna Bujarg",
+            "en": "Vasna Bujarg",
+            "hi": "Vasna Bujarg"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-vasna-khurd",
+          "name": {
+            "gu": "Vasna-Khurd",
+            "en": "Vasna-Khurd",
+            "hi": "Vasna-Khurd"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-bherai",
+          "name": {
+            "gu": "Bherai",
+            "en": "Bherai",
+            "hi": "Bherai"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kheda-v-bidaj",
+          "name": {
+            "gu": "Bidaj",
+            "en": "Bidaj",
+            "hi": "Bidaj"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "matar",
+      "name": {
+        "gu": "માતર",
+        "en": "Matar",
+        "hi": "मातर"
+      },
+      "type": "rural",
+      "pincodes": [
+        "387210",
+        "387350",
+        "387380",
+        "387520"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "matar-v-antroli",
+          "name": {
+            "gu": "Antroli",
+            "en": "Antroli",
+            "hi": "Antroli"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-bamangam",
+          "name": {
+            "gu": "Bamangam",
+            "en": "Bamangam",
+            "hi": "Bamangam"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-baroda",
+          "name": {
+            "gu": "Baroda",
+            "en": "Baroda",
+            "hi": "Baroda"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-bhalada",
+          "name": {
+            "gu": "Bhalada",
+            "en": "Bhalada",
+            "hi": "Bhalada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-dethli",
+          "name": {
+            "gu": "Dethli",
+            "en": "Dethli",
+            "hi": "Dethli"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-nagrama",
+          "name": {
+            "gu": "Nagrama",
+            "en": "Nagrama",
+            "hi": "Nagrama"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-palla",
+          "name": {
+            "gu": "Palla",
+            "en": "Palla",
+            "hi": "Palla"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-ratanpur",
+          "name": {
+            "gu": "Ratanpur",
+            "en": "Ratanpur",
+            "hi": "Ratanpur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-sayla",
+          "name": {
+            "gu": "Sayla",
+            "en": "Sayla",
+            "hi": "Sayla"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-sokhda",
+          "name": {
+            "gu": "Sokhda",
+            "en": "Sokhda",
+            "hi": "Sokhda"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-vasai",
+          "name": {
+            "gu": "Vasai",
+            "en": "Vasai",
+            "hi": "Vasai"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-koshiyal",
+          "name": {
+            "gu": "Koshiyal",
+            "en": "Koshiyal",
+            "hi": "Koshiyal"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-limbasi",
+          "name": {
+            "gu": "Limbasi",
+            "en": "Limbasi",
+            "hi": "Limbasi"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-machhiel",
+          "name": {
+            "gu": "Machhiel",
+            "en": "Machhiel",
+            "hi": "Machhiel"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-mahelaj",
+          "name": {
+            "gu": "Mahelaj",
+            "en": "Mahelaj",
+            "hi": "Mahelaj"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-malavada",
+          "name": {
+            "gu": "Malavada",
+            "en": "Malavada",
+            "hi": "Malavada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-matar",
+          "name": {
+            "gu": "Matar",
+            "en": "Matar",
+            "hi": "Matar"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-nadhanpur",
+          "name": {
+            "gu": "Nadhanpur",
+            "en": "Nadhanpur",
+            "hi": "Nadhanpur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-nandoli",
+          "name": {
+            "gu": "Nandoli",
+            "en": "Nandoli",
+            "hi": "Nandoli"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-pariyej",
+          "name": {
+            "gu": "Pariyej",
+            "en": "Pariyej",
+            "hi": "Pariyej"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-pipariya",
+          "name": {
+            "gu": "Pipariya",
+            "en": "Pipariya",
+            "hi": "Pipariya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-punaj",
+          "name": {
+            "gu": "Punaj",
+            "en": "Punaj",
+            "hi": "Punaj"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-radhvanaj",
+          "name": {
+            "gu": "Radhvanaj",
+            "en": "Radhvanaj",
+            "hi": "Radhvanaj"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-ranasar",
+          "name": {
+            "gu": "Ranasar",
+            "en": "Ranasar",
+            "hi": "Ranasar"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-kharenti",
+          "name": {
+            "gu": "Kharenti",
+            "en": "Kharenti",
+            "hi": "Kharenti"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-chanor",
+          "name": {
+            "gu": "Chanor",
+            "en": "Chanor",
+            "hi": "Chanor"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-daloli",
+          "name": {
+            "gu": "Daloli",
+            "en": "Daloli",
+            "hi": "Daloli"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-garmala",
+          "name": {
+            "gu": "Garmala",
+            "en": "Garmala",
+            "hi": "Garmala"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-hadeva",
+          "name": {
+            "gu": "Hadeva",
+            "en": "Hadeva",
+            "hi": "Hadeva"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-haijarabad",
+          "name": {
+            "gu": "Haijarabad",
+            "en": "Haijarabad",
+            "hi": "Haijarabad"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-indarvarna",
+          "name": {
+            "gu": "Indarvarna",
+            "en": "Indarvarna",
+            "hi": "Indarvarna"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-kathoda",
+          "name": {
+            "gu": "Kathoda",
+            "en": "Kathoda",
+            "hi": "Kathoda"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-khadiyarpura",
+          "name": {
+            "gu": "Khadiyarpura",
+            "en": "Khadiyarpura",
+            "hi": "Khadiyarpura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-sandhana",
+          "name": {
+            "gu": "Sandhana",
+            "en": "Sandhana",
+            "hi": "Sandhana"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-shekhupur",
+          "name": {
+            "gu": "Shekhupur",
+            "en": "Shekhupur",
+            "hi": "Shekhupur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-sinjiwada",
+          "name": {
+            "gu": "Sinjiwada",
+            "en": "Sinjiwada",
+            "hi": "Sinjiwada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-traj",
+          "name": {
+            "gu": "Traj",
+            "en": "Traj",
+            "hi": "Traj"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-tranja",
+          "name": {
+            "gu": "Tranja",
+            "en": "Tranja",
+            "hi": "Tranja"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-undhela",
+          "name": {
+            "gu": "Undhela",
+            "en": "Undhela",
+            "hi": "Undhela"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-untai",
+          "name": {
+            "gu": "Untai",
+            "en": "Untai",
+            "hi": "Untai"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-valotri",
+          "name": {
+            "gu": "Valotri",
+            "en": "Valotri",
+            "hi": "Valotri"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-vansar",
+          "name": {
+            "gu": "Vansar",
+            "en": "Vansar",
+            "hi": "Vansar"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-vastana",
+          "name": {
+            "gu": "Vastana",
+            "en": "Vastana",
+            "hi": "Vastana"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-viroja",
+          "name": {
+            "gu": "Viroja",
+            "en": "Viroja",
+            "hi": "Viroja"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-asamali",
+          "name": {
+            "gu": "Asamali",
+            "en": "Asamali",
+            "hi": "Asamali"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "matar-v-aslali",
+          "name": {
+            "gu": "Aslali",
+            "en": "Aslali",
+            "hi": "Aslali"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "mehmdabad",
+      "name": {
+        "gu": "મહેમદાવાદ",
+        "en": "Mehmdabad",
+        "hi": "महेमदावाद"
+      },
+      "type": "rural",
+      "pincodes": [
+        "387110"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "mehmdabad-v-amsaran",
+          "name": {
+            "gu": "Amsaran",
+            "en": "Amsaran",
+            "hi": "Amsaran"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-chhapra",
+          "name": {
+            "gu": "Chhapra",
+            "en": "Chhapra",
+            "hi": "Chhapra"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-dolpura",
+          "name": {
+            "gu": "Dolpura",
+            "en": "Dolpura",
+            "hi": "Dolpura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-gokalpura",
+          "name": {
+            "gu": "Gokalpura",
+            "en": "Gokalpura",
+            "hi": "Gokalpura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-jalbhaini-muvadi",
+          "name": {
+            "gu": "Jalbhaini Muvadi",
+            "en": "Jalbhaini Muvadi",
+            "hi": "Jalbhaini Muvadi"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-jaravat",
+          "name": {
+            "gu": "Jaravat",
+            "en": "Jaravat",
+            "hi": "Jaravat"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-jibhaipura",
+          "name": {
+            "gu": "Jibhaipura",
+            "en": "Jibhaipura",
+            "hi": "Jibhaipura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-karoli",
+          "name": {
+            "gu": "Karoli",
+            "en": "Karoli",
+            "hi": "Karoli"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-katakpura",
+          "name": {
+            "gu": "Katakpura",
+            "en": "Katakpura",
+            "hi": "Katakpura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-pahad",
+          "name": {
+            "gu": "Pahad",
+            "en": "Pahad",
+            "hi": "Pahad"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-pathavat",
+          "name": {
+            "gu": "Pathavat",
+            "en": "Pathavat",
+            "hi": "Pathavat"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-raska",
+          "name": {
+            "gu": "Raska",
+            "en": "Raska",
+            "hi": "Raska"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-ratanpura",
+          "name": {
+            "gu": "Ratanpura",
+            "en": "Ratanpura",
+            "hi": "Ratanpura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-sadra",
+          "name": {
+            "gu": "Sadra",
+            "en": "Sadra",
+            "hi": "Sadra"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-sansoli",
+          "name": {
+            "gu": "Sansoli",
+            "en": "Sansoli",
+            "hi": "Sansoli"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-vadadla",
+          "name": {
+            "gu": "Vadadla",
+            "en": "Vadadla",
+            "hi": "Vadadla"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-vagavat",
+          "name": {
+            "gu": "Vagavat",
+            "en": "Vagavat",
+            "hi": "Vagavat"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-jalampura",
+          "name": {
+            "gu": "Jalampura",
+            "en": "Jalampura",
+            "hi": "Jalampura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-mota-ajabpura",
+          "name": {
+            "gu": "Mota Ajabpura",
+            "en": "Mota Ajabpura",
+            "hi": "Mota Ajabpura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-bhumapura",
+          "name": {
+            "gu": "Bhumapura",
+            "en": "Bhumapura",
+            "hi": "Bhumapura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-kothipura",
+          "name": {
+            "gu": "Kothipura",
+            "en": "Kothipura",
+            "hi": "Kothipura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-kuna",
+          "name": {
+            "gu": "Kuna",
+            "en": "Kuna",
+            "hi": "Kuna"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-malutaj",
+          "name": {
+            "gu": "Malutaj",
+            "en": "Malutaj",
+            "hi": "Malutaj"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-mankwa",
+          "name": {
+            "gu": "Mankwa",
+            "en": "Mankwa",
+            "hi": "Mankwa"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-modaj",
+          "name": {
+            "gu": "Modaj",
+            "en": "Modaj",
+            "hi": "Modaj"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-moti-adboli",
+          "name": {
+            "gu": "Moti Adboli",
+            "en": "Moti Adboli",
+            "hi": "Moti Adboli"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-nani-adboli",
+          "name": {
+            "gu": "Nani Adboli",
+            "en": "Nani Adboli",
+            "hi": "Nani Adboli"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-navagam-dolpura",
+          "name": {
+            "gu": "Navagam (Dolpura)",
+            "en": "Navagam (Dolpura)",
+            "hi": "Navagam (Dolpura)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-navchetan",
+          "name": {
+            "gu": "Navchetan",
+            "en": "Navchetan",
+            "hi": "Navchetan"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-nenpur",
+          "name": {
+            "gu": "Nenpur",
+            "en": "Nenpur",
+            "hi": "Nenpur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-rinchhol",
+          "name": {
+            "gu": "Rinchhol",
+            "en": "Rinchhol",
+            "hi": "Rinchhol"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-rohisa",
+          "name": {
+            "gu": "Rohisa",
+            "en": "Rohisa",
+            "hi": "Rohisa"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-dajipura",
+          "name": {
+            "gu": "Dajipura",
+            "en": "Dajipura",
+            "hi": "Dajipura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-devki-vansol",
+          "name": {
+            "gu": "Devki Vansol",
+            "en": "Devki Vansol",
+            "hi": "Devki Vansol"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-gadva",
+          "name": {
+            "gu": "Gadva",
+            "en": "Gadva",
+            "hi": "Gadva"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-ghodali",
+          "name": {
+            "gu": "Ghodali",
+            "en": "Ghodali",
+            "hi": "Ghodali"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-ghodasar",
+          "name": {
+            "gu": "Ghodasar",
+            "en": "Ghodasar",
+            "hi": "Ghodasar"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-gothaj",
+          "name": {
+            "gu": "Gothaj",
+            "en": "Gothaj",
+            "hi": "Gothaj"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-haldarvas",
+          "name": {
+            "gu": "Haldarvas",
+            "en": "Haldarvas",
+            "hi": "Haldarvas"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-hathnoli",
+          "name": {
+            "gu": "Hathnoli",
+            "en": "Hathnoli",
+            "hi": "Hathnoli"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-iawa",
+          "name": {
+            "gu": "Iawa",
+            "en": "Iawa",
+            "hi": "Iawa"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-jaliya",
+          "name": {
+            "gu": "Jaliya",
+            "en": "Jaliya",
+            "hi": "Jaliya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-jinjar",
+          "name": {
+            "gu": "Jinjar",
+            "en": "Jinjar",
+            "hi": "Jinjar"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-kachhai",
+          "name": {
+            "gu": "Kachhai",
+            "en": "Kachhai",
+            "hi": "Kachhai"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-kanij",
+          "name": {
+            "gu": "Kanij",
+            "en": "Kanij",
+            "hi": "Kanij"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-kesra",
+          "name": {
+            "gu": "Kesra",
+            "en": "Kesra",
+            "hi": "Kesra"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-khambhali",
+          "name": {
+            "gu": "Khambhali",
+            "en": "Khambhali",
+            "hi": "Khambhali"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-rudan",
+          "name": {
+            "gu": "Rudan",
+            "en": "Rudan",
+            "hi": "Rudan"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-samaspur",
+          "name": {
+            "gu": "Samaspur",
+            "en": "Samaspur",
+            "hi": "Samaspur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-sarsavani",
+          "name": {
+            "gu": "Sarsavani",
+            "en": "Sarsavani",
+            "hi": "Sarsavani"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-shatrunda",
+          "name": {
+            "gu": "Shatrunda",
+            "en": "Shatrunda",
+            "hi": "Shatrunda"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-sihunj",
+          "name": {
+            "gu": "Sihunj",
+            "en": "Sihunj",
+            "hi": "Sihunj"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-sojali",
+          "name": {
+            "gu": "Sojali",
+            "en": "Sojali",
+            "hi": "Sojali"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-sundha",
+          "name": {
+            "gu": "Sundha",
+            "en": "Sundha",
+            "hi": "Sundha"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-vamali",
+          "name": {
+            "gu": "Vamali",
+            "en": "Vamali",
+            "hi": "Vamali"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-vansol-sundha",
+          "name": {
+            "gu": "Vansol Sundha",
+            "en": "Vansol Sundha",
+            "hi": "Vansol Sundha"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-vansoli",
+          "name": {
+            "gu": "Vansoli",
+            "en": "Vansoli",
+            "hi": "Vansoli"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-varsola",
+          "name": {
+            "gu": "Varsola",
+            "en": "Varsola",
+            "hi": "Varsola"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-wanthvali",
+          "name": {
+            "gu": "Wanthvali",
+            "en": "Wanthvali",
+            "hi": "Wanthvali"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-aklacha",
+          "name": {
+            "gu": "Aklacha",
+            "en": "Aklacha",
+            "hi": "Aklacha"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-amrapura",
+          "name": {
+            "gu": "Amrapura",
+            "en": "Amrapura",
+            "hi": "Amrapura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-areri",
+          "name": {
+            "gu": "Areri",
+            "en": "Areri",
+            "hi": "Areri"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-bavra",
+          "name": {
+            "gu": "Bavra",
+            "en": "Bavra",
+            "hi": "Bavra"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-khatraj",
+          "name": {
+            "gu": "Khatraj",
+            "en": "Khatraj",
+            "hi": "Khatraj"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mehmdabad-v-virol",
+          "name": {
+            "gu": "Virol",
+            "en": "Virol",
+            "hi": "Virol"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "mahudha",
+      "name": {
+        "gu": "મહુધા",
+        "en": "Mahudha",
+        "hi": "महुधा"
+      },
+      "type": "rural",
+      "pincodes": [
+        "387305",
+        "387340",
+        "387375",
+        "387510"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "mahudha-v-kaiyaj-mirjapura",
+          "name": {
+            "gu": "Kaiyaj Mirjapura",
+            "en": "Kaiyaj Mirjapura",
+            "hi": "Kaiyaj Mirjapura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-mirjapura",
+          "name": {
+            "gu": "Mirjapura",
+            "en": "Mirjapura",
+            "hi": "Mirjapura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-balol",
+          "name": {
+            "gu": "Balol",
+            "en": "Balol",
+            "hi": "Balol"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-bariyani-muvadi",
+          "name": {
+            "gu": "Bariyani Muvadi",
+            "en": "Bariyani Muvadi",
+            "hi": "Bariyani Muvadi"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-khandivav",
+          "name": {
+            "gu": "Khandivav",
+            "en": "Khandivav",
+            "hi": "Khandivav"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-mangalpur",
+          "name": {
+            "gu": "Mangalpur",
+            "en": "Mangalpur",
+            "hi": "Mangalpur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-porda",
+          "name": {
+            "gu": "Porda",
+            "en": "Porda",
+            "hi": "Porda"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-sanali",
+          "name": {
+            "gu": "Sanali",
+            "en": "Sanali",
+            "hi": "Sanali"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-toraniya",
+          "name": {
+            "gu": "Toraniya",
+            "en": "Toraniya",
+            "hi": "Toraniya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-undra",
+          "name": {
+            "gu": "Undra",
+            "en": "Undra",
+            "hi": "Undra"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-miyapur",
+          "name": {
+            "gu": "Miyapur",
+            "en": "Miyapur",
+            "hi": "Miyapur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-sardarpura",
+          "name": {
+            "gu": "Sardarpura",
+            "en": "Sardarpura",
+            "hi": "Sardarpura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-mahisa",
+          "name": {
+            "gu": "Mahisa",
+            "en": "Mahisa",
+            "hi": "Mahisa"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-mehmedabad-muvada",
+          "name": {
+            "gu": "Mehmedabad Muvada",
+            "en": "Mehmedabad Muvada",
+            "hi": "Mehmedabad Muvada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-minawada",
+          "name": {
+            "gu": "Minawada",
+            "en": "Minawada",
+            "hi": "Minawada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-moti-khadol",
+          "name": {
+            "gu": "Moti Khadol",
+            "en": "Moti Khadol",
+            "hi": "Moti Khadol"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-mulaj",
+          "name": {
+            "gu": "Mulaj",
+            "en": "Mulaj",
+            "hi": "Mulaj"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-nadgam",
+          "name": {
+            "gu": "Nadgam",
+            "en": "Nadgam",
+            "hi": "Nadgam"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-nagval",
+          "name": {
+            "gu": "Nagval",
+            "en": "Nagval",
+            "hi": "Nagval"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-nani-khadol",
+          "name": {
+            "gu": "Nani Khadol",
+            "en": "Nani Khadol",
+            "hi": "Nani Khadol"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-nizampura",
+          "name": {
+            "gu": "Nizampura",
+            "en": "Nizampura",
+            "hi": "Nizampura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-khuntaj",
+          "name": {
+            "gu": "Khuntaj",
+            "en": "Khuntaj",
+            "hi": "Khuntaj"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-chunel",
+          "name": {
+            "gu": "Chunel",
+            "en": "Chunel",
+            "hi": "Chunel"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-dadusar",
+          "name": {
+            "gu": "Dadusar",
+            "en": "Dadusar",
+            "hi": "Dadusar"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-dhandhodi",
+          "name": {
+            "gu": "Dhandhodi",
+            "en": "Dhandhodi",
+            "hi": "Dhandhodi"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-faloli",
+          "name": {
+            "gu": "Faloli",
+            "en": "Faloli",
+            "hi": "Faloli"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-finav",
+          "name": {
+            "gu": "Finav",
+            "en": "Finav",
+            "hi": "Finav"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-hajatiya",
+          "name": {
+            "gu": "Hajatiya",
+            "en": "Hajatiya",
+            "hi": "Hajatiya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-heranj",
+          "name": {
+            "gu": "Heranj",
+            "en": "Heranj",
+            "hi": "Heranj"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-kadi",
+          "name": {
+            "gu": "Kadi",
+            "en": "Kadi",
+            "hi": "Kadi"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-kaiyaj",
+          "name": {
+            "gu": "Kaiyaj",
+            "en": "Kaiyaj",
+            "hi": "Kaiyaj"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-kaprupur",
+          "name": {
+            "gu": "Kaprupur",
+            "en": "Kaprupur",
+            "hi": "Kaprupur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-khaladi",
+          "name": {
+            "gu": "Khaladi",
+            "en": "Khaladi",
+            "hi": "Khaladi"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-ruppura",
+          "name": {
+            "gu": "Ruppura",
+            "en": "Ruppura",
+            "hi": "Ruppura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-sapla",
+          "name": {
+            "gu": "Sapla",
+            "en": "Sapla",
+            "hi": "Sapla"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-sastapur",
+          "name": {
+            "gu": "Sastapur",
+            "en": "Sastapur",
+            "hi": "Sastapur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-sheri",
+          "name": {
+            "gu": "Sheri",
+            "en": "Sheri",
+            "hi": "Sheri"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-singhali",
+          "name": {
+            "gu": "Singhali",
+            "en": "Singhali",
+            "hi": "Singhali"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-vadthal",
+          "name": {
+            "gu": "Vadthal",
+            "en": "Vadthal",
+            "hi": "Vadthal"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-alina",
+          "name": {
+            "gu": "Alina",
+            "en": "Alina",
+            "hi": "Alina"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-bagdu",
+          "name": {
+            "gu": "Bagdu",
+            "en": "Bagdu",
+            "hi": "Bagdu"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-baladi",
+          "name": {
+            "gu": "Baladi",
+            "en": "Baladi",
+            "hi": "Baladi"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-bhumas",
+          "name": {
+            "gu": "Bhumas",
+            "en": "Bhumas",
+            "hi": "Bhumas"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "mahudha-v-vasna",
+          "name": {
+            "gu": "Vasna",
+            "en": "Vasna",
+            "hi": "Vasna"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "kathlal",
+      "name": {
+        "gu": "કઠલાલ",
+        "en": "Kathlal",
+        "hi": "कठलाल"
+      },
+      "type": "rural",
+      "pincodes": [
+        "387120",
+        "387330",
+        "387335",
+        "387430",
+        "387530",
+        "387635",
+        "388550"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "kathlal-v-badarpur",
+          "name": {
+            "gu": "Badarpur",
+            "en": "Badarpur",
+            "hi": "Badarpur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-bharkunda",
+          "name": {
+            "gu": "Bharkunda",
+            "en": "Bharkunda",
+            "hi": "Bharkunda"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-dadanamunada",
+          "name": {
+            "gu": "Dadanamunada",
+            "en": "Dadanamunada",
+            "hi": "Dadanamunada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-gogjipura",
+          "name": {
+            "gu": "Gogjipura",
+            "en": "Gogjipura",
+            "hi": "Gogjipura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-khokharvada",
+          "name": {
+            "gu": "Khokharvada",
+            "en": "Khokharvada",
+            "hi": "Khokharvada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-ladvel",
+          "name": {
+            "gu": "Ladvel",
+            "en": "Ladvel",
+            "hi": "Ladvel"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-lasundra",
+          "name": {
+            "gu": "Lasundra",
+            "en": "Lasundra",
+            "hi": "Lasundra"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-shahpur",
+          "name": {
+            "gu": "Shahpur",
+            "en": "Shahpur",
+            "hi": "Shahpur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-rampura",
+          "name": {
+            "gu": "Rampura",
+            "en": "Rampura",
+            "hi": "Rampura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-ratanpur",
+          "name": {
+            "gu": "Ratanpur",
+            "en": "Ratanpur",
+            "hi": "Ratanpur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-nani-mudel",
+          "name": {
+            "gu": "Nani Mudel",
+            "en": "Nani Mudel",
+            "hi": "Nani Mudel"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-laxmanpura",
+          "name": {
+            "gu": "Laxmanpura",
+            "en": "Laxmanpura",
+            "hi": "Laxmanpura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-mirjapur",
+          "name": {
+            "gu": "Mirjapur",
+            "en": "Mirjapur",
+            "hi": "Mirjapur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-mudel-ratanpur",
+          "name": {
+            "gu": "Mudel Ratanpur",
+            "en": "Mudel Ratanpur",
+            "hi": "Mudel Ratanpur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-narpura",
+          "name": {
+            "gu": "Narpura",
+            "en": "Narpura",
+            "hi": "Narpura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-pahad",
+          "name": {
+            "gu": "Pahad",
+            "en": "Pahad",
+            "hi": "Pahad"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-pato",
+          "name": {
+            "gu": "Pato",
+            "en": "Pato",
+            "hi": "Pato"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-pithai",
+          "name": {
+            "gu": "Pithai",
+            "en": "Pithai",
+            "hi": "Pithai"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-porda-bhatera",
+          "name": {
+            "gu": "Porda Bhatera",
+            "en": "Porda Bhatera",
+            "hi": "Porda Bhatera"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-porda-fagvel",
+          "name": {
+            "gu": "Porda Fagvel",
+            "en": "Porda Fagvel",
+            "hi": "Porda Fagvel"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-ravdavat",
+          "name": {
+            "gu": "Ravdavat",
+            "en": "Ravdavat",
+            "hi": "Ravdavat"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-charan-nikol",
+          "name": {
+            "gu": "Charan Nikol",
+            "en": "Charan Nikol",
+            "hi": "Charan Nikol"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-chared",
+          "name": {
+            "gu": "Chared",
+            "en": "Chared",
+            "hi": "Chared"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-chelavat",
+          "name": {
+            "gu": "Chelavat",
+            "en": "Chelavat",
+            "hi": "Chelavat"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-chhipadi",
+          "name": {
+            "gu": "Chhipadi",
+            "en": "Chhipadi",
+            "hi": "Chhipadi"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-chhipial",
+          "name": {
+            "gu": "Chhipial",
+            "en": "Chhipial",
+            "hi": "Chhipial"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-dampat",
+          "name": {
+            "gu": "Dampat",
+            "en": "Dampat",
+            "hi": "Dampat"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-fagvel",
+          "name": {
+            "gu": "Fagvel",
+            "en": "Fagvel",
+            "hi": "Fagvel"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-fulchhatrapura",
+          "name": {
+            "gu": "Fulchhatrapura",
+            "en": "Fulchhatrapura",
+            "hi": "Fulchhatrapura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-gadvel",
+          "name": {
+            "gu": "Gadvel",
+            "en": "Gadvel",
+            "hi": "Gadvel"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-gangadasni-muvadi",
+          "name": {
+            "gu": "Gangadasni Muvadi",
+            "en": "Gangadasni Muvadi",
+            "hi": "Gangadasni Muvadi"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-gangiyal",
+          "name": {
+            "gu": "Gangiyal",
+            "en": "Gangiyal",
+            "hi": "Gangiyal"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-ghoghawada",
+          "name": {
+            "gu": "Ghoghawada",
+            "en": "Ghoghawada",
+            "hi": "Ghoghawada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-jamni",
+          "name": {
+            "gu": "Jamni",
+            "en": "Jamni",
+            "hi": "Jamni"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-kakarkhad",
+          "name": {
+            "gu": "Kakarkhad",
+            "en": "Kakarkhad",
+            "hi": "Kakarkhad"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-kaletar",
+          "name": {
+            "gu": "Kaletar",
+            "en": "Kaletar",
+            "hi": "Kaletar"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-kaniyel",
+          "name": {
+            "gu": "Kaniyel",
+            "en": "Kaniyel",
+            "hi": "Kaniyel"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-kathana",
+          "name": {
+            "gu": "Kathana",
+            "en": "Kathana",
+            "hi": "Kathana"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-khadal",
+          "name": {
+            "gu": "Khadal",
+            "en": "Khadal",
+            "hi": "Khadal"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-khalal",
+          "name": {
+            "gu": "Khalal",
+            "en": "Khalal",
+            "hi": "Khalal"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-sandesar",
+          "name": {
+            "gu": "Sandesar",
+            "en": "Sandesar",
+            "hi": "Sandesar"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-sarali",
+          "name": {
+            "gu": "Sarali",
+            "en": "Sarali",
+            "hi": "Sarali"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-sarkhej",
+          "name": {
+            "gu": "Sarkhej",
+            "en": "Sarkhej",
+            "hi": "Sarkhej"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-suravat",
+          "name": {
+            "gu": "Suravat",
+            "en": "Suravat",
+            "hi": "Suravat"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-vishvnathpura",
+          "name": {
+            "gu": "Vishvnathpura",
+            "en": "Vishvnathpura",
+            "hi": "Vishvnathpura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-abhripur",
+          "name": {
+            "gu": "Abhripur",
+            "en": "Abhripur",
+            "hi": "Abhripur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-anara",
+          "name": {
+            "gu": "Anara",
+            "en": "Anara",
+            "hi": "Anara"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-apruji",
+          "name": {
+            "gu": "Apruji",
+            "en": "Apruji",
+            "hi": "Apruji"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-aral",
+          "name": {
+            "gu": "Aral",
+            "en": "Aral",
+            "hi": "Aral"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-bagdol",
+          "name": {
+            "gu": "Bagdol",
+            "en": "Bagdol",
+            "hi": "Bagdol"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-bhagatna-muvada",
+          "name": {
+            "gu": "Bhagatna Muvada",
+            "en": "Bhagatna Muvada",
+            "hi": "Bhagatna Muvada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-bhaner",
+          "name": {
+            "gu": "Bhaner",
+            "en": "Bhaner",
+            "hi": "Bhaner"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-bhatera",
+          "name": {
+            "gu": "Bhatera",
+            "en": "Bhatera",
+            "hi": "Bhatera"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kathlal-v-gugaliya",
+          "name": {
+            "gu": "Gugaliya",
+            "en": "Gugaliya",
+            "hi": "Gugaliya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "kapadvanj",
+      "name": {
+        "gu": "કપડવંજ",
+        "en": "Kapadvanj",
+        "hi": "कपडवंज"
+      },
+      "type": "rural",
+      "pincodes": [
+        "387365",
+        "387540",
+        "387610",
+        "387620",
+        "387630",
+        "387640",
+        "387650"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "kapadvanj-v-ankali",
+          "name": {
+            "gu": "Ankali",
+            "en": "Ankali",
+            "hi": "Ankali"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-agrajinamuvada",
+          "name": {
+            "gu": "Agrajinamuvada",
+            "en": "Agrajinamuvada",
+            "hi": "Agrajinamuvada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-alampur",
+          "name": {
+            "gu": "Alampur",
+            "en": "Alampur",
+            "hi": "Alampur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-antroli",
+          "name": {
+            "gu": "Antroli",
+            "en": "Antroli",
+            "hi": "Antroli"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-bhagvanjinimuvadi",
+          "name": {
+            "gu": "Bhagvanjinimuvadi",
+            "en": "Bhagvanjinimuvadi",
+            "hi": "Bhagvanjinimuvadi"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-bhutiya",
+          "name": {
+            "gu": "Bhutiya",
+            "en": "Bhutiya",
+            "hi": "Bhutiya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-kashipura",
+          "name": {
+            "gu": "Kashipura",
+            "en": "Kashipura",
+            "hi": "Kashipura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-kevadiya",
+          "name": {
+            "gu": "Kevadiya",
+            "en": "Kevadiya",
+            "hi": "Kevadiya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-mirapur",
+          "name": {
+            "gu": "Mirapur",
+            "en": "Mirapur",
+            "hi": "Mirapur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-navagam",
+          "name": {
+            "gu": "Navagam",
+            "en": "Navagam",
+            "hi": "Navagam"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-navapura",
+          "name": {
+            "gu": "Navapura",
+            "en": "Navapura",
+            "hi": "Navapura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-pirojpur",
+          "name": {
+            "gu": "Pirojpur",
+            "en": "Pirojpur",
+            "hi": "Pirojpur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-shihora",
+          "name": {
+            "gu": "Shihora",
+            "en": "Shihora",
+            "hi": "Shihora"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-vadali",
+          "name": {
+            "gu": "Vadali",
+            "en": "Vadali",
+            "hi": "Vadali"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-vaghas",
+          "name": {
+            "gu": "Vaghas",
+            "en": "Vaghas",
+            "hi": "Vaghas"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-viraniya",
+          "name": {
+            "gu": "Viraniya",
+            "en": "Viraniya",
+            "hi": "Viraniya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-bhadarva-na-muvada",
+          "name": {
+            "gu": "Bhadarva Na Muvada",
+            "en": "Bhadarva Na Muvada",
+            "hi": "Bhadarva Na Muvada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-talpoda",
+          "name": {
+            "gu": "Talpoda",
+            "en": "Talpoda",
+            "hi": "Talpoda"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-nar-na-muvada",
+          "name": {
+            "gu": "Nar Na Muvada",
+            "en": "Nar Na Muvada",
+            "hi": "Nar Na Muvada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-ramtalavadi",
+          "name": {
+            "gu": "Ramtalavadi",
+            "en": "Ramtalavadi",
+            "hi": "Ramtalavadi"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-vanjariya",
+          "name": {
+            "gu": "Vanjariya",
+            "en": "Vanjariya",
+            "hi": "Vanjariya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-shelgad",
+          "name": {
+            "gu": "Shelgad",
+            "en": "Shelgad",
+            "hi": "Shelgad"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-hirapura",
+          "name": {
+            "gu": "Hirapura",
+            "en": "Hirapura",
+            "hi": "Hirapura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-fuljina-muvada",
+          "name": {
+            "gu": "Fuljina Muvada",
+            "en": "Fuljina Muvada",
+            "hi": "Fuljina Muvada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-dhodakuva",
+          "name": {
+            "gu": "Dhodakuva",
+            "en": "Dhodakuva",
+            "hi": "Dhodakuva"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-bavana-muvada",
+          "name": {
+            "gu": "Bavana Muvada",
+            "en": "Bavana Muvada",
+            "hi": "Bavana Muvada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-vasda",
+          "name": {
+            "gu": "Vasda",
+            "en": "Vasda",
+            "hi": "Vasda"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-gadiyara",
+          "name": {
+            "gu": "Gadiyara",
+            "en": "Gadiyara",
+            "hi": "Gadiyara"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-pariyana-muvada",
+          "name": {
+            "gu": "Pariyana Muvada",
+            "en": "Pariyana Muvada",
+            "hi": "Pariyana Muvada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-kosam",
+          "name": {
+            "gu": "Kosam",
+            "en": "Kosam",
+            "hi": "Kosam"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-lalpur-nirmali",
+          "name": {
+            "gu": "Lalpur (Nirmali)",
+            "en": "Lalpur (Nirmali)",
+            "hi": "Lalpur (Nirmali)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-torna",
+          "name": {
+            "gu": "Torna",
+            "en": "Torna",
+            "hi": "Torna"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-vejalpur",
+          "name": {
+            "gu": "Vejalpur",
+            "en": "Vejalpur",
+            "hi": "Vejalpur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-ladujina-muvada",
+          "name": {
+            "gu": "Ladujina Muvada",
+            "en": "Ladujina Muvada",
+            "hi": "Ladujina Muvada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-lal-mandva",
+          "name": {
+            "gu": "Lal Mandva",
+            "en": "Lal Mandva",
+            "hi": "Lal Mandva"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-lalateli-na-muvada",
+          "name": {
+            "gu": "Lalateli Na Muvada",
+            "en": "Lalateli Na Muvada",
+            "hi": "Lalateli Na Muvada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-letar",
+          "name": {
+            "gu": "Letar",
+            "en": "Letar",
+            "hi": "Letar"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-mahamadpura",
+          "name": {
+            "gu": "Mahamadpura",
+            "en": "Mahamadpura",
+            "hi": "Mahamadpura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-mal-itadi-baraiya-bhag",
+          "name": {
+            "gu": "Mal Itadi Baraiya Bhag",
+            "en": "Mal Itadi Baraiya Bhag",
+            "hi": "Mal Itadi Baraiya Bhag"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-mal-itadi-pagi-bhag",
+          "name": {
+            "gu": "Mal Itadi Pagi Bhag",
+            "en": "Mal Itadi Pagi Bhag",
+            "hi": "Mal Itadi Pagi Bhag"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-malana-muvada",
+          "name": {
+            "gu": "Malana Muvada",
+            "en": "Malana Muvada",
+            "hi": "Malana Muvada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-moti-zer",
+          "name": {
+            "gu": "Moti Zer",
+            "en": "Moti Zer",
+            "hi": "Moti Zer"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-nani-zer",
+          "name": {
+            "gu": "Nani Zer",
+            "en": "Nani Zer",
+            "hi": "Nani Zer"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-narshipur",
+          "name": {
+            "gu": "Narshipur",
+            "en": "Narshipur",
+            "hi": "Narshipur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-nikol",
+          "name": {
+            "gu": "Nikol",
+            "en": "Nikol",
+            "hi": "Nikol"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-nirmali",
+          "name": {
+            "gu": "Nirmali",
+            "en": "Nirmali",
+            "hi": "Nirmali"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-pathoda",
+          "name": {
+            "gu": "Pathoda",
+            "en": "Pathoda",
+            "hi": "Pathoda"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-punadra",
+          "name": {
+            "gu": "Punadra",
+            "en": "Punadra",
+            "hi": "Punadra"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-ramosadi",
+          "name": {
+            "gu": "Ramosadi",
+            "en": "Ramosadi",
+            "hi": "Ramosadi"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-rampura-sundarvadi",
+          "name": {
+            "gu": "Rampura (Sundarvadi)",
+            "en": "Rampura (Sundarvadi)",
+            "hi": "Rampura (Sundarvadi)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-reliya",
+          "name": {
+            "gu": "Reliya",
+            "en": "Reliya",
+            "hi": "Reliya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-chikhlod",
+          "name": {
+            "gu": "Chikhlod",
+            "en": "Chikhlod",
+            "hi": "Chikhlod"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-dahiyap",
+          "name": {
+            "gu": "Dahiyap",
+            "en": "Dahiyap",
+            "hi": "Dahiyap"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-dana",
+          "name": {
+            "gu": "Dana",
+            "en": "Dana",
+            "hi": "Dana"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-danadra",
+          "name": {
+            "gu": "Danadra",
+            "en": "Danadra",
+            "hi": "Danadra"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-dandiyapur",
+          "name": {
+            "gu": "Dandiyapur",
+            "en": "Dandiyapur",
+            "hi": "Dandiyapur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-dantali",
+          "name": {
+            "gu": "Dantali",
+            "en": "Dantali",
+            "hi": "Dantali"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-dasalvada",
+          "name": {
+            "gu": "Dasalvada",
+            "en": "Dasalvada",
+            "hi": "Dasalvada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-dholivav",
+          "name": {
+            "gu": "Dholivav",
+            "en": "Dholivav",
+            "hi": "Dholivav"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-dudhathal",
+          "name": {
+            "gu": "Dudhathal",
+            "en": "Dudhathal",
+            "hi": "Dudhathal"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-fatiyabad",
+          "name": {
+            "gu": "Fatiyabad",
+            "en": "Fatiyabad",
+            "hi": "Fatiyabad"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-garod",
+          "name": {
+            "gu": "Garod",
+            "en": "Garod",
+            "hi": "Garod"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-ghadiya",
+          "name": {
+            "gu": "Ghadiya",
+            "en": "Ghadiya",
+            "hi": "Ghadiya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-ghauva",
+          "name": {
+            "gu": "Ghauva",
+            "en": "Ghauva",
+            "hi": "Ghauva"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-gocharna-muvada",
+          "name": {
+            "gu": "Gocharna Muvada",
+            "en": "Gocharna Muvada",
+            "hi": "Gocharna Muvada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-jagdupur",
+          "name": {
+            "gu": "Jagdupur",
+            "en": "Jagdupur",
+            "hi": "Jagdupur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-jaloya",
+          "name": {
+            "gu": "Jaloya",
+            "en": "Jaloya",
+            "hi": "Jaloya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-kabhaina-muvada",
+          "name": {
+            "gu": "Kabhaina Muvada",
+            "en": "Kabhaina Muvada",
+            "hi": "Kabhaina Muvada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-kalaji",
+          "name": {
+            "gu": "Kalaji",
+            "en": "Kalaji",
+            "hi": "Kalaji"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-karkariya",
+          "name": {
+            "gu": "Karkariya",
+            "en": "Karkariya",
+            "hi": "Karkariya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-kavath",
+          "name": {
+            "gu": "Kavath",
+            "en": "Kavath",
+            "hi": "Kavath"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-khadol",
+          "name": {
+            "gu": "Khadol",
+            "en": "Khadol",
+            "hi": "Khadol"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-salod",
+          "name": {
+            "gu": "Salod",
+            "en": "Salod",
+            "hi": "Salod"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-savali",
+          "name": {
+            "gu": "Savali",
+            "en": "Savali",
+            "hi": "Savali"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-singali",
+          "name": {
+            "gu": "Singali",
+            "en": "Singali",
+            "hi": "Singali"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-sorna",
+          "name": {
+            "gu": "Sorna",
+            "en": "Sorna",
+            "hi": "Sorna"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-sultanpur-taiyabpur",
+          "name": {
+            "gu": "Sultanpur (Taiyabpur)",
+            "en": "Sultanpur (Taiyabpur)",
+            "hi": "Sultanpur (Taiyabpur)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-sultanpur-vadadhara",
+          "name": {
+            "gu": "Sultanpur (Vadadhara)",
+            "en": "Sultanpur (Vadadhara)",
+            "hi": "Sultanpur (Vadadhara)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-sunda",
+          "name": {
+            "gu": "Sunda",
+            "en": "Sunda",
+            "hi": "Sunda"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-taiyabpur",
+          "name": {
+            "gu": "Taiyabpur",
+            "en": "Taiyabpur",
+            "hi": "Taiyabpur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-telnar",
+          "name": {
+            "gu": "Telnar",
+            "en": "Telnar",
+            "hi": "Telnar"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-thavad",
+          "name": {
+            "gu": "Thavad",
+            "en": "Thavad",
+            "hi": "Thavad"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-thunchal",
+          "name": {
+            "gu": "Thunchal",
+            "en": "Thunchal",
+            "hi": "Thunchal"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-ukardina-muvada",
+          "name": {
+            "gu": "Ukardina Muvada",
+            "en": "Ukardina Muvada",
+            "hi": "Ukardina Muvada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-vadol",
+          "name": {
+            "gu": "Vadol",
+            "en": "Vadol",
+            "hi": "Vadol"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-vaghavat",
+          "name": {
+            "gu": "Vaghavat",
+            "en": "Vaghavat",
+            "hi": "Vaghavat"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-vaghajipur",
+          "name": {
+            "gu": "Vaghajipur",
+            "en": "Vaghajipur",
+            "hi": "Vaghajipur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-valva-mahuda",
+          "name": {
+            "gu": "Valva Mahuda",
+            "en": "Valva Mahuda",
+            "hi": "Valva Mahuda"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-vyas-vasna",
+          "name": {
+            "gu": "Vyas Vasna",
+            "en": "Vyas Vasna",
+            "hi": "Vyas Vasna"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-vyasjina-muvada",
+          "name": {
+            "gu": "Vyasjina Muvada",
+            "en": "Vyasjina Muvada",
+            "hi": "Vyasjina Muvada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-zanda",
+          "name": {
+            "gu": "Zanda",
+            "en": "Zanda",
+            "hi": "Zanda"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-aboch",
+          "name": {
+            "gu": "Aboch",
+            "en": "Aboch",
+            "hi": "Aboch"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-abvel",
+          "name": {
+            "gu": "Abvel",
+            "en": "Abvel",
+            "hi": "Abvel"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-alawa",
+          "name": {
+            "gu": "Alawa",
+            "en": "Alawa",
+            "hi": "Alawa"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-ambaliyara",
+          "name": {
+            "gu": "Ambaliyara",
+            "en": "Ambaliyara",
+            "hi": "Ambaliyara"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-antisar",
+          "name": {
+            "gu": "Antisar",
+            "en": "Antisar",
+            "hi": "Antisar"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-atarsumba",
+          "name": {
+            "gu": "Atarsumba",
+            "en": "Atarsumba",
+            "hi": "Atarsumba"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-bariyanamuvada",
+          "name": {
+            "gu": "Bariyanamuvada",
+            "en": "Bariyanamuvada",
+            "hi": "Bariyanamuvada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-betavada",
+          "name": {
+            "gu": "Betavada",
+            "en": "Betavada",
+            "hi": "Betavada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-bhailakui",
+          "name": {
+            "gu": "Bhailakui",
+            "en": "Bhailakui",
+            "hi": "Bhailakui"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-bhoja-na-muvada",
+          "name": {
+            "gu": "Bhoja Na Muvada",
+            "en": "Bhoja Na Muvada",
+            "hi": "Bhoja Na Muvada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "kapadvanj-v-bhungaliya",
+          "name": {
+            "gu": "Bhungaliya",
+            "en": "Bhungaliya",
+            "hi": "Bhungaliya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "thasra",
+      "name": {
+        "gu": "ઠાસરા",
+        "en": "Thasra",
+        "hi": "ठासरा"
+      },
+      "type": "rural",
+      "pincodes": [
+        "388215",
+        "388225",
+        "388230",
+        "388235",
+        "388239",
+        "388245",
+        "388250",
+        "388255"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "thasra-v-bordi",
+          "name": {
+            "gu": "Bordi",
+            "en": "Bordi",
+            "hi": "Bordi"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-himmatnagarlat",
+          "name": {
+            "gu": "Himmatnagarlat",
+            "en": "Himmatnagarlat",
+            "hi": "Himmatnagarlat"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-jesapur",
+          "name": {
+            "gu": "Jesapur",
+            "en": "Jesapur",
+            "hi": "Jesapur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-kalsar",
+          "name": {
+            "gu": "Kalsar",
+            "en": "Kalsar",
+            "hi": "Kalsar"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-kherana-muvada",
+          "name": {
+            "gu": "Kherana Muvada",
+            "en": "Kherana Muvada",
+            "hi": "Kherana Muvada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-pilol",
+          "name": {
+            "gu": "Pilol",
+            "en": "Pilol",
+            "hi": "Pilol"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-porda",
+          "name": {
+            "gu": "Porda",
+            "en": "Porda",
+            "hi": "Porda"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-raniya",
+          "name": {
+            "gu": "Raniya",
+            "en": "Raniya",
+            "hi": "Raniya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-shahpura",
+          "name": {
+            "gu": "Shahpura",
+            "en": "Shahpura",
+            "hi": "Shahpura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-vinzol",
+          "name": {
+            "gu": "Vinzol",
+            "en": "Vinzol",
+            "hi": "Vinzol"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-kotariya",
+          "name": {
+            "gu": "Kotariya",
+            "en": "Kotariya",
+            "hi": "Kotariya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-kotlindora",
+          "name": {
+            "gu": "Kotlindora",
+            "en": "Kotlindora",
+            "hi": "Kotlindora"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-malai",
+          "name": {
+            "gu": "Malai",
+            "en": "Malai",
+            "hi": "Malai"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-manjipura",
+          "name": {
+            "gu": "Manjipura",
+            "en": "Manjipura",
+            "hi": "Manjipura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-marghakui",
+          "name": {
+            "gu": "Marghakui",
+            "en": "Marghakui",
+            "hi": "Marghakui"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-masra",
+          "name": {
+            "gu": "Masra",
+            "en": "Masra",
+            "hi": "Masra"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-morambli",
+          "name": {
+            "gu": "Morambli",
+            "en": "Morambli",
+            "hi": "Morambli"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-muliyad",
+          "name": {
+            "gu": "Muliyad",
+            "en": "Muliyad",
+            "hi": "Muliyad"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-nanadara",
+          "name": {
+            "gu": "Nanadara",
+            "en": "Nanadara",
+            "hi": "Nanadara"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-nes",
+          "name": {
+            "gu": "Nes",
+            "en": "Nes",
+            "hi": "Nes"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-ozharala",
+          "name": {
+            "gu": "Ozharala",
+            "en": "Ozharala",
+            "hi": "Ozharala"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-pandvania",
+          "name": {
+            "gu": "Pandvania",
+            "en": "Pandvania",
+            "hi": "Pandvania"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-pipalvada",
+          "name": {
+            "gu": "Pipalvada",
+            "en": "Pipalvada",
+            "hi": "Pipalvada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-rakhiyal-part",
+          "name": {
+            "gu": "Rakhiyal (Part)",
+            "en": "Rakhiyal (Part)",
+            "hi": "Rakhiyal (Part)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-rani-porda",
+          "name": {
+            "gu": "Rani Porda",
+            "en": "Rani Porda",
+            "hi": "Rani Porda"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-rasulpur-thasra",
+          "name": {
+            "gu": "Rasulpur Thasra",
+            "en": "Rasulpur Thasra",
+            "hi": "Rasulpur Thasra"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-rawaliya",
+          "name": {
+            "gu": "Rawaliya",
+            "en": "Rawaliya",
+            "hi": "Rawaliya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-khijalpur-talpad",
+          "name": {
+            "gu": "Khijalpur Talpad",
+            "en": "Khijalpur Talpad",
+            "hi": "Khijalpur Talpad"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-khijalpur-vanto",
+          "name": {
+            "gu": "Khijalpur Vanto",
+            "en": "Khijalpur Vanto",
+            "hi": "Khijalpur Vanto"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-chandasar",
+          "name": {
+            "gu": "Chandasar",
+            "en": "Chandasar",
+            "hi": "Chandasar"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-chetarsumba",
+          "name": {
+            "gu": "Chetarsumba",
+            "en": "Chetarsumba",
+            "hi": "Chetarsumba"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-chitlav",
+          "name": {
+            "gu": "Chitlav",
+            "en": "Chitlav",
+            "hi": "Chitlav"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-dhunadara",
+          "name": {
+            "gu": "Dhunadara",
+            "en": "Dhunadara",
+            "hi": "Dhunadara"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-dhundi",
+          "name": {
+            "gu": "Dhundi",
+            "en": "Dhundi",
+            "hi": "Dhundi"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-ekalvelu",
+          "name": {
+            "gu": "Ekalvelu",
+            "en": "Ekalvelu",
+            "hi": "Ekalvelu"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-golaj",
+          "name": {
+            "gu": "Golaj",
+            "en": "Golaj",
+            "hi": "Golaj"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-gumadiya",
+          "name": {
+            "gu": "Gumadiya",
+            "en": "Gumadiya",
+            "hi": "Gumadiya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-harkhol",
+          "name": {
+            "gu": "Harkhol",
+            "en": "Harkhol",
+            "hi": "Harkhol"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-jakhed",
+          "name": {
+            "gu": "Jakhed",
+            "en": "Jakhed",
+            "hi": "Jakhed"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-jalanagar",
+          "name": {
+            "gu": "Jalanagar",
+            "en": "Jalanagar",
+            "hi": "Jalanagar"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-jorapura",
+          "name": {
+            "gu": "Jorapura",
+            "en": "Jorapura",
+            "hi": "Jorapura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-khad-godhra",
+          "name": {
+            "gu": "Khad Godhra",
+            "en": "Khad Godhra",
+            "hi": "Khad Godhra"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-saiyat",
+          "name": {
+            "gu": "Saiyat",
+            "en": "Saiyat",
+            "hi": "Saiyat"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-salun",
+          "name": {
+            "gu": "Salun",
+            "en": "Salun",
+            "hi": "Salun"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-sandheli",
+          "name": {
+            "gu": "Sandheli",
+            "en": "Sandheli",
+            "hi": "Sandheli"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-sandheliya",
+          "name": {
+            "gu": "Sandheliya",
+            "en": "Sandheliya",
+            "hi": "Sandheliya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-shamarpura",
+          "name": {
+            "gu": "Shamarpura",
+            "en": "Shamarpura",
+            "hi": "Shamarpura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-simlaj",
+          "name": {
+            "gu": "Simlaj",
+            "en": "Simlaj",
+            "hi": "Simlaj"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-sui",
+          "name": {
+            "gu": "Sui",
+            "en": "Sui",
+            "hi": "Sui"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-udhmatpura",
+          "name": {
+            "gu": "Udhmatpura",
+            "en": "Udhmatpura",
+            "hi": "Udhmatpura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-umba",
+          "name": {
+            "gu": "Umba",
+            "en": "Umba",
+            "hi": "Umba"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-vajewal",
+          "name": {
+            "gu": "Vajewal",
+            "en": "Vajewal",
+            "hi": "Vajewal"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-vallavpura",
+          "name": {
+            "gu": "Vallavpura",
+            "en": "Vallavpura",
+            "hi": "Vallavpura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-vanoti",
+          "name": {
+            "gu": "Vanoti",
+            "en": "Vanoti",
+            "hi": "Vanoti"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-vithalpura",
+          "name": {
+            "gu": "Vithalpura",
+            "en": "Vithalpura",
+            "hi": "Vithalpura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-agarwa",
+          "name": {
+            "gu": "Agarwa",
+            "en": "Agarwa",
+            "hi": "Agarwa"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-ajroli",
+          "name": {
+            "gu": "Ajroli",
+            "en": "Ajroli",
+            "hi": "Ajroli"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-ajupura",
+          "name": {
+            "gu": "Ajupura",
+            "en": "Ajupura",
+            "hi": "Ajupura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-aklach",
+          "name": {
+            "gu": "Aklach",
+            "en": "Aklach",
+            "hi": "Aklach"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-amrutpura",
+          "name": {
+            "gu": "Amrutpura",
+            "en": "Amrutpura",
+            "hi": "Amrutpura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-aurangpura",
+          "name": {
+            "gu": "Aurangpura",
+            "en": "Aurangpura",
+            "hi": "Aurangpura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-badharpura",
+          "name": {
+            "gu": "Badharpura",
+            "en": "Badharpura",
+            "hi": "Badharpura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-bhadrasa",
+          "name": {
+            "gu": "Bhadrasa",
+            "en": "Bhadrasa",
+            "hi": "Bhadrasa"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-bharthari",
+          "name": {
+            "gu": "Bharthari",
+            "en": "Bharthari",
+            "hi": "Bharthari"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "thasra-v-bhatvasna",
+          "name": {
+            "gu": "Bhatvasna",
+            "en": "Bhatvasna",
+            "hi": "Bhatvasna"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "galteshwar",
+      "name": {
+        "gu": "ગળતેશ્વર",
+        "en": "Galteshwar",
+        "hi": "गळतेश्वर"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": [
+        {
+          "id": "galteshwar-v-bahidap",
+          "name": {
+            "gu": "Bahidap",
+            "en": "Bahidap",
+            "hi": "Bahidap"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-fatepura",
+          "name": {
+            "gu": "Fatepura",
+            "en": "Fatepura",
+            "hi": "Fatepura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-gadiya",
+          "name": {
+            "gu": "Gadiya",
+            "en": "Gadiya",
+            "hi": "Gadiya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-gaganjinamuvada",
+          "name": {
+            "gu": "Gaganjinamuvada",
+            "en": "Gaganjinamuvada",
+            "hi": "Gaganjinamuvada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-katdi",
+          "name": {
+            "gu": "Katdi",
+            "en": "Katdi",
+            "hi": "Katdi"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-kosam",
+          "name": {
+            "gu": "Kosam",
+            "en": "Kosam",
+            "hi": "Kosam"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-malvan",
+          "name": {
+            "gu": "Malvan",
+            "en": "Malvan",
+            "hi": "Malvan"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-menpura",
+          "name": {
+            "gu": "Menpura",
+            "en": "Menpura",
+            "hi": "Menpura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-pali",
+          "name": {
+            "gu": "Pali",
+            "en": "Pali",
+            "hi": "Pali"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-parbiya",
+          "name": {
+            "gu": "Parbiya",
+            "en": "Parbiya",
+            "hi": "Parbiya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-rozva",
+          "name": {
+            "gu": "Rozva",
+            "en": "Rozva",
+            "hi": "Rozva"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-rustampura",
+          "name": {
+            "gu": "Rustampura",
+            "en": "Rustampura",
+            "hi": "Rustampura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-sonipur",
+          "name": {
+            "gu": "Sonipur",
+            "en": "Sonipur",
+            "hi": "Sonipur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-timbana-muvada",
+          "name": {
+            "gu": "Timbana Muvada",
+            "en": "Timbana Muvada",
+            "hi": "Timbana Muvada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-mahi-itadi",
+          "name": {
+            "gu": "Mahi Itadi",
+            "en": "Mahi Itadi",
+            "hi": "Mahi Itadi"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-mithana-muvada",
+          "name": {
+            "gu": "Mithana Muvada",
+            "en": "Mithana Muvada",
+            "hi": "Mithana Muvada"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-padal",
+          "name": {
+            "gu": "Padal",
+            "en": "Padal",
+            "hi": "Padal"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-palaiya",
+          "name": {
+            "gu": "Palaiya",
+            "en": "Palaiya",
+            "hi": "Palaiya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-rasulpur-padal",
+          "name": {
+            "gu": "Rasulpur Padal",
+            "en": "Rasulpur Padal",
+            "hi": "Rasulpur Padal"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-dabhali",
+          "name": {
+            "gu": "Dabhali",
+            "en": "Dabhali",
+            "hi": "Dabhali"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-dabhsar",
+          "name": {
+            "gu": "Dabhsar",
+            "en": "Dabhsar",
+            "hi": "Dabhsar"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-jargal",
+          "name": {
+            "gu": "Jargal",
+            "en": "Jargal",
+            "hi": "Jargal"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-sanadra",
+          "name": {
+            "gu": "Sanadra",
+            "en": "Sanadra",
+            "hi": "Sanadra"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-sangol",
+          "name": {
+            "gu": "Sangol",
+            "en": "Sangol",
+            "hi": "Sangol"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-sarnal",
+          "name": {
+            "gu": "Sarnal",
+            "en": "Sarnal",
+            "hi": "Sarnal"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-sonaiya",
+          "name": {
+            "gu": "Sonaiya",
+            "en": "Sonaiya",
+            "hi": "Sonaiya"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-vadad",
+          "name": {
+            "gu": "Vadad",
+            "en": "Vadad",
+            "hi": "Vadad"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-vanoda",
+          "name": {
+            "gu": "Vanoda",
+            "en": "Vanoda",
+            "hi": "Vanoda"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-vaso",
+          "name": {
+            "gu": "Vaso",
+            "en": "Vaso",
+            "hi": "Vaso"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-wanghroli",
+          "name": {
+            "gu": "Wanghroli",
+            "en": "Wanghroli",
+            "hi": "Wanghroli"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-ambav",
+          "name": {
+            "gu": "Ambav",
+            "en": "Ambav",
+            "hi": "Ambav"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-anghadi",
+          "name": {
+            "gu": "Anghadi",
+            "en": "Anghadi",
+            "hi": "Anghadi"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-baladha",
+          "name": {
+            "gu": "Baladha",
+            "en": "Baladha",
+            "hi": "Baladha"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "galteshwar-v-kuni",
+          "name": {
+            "gu": "Kuni",
+            "en": "Kuni",
+            "hi": "Kuni"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "vaso",
+      "name": {
+        "gu": "વસો",
+        "en": "Vaso",
+        "hi": "वसो"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": [
+        {
+          "id": "vaso-v-alindra",
+          "name": {
+            "gu": "Alindra",
+            "en": "Alindra",
+            "hi": "Alindra"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "vaso-v-bamroli",
+          "name": {
+            "gu": "Bamroli",
+            "en": "Bamroli",
+            "hi": "Bamroli"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "vaso-v-dantali",
+          "name": {
+            "gu": "Dantali",
+            "en": "Dantali",
+            "hi": "Dantali"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "vaso-v-gangapur",
+          "name": {
+            "gu": "Gangapur",
+            "en": "Gangapur",
+            "hi": "Gangapur"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "vaso-v-heranj",
+          "name": {
+            "gu": "Heranj",
+            "en": "Heranj",
+            "hi": "Heranj"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "vaso-v-kaloli",
+          "name": {
+            "gu": "Kaloli",
+            "en": "Kaloli",
+            "hi": "Kaloli"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "vaso-v-rampura",
+          "name": {
+            "gu": "Rampura",
+            "en": "Rampura",
+            "hi": "Rampura"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "vaso-v-vaso",
+          "name": {
+            "gu": "Vaso",
+            "en": "Vaso",
+            "hi": "Vaso"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "vaso-v-laval",
+          "name": {
+            "gu": "Laval",
+            "en": "Laval",
+            "hi": "Laval"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "vaso-v-maliyataj",
+          "name": {
+            "gu": "Maliyataj",
+            "en": "Maliyataj",
+            "hi": "Maliyataj"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "vaso-v-mitral",
+          "name": {
+            "gu": "Mitral",
+            "en": "Mitral",
+            "hi": "Mitral"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "vaso-v-navagam-p",
+          "name": {
+            "gu": "Navagam (P)",
+            "en": "Navagam (P)",
+            "hi": "Navagam (P)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "vaso-v-palana",
+          "name": {
+            "gu": "Palana",
+            "en": "Palana",
+            "hi": "Palana"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "vaso-v-pij",
+          "name": {
+            "gu": "Pij",
+            "en": "Pij",
+            "hi": "Pij"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "vaso-v-khandhli",
+          "name": {
+            "gu": "Khandhli",
+            "en": "Khandhli",
+            "hi": "Khandhli"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "vaso-v-siholdi",
+          "name": {
+            "gu": "Siholdi",
+            "en": "Siholdi",
+            "hi": "Siholdi"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "vaso-v-thaledi",
+          "name": {
+            "gu": "Thaledi",
+            "en": "Thaledi",
+            "hi": "Thaledi"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "vaso-v-zarol",
+          "name": {
+            "gu": "Zarol",
+            "en": "Zarol",
+            "hi": "Zarol"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "vaso-v-deva-vanta",
+          "name": {
+            "gu": "Deva Vanta",
+            "en": "Deva Vanta",
+            "hi": "Deva Vanta"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "vaso-v-petli",
+          "name": {
+            "gu": "Petli",
+            "en": "Petli",
+            "hi": "Petli"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "vaso-v-ramol",
+          "name": {
+            "gu": "Ramol",
+            "en": "Ramol",
+            "hi": "Ramol"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "vaso-v-run",
+          "name": {
+            "gu": "Run",
+            "en": "Run",
+            "hi": "Run"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "fagvel",
+      "name": {
+        "gu": "ફાગવેલ",
+        "en": "Fagvel",
+        "hi": "फागवेल"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    }
+  ],
+  "authorities": [
+    {
+      "id": "khe-collector",
+      "level": "district",
+      "department": "collector",
+      "designation": {
+        "gu": "જિલ્લા કલેક્ટર, Kheda",
+        "en": "District Collector, Kheda",
+        "hi": "ज़िला कलेक्टर, Kheda"
+      },
+      "officeName": "Kheda Collector Office",
+      "districtId": "gj-kheda",
+      "phones": [
+        "0268-2553334"
+      ],
+      "emails": [
+        "collector-khe@gujarat.gov.in"
+      ],
+      "address": "1st Floor, Jilla Seva Sadan, Dabhan Road, Nadiad Dist.-Kheda",
+      "portalUrl": "https://kheda.nic.in/about-district/whos-who/",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://kheda.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "khe-mam-nadiad-city",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Nadiad City",
+        "en": "Mamlatdar, Nadiad City",
+        "hi": "मामलतदार, Nadiad City"
+      },
+      "officeName": "Mamlatdar Office, Nadiad City",
+      "districtId": "gj-kheda",
+      "talukaId": "nadiad-city",
+      "phones": [
+        "0268-2531770"
+      ],
+      "emails": [
+        "mam-nadiad-city@gujarat.gov.in"
+      ],
+      "address": "Ground Floor, B Wing, Jilla Seva Sadan, Dabhan Road, Nadiad Dist.-Kheda",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://kheda.nic.in/taluka/"
+    },
+    {
+      "id": "khe-mam-nadiad",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Nadiad",
+        "en": "Mamlatdar, Nadiad",
+        "hi": "मामलतदार, Nadiad"
+      },
+      "officeName": "Mamlatdar Office, Nadiad",
+      "districtId": "gj-kheda",
+      "talukaId": "nadiad",
+      "phones": [
+        "0268-2553020"
+      ],
+      "emails": [
+        "mam-nadiad@gujarat.gov.in"
+      ],
+      "address": "Ground Floor, Jilla Seva Sadan, Dabhan Road, Nadiad Dist.-Kheda",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://kheda.nic.in/taluka/"
+    },
+    {
+      "id": "khe-mam-kheda",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Kheda",
+        "en": "Mamlatdar, Kheda",
+        "hi": "मामलतदार, Kheda"
+      },
+      "officeName": "Mamlatdar Office, Kheda",
+      "districtId": "gj-kheda",
+      "talukaId": "kheda",
+      "phones": [
+        "02694-224331"
+      ],
+      "emails": [
+        "mam-kheda@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar Office, Kheda",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://kheda.nic.in/taluka/"
+    },
+    {
+      "id": "khe-mam-matar",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Matar",
+        "en": "Mamlatdar, Matar",
+        "hi": "मामलतदार, Matar"
+      },
+      "officeName": "Mamlatdar Office, Matar",
+      "districtId": "gj-kheda",
+      "talukaId": "matar",
+      "phones": [
+        "02694-285544"
+      ],
+      "emails": [
+        "mam-matar@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar and Executive Magistrate Office, Matar",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://kheda.nic.in/taluka/"
+    },
+    {
+      "id": "khe-mam-mehmdabad",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Mehmdabad",
+        "en": "Mamlatdar, Mehmdabad",
+        "hi": "मामलतदार, Mehmdabad"
+      },
+      "officeName": "Mamlatdar Office, Mehmdabad",
+      "districtId": "gj-kheda",
+      "talukaId": "mehmdabad",
+      "phones": [
+        "02694-244590"
+      ],
+      "emails": [
+        "mam-mehmadabad@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar Office , Mahudha Road, Mehemdabad, Dist. Kheda",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://kheda.nic.in/taluka/"
+    },
+    {
+      "id": "khe-mam-mahudha",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Mahudha",
+        "en": "Mamlatdar, Mahudha",
+        "hi": "मामलतदार, Mahudha"
+      },
+      "officeName": "Mamlatdar Office, Mahudha",
+      "districtId": "gj-kheda",
+      "talukaId": "mahudha",
+      "phones": [
+        "0268-2572755"
+      ],
+      "emails": [
+        "mam-mahudha@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://kheda.nic.in/taluka/"
+    },
+    {
+      "id": "khe-mam-kathlal",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Kathlal",
+        "en": "Mamlatdar, Kathlal",
+        "hi": "मामलतदार, Kathlal"
+      },
+      "officeName": "Mamlatdar Office, Kathlal",
+      "districtId": "gj-kheda",
+      "talukaId": "kathlal",
+      "phones": [
+        "02691-243712"
+      ],
+      "emails": [
+        "mam-kathalal@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar and Executive Magistrate Office, Kathlal, Taluka seva sadan, Ta. Kathlal, Dist. Kheda",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://kheda.nic.in/taluka/"
+    },
+    {
+      "id": "khe-mam-kapadvanj",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Kapadvanj",
+        "en": "Mamlatdar, Kapadvanj",
+        "hi": "मामलतदार, Kapadvanj"
+      },
+      "officeName": "Mamlatdar Office, Kapadvanj",
+      "districtId": "gj-kheda",
+      "talukaId": "kapadvanj",
+      "phones": [
+        "02691-252626"
+      ],
+      "emails": [
+        "mam-kapadwanj@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar and Executive Magistrate Office, Kapadwanj 1st Floor, Taluka seva sadan,Kapadwanj, Dist. Kheda",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://kheda.nic.in/taluka/"
+    },
+    {
+      "id": "khe-mam-thasra",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Thasra",
+        "en": "Mamlatdar, Thasra",
+        "hi": "मामलतदार, Thasra"
+      },
+      "officeName": "Mamlatdar Office, Thasra",
+      "districtId": "gj-kheda",
+      "talukaId": "thasra",
+      "phones": [
+        "02699-223053"
+      ],
+      "emails": [
+        "mam-thasara@gujarat.gov.in"
+      ],
+      "address": "Dakor Sevalia Road, Ta. Thasra, Dist. Kheda",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://kheda.nic.in/taluka/"
+    },
+    {
+      "id": "khe-mam-galteshwar",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Galteshwar",
+        "en": "Mamlatdar, Galteshwar",
+        "hi": "मामलतदार, Galteshwar"
+      },
+      "officeName": "Mamlatdar Office, Galteshwar",
+      "districtId": "gj-kheda",
+      "talukaId": "galteshwar",
+      "phones": [
+        "02699-233053"
+      ],
+      "emails": [
+        "mam-galt-kheda@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://kheda.nic.in/taluka/"
+    },
+    {
+      "id": "khe-mam-vaso",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Vaso",
+        "en": "Mamlatdar, Vaso",
+        "hi": "मामलतदार, Vaso"
+      },
+      "officeName": "Mamlatdar Office, Vaso",
+      "districtId": "gj-kheda",
+      "talukaId": "vaso",
+      "phones": [
+        "0268-2586500"
+      ],
+      "emails": [
+        "mamlatdarvaso@gmail.com"
+      ],
+      "address": "Mamlatdar and Executive Magistrate Office, Vaso Ta.Vaso, Dist.Kheda",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://kheda.nic.in/taluka/"
+    },
+    {
+      "id": "khe-mam-fagvel",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Fagvel",
+        "en": "Mamlatdar, Fagvel",
+        "hi": "मामलतदार, Fagvel"
+      },
+      "officeName": "Mamlatdar Office, Fagvel",
+      "districtId": "gj-kheda",
+      "talukaId": "fagvel",
+      "phones": [],
+      "emails": [
+        "mam-fagvel@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://kheda.nic.in/taluka/"
+    },
+    {
+      "id": "khe-sdm-kheda",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Kheda",
+        "en": "Prant Officer & SDM, Kheda",
+        "hi": "प्रांत अधिकारी एवं SDM, Kheda"
+      },
+      "officeName": "Prant Office, Kheda",
+      "districtId": "gj-kheda",
+      "talukaId": "kheda",
+      "phones": [
+        "02694-224301"
+      ],
+      "emails": [
+        "sdmkheda@gmail.com"
+      ],
+      "address": "First Floor, Taluka Seva Sadan, Kheda",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://kheda.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "khe-sdm-nadiad",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Nadiad",
+        "en": "Prant Officer & SDM, Nadiad",
+        "hi": "प्रांत अधिकारी एवं SDM, Nadiad"
+      },
+      "officeName": "Prant Office, Nadiad",
+      "districtId": "gj-kheda",
+      "talukaId": "nadiad",
+      "phones": [
+        "0268-2553362"
+      ],
+      "emails": [
+        "sdm-nadiad-khe@gujarat.gov.in"
+      ],
+      "address": "2nd Floor, Jilla Seva Sadan, Dabhan Road, Nadiad Dist.-Kheda",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://kheda.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "khe-gpcb-ro",
+      "level": "district",
+      "department": "gpcb-ro",
+      "designation": {
+        "gu": "GPCB પ્રાદેશિક અધિકારી, નડિયાદ",
+        "en": "GPCB Regional Officer, Nadiad",
+        "hi": "GPCB क्षेत्रीय अधिकारी, नडियाद"
+      },
+      "officeName": "GPCB Regional Office (Nadiad)",
+      "districtId": "gj-kheda",
+      "phones": [
+        "0268-2551427"
+      ],
+      "emails": [
+        "ro-gpcb-nadi@gujarat.gov.in"
+      ],
+      "address": "201-203, B-Block, Sardar Patel Bhavan, Nadiad, Ta-Nadiad, Dist-Kheda",
+      "acceptsAnonymous": true,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://gpcb.gujarat.gov.in/Home/RegionalOfficeContactUs"
+    }
+  ]
 }

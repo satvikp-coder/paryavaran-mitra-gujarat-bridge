@@ -1,5 +1,1270 @@
 {
   "id": "gj-anand",
-  "talukas": [],
-  "authorities": []
+  "talukas": [
+    {
+      "id": "anand-city",
+      "name": {
+        "gu": "આણંદ શહેર",
+        "en": "Anand City",
+        "hi": "आणंद शहेर"
+      },
+      "type": "urban",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "anand",
+      "name": {
+        "gu": "આણંદ",
+        "en": "Anand",
+        "hi": "आणंद"
+      },
+      "type": "rural",
+      "pincodes": [
+        "388001"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "anklav",
+      "name": {
+        "gu": "આંકલાવ",
+        "en": "Anklav",
+        "hi": "आंकलाव"
+      },
+      "type": "rural",
+      "pincodes": [
+        "388510"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "borsad",
+      "name": {
+        "gu": "બોરસદ",
+        "en": "Borsad",
+        "hi": "बोरसद"
+      },
+      "type": "rural",
+      "pincodes": [
+        "388540"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "khambhat",
+      "name": {
+        "gu": "ખંભાત",
+        "en": "Khambhat",
+        "hi": "खंभात"
+      },
+      "type": "rural",
+      "pincodes": [
+        "388620"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "khambhat-v-akhol",
+          "name": {
+            "gu": "આખોલ",
+            "en": "Akhol",
+            "hi": "आखोल"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-bajipura",
+          "name": {
+            "gu": "બાજીપુરા",
+            "en": "Bajipura",
+            "hi": "बाजीपुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-bamanava",
+          "name": {
+            "gu": "બામણવા",
+            "en": "Bamanava",
+            "hi": "बामणवा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-bhimatalav",
+          "name": {
+            "gu": "ભીમતલાવ",
+            "en": "Bhimatalav",
+            "hi": "भीमतलाव"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-bhuvel",
+          "name": {
+            "gu": "ભુવેલ",
+            "en": "Bhuvel",
+            "hi": "भुवेल"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-daheda",
+          "name": {
+            "gu": "દહેડા",
+            "en": "Daheda",
+            "hi": "दहेडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-dhuvaran",
+          "name": {
+            "gu": "ધુવારણ",
+            "en": "Dhuvaran",
+            "hi": "धुवारण"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-finav",
+          "name": {
+            "gu": "ફીણાવ",
+            "en": "Finav",
+            "hi": "फीणाव"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-golana",
+          "name": {
+            "gu": "ગોલાણા",
+            "en": "Golana",
+            "hi": "गोलाणा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-gudel",
+          "name": {
+            "gu": "ગુડેલ",
+            "en": "Gudel",
+            "hi": "गुडेल"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-hariyan",
+          "name": {
+            "gu": "હરીયાણ",
+            "en": "Hariyan",
+            "hi": "हरीयाण"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-haripura",
+          "name": {
+            "gu": "હરીપુરા",
+            "en": "Haripura",
+            "hi": "हरीपुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-jahaj",
+          "name": {
+            "gu": "જહાજ",
+            "en": "Jahaj",
+            "hi": "जहाज"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-jalasan",
+          "name": {
+            "gu": "જલસણ",
+            "en": "Jalasan",
+            "hi": "जलसण"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-jalundh",
+          "name": {
+            "gu": "જલુંધ",
+            "en": "Jalundh",
+            "hi": "जलुंध"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-jinaj",
+          "name": {
+            "gu": "જીણજ",
+            "en": "Jinaj",
+            "hi": "जीणज"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-kalamasar",
+          "name": {
+            "gu": "કલમસર",
+            "en": "Kalamasar",
+            "hi": "कलमसर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-kali-talavadi",
+          "name": {
+            "gu": "કાળી તલાવડી",
+            "en": "Kali Talavadi",
+            "hi": "काळी तलावडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-kanisa",
+          "name": {
+            "gu": "કાણીસા",
+            "en": "Kanisa",
+            "hi": "काणीसा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-kanajhat",
+          "name": {
+            "gu": "કણઝટ",
+            "en": "Kanajhat",
+            "hi": "कणझट"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-kansari",
+          "name": {
+            "gu": "કંસારી",
+            "en": "Kansari",
+            "hi": "कंसारी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-khadodhi",
+          "name": {
+            "gu": "ખડોધી",
+            "en": "Khadodhi",
+            "hi": "खडोधी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-khatanal",
+          "name": {
+            "gu": "ખટનાલ",
+            "en": "Khatanal",
+            "hi": "खटनाल"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-lakshmipura",
+          "name": {
+            "gu": "લક્ષ્મીપુરા",
+            "en": "Lakshmipura",
+            "hi": "लक्ष्मीपुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-lunej",
+          "name": {
+            "gu": "લુણેજ",
+            "en": "Lunej",
+            "hi": "लुणेज"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-malasoni",
+          "name": {
+            "gu": "માલાસોની",
+            "en": "Malasoni",
+            "hi": "मालासोनी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-malu",
+          "name": {
+            "gu": "માલુ",
+            "en": "Malu",
+            "hi": "मालु"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-metapur",
+          "name": {
+            "gu": "મેતપુર",
+            "en": "Metapur",
+            "hi": "मेतपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-mitali",
+          "name": {
+            "gu": "મીતલી",
+            "en": "Mitali",
+            "hi": "मीतली"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-motipura-kodava",
+          "name": {
+            "gu": "મોતીપુરા કોડવા",
+            "en": "Motipura Kodava",
+            "hi": "मोतीपुरा कोडवा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-nagara",
+          "name": {
+            "gu": "નગરા",
+            "en": "Nagara",
+            "hi": "नगरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-nana-kalodara",
+          "name": {
+            "gu": "નાના કલોદરા",
+            "en": "Nana Kalodara",
+            "hi": "नाना कलोदरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-nandeli",
+          "name": {
+            "gu": "નંદેલી",
+            "en": "Nandeli",
+            "hi": "नंदेली"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-navagamavanta-bhatatalavadi",
+          "name": {
+            "gu": "નવાગામવાંટા ભાટતલાવડી",
+            "en": "Navagamavanta Bhatatalavadi",
+            "hi": "नवागामवांटा भाटतलावडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-neja",
+          "name": {
+            "gu": "નેજા",
+            "en": "Neja",
+            "hi": "नेजा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-navagamabara",
+          "name": {
+            "gu": "નવાગામબારા",
+            "en": "Navagamabara",
+            "hi": "नवागामबारा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-pipaloi",
+          "name": {
+            "gu": "પીપળોઇ",
+            "en": "Pipaloi",
+            "hi": "पीपळोइ"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-pandad",
+          "name": {
+            "gu": "પાંદડ",
+            "en": "Pandad",
+            "hi": "पांदड"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-popatavav-chhataradi",
+          "name": {
+            "gu": "પોપટવાવ/છતરડી",
+            "en": "Popatavav/Chhataradi",
+            "hi": "पोपटवाव/छतरडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-ralajarajapur",
+          "name": {
+            "gu": "રાલજરાજપુર",
+            "en": "Ralajarajapur",
+            "hi": "रालजराजपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-rangapur",
+          "name": {
+            "gu": "રંગપુર",
+            "en": "Rangapur",
+            "hi": "रंगपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-rohini",
+          "name": {
+            "gu": "રોહીણી",
+            "en": "Rohini",
+            "hi": "रोहीणी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-shakarapur",
+          "name": {
+            "gu": "શકરપુર",
+            "en": "Shakarapur",
+            "hi": "शकरपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-sayama",
+          "name": {
+            "gu": "સાયમા",
+            "en": "Sayama",
+            "hi": "सायमा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-tadatalav",
+          "name": {
+            "gu": "તડાતલાવ",
+            "en": "Tadatalav",
+            "hi": "तडातलाव"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-tarakapur",
+          "name": {
+            "gu": "તરકપુર",
+            "en": "Tarakapur",
+            "hi": "तरकपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-tinba",
+          "name": {
+            "gu": "ટીંબા",
+            "en": "Tinba",
+            "hi": "टींबा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-undel",
+          "name": {
+            "gu": "ઉન્દેલ",
+            "en": "Undel",
+            "hi": "उन्देल"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-vadagam",
+          "name": {
+            "gu": "વડગામ",
+            "en": "Vadagam",
+            "hi": "वडगाम"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-vadola",
+          "name": {
+            "gu": "વાડોલા",
+            "en": "Vadola",
+            "hi": "वाडोला"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-vainaj",
+          "name": {
+            "gu": "વૈણજ",
+            "en": "Vainaj",
+            "hi": "वैणज"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-vasana",
+          "name": {
+            "gu": "વાસણા",
+            "en": "Vasana",
+            "hi": "वासणा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-vatadara",
+          "name": {
+            "gu": "વટાદરા",
+            "en": "Vatadara",
+            "hi": "वटादरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "khambhat-v-vatra",
+          "name": {
+            "gu": "વત્રા",
+            "en": "Vatra",
+            "hi": "वत्रा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "petlad",
+      "name": {
+        "gu": "પેટલાદ",
+        "en": "Petlad",
+        "hi": "पेटलाद"
+      },
+      "type": "rural",
+      "pincodes": [
+        "388450"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "sojitra",
+      "name": {
+        "gu": "સોજીત્રા",
+        "en": "Sojitra",
+        "hi": "सोजीत्रा"
+      },
+      "type": "rural",
+      "pincodes": [
+        "387240"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "tarapur",
+      "name": {
+        "gu": "તારાપુર",
+        "en": "Tarapur",
+        "hi": "तारापुर"
+      },
+      "type": "rural",
+      "pincodes": [
+        "388180"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "umreth",
+      "name": {
+        "gu": "ઉમરેઠ",
+        "en": "Umreth",
+        "hi": "उमरेठ"
+      },
+      "type": "rural",
+      "pincodes": [
+        "388220"
+      ],
+      "villagesOrWards": []
+    }
+  ],
+  "authorities": [
+    {
+      "id": "ana-collector",
+      "level": "district",
+      "department": "collector",
+      "designation": {
+        "gu": "જિલ્લા કલેક્ટર, Anand",
+        "en": "District Collector, Anand",
+        "hi": "ज़िला कलेक्टर, Anand"
+      },
+      "officeName": "Anand Collector Office",
+      "districtId": "gj-anand",
+      "phones": [
+        "02692-262271"
+      ],
+      "emails": [
+        "collector-and@gujarat.gov.in"
+      ],
+      "address": "Collector Office, New Seva Sadan, Near Ganesh Crossing, Anand - 388001.",
+      "portalUrl": "https://anand.nic.in/about-district/whos-who/",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://anand.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "ana-ddo",
+      "level": "district",
+      "department": "ddo",
+      "designation": {
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Anand",
+        "en": "District Development Officer (DDO), Anand",
+        "hi": "ज़िला विकास अधिकारी (DDO), Anand"
+      },
+      "officeName": "Anand District Panchayat",
+      "districtId": "gj-anand",
+      "phones": [
+        "02692-264110",
+        "9978406228"
+      ],
+      "emails": [
+        "ddo-and@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://ananddp.gujarat.gov.in/gu/About-DDO"
+    },
+    {
+      "id": "ana-mam-anand-city",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Anand City",
+        "en": "Mamlatdar, Anand City",
+        "hi": "मामलतदार, Anand City"
+      },
+      "officeName": "Mamlatdar Office, Anand City",
+      "districtId": "gj-anand",
+      "talukaId": "anand-city",
+      "phones": [
+        "02692-260091"
+      ],
+      "emails": [
+        "mam-anand@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar Office, Anand, District Seva Sadan, Near Ganesh Chokadi, Anand",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://anand.nic.in/taluka/"
+    },
+    {
+      "id": "ana-mam-anand",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Anand",
+        "en": "Mamlatdar, Anand",
+        "hi": "मामलतदार, Anand"
+      },
+      "officeName": "Mamlatdar Office, Anand",
+      "districtId": "gj-anand",
+      "talukaId": "anand",
+      "phones": [
+        "02692-260264"
+      ],
+      "emails": [
+        "mam-anand-gramya@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar Office, District Seva Sadan, Near Ganesh Chokadi, Dist. Anand",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://anand.nic.in/taluka/"
+    },
+    {
+      "id": "ana-mam-anklav",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Anklav",
+        "en": "Mamlatdar, Anklav",
+        "hi": "मामलतदार, Anklav"
+      },
+      "officeName": "Mamlatdar Office, Anklav",
+      "districtId": "gj-anand",
+      "talukaId": "anklav",
+      "phones": [
+        "02696-282322"
+      ],
+      "emails": [
+        "mam-anklav@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar Office, Ta. Akalav, Dist. Anand",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://anand.nic.in/taluka/"
+    },
+    {
+      "id": "ana-mam-borsad",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Borsad",
+        "en": "Mamlatdar, Borsad",
+        "hi": "मामलतदार, Borsad"
+      },
+      "officeName": "Mamlatdar Office, Borsad",
+      "districtId": "gj-anand",
+      "talukaId": "borsad",
+      "phones": [
+        "02696-220048"
+      ],
+      "emails": [
+        "mam-borsad@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar Office, Ta. Borsad, Dist. Anand",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://anand.nic.in/taluka/"
+    },
+    {
+      "id": "ana-mam-khambhat",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Khambhat",
+        "en": "Mamlatdar, Khambhat",
+        "hi": "मामलतदार, Khambhat"
+      },
+      "officeName": "Mamlatdar Office, Khambhat",
+      "districtId": "gj-anand",
+      "talukaId": "khambhat",
+      "phones": [
+        "02698-221343"
+      ],
+      "emails": [
+        "mam-khambhat@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar Office, Ta. Khambhat, Dist. Anand",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://anand.nic.in/taluka/"
+    },
+    {
+      "id": "ana-mam-petlad",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Petlad",
+        "en": "Mamlatdar, Petlad",
+        "hi": "मामलतदार, Petlad"
+      },
+      "officeName": "Mamlatdar Office, Petlad",
+      "districtId": "gj-anand",
+      "talukaId": "petlad",
+      "phones": [
+        "02697-224373"
+      ],
+      "emails": [
+        "mam-petlad@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar Office, Ta. Petlad, Dist. Anand",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://anand.nic.in/taluka/"
+    },
+    {
+      "id": "ana-mam-sojitra",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Sojitra",
+        "en": "Mamlatdar, Sojitra",
+        "hi": "मामलतदार, Sojitra"
+      },
+      "officeName": "Mamlatdar Office, Sojitra",
+      "districtId": "gj-anand",
+      "talukaId": "sojitra",
+      "phones": [
+        "02697-233300"
+      ],
+      "emails": [
+        "mam-sojitra@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar Office, Ta. Sojitra, Dist. Anand",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://anand.nic.in/taluka/"
+    },
+    {
+      "id": "ana-mam-tarapur",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Tarapur",
+        "en": "Mamlatdar, Tarapur",
+        "hi": "मामलतदार, Tarapur"
+      },
+      "officeName": "Mamlatdar Office, Tarapur",
+      "districtId": "gj-anand",
+      "talukaId": "tarapur",
+      "phones": [
+        "02698-255015"
+      ],
+      "emails": [
+        "mam-tarapur@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar Office, Ta. Tarapur, Dist. Anand",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://anand.nic.in/taluka/"
+    },
+    {
+      "id": "ana-mam-umreth",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Umreth",
+        "en": "Mamlatdar, Umreth",
+        "hi": "मामलतदार, Umreth"
+      },
+      "officeName": "Mamlatdar Office, Umreth",
+      "districtId": "gj-anand",
+      "talukaId": "umreth",
+      "phones": [
+        "02692-277900"
+      ],
+      "emails": [
+        "mam-umreth@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar Office, Ta. Umreth, Dist. Anand",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://anand.nic.in/taluka/"
+    },
+    {
+      "id": "ana-sdm-anand",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Anand",
+        "en": "Prant Officer & SDM, Anand",
+        "hi": "प्रांत अधिकारी एवं SDM, Anand"
+      },
+      "officeName": "Prant Office, Anand",
+      "districtId": "gj-anand",
+      "talukaId": "anand",
+      "phones": [
+        "02692-264045"
+      ],
+      "emails": [
+        "po-and@gujarat.gov.in"
+      ],
+      "address": "Collector Office, New Seva Sadan, Near Ganesh Crossing, Anand - 388001.",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://anand.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "ana-sdm-borsad",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Borsad",
+        "en": "Prant Officer & SDM, Borsad",
+        "hi": "प्रांत अधिकारी एवं SDM, Borsad"
+      },
+      "officeName": "Prant Office, Borsad",
+      "districtId": "gj-anand",
+      "talukaId": "borsad",
+      "phones": [
+        "02696-224430"
+      ],
+      "emails": [
+        "sdm-rev-brs@gujarat.gov.in"
+      ],
+      "address": "Prant Office, Ta. Borsad, Dist. Anand",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://anand.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "ana-sdm-petlad",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Petlad",
+        "en": "Prant Officer & SDM, Petlad",
+        "hi": "प्रांत अधिकारी एवं SDM, Petlad"
+      },
+      "officeName": "Prant Office, Petlad",
+      "districtId": "gj-anand",
+      "talukaId": "petlad",
+      "phones": [
+        "02697-224953"
+      ],
+      "emails": [
+        "sdm-pet-and@gujarat.gov.in"
+      ],
+      "address": "Prant Office, Ta. Petlad, Dist. Anand",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://anand.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "ana-sdm-khambhat",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Khambhat",
+        "en": "Prant Officer & SDM, Khambhat",
+        "hi": "प्रांत अधिकारी एवं SDM, Khambhat"
+      },
+      "officeName": "Prant Office, Khambhat",
+      "districtId": "gj-anand",
+      "talukaId": "khambhat",
+      "phones": [
+        "02698-221021"
+      ],
+      "emails": [
+        "sdm-rev-khambhat@gujarat.gov.in"
+      ],
+      "address": "Prant Office, Ta. Khambhat, Dist. Anand",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://anand.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "ana-tdo-anand",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Anand",
+        "en": "Taluka Development Officer (TDO), Anand",
+        "hi": "तालुका विकास अधिकारी (TDO), Anand"
+      },
+      "officeName": "Taluka Panchayat, Anand",
+      "districtId": "gj-anand",
+      "talukaId": "anand",
+      "phones": [
+        "02692241950"
+      ],
+      "emails": [
+        "tdo.anand@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://ananddp.gujarat.gov.in/gu/taluka/Anand/About-TDO"
+    },
+    {
+      "id": "ana-tdo-anklav",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Anklav",
+        "en": "Taluka Development Officer (TDO), Anklav",
+        "hi": "तालुका विकास अधिकारी (TDO), Anklav"
+      },
+      "officeName": "Taluka Panchayat, Anklav",
+      "districtId": "gj-anand",
+      "talukaId": "anklav",
+      "phones": [
+        "02696 282879",
+        "9619111059"
+      ],
+      "emails": [
+        "tdo-anklav@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://ananddp.gujarat.gov.in/gu/taluka/Aanklav/About-TDO"
+    },
+    {
+      "id": "ana-tdo-borsad",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Borsad",
+        "en": "Taluka Development Officer (TDO), Borsad",
+        "hi": "तालुका विकास अधिकारी (TDO), Borsad"
+      },
+      "officeName": "Taluka Panchayat, Borsad",
+      "districtId": "gj-anand",
+      "talukaId": "borsad",
+      "phones": [],
+      "emails": [
+        "tdo.borsad@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://ananddp.gujarat.gov.in/gu/taluka/Borshad/About-TDO"
+    },
+    {
+      "id": "ana-tdo-khambhat",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Khambhat",
+        "en": "Taluka Development Officer (TDO), Khambhat",
+        "hi": "तालुका विकास अधिकारी (TDO), Khambhat"
+      },
+      "officeName": "Taluka Panchayat, Khambhat",
+      "districtId": "gj-anand",
+      "talukaId": "khambhat",
+      "phones": [
+        "02698-221345",
+        "7567012328"
+      ],
+      "emails": [
+        "tDO-KHAMBHAT@GUJARAT.GOV.IN"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://ananddp.gujarat.gov.in/gu/taluka/Khambhat/About-TDO"
+    },
+    {
+      "id": "ana-tdo-petlad",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Petlad",
+        "en": "Taluka Development Officer (TDO), Petlad",
+        "hi": "तालुका विकास अधिकारी (TDO), Petlad"
+      },
+      "officeName": "Taluka Panchayat, Petlad",
+      "districtId": "gj-anand",
+      "talukaId": "petlad",
+      "phones": [
+        "7046103711"
+      ],
+      "emails": [
+        "tdo-petalad@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://ananddp.gujarat.gov.in/gu/taluka/Petlad/About-TDO"
+    },
+    {
+      "id": "ana-tdo-tarapur",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Tarapur",
+        "en": "Taluka Development Officer (TDO), Tarapur",
+        "hi": "तालुका विकास अधिकारी (TDO), Tarapur"
+      },
+      "officeName": "Taluka Panchayat, Tarapur",
+      "districtId": "gj-anand",
+      "talukaId": "tarapur",
+      "phones": [
+        "02698 255343",
+        "7567012110"
+      ],
+      "emails": [
+        "tdo-tarapur@gujarat.gov.in",
+        "tdo.tarapur@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://ananddp.gujarat.gov.in/gu/taluka/Tarapur/About-TDO"
+    },
+    {
+      "id": "ana-tdo-umreth",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Umreth",
+        "en": "Taluka Development Officer (TDO), Umreth",
+        "hi": "तालुका विकास अधिकारी (TDO), Umreth"
+      },
+      "officeName": "Taluka Panchayat, Umreth",
+      "districtId": "gj-anand",
+      "talukaId": "umreth",
+      "phones": [
+        "7575015552"
+      ],
+      "emails": [
+        "tdo.umreth@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://ananddp.gujarat.gov.in/gu/taluka/Umreth/About-TDO"
+    },
+    {
+      "id": "ana-gpcb-ro",
+      "level": "district",
+      "department": "gpcb-ro",
+      "designation": {
+        "gu": "GPCB પ્રાદેશિક અધિકારી, આણંદ",
+        "en": "GPCB Regional Officer, Anand",
+        "hi": "GPCB क्षेत्रीय अधिकारी, आणंद"
+      },
+      "officeName": "GPCB Regional Office (Anand)",
+      "districtId": "gj-anand",
+      "phones": [
+        "02692-266194"
+      ],
+      "emails": [
+        "ro-gpcb-anan@gujarat.gov.in"
+      ],
+      "address": "2nd Floor Bardanwala Complex, Dr. Cook Road Anand 388001",
+      "acceptsAnonymous": true,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://gpcb.gujarat.gov.in/Home/RegionalOfficeContactUs"
+    }
+  ]
 }

@@ -293,5 +293,520 @@
     "districtId": "gj-panchmahal",
     "talukaId": "ghoghamba",
     "verificationStatus": "needs_review"
+  },
+  "388001": {
+    "districtId": "gj-anand",
+    "talukaId": "anand",
+    "verificationStatus": "verified"
+  },
+  "388540": {
+    "districtId": "gj-anand",
+    "talukaId": "borsad",
+    "verificationStatus": "verified"
+  },
+  "388450": {
+    "districtId": "gj-anand",
+    "talukaId": "petlad",
+    "verificationStatus": "verified"
+  },
+  "388220": {
+    "districtId": "gj-anand",
+    "talukaId": "umreth",
+    "verificationStatus": "verified"
+  },
+  "388180": {
+    "districtId": "gj-anand",
+    "talukaId": "tarapur",
+    "verificationStatus": "verified"
+  },
+  "388510": {
+    "districtId": "gj-anand",
+    "talukaId": "anklav",
+    "verificationStatus": "verified"
+  },
+  "387240": {
+    "districtId": "gj-anand",
+    "talukaId": "sojitra",
+    "verificationStatus": "verified"
+  },
+  "388620": {
+    "districtId": "gj-anand",
+    "talukaId": "khambhat",
+    "verificationStatus": "verified"
+  },
+  "387365": {
+    "districtId": "gj-kheda",
+    "talukaId": "kapadvanj",
+    "verificationStatus": "verified"
+  },
+  "387540": {
+    "districtId": "gj-kheda",
+    "talukaId": "kapadvanj",
+    "verificationStatus": "verified"
+  },
+  "387610": {
+    "districtId": "gj-kheda",
+    "talukaId": "kapadvanj",
+    "verificationStatus": "verified"
+  },
+  "387620": {
+    "districtId": "gj-kheda",
+    "talukaId": "kapadvanj",
+    "verificationStatus": "verified"
+  },
+  "387630": {
+    "districtId": "gj-kheda",
+    "talukaId": "kapadvanj",
+    "verificationStatus": "verified"
+  },
+  "387640": {
+    "districtId": "gj-kheda",
+    "talukaId": "kapadvanj",
+    "verificationStatus": "verified"
+  },
+  "387650": {
+    "districtId": "gj-kheda",
+    "talukaId": "kapadvanj",
+    "verificationStatus": "verified"
+  },
+  "387120": {
+    "districtId": "gj-kheda",
+    "talukaId": "kathlal",
+    "verificationStatus": "verified"
+  },
+  "387330": {
+    "districtId": "gj-kheda",
+    "talukaId": "kathlal",
+    "verificationStatus": "verified"
+  },
+  "387335": {
+    "districtId": "gj-kheda",
+    "talukaId": "kathlal",
+    "verificationStatus": "verified"
+  },
+  "387430": {
+    "districtId": "gj-kheda",
+    "talukaId": "kathlal",
+    "verificationStatus": "verified"
+  },
+  "387530": {
+    "districtId": "gj-kheda",
+    "talukaId": "kathlal",
+    "verificationStatus": "verified"
+  },
+  "387635": {
+    "districtId": "gj-kheda",
+    "talukaId": "kathlal",
+    "verificationStatus": "verified"
+  },
+  "388550": {
+    "districtId": "gj-kheda",
+    "talukaId": "kathlal",
+    "verificationStatus": "verified"
+  },
+  "387130": {
+    "districtId": "gj-kheda",
+    "talukaId": "kheda",
+    "verificationStatus": "verified"
+  },
+  "387411": {
+    "districtId": "gj-kheda",
+    "talukaId": "kheda",
+    "verificationStatus": "verified"
+  },
+  "387550": {
+    "districtId": "gj-kheda",
+    "talukaId": "kheda",
+    "verificationStatus": "verified"
+  },
+  "387560": {
+    "districtId": "gj-kheda",
+    "talukaId": "kheda",
+    "verificationStatus": "verified"
+  },
+  "387570": {
+    "districtId": "gj-kheda",
+    "talukaId": "kheda",
+    "verificationStatus": "verified"
+  },
+  "387710": {
+    "districtId": "gj-kheda",
+    "talukaId": "kheda",
+    "verificationStatus": "verified"
+  },
+  "388430": {
+    "districtId": "gj-kheda",
+    "talukaId": "kheda",
+    "verificationStatus": "verified"
+  },
+  "387305": {
+    "districtId": "gj-kheda",
+    "talukaId": "mahudha",
+    "verificationStatus": "verified"
+  },
+  "387340": {
+    "districtId": "gj-kheda",
+    "talukaId": "mahudha",
+    "verificationStatus": "verified"
+  },
+  "387375": {
+    "districtId": "gj-kheda",
+    "talukaId": "mahudha",
+    "verificationStatus": "verified"
+  },
+  "387510": {
+    "districtId": "gj-kheda",
+    "talukaId": "mahudha",
+    "verificationStatus": "verified"
+  },
+  "387210": {
+    "districtId": "gj-kheda",
+    "talukaId": "matar",
+    "verificationStatus": "verified"
+  },
+  "387350": {
+    "districtId": "gj-kheda",
+    "talukaId": "matar",
+    "verificationStatus": "verified"
+  },
+  "387380": {
+    "districtId": "gj-kheda",
+    "talukaId": "matar",
+    "verificationStatus": "verified"
+  },
+  "387520": {
+    "districtId": "gj-kheda",
+    "talukaId": "matar",
+    "verificationStatus": "verified"
+  },
+  "387110": {
+    "districtId": "gj-kheda",
+    "talukaId": "mehmdabad",
+    "verificationStatus": "verified"
+  },
+  "387001": {
+    "districtId": "gj-kheda",
+    "talukaId": "nadiad",
+    "verificationStatus": "verified"
+  },
+  "387002": {
+    "districtId": "gj-kheda",
+    "talukaId": "nadiad",
+    "verificationStatus": "verified"
+  },
+  "387115": {
+    "districtId": "gj-kheda",
+    "talukaId": "nadiad",
+    "verificationStatus": "verified"
+  },
+  "387230": {
+    "districtId": "gj-kheda",
+    "talukaId": "nadiad",
+    "verificationStatus": "verified"
+  },
+  "387315": {
+    "districtId": "gj-kheda",
+    "talukaId": "nadiad",
+    "verificationStatus": "verified"
+  },
+  "387320": {
+    "districtId": "gj-kheda",
+    "talukaId": "nadiad",
+    "verificationStatus": "verified"
+  },
+  "387325": {
+    "districtId": "gj-kheda",
+    "talukaId": "nadiad",
+    "verificationStatus": "verified"
+  },
+  "387345": {
+    "districtId": "gj-kheda",
+    "talukaId": "nadiad",
+    "verificationStatus": "verified"
+  },
+  "387355": {
+    "districtId": "gj-kheda",
+    "talukaId": "nadiad",
+    "verificationStatus": "verified"
+  },
+  "387360": {
+    "districtId": "gj-kheda",
+    "talukaId": "nadiad",
+    "verificationStatus": "verified"
+  },
+  "387370": {
+    "districtId": "gj-kheda",
+    "talukaId": "nadiad",
+    "verificationStatus": "verified"
+  },
+  "388440": {
+    "districtId": "gj-kheda",
+    "talukaId": "nadiad",
+    "verificationStatus": "verified"
+  },
+  "388215": {
+    "districtId": "gj-kheda",
+    "talukaId": "thasra",
+    "verificationStatus": "verified"
+  },
+  "388225": {
+    "districtId": "gj-kheda",
+    "talukaId": "thasra",
+    "verificationStatus": "verified"
+  },
+  "388230": {
+    "districtId": "gj-kheda",
+    "talukaId": "thasra",
+    "verificationStatus": "verified"
+  },
+  "388235": {
+    "districtId": "gj-kheda",
+    "talukaId": "thasra",
+    "verificationStatus": "verified"
+  },
+  "388239": {
+    "districtId": "gj-kheda",
+    "talukaId": "thasra",
+    "verificationStatus": "verified"
+  },
+  "388245": {
+    "districtId": "gj-kheda",
+    "talukaId": "thasra",
+    "verificationStatus": "verified"
+  },
+  "388250": {
+    "districtId": "gj-kheda",
+    "talukaId": "thasra",
+    "verificationStatus": "verified"
+  },
+  "388255": {
+    "districtId": "gj-kheda",
+    "talukaId": "thasra",
+    "verificationStatus": "verified"
+  },
+  "389230": {
+    "districtId": "gj-mahisagar",
+    "talukaId": "lunawada",
+    "verificationStatus": "verified"
+  },
+  "388260": {
+    "districtId": "gj-mahisagar",
+    "talukaId": "virpur",
+    "verificationStatus": "verified"
+  },
+  "389260": {
+    "districtId": "gj-mahisagar",
+    "talukaId": "santrampur",
+    "verificationStatus": "verified"
+  },
+  "389240": {
+    "districtId": "gj-mahisagar",
+    "talukaId": "kadana",
+    "verificationStatus": "verified"
+  },
+  "391165": {
+    "districtId": "gj-chhota-udepur",
+    "talukaId": "chhota-udepur",
+    "verificationStatus": "verified"
+  },
+  "391135": {
+    "districtId": "gj-chhota-udepur",
+    "talukaId": "bodeli",
+    "verificationStatus": "verified"
+  },
+  "391145": {
+    "districtId": "gj-chhota-udepur",
+    "talukaId": "sankheda",
+    "verificationStatus": "verified"
+  },
+  "391150": {
+    "districtId": "gj-chhota-udepur",
+    "talukaId": "nasvadi",
+    "verificationStatus": "verified"
+  },
+  "391120": {
+    "districtId": "gj-narmada",
+    "talukaId": "tilakwada",
+    "verificationStatus": "verified"
+  },
+  "393040": {
+    "districtId": "gj-narmada",
+    "talukaId": "dediapada",
+    "verificationStatus": "verified"
+  },
+  "393050": {
+    "districtId": "gj-narmada",
+    "talukaId": "sagbara",
+    "verificationStatus": "verified"
+  },
+  "384001": {
+    "districtId": "gj-mehsana",
+    "talukaId": "mehsana",
+    "verificationStatus": "verified"
+  },
+  "382715": {
+    "districtId": "gj-mehsana",
+    "talukaId": "kadi",
+    "verificationStatus": "verified"
+  },
+  "384210": {
+    "districtId": "gj-mehsana",
+    "talukaId": "becharaji",
+    "verificationStatus": "verified"
+  },
+  "384421": {
+    "districtId": "gj-mehsana",
+    "talukaId": "jotana",
+    "verificationStatus": "verified"
+  },
+  "384170": {
+    "districtId": "gj-mehsana",
+    "talukaId": "unjha",
+    "verificationStatus": "verified"
+  },
+  "384315": {
+    "districtId": "gj-mehsana",
+    "talukaId": "visnagar",
+    "verificationStatus": "verified"
+  },
+  "384355": {
+    "districtId": "gj-mehsana",
+    "talukaId": "vadnagar",
+    "verificationStatus": "verified"
+  },
+  "384325": {
+    "districtId": "gj-mehsana",
+    "talukaId": "kheralu",
+    "verificationStatus": "verified"
+  },
+  "384330": {
+    "districtId": "gj-mehsana",
+    "talukaId": "satlasana",
+    "verificationStatus": "verified"
+  },
+  "382870": {
+    "districtId": "gj-mehsana",
+    "talukaId": "vijapur",
+    "verificationStatus": "verified"
+  },
+  "384265": {
+    "districtId": "gj-patan",
+    "talukaId": "patan",
+    "verificationStatus": "verified"
+  },
+  "384151": {
+    "districtId": "gj-patan",
+    "talukaId": "sidhpur",
+    "verificationStatus": "verified"
+  },
+  "385340": {
+    "districtId": "gj-patan",
+    "talukaId": "radhanpur",
+    "verificationStatus": "verified"
+  },
+  "384220": {
+    "districtId": "gj-patan",
+    "talukaId": "chanasma",
+    "verificationStatus": "verified"
+  },
+  "384240": {
+    "districtId": "gj-patan",
+    "talukaId": "harij",
+    "verificationStatus": "verified"
+  },
+  "385505": {
+    "districtId": "gj-banaskantha",
+    "talukaId": "dantiwada",
+    "verificationStatus": "verified"
+  },
+  "385310": {
+    "districtId": "gj-banaskantha",
+    "talukaId": "dhanera",
+    "verificationStatus": "verified"
+  },
+  "385110": {
+    "districtId": "gj-banaskantha",
+    "talukaId": "hadad",
+    "verificationStatus": "verified"
+  },
+  "385001": {
+    "districtId": "gj-banaskantha",
+    "talukaId": "palanpur",
+    "verificationStatus": "verified"
+  },
+  "385410": {
+    "districtId": "gj-banaskantha",
+    "talukaId": "vadgam",
+    "verificationStatus": "verified"
+  },
+  "383315": {
+    "districtId": "gj-aravalli",
+    "talukaId": "modasa",
+    "verificationStatus": "verified"
+  },
+  "383345": {
+    "districtId": "gj-aravalli",
+    "talukaId": "malpur",
+    "verificationStatus": "verified"
+  },
+  "383350": {
+    "districtId": "gj-aravalli",
+    "talukaId": "meghraj",
+    "verificationStatus": "verified"
+  },
+  "383310": {
+    "districtId": "gj-aravalli",
+    "talukaId": "dhansura",
+    "verificationStatus": "verified"
+  },
+  "383325": {
+    "districtId": "gj-aravalli",
+    "talukaId": "bayad",
+    "verificationStatus": "verified"
+  },
+  "383245": {
+    "districtId": "gj-aravalli",
+    "talukaId": "bhiloda",
+    "verificationStatus": "verified"
+  },
+  "370110": {
+    "districtId": "gj-kutch",
+    "talukaId": "anjar",
+    "verificationStatus": "verified"
+  },
+  "370140": {
+    "districtId": "gj-kutch",
+    "talukaId": "bhachau",
+    "verificationStatus": "verified"
+  },
+  "370001": {
+    "districtId": "gj-kutch",
+    "talukaId": "bhuj",
+    "verificationStatus": "verified"
+  },
+  "370201": {
+    "districtId": "gj-kutch",
+    "talukaId": "gandhidham",
+    "verificationStatus": "verified"
+  },
+  "370465": {
+    "districtId": "gj-kutch",
+    "talukaId": "mandvi",
+    "verificationStatus": "verified"
+  },
+  "370421": {
+    "districtId": "gj-kutch",
+    "talukaId": "mundra",
+    "verificationStatus": "verified"
+  },
+  "370615": {
+    "districtId": "gj-kutch",
+    "talukaId": "nakhatrana",
+    "verificationStatus": "verified"
+  },
+  "370165": {
+    "districtId": "gj-kutch",
+    "talukaId": "rapar",
+    "verificationStatus": "verified"
   }
 }

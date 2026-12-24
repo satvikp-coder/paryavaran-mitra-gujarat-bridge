@@ -1,5 +1,592 @@
 {
   "id": "gj-sabarkantha",
-  "talukas": [],
-  "authorities": []
+  "talukas": [
+    {
+      "id": "himatnagar",
+      "name": {
+        "gu": "હિંમતનગર",
+        "en": "Himatnagar",
+        "hi": "हिंमतनगर"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "idar",
+      "name": {
+        "gu": "ઈડર",
+        "en": "Idar",
+        "hi": "ईडर"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "vadali",
+      "name": {
+        "gu": "વડાલી",
+        "en": "Vadali",
+        "hi": "वडाली"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "prantij",
+      "name": {
+        "gu": "પ્રાંતિજ",
+        "en": "Prantij",
+        "hi": "प्रांतिज"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "talod",
+      "name": {
+        "gu": "તલોદ",
+        "en": "Talod",
+        "hi": "तलोद"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "khedbrahma",
+      "name": {
+        "gu": "ખેડબ્રહ્મા",
+        "en": "Khedbrahma",
+        "hi": "खेडब्रह्मा"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "vijaynagar",
+      "name": {
+        "gu": "વિજયનગર",
+        "en": "Vijaynagar",
+        "hi": "विजयनगर"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "poshina",
+      "name": {
+        "gu": "પોશીના",
+        "en": "Poshina",
+        "hi": "पोशीना"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    }
+  ],
+  "authorities": [
+    {
+      "id": "sab-collector",
+      "level": "district",
+      "department": "collector",
+      "designation": {
+        "gu": "જિલ્લા કલેક્ટર, Sabarkantha",
+        "en": "District Collector, Sabarkantha",
+        "hi": "ज़िला कलेक्टर, Sabarkantha"
+      },
+      "officeName": "Sabarkantha Collector Office",
+      "districtId": "gj-sabarkantha",
+      "phones": [
+        "02772241001"
+      ],
+      "emails": [
+        "collector-sab@gujarat.gov.in"
+      ],
+      "address": "Collector Office, Sabarkantha",
+      "portalUrl": "https://sabarkantha.nic.in/about-district/whos-who/",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://sabarkantha.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "sab-ddo",
+      "level": "district",
+      "department": "ddo",
+      "designation": {
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Sabarkantha",
+        "en": "District Development Officer (DDO), Sabarkantha",
+        "hi": "ज़िला विकास अधिकारी (DDO), Sabarkantha"
+      },
+      "officeName": "Sabarkantha District Panchayat",
+      "districtId": "gj-sabarkantha",
+      "phones": [
+        "02772-242350",
+        "9978406246"
+      ],
+      "emails": [
+        "ddo-sab@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://sabarkanthadp.gujarat.gov.in/gu/About-DDO"
+    },
+    {
+      "id": "sab-mam-himatnagar",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Himatnagar",
+        "en": "Mamlatdar, Himatnagar",
+        "hi": "मामलतदार, Himatnagar"
+      },
+      "officeName": "Mamlatdar Office, Himatnagar",
+      "districtId": "gj-sabarkantha",
+      "talukaId": "himatnagar",
+      "phones": [
+        "02772246481"
+      ],
+      "emails": [
+        "mam-sab@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar Office, Himatnagar.",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://sabarkantha.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "sab-mam-idar",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Idar",
+        "en": "Mamlatdar, Idar",
+        "hi": "मामलतदार, Idar"
+      },
+      "officeName": "Mamlatdar Office, Idar",
+      "districtId": "gj-sabarkantha",
+      "talukaId": "idar",
+      "phones": [],
+      "emails": [
+        "mam-idar@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar Office, Idar",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://sabarkantha.nic.in/about-district/whos-who/",
+      "verificationNote": "A phone number is left out: the source lists it for more than one taluka."
+    },
+    {
+      "id": "sab-mam-vadali",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Vadali",
+        "en": "Mamlatdar, Vadali",
+        "hi": "मामलतदार, Vadali"
+      },
+      "officeName": "Mamlatdar Office, Vadali",
+      "districtId": "gj-sabarkantha",
+      "talukaId": "vadali",
+      "phones": [],
+      "emails": [
+        "mam-vadali@gujarat.gov.in"
+      ],
+      "address": "Mamldar Office, Vadali",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://sabarkantha.nic.in/about-district/whos-who/",
+      "verificationNote": "A phone number is left out: the source lists it for more than one taluka."
+    },
+    {
+      "id": "sab-mam-prantij",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Prantij",
+        "en": "Mamlatdar, Prantij",
+        "hi": "मामलतदार, Prantij"
+      },
+      "officeName": "Mamlatdar Office, Prantij",
+      "districtId": "gj-sabarkantha",
+      "talukaId": "prantij",
+      "phones": [],
+      "emails": [
+        "mam-prantij@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar Office, Prantij",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://sabarkantha.nic.in/about-district/whos-who/",
+      "verificationNote": "A phone number is left out: its area code belongs to another taluka."
+    },
+    {
+      "id": "sab-mam-talod",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Talod",
+        "en": "Mamlatdar, Talod",
+        "hi": "मामलतदार, Talod"
+      },
+      "officeName": "Mamlatdar Office, Talod",
+      "districtId": "gj-sabarkantha",
+      "talukaId": "talod",
+      "phones": [],
+      "emails": [
+        "mam-talod@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar Office, Talod",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://sabarkantha.nic.in/about-district/whos-who/",
+      "verificationNote": "A phone number is left out: its area code belongs to another taluka."
+    },
+    {
+      "id": "sab-mam-khedbrahma",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Khedbrahma",
+        "en": "Mamlatdar, Khedbrahma",
+        "hi": "मामलतदार, Khedbrahma"
+      },
+      "officeName": "Mamlatdar Office, Khedbrahma",
+      "districtId": "gj-sabarkantha",
+      "talukaId": "khedbrahma",
+      "phones": [
+        "02775220001"
+      ],
+      "emails": [
+        "mam-khedbrahma@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar Office, Khedbrahma",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://sabarkantha.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "sab-mam-poshina",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Poshina",
+        "en": "Mamlatdar, Poshina",
+        "hi": "मामलतदार, Poshina"
+      },
+      "officeName": "Mamlatdar Office, Poshina",
+      "districtId": "gj-sabarkantha",
+      "talukaId": "poshina",
+      "phones": [
+        "02775283533"
+      ],
+      "emails": [
+        "dymam-posina-sab@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar Office, Poshina",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://sabarkantha.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "sab-sdm-himatnagar",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Himatnagar",
+        "en": "Prant Officer & SDM, Himatnagar",
+        "hi": "प्रांत अधिकारी एवं SDM, Himatnagar"
+      },
+      "officeName": "Prant Office, Himatnagar",
+      "districtId": "gj-sabarkantha",
+      "talukaId": "himatnagar",
+      "phones": [
+        "02772240946"
+      ],
+      "emails": [
+        "po-sab@gujarat.gov.in"
+      ],
+      "address": "SDM Office, Himatnagar",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://sabarkantha.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "sab-sdm-idar",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Idar",
+        "en": "Prant Officer & SDM, Idar",
+        "hi": "प्रांत अधिकारी एवं SDM, Idar"
+      },
+      "officeName": "Prant Office, Idar",
+      "districtId": "gj-sabarkantha",
+      "talukaId": "idar",
+      "phones": [
+        "02778251550"
+      ],
+      "emails": [
+        "sdm-idar-sab@gujarat.gov.in"
+      ],
+      "address": "SDM Office, Idar",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://sabarkantha.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "sab-sdm-khedbrahma",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Khedbrahma",
+        "en": "Prant Officer & SDM, Khedbrahma",
+        "hi": "प्रांत अधिकारी एवं SDM, Khedbrahma"
+      },
+      "officeName": "Prant Office, Khedbrahma",
+      "districtId": "gj-sabarkantha",
+      "talukaId": "khedbrahma",
+      "phones": [
+        "02775220122"
+      ],
+      "emails": [
+        "sdm-khed-sab@gujarat.gov.in"
+      ],
+      "address": "SDM Office, Khedbrahma",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://sabarkantha.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "sab-sdm-prantij",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Prantij",
+        "en": "Prant Officer & SDM, Prantij",
+        "hi": "प्रांत अधिकारी एवं SDM, Prantij"
+      },
+      "officeName": "Prant Office, Prantij",
+      "districtId": "gj-sabarkantha",
+      "talukaId": "prantij",
+      "phones": [
+        "02770232204"
+      ],
+      "emails": [
+        "prant-rev-prantij@gujarat.gov.in"
+      ],
+      "address": "SDM Office, Prantij",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://sabarkantha.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "sab-tdo-himatnagar",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Himatnagar",
+        "en": "Taluka Development Officer (TDO), Himatnagar",
+        "hi": "तालुका विकास अधिकारी (TDO), Himatnagar"
+      },
+      "officeName": "Taluka Panchayat, Himatnagar",
+      "districtId": "gj-sabarkantha",
+      "talukaId": "himatnagar",
+      "phones": [
+        "9104582975"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://sabarkanthadp.gujarat.gov.in/gu/taluka/Himatnagar/About-TDO"
+    },
+    {
+      "id": "sab-tdo-idar",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Idar",
+        "en": "Taluka Development Officer (TDO), Idar",
+        "hi": "तालुका विकास अधिकारी (TDO), Idar"
+      },
+      "officeName": "Taluka Panchayat, Idar",
+      "districtId": "gj-sabarkantha",
+      "talukaId": "idar",
+      "phones": [
+        "9313847628"
+      ],
+      "emails": [
+        "tdo-idar@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://sabarkanthadp.gujarat.gov.in/gu/taluka/Idar/About-TDO"
+    },
+    {
+      "id": "sab-tdo-vadali",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Vadali",
+        "en": "Taluka Development Officer (TDO), Vadali",
+        "hi": "तालुका विकास अधिकारी (TDO), Vadali"
+      },
+      "officeName": "Taluka Panchayat, Vadali",
+      "districtId": "gj-sabarkantha",
+      "talukaId": "vadali",
+      "phones": [
+        "02778-222630",
+        "8320350051"
+      ],
+      "emails": [
+        "tdo-vadali@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://sabarkanthadp.gujarat.gov.in/gu/taluka/Vadali/About-TDO"
+    },
+    {
+      "id": "sab-tdo-prantij",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Prantij",
+        "en": "Taluka Development Officer (TDO), Prantij",
+        "hi": "तालुका विकास अधिकारी (TDO), Prantij"
+      },
+      "officeName": "Taluka Panchayat, Prantij",
+      "districtId": "gj-sabarkantha",
+      "talukaId": "prantij",
+      "phones": [
+        "9510636094"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://sabarkanthadp.gujarat.gov.in/gu/taluka/Prantij/About-TDO"
+    },
+    {
+      "id": "sab-tdo-talod",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Talod",
+        "en": "Taluka Development Officer (TDO), Talod",
+        "hi": "तालुका विकास अधिकारी (TDO), Talod"
+      },
+      "officeName": "Taluka Panchayat, Talod",
+      "districtId": "gj-sabarkantha",
+      "talukaId": "talod",
+      "phones": [
+        "02770-221872",
+        "9016730858"
+      ],
+      "emails": [
+        "tdo-talod@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://sabarkanthadp.gujarat.gov.in/gu/taluka/Talod/About-TDO"
+    },
+    {
+      "id": "sab-tdo-vijaynagar",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Vijaynagar",
+        "en": "Taluka Development Officer (TDO), Vijaynagar",
+        "hi": "तालुका विकास अधिकारी (TDO), Vijaynagar"
+      },
+      "officeName": "Taluka Panchayat, Vijaynagar",
+      "districtId": "gj-sabarkantha",
+      "talukaId": "vijaynagar",
+      "phones": [
+        "02775-254024",
+        "8320721719"
+      ],
+      "emails": [
+        "tdo-vijaynagar@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://sabarkanthadp.gujarat.gov.in/gu/taluka/Vijaynagar/About-TDO"
+    },
+    {
+      "id": "sab-tdo-poshina",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Poshina",
+        "en": "Taluka Development Officer (TDO), Poshina",
+        "hi": "तालुका विकास अधिकारी (TDO), Poshina"
+      },
+      "officeName": "Taluka Panchayat, Poshina",
+      "districtId": "gj-sabarkantha",
+      "talukaId": "poshina",
+      "phones": [
+        "02772-283313",
+        "8780058133"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://sabarkanthadp.gujarat.gov.in/gu/taluka/Poshina/About-TDO"
+    },
+    {
+      "id": "sab-gpcb-ro",
+      "level": "district",
+      "department": "gpcb-ro",
+      "designation": {
+        "gu": "GPCB પ્રાદેશિક અધિકારી, હિંમતનગર",
+        "en": "GPCB Regional Officer, Himmatnagar",
+        "hi": "GPCB क्षेत्रीय अधिकारी, हिम्मतनगर"
+      },
+      "officeName": "GPCB Regional Office (Himmatnagar)",
+      "districtId": "gj-sabarkantha",
+      "phones": [
+        "02772-229273"
+      ],
+      "emails": [
+        "ro-gpcb-himm@gujarat.gov.in"
+      ],
+      "address": "33/34, “Adarsh Bunglows”, Polytechnic Road, Motipura, Himmatnagar – 383001, Dist. Sabarkantha",
+      "acceptsAnonymous": true,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://gpcb.gujarat.gov.in/Home/RegionalOfficeContactUs"
+    }
+  ]
 }

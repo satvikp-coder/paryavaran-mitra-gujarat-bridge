@@ -441,6 +441,7 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
       ...prev,
       districtId: nextDistrictId,
       talukaId: dist?.talukas[0]?.id ?? '',
+      villageOrLandmark: '',
       authorityId: '',
     }));
     // Not loaded yet: pick the first taluka once it arrives.
@@ -530,7 +531,7 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
   const whatsappShareUrl =
     !missingDescription && generatedLetter ? buildWhatsAppShareUrl(generatedLetter) : undefined;
   const pmDeskMailUrl =
-    generatedLetter && activeAuthority
+    !missingDescription && generatedLetter && activeAuthority
       ? buildMailtoUrl(activeAuthority, generatedLetter, PM_DESK_EMAIL)
       : `mailto:${PM_DESK_EMAIL}`;
 
@@ -642,7 +643,7 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
                 <select
                   id="studio-taluka"
                   value={values.talukaId}
-                  onChange={(e) => setValues((p) => ({ ...p, talukaId: e.target.value, authorityId: '' }))}
+                  onChange={(e) => setValues((p) => ({ ...p, talukaId: e.target.value, villageOrLandmark: '', authorityId: '' }))}
                   className="mt-1.5 w-full min-h-[48px] rounded-xl border border-[#d6ddd0] bg-[#faf9f6] px-3.5 text-sm text-[#2c362c] focus:border-[#3a5a40] focus:outline-none"
                 >
                   <option value="">{copy.talukaAll}</option>

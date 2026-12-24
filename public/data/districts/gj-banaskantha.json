@@ -1,5 +1,1867 @@
 {
   "id": "gj-banaskantha",
-  "talukas": [],
-  "authorities": []
+  "talukas": [
+    {
+      "id": "palanpur",
+      "name": {
+        "gu": "પાલનપુર",
+        "en": "Palanpur",
+        "hi": "पालनपुर"
+      },
+      "type": "rural",
+      "pincodes": [
+        "385001"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "palanpur-v-lakshmipura",
+          "name": {
+            "gu": "લક્ષ્મીપુરા",
+            "en": "Lakshmipura",
+            "hi": "लक्ष्मीपुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-lalavada",
+          "name": {
+            "gu": "લાલાવાડા",
+            "en": "Lalavada",
+            "hi": "लालावाडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-sasam",
+          "name": {
+            "gu": "સાસમ",
+            "en": "Sasam",
+            "hi": "सासम"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-kanodar",
+          "name": {
+            "gu": "કાણોદર",
+            "en": "Kanodar",
+            "hi": "काणोदर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-vasana-ja",
+          "name": {
+            "gu": "વાસણા (જ)",
+            "en": "Vasana (Ja)",
+            "hi": "वासणा (ज)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-bhagal-ja",
+          "name": {
+            "gu": "ભાગળ (જ)",
+            "en": "Bhagal (Ja)",
+            "hi": "भागळ (ज)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-tokariya",
+          "name": {
+            "gu": "ટોકરીયા",
+            "en": "Tokariya",
+            "hi": "टोकरीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-jagana",
+          "name": {
+            "gu": "જગાણા",
+            "en": "Jagana",
+            "hi": "जगाणा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-sagrosana",
+          "name": {
+            "gu": "સાગ્રોસણા",
+            "en": "Sagrosana",
+            "hi": "साग्रोसणा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-takaravada",
+          "name": {
+            "gu": "ટાકરવાડા",
+            "en": "Takaravada",
+            "hi": "टाकरवाडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-saripada",
+          "name": {
+            "gu": "સરીપડા",
+            "en": "Saripada",
+            "hi": "सरीपडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-hoda",
+          "name": {
+            "gu": "હોડા",
+            "en": "Hoda",
+            "hi": "होडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-salemapura",
+          "name": {
+            "gu": "સલેમપુરા",
+            "en": "Salemapura",
+            "hi": "सलेमपुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-gadalavada",
+          "name": {
+            "gu": "ગાદલવાડા",
+            "en": "Gadalavada",
+            "hi": "गादलवाडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-bhavisana",
+          "name": {
+            "gu": "ભાવિસણા",
+            "en": "Bhavisana",
+            "hi": "भाविसणा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-khasa",
+          "name": {
+            "gu": "ખસા",
+            "en": "Khasa",
+            "hi": "खसा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-akesan",
+          "name": {
+            "gu": "આકેસણ",
+            "en": "Akesan",
+            "hi": "आकेसण"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-vagada",
+          "name": {
+            "gu": "વગદા",
+            "en": "Vagada",
+            "hi": "वगदा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-semodra",
+          "name": {
+            "gu": "સેમોદ્રા",
+            "en": "Semodra",
+            "hi": "सेमोद्रा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-fatepur",
+          "name": {
+            "gu": "ફતેપુર",
+            "en": "Fatepur",
+            "hi": "फतेपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-kharodiya",
+          "name": {
+            "gu": "ખરોડીયા",
+            "en": "Kharodiya",
+            "hi": "खरोडीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-badaragadh",
+          "name": {
+            "gu": "બાદરગઢ",
+            "en": "Badaragadh",
+            "hi": "बादरगढ"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-kamalapur",
+          "name": {
+            "gu": "કમાલપુર",
+            "en": "Kamalapur",
+            "hi": "कमालपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-badarapura-ka",
+          "name": {
+            "gu": "બાદરપુરા (કા)",
+            "en": "Badarapura (Ka)",
+            "hi": "बादरपुरा (का)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-egola",
+          "name": {
+            "gu": "એગોલા",
+            "en": "Egola",
+            "hi": "एगोला"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-vedancha",
+          "name": {
+            "gu": "વેડંચા",
+            "en": "Vedancha",
+            "hi": "वेडंचा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-ramapura-ka",
+          "name": {
+            "gu": "રામપુરા (ક)",
+            "en": "Ramapura (Ka)",
+            "hi": "रामपुरा (क)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-aligadh",
+          "name": {
+            "gu": "અલીગઢ",
+            "en": "Aligadh",
+            "hi": "अलीगढ"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-asmapura-ka",
+          "name": {
+            "gu": "અસ્માપુરા (ક)",
+            "en": "Asmapura (Ka)",
+            "hi": "अस्मापुरा (क)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-gola",
+          "name": {
+            "gu": "ગોળા",
+            "en": "Gola",
+            "hi": "गोळा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-dalavada",
+          "name": {
+            "gu": "દલવાડા",
+            "en": "Dalavada",
+            "hi": "दलवाडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-nalasar",
+          "name": {
+            "gu": "નળાસર",
+            "en": "Nalasar",
+            "hi": "नळासर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-salla",
+          "name": {
+            "gu": "સલ્લા",
+            "en": "Salla",
+            "hi": "सल्ला"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-ranavas",
+          "name": {
+            "gu": "રણાવાસ",
+            "en": "Ranavas",
+            "hi": "रणावास"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-bhatamal-moti",
+          "name": {
+            "gu": "ભટામલ મોટી",
+            "en": "Bhatamal Moti",
+            "hi": "भटामल मोटी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-sundha",
+          "name": {
+            "gu": "સુંઢા",
+            "en": "Sundha",
+            "hi": "सुंढा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-hebatapur",
+          "name": {
+            "gu": "હેબતપુર",
+            "en": "Hebatapur",
+            "hi": "हेबतपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-kotada-chan",
+          "name": {
+            "gu": "કોટડા (ચાં)",
+            "en": "Kotada (Chan)",
+            "hi": "कोटडा (चां)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-khemana",
+          "name": {
+            "gu": "ખેમાણા",
+            "en": "Khemana",
+            "hi": "खेमाणा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-dhelana",
+          "name": {
+            "gu": "ઢેલાણા",
+            "en": "Dhelana",
+            "hi": "ढेलाणा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-vasan-dha",
+          "name": {
+            "gu": "વાસણ (ધા)",
+            "en": "Vasan (Dha)",
+            "hi": "वासण (धा)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-sonagadh",
+          "name": {
+            "gu": "સોનગઢ",
+            "en": "Sonagadh",
+            "hi": "सोनगढ"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-anbaliyal",
+          "name": {
+            "gu": "આંબલીયાળ",
+            "en": "Anbaliyal",
+            "hi": "आंबलीयाळ"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-anbetha",
+          "name": {
+            "gu": "આંબેથા",
+            "en": "Anbetha",
+            "hi": "आंबेथा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-lunava",
+          "name": {
+            "gu": "લુણવા",
+            "en": "Lunava",
+            "hi": "लुणवा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-ratanapur",
+          "name": {
+            "gu": "રતનપુર",
+            "en": "Ratanapur",
+            "hi": "रतनपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-vasani",
+          "name": {
+            "gu": "વાસણી",
+            "en": "Vasani",
+            "hi": "वासणी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-lakshmanapura",
+          "name": {
+            "gu": "લક્ષ્મણપુરા",
+            "en": "Lakshmanapura",
+            "hi": "लक्ष्मणपुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-samadhi-ra-vas",
+          "name": {
+            "gu": "સામઢી રા વાસ",
+            "en": "Samadhi Ra Vas",
+            "hi": "सामढी रा वास"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-malana",
+          "name": {
+            "gu": "મલાણા",
+            "en": "Malana",
+            "hi": "मलाणा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-dhanadha",
+          "name": {
+            "gu": "ધાણધા",
+            "en": "Dhanadha",
+            "hi": "धाणधा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-samadhi-mo-vas",
+          "name": {
+            "gu": "સામઢી મો વાસ",
+            "en": "Samadhi Mo Vas",
+            "hi": "सामढी मो वास"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-bhutedi",
+          "name": {
+            "gu": "ભુતેડી",
+            "en": "Bhutedi",
+            "hi": "भुतेडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-kushkal",
+          "name": {
+            "gu": "કુશ્કલ",
+            "en": "Kushkal",
+            "hi": "कुश्कल"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-chandisar",
+          "name": {
+            "gu": "ચંડીસર",
+            "en": "Chandisar",
+            "hi": "चंडीसर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-parapada",
+          "name": {
+            "gu": "પારપડા",
+            "en": "Parapada",
+            "hi": "पारपडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-manapur-ka",
+          "name": {
+            "gu": "માનપુર (ક)",
+            "en": "Manapur (Ka)",
+            "hi": "मानपुर (क)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-sangra",
+          "name": {
+            "gu": "સાંગ્રા",
+            "en": "Sangra",
+            "hi": "सांग्रा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-vasada-fa",
+          "name": {
+            "gu": "વાસડા (ફ)",
+            "en": "Vasada (Fa)",
+            "hi": "वासडा (फ)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-malan",
+          "name": {
+            "gu": "માલણ",
+            "en": "Malan",
+            "hi": "मालण"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-madana-dan",
+          "name": {
+            "gu": "મડાણા (ડાં)",
+            "en": "Madana (Dan)",
+            "hi": "मडाणा (डां)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-kotada-bha",
+          "name": {
+            "gu": "કોટડા (ભા)",
+            "en": "Kotada (Bha)",
+            "hi": "कोटडा (भा)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-rupapura",
+          "name": {
+            "gu": "રૂપપુરા",
+            "en": "Rupapura",
+            "hi": "रूपपुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-manaka",
+          "name": {
+            "gu": "માણકા",
+            "en": "Manaka",
+            "hi": "माणका"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-pinpali-bha",
+          "name": {
+            "gu": "પીંપળી (ભા)",
+            "en": "Pinpali (Bha)",
+            "hi": "पींपळी (भा)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-badarapura-bhu",
+          "name": {
+            "gu": "બાદરપુરા (ભુ)",
+            "en": "Badarapura (Bhu)",
+            "hi": "बादरपुरा (भु)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-sangala",
+          "name": {
+            "gu": "સાંગલા",
+            "en": "Sangala",
+            "hi": "सांगला"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-sadarapur",
+          "name": {
+            "gu": "સદરપુર",
+            "en": "Sadarapur",
+            "hi": "सदरपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-samadhi-na-vas",
+          "name": {
+            "gu": "સામઢી ના વાસ",
+            "en": "Samadhi Na Vas",
+            "hi": "सामढी ना वास"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-delavada",
+          "name": {
+            "gu": "દેલવાડા",
+            "en": "Delavada",
+            "hi": "देलवाडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-rajapur-pa",
+          "name": {
+            "gu": "રાજપુર (પ)",
+            "en": "Rajapur (Pa)",
+            "hi": "राजपुर (प)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-pakhanava",
+          "name": {
+            "gu": "પખાણવા",
+            "en": "Pakhanava",
+            "hi": "पखाणवा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-talepura-ma",
+          "name": {
+            "gu": "તાલેપુરા (મ)",
+            "en": "Talepura (Ma)",
+            "hi": "तालेपुरा (म)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-gadh",
+          "name": {
+            "gu": "ગઢ",
+            "en": "Gadh",
+            "hi": "गढ"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-mota",
+          "name": {
+            "gu": "મોટા",
+            "en": "Mota",
+            "hi": "मोटा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-moriya",
+          "name": {
+            "gu": "મોરીયા",
+            "en": "Moriya",
+            "hi": "मोरीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-kunbhasan",
+          "name": {
+            "gu": "કુંભાસણ",
+            "en": "Kunbhasan",
+            "hi": "कुंभासण"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-madana-gadh",
+          "name": {
+            "gu": "મડાણા (ગઢ)",
+            "en": "Madana (Gadh)",
+            "hi": "मडाणा (गढ)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-chadotar",
+          "name": {
+            "gu": "ચડોતર",
+            "en": "Chadotar",
+            "hi": "चडोतर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-karajoda",
+          "name": {
+            "gu": "કરજોડા",
+            "en": "Karajoda",
+            "hi": "करजोडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-badarapur-kho",
+          "name": {
+            "gu": "બાદરપુર (ખો)",
+            "en": "Badarapur (Kho)",
+            "hi": "बादरपुर (खो)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-surajapura-khe",
+          "name": {
+            "gu": "સુરજપુરા (ખે)",
+            "en": "Surajapura (Khe)",
+            "hi": "सुरजपुरा (खे)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-jashapuriya",
+          "name": {
+            "gu": "જશપુરીયા",
+            "en": "Jashapuriya",
+            "hi": "जशपुरीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-khodala",
+          "name": {
+            "gu": "ખોડલા",
+            "en": "Khodala",
+            "hi": "खोडला"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-meravada",
+          "name": {
+            "gu": "મેરવાડા",
+            "en": "Meravada",
+            "hi": "मेरवाडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-chitrasani",
+          "name": {
+            "gu": "ચિત્રાસણી",
+            "en": "Chitrasani",
+            "hi": "चित्रासणी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-bhagal-pin",
+          "name": {
+            "gu": "ભાગળ (પીં)",
+            "en": "Bhagal (Pin)",
+            "hi": "भागळ (पीं)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-hathidra",
+          "name": {
+            "gu": "હાથીદ્રા",
+            "en": "Hathidra",
+            "hi": "हाथीद्रा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-chhapara",
+          "name": {
+            "gu": "છાપરા",
+            "en": "Chhapara",
+            "hi": "छापरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-jorapura-bha",
+          "name": {
+            "gu": "જોરાપુરા (ભા)",
+            "en": "Jorapura (Bha)",
+            "hi": "जोरापुरा (भा)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-akedi",
+          "name": {
+            "gu": "આકેડી",
+            "en": "Akedi",
+            "hi": "आकेडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-pirojapura-tan",
+          "name": {
+            "gu": "પીરોજપુરા (ટાં)",
+            "en": "Pirojapura (Tan)",
+            "hi": "पीरोजपुरा (टां)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-sedrasan",
+          "name": {
+            "gu": "સેદ્રાસણ",
+            "en": "Sedrasan",
+            "hi": "सेद्रासण"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-antroli",
+          "name": {
+            "gu": "આંત્રોલી",
+            "en": "Antroli",
+            "hi": "आंत्रोली"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-husenapura",
+          "name": {
+            "gu": "હુસેનપુરા",
+            "en": "Husenapura",
+            "hi": "हुसेनपुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-gurunagar",
+          "name": {
+            "gu": "ગુરૂનગર",
+            "en": "Gurunagar",
+            "hi": "गुरूनगर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-hasanapur",
+          "name": {
+            "gu": "હસનપુર",
+            "en": "Hasanapur",
+            "hi": "हसनपुर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-kunbhalamer",
+          "name": {
+            "gu": "કુંભલમેર",
+            "en": "Kunbhalamer",
+            "hi": "कुंभलमेर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-patosan",
+          "name": {
+            "gu": "પટોસણ",
+            "en": "Patosan",
+            "hi": "पटोसण"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-pedagada",
+          "name": {
+            "gu": "પેડાગડા",
+            "en": "Pedagada",
+            "hi": "पेडागडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-jadiyal",
+          "name": {
+            "gu": "જડીયાલ",
+            "en": "Jadiyal",
+            "hi": "जडीयाल"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-jasaleni",
+          "name": {
+            "gu": "જસલેણી",
+            "en": "Jasaleni",
+            "hi": "जसलेणी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-gathaman",
+          "name": {
+            "gu": "ગઠામણ",
+            "en": "Gathaman",
+            "hi": "गठामण"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-sejalapura",
+          "name": {
+            "gu": "સેજલપુરા",
+            "en": "Sejalapura",
+            "hi": "सेजलपुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-vadhana",
+          "name": {
+            "gu": "વાધણા",
+            "en": "Vadhana",
+            "hi": "वाधणा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-bhakhar-khe",
+          "name": {
+            "gu": "ભાખર (ખે)",
+            "en": "Bhakhar (Khe)",
+            "hi": "भाखर (खे)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-jesangapura",
+          "name": {
+            "gu": "જેસંગપુરા",
+            "en": "Jesangapura",
+            "hi": "जेसंगपुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "palanpur-v-okhapura",
+          "name": {
+            "gu": "ઓખાપુરા",
+            "en": "Okhapura",
+            "hi": "ओखापुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "vadgam",
+      "name": {
+        "gu": "વડગામ",
+        "en": "Vadgam",
+        "hi": "वडगाम"
+      },
+      "type": "rural",
+      "pincodes": [
+        "385410"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "deesa",
+      "name": {
+        "gu": "ડીસા",
+        "en": "Deesa",
+        "hi": "डीसा"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "kankrej",
+      "name": {
+        "gu": "કાંકરેજ",
+        "en": "Kankrej",
+        "hi": "कांकरेज"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "dhanera",
+      "name": {
+        "gu": "ધાનેરા",
+        "en": "Dhanera",
+        "hi": "धानेरा"
+      },
+      "type": "rural",
+      "pincodes": [
+        "385310"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "dantiwada",
+      "name": {
+        "gu": "દાંતીવાડા",
+        "en": "Dantiwada",
+        "hi": "दांतीवाडा"
+      },
+      "type": "rural",
+      "pincodes": [
+        "385505"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "amirgadh",
+      "name": {
+        "gu": "અમીરગઢ",
+        "en": "Amirgadh",
+        "hi": "अमीरगढ"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "danta",
+      "name": {
+        "gu": "દાંતા",
+        "en": "Danta",
+        "hi": "दांता"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    },
+    {
+      "id": "hadad",
+      "name": {
+        "gu": "હડાદ",
+        "en": "Hadad",
+        "hi": "हडाद"
+      },
+      "type": "rural",
+      "pincodes": [
+        "385110"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "ogad",
+      "name": {
+        "gu": "ઓગડ",
+        "en": "Ogad",
+        "hi": "ओगड"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    }
+  ],
+  "authorities": [
+    {
+      "id": "ban-collector",
+      "level": "district",
+      "department": "collector",
+      "designation": {
+        "gu": "જિલ્લા કલેક્ટર, Banaskantha",
+        "en": "District Collector, Banaskantha",
+        "hi": "ज़िला कलेक्टर, Banaskantha"
+      },
+      "officeName": "Banaskantha Collector Office",
+      "districtId": "gj-banaskantha",
+      "phones": [
+        "02742257171"
+      ],
+      "emails": [
+        "collector-ban@gujarat.gov.in"
+      ],
+      "address": "District Collector Office, Jilla Seva Sadan, Jorawar Palace Compound, Palanpur, Banaskantha, Gujarat - 385001",
+      "portalUrl": "https://banaskantha.nic.in/about-district/whos-who/",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://banaskantha.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "ban-ddo",
+      "level": "district",
+      "department": "ddo",
+      "designation": {
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Banaskantha",
+        "en": "District Development Officer (DDO), Banaskantha",
+        "hi": "ज़िला विकास अधिकारी (DDO), Banaskantha"
+      },
+      "officeName": "Banaskantha District Panchayat",
+      "districtId": "gj-banaskantha",
+      "phones": [
+        "02742254060"
+      ],
+      "emails": [
+        "ddo-ban@gujarat.gov.in"
+      ],
+      "address": "Sardar Patel Panchayat Bhavan, Palanpur , Banaskantha - 385001",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://banaskantha.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "ban-mam-palanpur",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Palanpur",
+        "en": "Mamlatdar, Palanpur",
+        "hi": "मामलतदार, Palanpur"
+      },
+      "officeName": "Mamlatdar Office, Palanpur",
+      "districtId": "gj-banaskantha",
+      "talukaId": "palanpur",
+      "phones": [
+        "02742-257261"
+      ],
+      "emails": [
+        "mam-palanpur@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://banaskantha.nic.in/taluka/"
+    },
+    {
+      "id": "ban-mam-vadgam",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Vadgam",
+        "en": "Mamlatdar, Vadgam",
+        "hi": "मामलतदार, Vadgam"
+      },
+      "officeName": "Mamlatdar Office, Vadgam",
+      "districtId": "gj-banaskantha",
+      "talukaId": "vadgam",
+      "phones": [
+        "02739-262021"
+      ],
+      "emails": [
+        "mam-vadgam@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://banaskantha.nic.in/taluka/"
+    },
+    {
+      "id": "ban-mam-deesa",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Deesa",
+        "en": "Mamlatdar, Deesa",
+        "hi": "मामलतदार, Deesa"
+      },
+      "officeName": "Mamlatdar Office, Deesa",
+      "districtId": "gj-banaskantha",
+      "talukaId": "deesa",
+      "phones": [
+        "02744222250"
+      ],
+      "emails": [
+        "mam-deesa@gujarat.gov.in"
+      ],
+      "address": "Mamlatdar Office Deesa, Taluka-Deesa, District-Banaskantha - 385535",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://banaskantha.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "ban-mam-kankrej",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Kankrej",
+        "en": "Mamlatdar, Kankrej",
+        "hi": "मामलतदार, Kankrej"
+      },
+      "officeName": "Mamlatdar Office, Kankrej",
+      "districtId": "gj-banaskantha",
+      "talukaId": "kankrej",
+      "phones": [
+        "02747-233721"
+      ],
+      "emails": [
+        "mam-kankrej@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://banaskantha.nic.in/taluka/"
+    },
+    {
+      "id": "ban-mam-dhanera",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Dhanera",
+        "en": "Mamlatdar, Dhanera",
+        "hi": "मामलतदार, Dhanera"
+      },
+      "officeName": "Mamlatdar Office, Dhanera",
+      "districtId": "gj-banaskantha",
+      "talukaId": "dhanera",
+      "phones": [
+        "02748-222024"
+      ],
+      "emails": [
+        "mam-dhanera@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://banaskantha.nic.in/taluka/"
+    },
+    {
+      "id": "ban-mam-dantiwada",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Dantiwada",
+        "en": "Mamlatdar, Dantiwada",
+        "hi": "मामलतदार, Dantiwada"
+      },
+      "officeName": "Mamlatdar Office, Dantiwada",
+      "districtId": "gj-banaskantha",
+      "talukaId": "dantiwada",
+      "phones": [
+        "02748-278081"
+      ],
+      "emails": [
+        "mam-dantiwada@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://banaskantha.nic.in/taluka/"
+    },
+    {
+      "id": "ban-mam-amirgadh",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Amirgadh",
+        "en": "Mamlatdar, Amirgadh",
+        "hi": "मामलतदार, Amirgadh"
+      },
+      "officeName": "Mamlatdar Office, Amirgadh",
+      "districtId": "gj-banaskantha",
+      "talukaId": "amirgadh",
+      "phones": [
+        "02742-232176"
+      ],
+      "emails": [
+        "mamamirgadh@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://banaskantha.nic.in/taluka/"
+    },
+    {
+      "id": "ban-mam-danta",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Danta",
+        "en": "Mamlatdar, Danta",
+        "hi": "मामलतदार, Danta"
+      },
+      "officeName": "Mamlatdar Office, Danta",
+      "districtId": "gj-banaskantha",
+      "talukaId": "danta",
+      "phones": [
+        "02749-278134"
+      ],
+      "emails": [
+        "danta-ban@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://banaskantha.nic.in/taluka/"
+    },
+    {
+      "id": "ban-sdm-palanpur",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Palanpur",
+        "en": "Prant Officer & SDM, Palanpur",
+        "hi": "प्रांत अधिकारी एवं SDM, Palanpur"
+      },
+      "officeName": "Prant Office, Palanpur",
+      "districtId": "gj-banaskantha",
+      "talukaId": "palanpur",
+      "phones": [
+        "02742257335"
+      ],
+      "emails": [
+        "po-ban@gujarat.gov.in"
+      ],
+      "address": "Prant Office, Palanpur",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://banaskantha.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "ban-sdm-danta",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Danta",
+        "en": "Prant Officer & SDM, Danta",
+        "hi": "प्रांत अधिकारी एवं SDM, Danta"
+      },
+      "officeName": "Prant Office, Danta",
+      "districtId": "gj-banaskantha",
+      "talukaId": "danta",
+      "phones": [
+        "02749278063"
+      ],
+      "emails": [
+        "sdm-rev-danta@gujarat.gov.in"
+      ],
+      "address": "Prant Office, Danta",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://banaskantha.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "ban-sdm-dhanera",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Dhanera",
+        "en": "Prant Officer & SDM, Dhanera",
+        "hi": "प्रांत अधिकारी एवं SDM, Dhanera"
+      },
+      "officeName": "Prant Office, Dhanera",
+      "districtId": "gj-banaskantha",
+      "talukaId": "dhanera",
+      "phones": [
+        "02748222012"
+      ],
+      "emails": [
+        "sdm-rev-dhanera@gujarat.gov.in"
+      ],
+      "address": "Prant Office, Dhanera",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://banaskantha.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "ban-sdm-deesa",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Deesa",
+        "en": "Prant Officer & SDM, Deesa",
+        "hi": "प्रांत अधिकारी एवं SDM, Deesa"
+      },
+      "officeName": "Prant Office, Deesa",
+      "districtId": "gj-banaskantha",
+      "talukaId": "deesa",
+      "phones": [
+        "02744230400"
+      ],
+      "emails": [
+        "sdm-deesa-ban@gujarat.gov.in"
+      ],
+      "address": "Prante Office, Deesa",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://banaskantha.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "ban-tdo-palanpur",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Palanpur",
+        "en": "Taluka Development Officer (TDO), Palanpur",
+        "hi": "तालुका विकास अधिकारी (TDO), Palanpur"
+      },
+      "officeName": "Taluka Panchayat, Palanpur",
+      "districtId": "gj-banaskantha",
+      "talukaId": "palanpur",
+      "phones": [],
+      "emails": [
+        "tdo-palanpur@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://banaskanthadp.gujarat.gov.in/gu/taluka/Palanpur/About-TDO"
+    },
+    {
+      "id": "ban-tdo-vadgam",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Vadgam",
+        "en": "Taluka Development Officer (TDO), Vadgam",
+        "hi": "तालुका विकास अधिकारी (TDO), Vadgam"
+      },
+      "officeName": "Taluka Panchayat, Vadgam",
+      "districtId": "gj-banaskantha",
+      "talukaId": "vadgam",
+      "phones": [
+        "02739-262024",
+        "8128384407"
+      ],
+      "emails": [
+        "tdo-vadgam@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://banaskanthadp.gujarat.gov.in/gu/taluka/vadgam/About-TDO"
+    },
+    {
+      "id": "ban-tdo-deesa",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Deesa",
+        "en": "Taluka Development Officer (TDO), Deesa",
+        "hi": "तालुका विकास अधिकारी (TDO), Deesa"
+      },
+      "officeName": "Taluka Panchayat, Deesa",
+      "districtId": "gj-banaskantha",
+      "talukaId": "deesa",
+      "phones": [
+        "02744-220063",
+        "7778984903"
+      ],
+      "emails": [
+        "tdo-deesa@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://banaskanthadp.gujarat.gov.in/gu/taluka/Deesa/About-TDO"
+    },
+    {
+      "id": "ban-tdo-kankrej",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Kankrej",
+        "en": "Taluka Development Officer (TDO), Kankrej",
+        "hi": "तालुका विकास अधिकारी (TDO), Kankrej"
+      },
+      "officeName": "Taluka Panchayat, Kankrej",
+      "districtId": "gj-banaskantha",
+      "talukaId": "kankrej",
+      "phones": [
+        "7575041095"
+      ],
+      "emails": [
+        "tdo-kankrej@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://banaskanthadp.gujarat.gov.in/gu/taluka/Kankrej/About-TDO"
+    },
+    {
+      "id": "ban-tdo-dhanera",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Dhanera",
+        "en": "Taluka Development Officer (TDO), Dhanera",
+        "hi": "तालुका विकास अधिकारी (TDO), Dhanera"
+      },
+      "officeName": "Taluka Panchayat, Dhanera",
+      "districtId": "gj-banaskantha",
+      "talukaId": "dhanera",
+      "phones": [
+        "02748-222052",
+        "8153853604"
+      ],
+      "emails": [
+        "tdo-dhanera@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://banaskanthadp.gujarat.gov.in/gu/taluka/Dhanera/About-TDO"
+    },
+    {
+      "id": "ban-tdo-dantiwada",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Dantiwada",
+        "en": "Taluka Development Officer (TDO), Dantiwada",
+        "hi": "तालुका विकास अधिकारी (TDO), Dantiwada"
+      },
+      "officeName": "Taluka Panchayat, Dantiwada",
+      "districtId": "gj-banaskantha",
+      "talukaId": "dantiwada",
+      "phones": [
+        "02428278300",
+        "7359198899"
+      ],
+      "emails": [
+        "tdo-dantiwada@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://banaskanthadp.gujarat.gov.in/gu/taluka/Dantiwada/About-TDO"
+    },
+    {
+      "id": "ban-tdo-amirgadh",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Amirgadh",
+        "en": "Taluka Development Officer (TDO), Amirgadh",
+        "hi": "तालुका विकास अधिकारी (TDO), Amirgadh"
+      },
+      "officeName": "Taluka Panchayat, Amirgadh",
+      "districtId": "gj-banaskantha",
+      "talukaId": "amirgadh",
+      "phones": [
+        "02742232089",
+        "9106648526"
+      ],
+      "emails": [
+        "tdo-amirgadh@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://banaskanthadp.gujarat.gov.in/gu/taluka/Amirgadh/About-TDO"
+    },
+    {
+      "id": "ban-tdo-danta",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Danta",
+        "en": "Taluka Development Officer (TDO), Danta",
+        "hi": "तालुका विकास अधिकारी (TDO), Danta"
+      },
+      "officeName": "Taluka Panchayat, Danta",
+      "districtId": "gj-banaskantha",
+      "talukaId": "danta",
+      "phones": [
+        "9924355078"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://banaskanthadp.gujarat.gov.in/gu/taluka/Danta/About-TDO"
+    },
+    {
+      "id": "ban-gpcb-ro",
+      "level": "district",
+      "department": "gpcb-ro",
+      "designation": {
+        "gu": "GPCB પ્રાદેશિક અધિકારી, પાલનપુર",
+        "en": "GPCB Regional Officer, Palanpur",
+        "hi": "GPCB क्षेत्रीय अधिकारी, पालनपुर"
+      },
+      "officeName": "GPCB Regional Office (Palanpur)",
+      "districtId": "gj-banaskantha",
+      "phones": [
+        "02742-251300"
+      ],
+      "emails": [
+        "ro-gpcb-pala@gujarat.gov.in"
+      ],
+      "address": "Jorava Palace, Jilla Seva Sadan-2, 3rd Floor, Room No- 20 to 24, Palanpur, Dist- Banaskantha- 385001",
+      "acceptsAnonymous": true,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://gpcb.gujarat.gov.in/Home/RegionalOfficeContactUs"
+    }
+  ]
 }

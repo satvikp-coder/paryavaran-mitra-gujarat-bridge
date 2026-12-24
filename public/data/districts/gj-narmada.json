@@ -1,5 +1,2417 @@
 {
   "id": "gj-narmada",
-  "talukas": [],
-  "authorities": []
+  "talukas": [
+    {
+      "id": "nandod",
+      "name": {
+        "gu": "નાંદોદ",
+        "en": "Nandod",
+        "hi": "नांदोद"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": [
+        {
+          "id": "nandod-v-motarayapura",
+          "name": {
+            "gu": "મોટારાયપુરા",
+            "en": "Motarayapura",
+            "hi": "मोटारायपुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-motibhamari",
+          "name": {
+            "gu": "મોટીભમરી",
+            "en": "Motibhamari",
+            "hi": "मोटीभमरी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-palasi",
+          "name": {
+            "gu": "પલસી",
+            "en": "Palasi",
+            "hi": "पलसी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-bitada",
+          "name": {
+            "gu": "બીતાડા",
+            "en": "Bitada",
+            "hi": "बीताडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-mauji",
+          "name": {
+            "gu": "મૌજી",
+            "en": "Mauji",
+            "hi": "मौजी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-khutaanba",
+          "name": {
+            "gu": "ખુટાઆંબા",
+            "en": "Khutaanba",
+            "hi": "खुटाआंबा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-gadit",
+          "name": {
+            "gu": "ગાડીત",
+            "en": "Gadit",
+            "hi": "गाडीत"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-nanidaberi",
+          "name": {
+            "gu": "નાનીડબેરી",
+            "en": "Nanidaberi",
+            "hi": "नानीडबेरी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-namalagadh",
+          "name": {
+            "gu": "નામલગઢ",
+            "en": "Namalagadh",
+            "hi": "नामलगढ"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-amali",
+          "name": {
+            "gu": "આમલી",
+            "en": "Amali",
+            "hi": "आमली"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-gagar",
+          "name": {
+            "gu": "ગાગર",
+            "en": "Gagar",
+            "hi": "गागर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-mandan",
+          "name": {
+            "gu": "માંડણ",
+            "en": "Mandan",
+            "hi": "मांडण"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-jitanagar",
+          "name": {
+            "gu": "જીતનગર",
+            "en": "Jitanagar",
+            "hi": "जीतनगर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-jitagadh",
+          "name": {
+            "gu": "જીતગઢ",
+            "en": "Jitagadh",
+            "hi": "जीतगढ"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-boridra",
+          "name": {
+            "gu": "બોરીદ્રા",
+            "en": "Boridra",
+            "hi": "बोरीद्रा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-vanajhar",
+          "name": {
+            "gu": "વણઝર",
+            "en": "Vanajhar",
+            "hi": "वणझर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-nani-chakhali",
+          "name": {
+            "gu": "નાની ચખલી",
+            "en": "Nani Chakhali",
+            "hi": "नानी चखली"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-moti-chikhali",
+          "name": {
+            "gu": "મોટી ચીખલી",
+            "en": "Moti Chikhali",
+            "hi": "मोटी चीखली"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-movi",
+          "name": {
+            "gu": "મોવી",
+            "en": "Movi",
+            "hi": "मोवी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-mangarol",
+          "name": {
+            "gu": "માંગરોલ",
+            "en": "Mangarol",
+            "hi": "मांगरोल"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-ramapara-man",
+          "name": {
+            "gu": "રામપરા (માં)",
+            "en": "Ramapara (Man)",
+            "hi": "रामपरा (मां)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-junaraj",
+          "name": {
+            "gu": "જુનારાજ",
+            "en": "Junaraj",
+            "hi": "जुनाराज"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-gopalapura",
+          "name": {
+            "gu": "ગોપાલપુરા",
+            "en": "Gopalapura",
+            "hi": "गोपालपुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-sundarapara",
+          "name": {
+            "gu": "સુંદરપરા",
+            "en": "Sundarapara",
+            "hi": "सुंदरपरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-akuvada",
+          "name": {
+            "gu": "અકુવાડા",
+            "en": "Akuvada",
+            "hi": "अकुवाडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-dharikheda",
+          "name": {
+            "gu": "ધારીખેડા",
+            "en": "Dharikheda",
+            "hi": "धारीखेडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-lodhan",
+          "name": {
+            "gu": "લોઢણ",
+            "en": "Lodhan",
+            "hi": "लोढण"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-amarapara",
+          "name": {
+            "gu": "અમરપરા",
+            "en": "Amarapara",
+            "hi": "अमरपरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-virasingapura",
+          "name": {
+            "gu": "વીરસીંગપુરા",
+            "en": "Virasingapura",
+            "hi": "वीरसींगपुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-umarava",
+          "name": {
+            "gu": "ઉમરવા",
+            "en": "Umarava",
+            "hi": "उमरवा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-rel",
+          "name": {
+            "gu": "રેલ",
+            "en": "Rel",
+            "hi": "रेल"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-ori",
+          "name": {
+            "gu": "ઓરી",
+            "en": "Ori",
+            "hi": "ओरी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-kakadava",
+          "name": {
+            "gu": "કાકડવા",
+            "en": "Kakadava",
+            "hi": "काकडवा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-medagam",
+          "name": {
+            "gu": "મેડગામ",
+            "en": "Medagam",
+            "hi": "मेडगाम"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-baman-faliya",
+          "name": {
+            "gu": "બામણ ફળીયા",
+            "en": "Baman Faliya",
+            "hi": "बामण फळीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-kothara",
+          "name": {
+            "gu": "કોઠારા",
+            "en": "Kothara",
+            "hi": "कोठारा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-khojalavasa",
+          "name": {
+            "gu": "ખોજલવાસા",
+            "en": "Khojalavasa",
+            "hi": "खोजलवासा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-ghanta",
+          "name": {
+            "gu": "ઘાંટા",
+            "en": "Ghanta",
+            "hi": "घांटा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-chhatavada",
+          "name": {
+            "gu": "છટવાડા",
+            "en": "Chhatavada",
+            "hi": "छटवाडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-dhochaki",
+          "name": {
+            "gu": "ઢોચકી",
+            "en": "Dhochaki",
+            "hi": "ढोचकी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-handi",
+          "name": {
+            "gu": "હાંડી",
+            "en": "Handi",
+            "hi": "हांडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-dadhavada",
+          "name": {
+            "gu": "દઢવાડા",
+            "en": "Dadhavada",
+            "hi": "दढवाडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-mahudipada",
+          "name": {
+            "gu": "મહુડીપાડા",
+            "en": "Mahudipada",
+            "hi": "महुडीपाडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-gamakuva",
+          "name": {
+            "gu": "ગામકુવા",
+            "en": "Gamakuva",
+            "hi": "गामकुवा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-chitravadi",
+          "name": {
+            "gu": "ચિત્રાવાડી",
+            "en": "Chitravadi",
+            "hi": "चित्रावाडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-jesalapor",
+          "name": {
+            "gu": "જેસલપોર",
+            "en": "Jesalapor",
+            "hi": "जेसलपोर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-torana",
+          "name": {
+            "gu": "તોરણા",
+            "en": "Torana",
+            "hi": "तोरणा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-vadiya",
+          "name": {
+            "gu": "વડીયા",
+            "en": "Vadiya",
+            "hi": "वडीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-jior",
+          "name": {
+            "gu": "જીઓર",
+            "en": "Jior",
+            "hi": "जीओर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-pati",
+          "name": {
+            "gu": "પાટી",
+            "en": "Pati",
+            "hi": "पाटी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-dhamanacha",
+          "name": {
+            "gu": "ધમણાચા",
+            "en": "Dhamanacha",
+            "hi": "धमणाचा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-nikoli",
+          "name": {
+            "gu": "નિકોલી",
+            "en": "Nikoli",
+            "hi": "निकोली"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-bhadam",
+          "name": {
+            "gu": "ભદામ",
+            "en": "Bhadam",
+            "hi": "भदाम"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-dhanapor",
+          "name": {
+            "gu": "ધાનપોર",
+            "en": "Dhanapor",
+            "hi": "धानपोर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-narakhadi",
+          "name": {
+            "gu": "નરખડી",
+            "en": "Narakhadi",
+            "hi": "नरखडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-navapara-ni",
+          "name": {
+            "gu": "નવાપરા (નિ)",
+            "en": "Navapara (Ni)",
+            "hi": "नवापरा (नि)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-poicha",
+          "name": {
+            "gu": "પોઈચા",
+            "en": "Poicha",
+            "hi": "पोईचा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-pratapapara",
+          "name": {
+            "gu": "પ્રતાપપરા",
+            "en": "Pratapapara",
+            "hi": "प्रतापपरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-ranipara",
+          "name": {
+            "gu": "રાણીપરા",
+            "en": "Ranipara",
+            "hi": "राणीपरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-dholivav",
+          "name": {
+            "gu": "ધોળીવાવ",
+            "en": "Dholivav",
+            "hi": "धोळीवाव"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-bhacharavada",
+          "name": {
+            "gu": "ભચરવાડા",
+            "en": "Bhacharavada",
+            "hi": "भचरवाडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-rajuvadiya",
+          "name": {
+            "gu": "રાજુવાડીયા",
+            "en": "Rajuvadiya",
+            "hi": "राजुवाडीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-varachha",
+          "name": {
+            "gu": "વરાછા",
+            "en": "Varachha",
+            "hi": "वराछा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-vaghodiya",
+          "name": {
+            "gu": "વાઘોડીયા",
+            "en": "Vaghodiya",
+            "hi": "वाघोडीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-virapor",
+          "name": {
+            "gu": "વિરપોર",
+            "en": "Virapor",
+            "hi": "विरपोर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-kandaroj",
+          "name": {
+            "gu": "કાંદરોજ",
+            "en": "Kandaroj",
+            "hi": "कांदरोज"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-jetapor-ram",
+          "name": {
+            "gu": "જેતપોર-રામ",
+            "en": "Jetapor-Ram",
+            "hi": "जेतपोर-राम"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-nana-limatavada",
+          "name": {
+            "gu": "નાના લીમટવાડા",
+            "en": "Nana Limatavada",
+            "hi": "नाना लीमटवाडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-mota-limatavada",
+          "name": {
+            "gu": "મોટા લીમટવાડા",
+            "en": "Mota Limatavada",
+            "hi": "मोटा लीमटवाडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-ramagadh",
+          "name": {
+            "gu": "રામગઢ",
+            "en": "Ramagadh",
+            "hi": "रामगढ"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-khamar",
+          "name": {
+            "gu": "ખામર",
+            "en": "Khamar",
+            "hi": "खामर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-nana-rayapara",
+          "name": {
+            "gu": "નાના રાયપરા",
+            "en": "Nana Rayapara",
+            "hi": "नाना रायपरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-verisalapura",
+          "name": {
+            "gu": "વેરીસાલપુરા",
+            "en": "Verisalapura",
+            "hi": "वेरीसालपुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-navagam",
+          "name": {
+            "gu": "નવાગામ",
+            "en": "Navagam",
+            "hi": "नवागाम"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-guvar",
+          "name": {
+            "gu": "ગુવાર",
+            "en": "Guvar",
+            "hi": "गुवार"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-thari",
+          "name": {
+            "gu": "થરી",
+            "en": "Thari",
+            "hi": "थरी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-anijara",
+          "name": {
+            "gu": "અણીજરા",
+            "en": "Anijara",
+            "hi": "अणीजरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-shaherav",
+          "name": {
+            "gu": "શહેરાવ",
+            "en": "Shaherav",
+            "hi": "शहेराव"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-kumasagam",
+          "name": {
+            "gu": "કુમસગામ",
+            "en": "Kumasagam",
+            "hi": "कुमसगाम"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-tinbi",
+          "name": {
+            "gu": "ટીંબી",
+            "en": "Tinbi",
+            "hi": "टींबी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-dholar",
+          "name": {
+            "gu": "ઢોલાર",
+            "en": "Dholar",
+            "hi": "ढोलार"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-navara",
+          "name": {
+            "gu": "નાવરા",
+            "en": "Navara",
+            "hi": "नावरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-karantha",
+          "name": {
+            "gu": "કરાંઠા",
+            "en": "Karantha",
+            "hi": "करांठा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-tankari",
+          "name": {
+            "gu": "ટંકારી",
+            "en": "Tankari",
+            "hi": "टंकारी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-nanahaidava",
+          "name": {
+            "gu": "નાનાહૈડવા",
+            "en": "Nanahaidava",
+            "hi": "नानाहैडवा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-motahaidava",
+          "name": {
+            "gu": "મોટાહૈડવા",
+            "en": "Motahaidava",
+            "hi": "मोटाहैडवा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-mayasi",
+          "name": {
+            "gu": "મયાસી",
+            "en": "Mayasi",
+            "hi": "मयासी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-chitrol",
+          "name": {
+            "gu": "ચિત્રોલ",
+            "en": "Chitrol",
+            "hi": "चित्रोल"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-kanapor",
+          "name": {
+            "gu": "કણપોર",
+            "en": "Kanapor",
+            "hi": "कणपोर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-ringani",
+          "name": {
+            "gu": "રીંગણી",
+            "en": "Ringani",
+            "hi": "रींगणी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-bhuchhad",
+          "name": {
+            "gu": "ભુછાડ",
+            "en": "Bhuchhad",
+            "hi": "भुछाड"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-hajarapara",
+          "name": {
+            "gu": "હજરપરા",
+            "en": "Hajarapara",
+            "hi": "हजरपरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-rasela",
+          "name": {
+            "gu": "રસેલા",
+            "en": "Rasela",
+            "hi": "रसेला"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-helanbi",
+          "name": {
+            "gu": "હેલંબી",
+            "en": "Helanbi",
+            "hi": "हेलंबी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-sodhaliya",
+          "name": {
+            "gu": "સોઢલીયા",
+            "en": "Sodhaliya",
+            "hi": "सोढलीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-vandariya",
+          "name": {
+            "gu": "વાંદરીયા",
+            "en": "Vandariya",
+            "hi": "वांदरीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-varakhad",
+          "name": {
+            "gu": "વરખડ",
+            "en": "Varakhad",
+            "hi": "वरखड"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-pratapanagar",
+          "name": {
+            "gu": "પ્રતાપનગર",
+            "en": "Pratapanagar",
+            "hi": "प्रतापनगर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-lachharas",
+          "name": {
+            "gu": "લાછરસ",
+            "en": "Lachharas",
+            "hi": "लाछरस"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-patana",
+          "name": {
+            "gu": "પાટણા",
+            "en": "Patana",
+            "hi": "पाटणा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-rundh",
+          "name": {
+            "gu": "રૂંઢ",
+            "en": "Rundh",
+            "hi": "रूंढ"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-taropa",
+          "name": {
+            "gu": "તરોપા",
+            "en": "Taropa",
+            "hi": "तरोपा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-amaletha",
+          "name": {
+            "gu": "આમલેથા",
+            "en": "Amaletha",
+            "hi": "आमलेथा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-vavadi",
+          "name": {
+            "gu": "વાવડી",
+            "en": "Vavadi",
+            "hi": "वावडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-sisodra",
+          "name": {
+            "gu": "સિસોદ્રા",
+            "en": "Sisodra",
+            "hi": "सिसोद्रा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "nandod-v-vaghetha",
+          "name": {
+            "gu": "વાઘેથા",
+            "en": "Vaghetha",
+            "hi": "वाघेथा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "garudeshwar",
+      "name": {
+        "gu": "ગરુડેશ્વર",
+        "en": "Garudeshwar",
+        "hi": "गरुडेश्वर"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": [
+        {
+          "id": "garudeshwar-v-amadala",
+          "name": {
+            "gu": "આમદલા",
+            "en": "Amadala",
+            "hi": "आमदला"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-dhamadra",
+          "name": {
+            "gu": "ધામદ્રા",
+            "en": "Dhamadra",
+            "hi": "धामद्रा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-gadakoi",
+          "name": {
+            "gu": "ગાડકોઇ",
+            "en": "Gadakoi",
+            "hi": "गाडकोइ"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-indrvarna",
+          "name": {
+            "gu": "ઇન્દ્ર્વર્ણા",
+            "en": "Indrvarna",
+            "hi": "इन्द्र्वर्णा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-vansala",
+          "name": {
+            "gu": "વાંસલા",
+            "en": "Vansala",
+            "hi": "वांसला"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-khadagada",
+          "name": {
+            "gu": "ખડગદા",
+            "en": "Khadagada",
+            "hi": "खडगदा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-kothi",
+          "name": {
+            "gu": "કોઠી",
+            "en": "Kothi",
+            "hi": "कोठी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-kalimakavana",
+          "name": {
+            "gu": "કલીમકવાણા",
+            "en": "Kalimakavana",
+            "hi": "कलीमकवाणा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-garudeshvar",
+          "name": {
+            "gu": "ગરૂડેશ્વર",
+            "en": "Garudeshvar",
+            "hi": "गरूडेश्वर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-akateshvar",
+          "name": {
+            "gu": "અકતેશ્વર",
+            "en": "Akateshvar",
+            "hi": "अकतेश्वर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-gadod",
+          "name": {
+            "gu": "ગડોદ",
+            "en": "Gadod",
+            "hi": "गडोद"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-orapa",
+          "name": {
+            "gu": "ઓરપા",
+            "en": "Orapa",
+            "hi": "ओरपा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-fulavadi",
+          "name": {
+            "gu": "ફુલવાડી",
+            "en": "Fulavadi",
+            "hi": "फुलवाडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-gora",
+          "name": {
+            "gu": "ગોરા",
+            "en": "Gora",
+            "hi": "गोरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-jharavani",
+          "name": {
+            "gu": "ઝરવાણી",
+            "en": "Jharavani",
+            "hi": "झरवाणी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-jhariya",
+          "name": {
+            "gu": "ઝરીયા",
+            "en": "Jhariya",
+            "hi": "झरीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-udava",
+          "name": {
+            "gu": "ઉડવા",
+            "en": "Udava",
+            "hi": "उडवा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-jetapor-vagh",
+          "name": {
+            "gu": "જેતપોર (વઘ)",
+            "en": "Jetapor (Vagh)",
+            "hi": "जेतपोर (वघ)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-naghatapor",
+          "name": {
+            "gu": "નઘાતપોર",
+            "en": "Naghatapor",
+            "hi": "नघातपोर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-jher",
+          "name": {
+            "gu": "ઝેર",
+            "en": "Jher",
+            "hi": "झेर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-nava-vaghapura",
+          "name": {
+            "gu": "નવા વાઘપુરા",
+            "en": "Nava Vaghapura",
+            "hi": "नवा वाघपुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-panatalavadi",
+          "name": {
+            "gu": "પાનતલાવડી",
+            "en": "Panatalavadi",
+            "hi": "पानतलावडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-vaviyala",
+          "name": {
+            "gu": "વવીયાલા",
+            "en": "Vaviyala",
+            "hi": "ववीयाला"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-panchala",
+          "name": {
+            "gu": "પંચલા",
+            "en": "Panchala",
+            "hi": "पंचला"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-pichhipura",
+          "name": {
+            "gu": "પીછીપુરા",
+            "en": "Pichhipura",
+            "hi": "पीछीपुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-mokhadi",
+          "name": {
+            "gu": "મોખડી",
+            "en": "Mokhadi",
+            "hi": "मोखडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-mithivav",
+          "name": {
+            "gu": "મીઠીવાવ",
+            "en": "Mithivav",
+            "hi": "मीठीवाव"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-vagharali",
+          "name": {
+            "gu": "વઘરાલી",
+            "en": "Vagharali",
+            "hi": "वघराली"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-kareli",
+          "name": {
+            "gu": "કારેલી",
+            "en": "Kareli",
+            "hi": "कारेली"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-timarava",
+          "name": {
+            "gu": "ટીમરાવા",
+            "en": "Timarava",
+            "hi": "टीमरावा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-suka",
+          "name": {
+            "gu": "સુકા",
+            "en": "Suka",
+            "hi": "सुका"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-sonagam",
+          "name": {
+            "gu": "સોનગામ",
+            "en": "Sonagam",
+            "hi": "सोनगाम"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-vaghadiya",
+          "name": {
+            "gu": "વાઘડીયા",
+            "en": "Vaghadiya",
+            "hi": "वाघडीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-limadi",
+          "name": {
+            "gu": "લીમડી",
+            "en": "Limadi",
+            "hi": "लीमडी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-samariya",
+          "name": {
+            "gu": "સમારીયા",
+            "en": "Samariya",
+            "hi": "समारीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-bhilavashi",
+          "name": {
+            "gu": "ભીલવશી",
+            "en": "Bhilavashi",
+            "hi": "भीलवशी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-mota-anba",
+          "name": {
+            "gu": "મોટા આંબા",
+            "en": "Mota Anba",
+            "hi": "मोटा आंबा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "garudeshwar-v-motiraval",
+          "name": {
+            "gu": "મોટીરાવલ",
+            "en": "Motiraval",
+            "hi": "मोटीरावल"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "tilakwada",
+      "name": {
+        "gu": "તિલકવાડા",
+        "en": "Tilakwada",
+        "hi": "तिलकवाडा"
+      },
+      "type": "rural",
+      "pincodes": [
+        "391120"
+      ],
+      "villagesOrWards": [
+        {
+          "id": "tilakwada-v-tilakavada",
+          "name": {
+            "gu": "તિલકવાડા",
+            "en": "Tilakavada",
+            "hi": "तिलकवाडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-vajiriya",
+          "name": {
+            "gu": "વજીરીયા",
+            "en": "Vajiriya",
+            "hi": "वजीरीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-kantharapura",
+          "name": {
+            "gu": "કંથરપુરા",
+            "en": "Kantharapura",
+            "hi": "कंथरपुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-chudeshvar",
+          "name": {
+            "gu": "ચુડેશ્વર",
+            "en": "Chudeshvar",
+            "hi": "चुडेश्वर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-savali",
+          "name": {
+            "gu": "સાવલી",
+            "en": "Savali",
+            "hi": "सावली"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-vyadhar",
+          "name": {
+            "gu": "વ્યાધર",
+            "en": "Vyadhar",
+            "hi": "व्याधर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-vasan",
+          "name": {
+            "gu": "વાસણ",
+            "en": "Vasan",
+            "hi": "वासण"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-rengan",
+          "name": {
+            "gu": "રેંગણ",
+            "en": "Rengan",
+            "hi": "रेंगण"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-bunjetha",
+          "name": {
+            "gu": "બુંજેઠા",
+            "en": "Bunjetha",
+            "hi": "बुंजेठा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-limapura",
+          "name": {
+            "gu": "લીમપુરા",
+            "en": "Limapura",
+            "hi": "लीमपुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-gamod",
+          "name": {
+            "gu": "ગમોડ",
+            "en": "Gamod",
+            "hi": "गमोड"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-namariya",
+          "name": {
+            "gu": "નમારિયા",
+            "en": "Namariya",
+            "hi": "नमारिया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-jalodara",
+          "name": {
+            "gu": "જલોદરા",
+            "en": "Jalodara",
+            "hi": "जलोदरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-sahebapura",
+          "name": {
+            "gu": "સાહેબપુરા",
+            "en": "Sahebapura",
+            "hi": "साहेबपुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-vora",
+          "name": {
+            "gu": "વોરા",
+            "en": "Vora",
+            "hi": "वोरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-fatepur-van",
+          "name": {
+            "gu": "ફતેપુર(વન)",
+            "en": "Fatepur(Van)",
+            "hi": "फतेपुर(वन)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-sevada",
+          "name": {
+            "gu": "સેવાડા",
+            "en": "Sevada",
+            "hi": "सेवाडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-fatepur-vaji",
+          "name": {
+            "gu": "ફતેપુર(વજી)",
+            "en": "Fatepur(Vaji)",
+            "hi": "फतेपुर(वजी)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-mangu",
+          "name": {
+            "gu": "માંગુ",
+            "en": "Mangu",
+            "hi": "मांगु"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-shira",
+          "name": {
+            "gu": "શીરા",
+            "en": "Shira",
+            "hi": "शीरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-uchad",
+          "name": {
+            "gu": "ઉચાદ",
+            "en": "Uchad",
+            "hi": "उचाद"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-bhadarava",
+          "name": {
+            "gu": "ભાદરવા",
+            "en": "Bhadarava",
+            "hi": "भादरवा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-naliya",
+          "name": {
+            "gu": "નલીયા",
+            "en": "Naliya",
+            "hi": "नलीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-vadiya-kara",
+          "name": {
+            "gu": "વાડીયા(કારા)",
+            "en": "Vadiya(Kara)",
+            "hi": "वाडीया(कारा)"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-koyari",
+          "name": {
+            "gu": "કોયારી",
+            "en": "Koyari",
+            "hi": "कोयारी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-alava",
+          "name": {
+            "gu": "અલવા",
+            "en": "Alava",
+            "hi": "अलवा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-indarama",
+          "name": {
+            "gu": "ઇન્દરમા",
+            "en": "Indarama",
+            "hi": "इन्दरमा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-sindhiyapura",
+          "name": {
+            "gu": "સિંધીયાપુરા",
+            "en": "Sindhiyapura",
+            "hi": "सिंधीयापुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-amaliya",
+          "name": {
+            "gu": "આમલીયા",
+            "en": "Amaliya",
+            "hi": "आमलीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-vandh",
+          "name": {
+            "gu": "વંઢ",
+            "en": "Vandh",
+            "hi": "वंढ"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-kamasoli",
+          "name": {
+            "gu": "કામસોલી",
+            "en": "Kamasoli",
+            "hi": "कामसोली"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-varavada",
+          "name": {
+            "gu": "વરવાડા",
+            "en": "Varavada",
+            "hi": "वरवाडा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-agar",
+          "name": {
+            "gu": "અગર",
+            "en": "Agar",
+            "hi": "अगर"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-devaliya",
+          "name": {
+            "gu": "દેવલીયા",
+            "en": "Devaliya",
+            "hi": "देवलीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-katakoi",
+          "name": {
+            "gu": "કાટકોઇ",
+            "en": "Katakoi",
+            "hi": "काटकोइ"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-odanbiya",
+          "name": {
+            "gu": "ઓડંબીયા",
+            "en": "Odanbiya",
+            "hi": "ओडंबीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-ramapuri",
+          "name": {
+            "gu": "રામપુરી",
+            "en": "Ramapuri",
+            "hi": "रामपुरी"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-ratudiya",
+          "name": {
+            "gu": "રતુડીયા",
+            "en": "Ratudiya",
+            "hi": "रतुडीया"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-bandarapura",
+          "name": {
+            "gu": "બંદરપુરા",
+            "en": "Bandarapura",
+            "hi": "बंदरपुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-vagheli",
+          "name": {
+            "gu": "વઘેલી",
+            "en": "Vagheli",
+            "hi": "वघेली"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        },
+        {
+          "id": "tilakwada-v-puchhapura",
+          "name": {
+            "gu": "પુછપુરા",
+            "en": "Puchhapura",
+            "hi": "पुछपुरा"
+          },
+          "type": "village",
+          "pincode": null,
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "dediapada",
+      "name": {
+        "gu": "ડેડીયાપાડા",
+        "en": "Dediapada",
+        "hi": "डेडीयापाडा"
+      },
+      "type": "rural",
+      "pincodes": [
+        "393040"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "sagbara",
+      "name": {
+        "gu": "સાગબારા",
+        "en": "Sagbara",
+        "hi": "सागबारा"
+      },
+      "type": "rural",
+      "pincodes": [
+        "393050"
+      ],
+      "villagesOrWards": []
+    },
+    {
+      "id": "chikda",
+      "name": {
+        "gu": "ચિકદા",
+        "en": "Chikda",
+        "hi": "चिकदा"
+      },
+      "type": "rural",
+      "pincodes": [],
+      "villagesOrWards": []
+    }
+  ],
+  "authorities": [
+    {
+      "id": "nar-collector",
+      "level": "district",
+      "department": "collector",
+      "designation": {
+        "gu": "જિલ્લા કલેક્ટર, Narmada",
+        "en": "District Collector, Narmada",
+        "hi": "ज़िला कलेक्टर, Narmada"
+      },
+      "officeName": "Narmada Collector Office",
+      "districtId": "gj-narmada",
+      "phones": [
+        "02640-222161"
+      ],
+      "emails": [
+        "collector-nar@gujarat.gov.in"
+      ],
+      "address": null,
+      "portalUrl": "https://narmada.nic.in/about-district/whos-who/",
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://narmada.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "nar-ddo",
+      "level": "district",
+      "department": "ddo",
+      "designation": {
+        "gu": "જિલ્લા વિકાસ અધિકારી (DDO), Narmada",
+        "en": "District Development Officer (DDO), Narmada",
+        "hi": "ज़िला विकास अधिकारी (DDO), Narmada"
+      },
+      "officeName": "Narmada District Panchayat",
+      "districtId": "gj-narmada",
+      "phones": [
+        "02640-224820"
+      ],
+      "emails": [
+        "ddo-nar@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://narmada.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "nar-sp",
+      "level": "district",
+      "department": "sp-police",
+      "designation": {
+        "gu": "પોલીસ અધિક્ષક, નર્મદા",
+        "en": "Superintendent of Police, Narmada",
+        "hi": "पुलिस अधीक्षक, नर्मदा"
+      },
+      "officeName": "SP Office, Narmada",
+      "districtId": "gj-narmada",
+      "phones": [
+        "02640-222313"
+      ],
+      "emails": [
+        "sp-nar@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://narmada.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "nar-mam-nandod",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Nandod",
+        "en": "Mamlatdar, Nandod",
+        "hi": "मामलतदार, Nandod"
+      },
+      "officeName": "Mamlatdar Office, Nandod",
+      "districtId": "gj-narmada",
+      "talukaId": "nandod",
+      "phones": [
+        "02640-220003"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://narmada.nic.in/tehsil/"
+    },
+    {
+      "id": "nar-mam-garudeshwar",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Garudeshwar",
+        "en": "Mamlatdar, Garudeshwar",
+        "hi": "मामलतदार, Garudeshwar"
+      },
+      "officeName": "Mamlatdar Office, Garudeshwar",
+      "districtId": "gj-narmada",
+      "talukaId": "garudeshwar",
+      "phones": [
+        "02640-237101"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://narmada.nic.in/tehsil/"
+    },
+    {
+      "id": "nar-mam-tilakwada",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Tilakwada",
+        "en": "Mamlatdar, Tilakwada",
+        "hi": "मामलतदार, Tilakwada"
+      },
+      "officeName": "Mamlatdar Office, Tilakwada",
+      "districtId": "gj-narmada",
+      "talukaId": "tilakwada",
+      "phones": [
+        "02661-266336"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://narmada.nic.in/tehsil/"
+    },
+    {
+      "id": "nar-mam-sagbara",
+      "level": "taluka",
+      "department": "mamlatdar",
+      "designation": {
+        "gu": "મામલતદાર, Sagbara",
+        "en": "Mamlatdar, Sagbara",
+        "hi": "मामलतदार, Sagbara"
+      },
+      "officeName": "Mamlatdar Office, Sagbara",
+      "districtId": "gj-narmada",
+      "talukaId": "sagbara",
+      "phones": [
+        "02649-255222"
+      ],
+      "emails": [],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://narmada.nic.in/tehsil/"
+    },
+    {
+      "id": "nar-sdm-dediapada",
+      "level": "taluka",
+      "department": "sdm",
+      "designation": {
+        "gu": "પ્રાંત અધિકારી અને SDM, Dediapada",
+        "en": "Prant Officer & SDM, Dediapada",
+        "hi": "प्रांत अधिकारी एवं SDM, Dediapada"
+      },
+      "officeName": "Prant Office, Dediapada",
+      "districtId": "gj-narmada",
+      "talukaId": "dediapada",
+      "phones": [
+        "02649-234003"
+      ],
+      "emails": [
+        "po-dediapada-nar@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://narmada.nic.in/about-district/whos-who/"
+    },
+    {
+      "id": "nar-tdo-nandod",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Nandod",
+        "en": "Taluka Development Officer (TDO), Nandod",
+        "hi": "तालुका विकास अधिकारी (TDO), Nandod"
+      },
+      "officeName": "Taluka Panchayat, Nandod",
+      "districtId": "gj-narmada",
+      "talukaId": "nandod",
+      "phones": [
+        "8347788545"
+      ],
+      "emails": [
+        "tdo.nandod.narmada@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://narmadadp.gujarat.gov.in/gu/taluka/Nandod/About-TDO"
+    },
+    {
+      "id": "nar-tdo-garudeshwar",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Garudeshwar",
+        "en": "Taluka Development Officer (TDO), Garudeshwar",
+        "hi": "तालुका विकास अधिकारी (TDO), Garudeshwar"
+      },
+      "officeName": "Taluka Panchayat, Garudeshwar",
+      "districtId": "gj-narmada",
+      "talukaId": "garudeshwar",
+      "phones": [
+        "7990932953"
+      ],
+      "emails": [
+        "tdogrdr@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://narmadadp.gujarat.gov.in/gu/taluka/Garudeshwar/About-TDO"
+    },
+    {
+      "id": "nar-tdo-tilakwada",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Tilakwada",
+        "en": "Taluka Development Officer (TDO), Tilakwada",
+        "hi": "तालुका विकास अधिकारी (TDO), Tilakwada"
+      },
+      "officeName": "Taluka Panchayat, Tilakwada",
+      "districtId": "gj-narmada",
+      "talukaId": "tilakwada",
+      "phones": [],
+      "emails": [
+        "tilakwadatdo@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://narmadadp.gujarat.gov.in/gu/taluka/Tilakvada/About-TDO"
+    },
+    {
+      "id": "nar-tdo-dediapada",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Dediapada",
+        "en": "Taluka Development Officer (TDO), Dediapada",
+        "hi": "तालुका विकास अधिकारी (TDO), Dediapada"
+      },
+      "officeName": "Taluka Panchayat, Dediapada",
+      "districtId": "gj-narmada",
+      "talukaId": "dediapada",
+      "phones": [
+        "9033383599"
+      ],
+      "emails": [
+        "tdo-dediyapada@gujarat.gov.in"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://narmadadp.gujarat.gov.in/gu/taluka/Dediyapada/About-TDO"
+    },
+    {
+      "id": "nar-tdo-sagbara",
+      "level": "taluka",
+      "department": "tdo",
+      "designation": {
+        "gu": "તાલુકા વિકાસ અધિકારી (TDO), Sagbara",
+        "en": "Taluka Development Officer (TDO), Sagbara",
+        "hi": "तालुका विकास अधिकारी (TDO), Sagbara"
+      },
+      "officeName": "Taluka Panchayat, Sagbara",
+      "districtId": "gj-narmada",
+      "talukaId": "sagbara",
+      "phones": [
+        "9427896924"
+      ],
+      "emails": [
+        "tdo.sagbara@gmail.com"
+      ],
+      "address": null,
+      "acceptsAnonymous": false,
+      "lastVerifiedDate": "2026-12-24",
+      "verificationStatus": "verified",
+      "sourceRef": "https://narmadadp.gujarat.gov.in/gu/taluka/Sagbara/About-TDO"
+    }
+  ]
 }
