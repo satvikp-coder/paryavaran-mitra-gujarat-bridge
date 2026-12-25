@@ -524,7 +524,7 @@ export function BoardTrackerTab({
                         onChange={(e) => handleFieldChange(record, 'inward', e.target.value)}
                         onBlur={() => handleSaveDetails(record)}
                         placeholder={copy.inwardPlaceholder}
-                        className="mt-1.5 w-full min-h-[46px] rounded-xl border border-[#d6ddd0] bg-white px-3.5 text-sm text-[#2c362c] focus:border-[#3a5a40] focus:outline-none"
+                        className="mt-1.5 w-full min-h-[48px] rounded-xl border border-[#d6ddd0] bg-white px-3.5 text-sm text-[#2c362c] focus:border-[#3a5a40] focus:outline-none"
                       />
                     </div>
 
@@ -542,7 +542,7 @@ export function BoardTrackerTab({
                         onChange={(e) => handleFieldChange(record, 'notes', e.target.value)}
                         onBlur={() => handleSaveDetails(record)}
                         placeholder={copy.notesPlaceholder}
-                        className="mt-1.5 w-full min-h-[46px] rounded-xl border border-[#d6ddd0] bg-white px-3.5 text-sm text-[#2c362c] focus:border-[#3a5a40] focus:outline-none"
+                        className="mt-1.5 w-full min-h-[48px] rounded-xl border border-[#d6ddd0] bg-white px-3.5 text-sm text-[#2c362c] focus:border-[#3a5a40] focus:outline-none"
                       />
                     </div>
                   </div>

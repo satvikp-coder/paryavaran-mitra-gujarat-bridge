@@ -85,7 +85,7 @@ export const VillageCombobox: React.FC<VillageComboboxProps> = ({
         <ul
           id={listId}
           role="listbox"
-          className="absolute left-0 right-0 z-30 mt-1 max-h-72 overflow-y-auto rounded-xl border border-[#d6ddd0] bg-[#faf9f6] py-1 shadow-lg"
+          className="absolute left-0 right-0 z-30 mt-1 max-h-72 overflow-y-auto overscroll-contain rounded-xl border border-[#d6ddd0] bg-[#faf9f6] py-1 shadow-lg"
         >
           {matches.map((village, index) => (
             <li

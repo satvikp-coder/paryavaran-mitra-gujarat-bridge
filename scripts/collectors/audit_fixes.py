@@ -29,6 +29,14 @@ MOVED = {
     "https://gandhinagar.gujarat.gov.in/showpage.aspx?contentid=63": "https://gandhinagar.gujarat.gov.in/contacts",
     "https://girsomnath.gujarat.gov.in/showpage.aspx?contentid=63": "https://girsomnath.gujarat.gov.in/contacts"
 }
+# Contacts not confirmed verbatim on a live .gov.in / .nic.in page (checked 2026-12-25).
+UNCONFIRMED = {
+    "gpcb-ho": "Only 079-23232152 and the chairman mailbox were found on an official .gov.in page.",
+    "cpgrams": "The official contact page lists these numbers for the PMO Helpdesk and a Deputy Secretary, not as a CPGRAMS helpline.",
+    "pan-sp": "These contacts were not found on a .gov.in or .nic.in page.",
+    "ahd-amc-ccrs": "155303 is on the official helpline page; the complaint mailbox was not found there.",
+    "ahd-noise-nodal": "These contacts were not found on any official page."
+}
 WITHHOLD = {
     'meh-tdo-becharaji': (['9408608316'], SHARED_DISTRICTS), 'snr-tdo-dasada': (['9408608316'], SHARED_DISTRICTS),
     'sab-tdo-poshina': (['8780058133'], SHARED_DISTRICTS), 'snr-tdo-dhrangadhra': (['8780058133'], SHARED_DISTRICTS),
@@ -48,8 +56,15 @@ BROKEN_GUJARATI = re.compile(r'(^|[\s(\-/.,])[ા-્]|[ા-ૌ][ા-ૌ]|�')
 
 meta = load('meta.json')
 counts = {'verified': 0, 'needs_review': 0}
-for a in load('authorities-state.json')['authorities']:
+state = load('authorities-state.json')
+before = json.dumps(state, ensure_ascii=False)
+for a in state['authorities']:
+    if a['id'] in UNCONFIRMED:
+        a['verificationStatus'], a['verificationNote'] = 'needs_review', UNCONFIRMED[a['id']]
     counts[a['verificationStatus']] += 1
+if json.dumps(state, ensure_ascii=False) != before:
+    save('authorities-state.json', state)
+    print('updated authorities-state')
 for d in meta['districts']:
     f = load(d['dataFile'])
     before = json.dumps(f, ensure_ascii=False)
@@ -57,6 +72,8 @@ for d in meta['districts']:
     for a in f['authorities']:
         if a.get('portalUrl') in MOVED:
             a['portalUrl'] = MOVED[a['portalUrl']]
+        if a['id'] in UNCONFIRMED:
+            a['verificationStatus'], a['verificationNote'] = 'needs_review', UNCONFIRMED[a['id']]
         values, note = WITHHOLD.get(a['id'], ([], None))
         if any(v in a['phones'] + a['emails'] for v in values):
             a['phones'] = [p for p in a['phones'] if p not in values]

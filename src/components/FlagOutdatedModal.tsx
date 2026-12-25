@@ -1,4 +1,4 @@
-import { useEffect, useState, type FormEvent } from 'react';
+import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { X } from 'lucide-react';
 import type { AuthorityRecord, StaleReportIssueType, SupportedLanguage } from '../types/app';
 import { saveStaleReport } from '../utils/staleReports';
@@ -73,10 +73,30 @@ export function FlagOutdatedModal({
   const copy = MODAL_COPY[language];
   const [issueType, setIssueType] = useState<StaleReportIssueType>('wrong_phone');
   const [note, setNote] = useState('');
+  const panel = useRef<HTMLDivElement>(null);
+
+  // Take focus on opening, hold the page still, and hand both back on closing.
+  useEffect(() => {
+    const opener = document.activeElement as HTMLElement | null;
+    const overflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    panel.current?.querySelector('select')?.focus();
+    return () => {
+      document.body.style.overflow = overflow;
+      opener?.focus({ preventScroll: true });
+    };
+  }, []);
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') onClose();
+      if (e.key !== 'Tab' || !panel.current) return;
+      const stops = panel.current.querySelectorAll<HTMLElement>('button, select, textarea');
+      const edge = e.shiftKey ? stops[0] : stops[stops.length - 1];
+      if (document.activeElement === edge || !panel.current.contains(document.activeElement)) {
+        e.preventDefault();
+        (e.shiftKey ? stops[stops.length - 1] : stops[0]).focus();
+      }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
@@ -104,7 +124,9 @@ export function FlagOutdatedModal({
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="w-full max-w-md rounded-t-3xl border border-[#e2e8dd] bg-[#faf9f6] p-6 pb-8 shadow-lg sm:rounded-2xl sm:p-7">
+      <div
+        ref={panel}
+        className="max-h-full w-full max-w-md overflow-y-auto overscroll-contain rounded-t-3xl border border-[#e2e8dd] bg-[#faf9f6] p-6 pb-8 shadow-lg sm:rounded-2xl sm:p-7">
         <div className="flex items-start justify-between gap-4 border-b border-[#e2e8dd] pb-4">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#a45643]">
@@ -119,7 +141,7 @@ export function FlagOutdatedModal({
             type="button"
             onClick={onClose}
             aria-label={copy.cancel}
-            className="flex min-h-[40px] min-w-[40px] items-center justify-center rounded-full text-[#4a5c4a] transition-colors hover:bg-[#f0ebe1] hover:text-[#243b28] cursor-pointer"
+            className="flex min-h-[48px] min-w-[48px] shrink-0 items-center justify-center rounded-full text-[#4a5c4a] transition-colors hover:bg-[#f0ebe1] hover:text-[#243b28] cursor-pointer"
           >
             <X className="h-4 w-4" aria-hidden="true" />
           </button>
@@ -170,13 +192,13 @@ export function FlagOutdatedModal({
             <button
               type="button"
               onClick={onClose}
-              className="min-h-[46px] rounded-full border border-[#d6ddd0] bg-[#faf9f6] px-5 text-sm font-medium text-[#4a5c4a] transition-colors hover:bg-[#f0ebe1] cursor-pointer"
+              className="min-h-[48px] rounded-full border border-[#d6ddd0] bg-[#faf9f6] px-5 text-sm font-medium text-[#4a5c4a] transition-colors hover:bg-[#f0ebe1] cursor-pointer"
             >
               {copy.cancel}
             </button>
             <button
               type="submit"
-              className="min-h-[46px] rounded-full bg-[#3a5a40] px-6 text-sm font-medium text-[#faf9f6] transition-colors hover:bg-[#243b28] cursor-pointer"
+              className="min-h-[48px] rounded-full bg-[#3a5a40] px-6 text-sm font-medium text-[#faf9f6] transition-colors hover:bg-[#243b28] cursor-pointer"
             >
               {copy.submit}
             </button>

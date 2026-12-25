@@ -531,7 +531,7 @@ export function AdaptiveHero({
           {/* Dramatic magazine-scale Lora display headline with italic luminous sage accent */}
           <h1
             id="hero-headline"
-            className="font-editorial text-balance mt-5 text-[clamp(2.25rem,6.1vw,5.15rem)] font-medium leading-[1.06] text-[#faf8f3] sm:mt-7 animate-editorial-delay-1"
+            className="font-editorial text-balance mt-5 text-[clamp(2.25rem,6.1vw,5.15rem)] font-medium leading-[1.06] text-[#faf8f3] sm:mt-7 animate-editorial-rise"
           >
             {copy.headlineLead}{' '}
             <em className="italic font-normal text-[#dde8d0]">{copy.headlineAccent}</em>{' '}

@@ -1,7 +1,8 @@
 import { expect, goTab, start, test } from './helpers';
 
-// Without signal the browser itself logs requests for districts that were never opened.
-test.use({ expectedErrors: [/Failed to load resource: net::ERR_\w+ .*\/data\/districts\//] });
+// Without signal the browser itself logs requests for districts that were never opened, and for
+// type that loads on demand (the Gujarati letter font, for someone who has only read English).
+test.use({ expectedErrors: [/Failed to load resource: net::ERR_\w+ .*(\/data\/districts\/|fonts\.googleapis\.com\/css2\?family=Noto)/] });
 
 test('a visited district, the offline pill and the tracker survive a reload with no signal', async ({ page, context }) => {
   await start(page);

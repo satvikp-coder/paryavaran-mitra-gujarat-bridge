@@ -6862,8 +6862,9 @@
       "portalUrl": "https://sppanchmahal.gipl.in/address",
       "acceptsAnonymous": false,
       "lastVerifiedDate": "2026-12-23",
-      "verificationStatus": "verified",
-      "sourceRef": "Blueprint p7"
+      "verificationStatus": "needs_review",
+      "sourceRef": "Blueprint p7",
+      "verificationNote": "These contacts were not found on a .gov.in or .nic.in page."
     },
     {
       "id": "pan-gpcb-ro",

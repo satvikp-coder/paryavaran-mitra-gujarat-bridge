@@ -3156,9 +3156,10 @@
       "portalUrl": "https://www.amccrs.com/Home/News",
       "acceptsAnonymous": false,
       "lastVerifiedDate": "2026-12-23",
-      "verificationStatus": "verified",
+      "verificationStatus": "needs_review",
       "sourceRef": "Blueprint p8",
-      "submissionGuideId": "amc-ccrs"
+      "submissionGuideId": "amc-ccrs",
+      "verificationNote": "155303 is on the official helpline page; the complaint mailbox was not found there."
     },
     {
       "id": "ahd-gpcb-city",
@@ -3252,8 +3253,9 @@
       "address": null,
       "acceptsAnonymous": false,
       "lastVerifiedDate": "2026-12-23",
-      "verificationStatus": "verified",
-      "sourceRef": "Blueprint p8"
+      "verificationStatus": "needs_review",
+      "sourceRef": "Blueprint p8",
+      "verificationNote": "These contacts were not found on any official page."
     },
     {
       "id": "ahd-ddo",

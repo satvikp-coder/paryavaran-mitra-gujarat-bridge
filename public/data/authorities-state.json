@@ -69,8 +69,9 @@
       "portalUrl": "https://gpcb.gujarat.gov.in/",
       "acceptsAnonymous": true,
       "lastVerifiedDate": "2026-12-23",
-      "verificationStatus": "verified",
-      "sourceRef": "Blueprint p6"
+      "verificationStatus": "needs_review",
+      "sourceRef": "Blueprint p6",
+      "verificationNote": "Only 079-23232152 and the chairman mailbox were found on an official .gov.in page."
     },
     {
       "id": "swagat-cmo",
@@ -124,8 +125,9 @@
       },
       "acceptsAnonymous": false,
       "lastVerifiedDate": "2026-12-23",
-      "verificationStatus": "verified",
-      "sourceRef": "Blueprint p6"
+      "verificationStatus": "needs_review",
+      "sourceRef": "Blueprint p6",
+      "verificationNote": "The official contact page lists these numbers for the PMO Helpdesk and a Deputy Secretary, not as a CPGRAMS helpline."
     },
     {
       "id": "ngt-wzb",

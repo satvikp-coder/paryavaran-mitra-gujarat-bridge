@@ -1,5 +1,47 @@
 @import "tailwindcss";
 
+/* Local stand-ins sized to the web fonts, so text does not re-wrap when they arrive. */
+@font-face {
+  font-family: 'Lora Fallback';
+  src: local('Georgia');
+  size-adjust: 106%;
+}
+@font-face {
+  font-family: 'Lora Fallback';
+  src: local('Georgia Italic'), local('Georgia-Italic');
+  size-adjust: 100.5%;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'DM Sans Fallback';
+  src: local('Arial');
+  size-adjust: 105%;
+}
+@font-face {
+  font-family: 'Gujarati Serif Fallback';
+  src: local('Nirmala UI');
+  size-adjust: 85%;
+  unicode-range: U+0A80-0AFF;
+}
+@font-face {
+  font-family: 'Gujarati Sans Fallback';
+  src: local('Nirmala UI');
+  size-adjust: 89%;
+  unicode-range: U+0A80-0AFF;
+}
+@font-face {
+  font-family: 'Devanagari Serif Fallback';
+  src: local('Nirmala UI');
+  size-adjust: 89%;
+  unicode-range: U+0900-097F;
+}
+@font-face {
+  font-family: 'Devanagari Sans Fallback';
+  src: local('Nirmala UI');
+  size-adjust: 98%;
+  unicode-range: U+0900-097F;
+}
+
 @theme {
   /* Dark Archival Forest */
   --color-emerald-deep: #111d14;
@@ -28,8 +70,8 @@
   --color-ink: #1d261f;
   --color-ink-muted: #4a5c4a;
 
-  --font-display: "Lora", "Noto Serif Gujarati", "Noto Serif Devanagari", Georgia, serif;
-  --font-sans: "DM Sans", "Noto Sans Gujarati", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-display: "Lora", "Noto Serif Gujarati", "Noto Serif Devanagari", "Lora Fallback", "Gujarati Serif Fallback", "Devanagari Serif Fallback", Georgia, serif;
+  --font-sans: "DM Sans", "Noto Sans Gujarati", "Noto Sans Devanagari", "DM Sans Fallback", "Gujarati Sans Fallback", "Devanagari Sans Fallback", system-ui, -apple-system, sans-serif;
 }
 
 :root {
@@ -114,6 +156,23 @@ html[lang="gu"] h3 {
 
 .pt-safe {
   padding-top: env(safe-area-inset-top, 0px);
+}
+
+/* The headline slides but never starts invisible, so it counts as painted on the first frame. */
+@keyframes pm-rise {
+  from {
+    transform: translateY(14px);
+  }
+}
+
+.animate-editorial-rise {
+  animation: pm-rise 740ms cubic-bezier(0.16, 1, 0.3, 1) 110ms both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-editorial-rise {
+    animation: none;
+  }
 }
 
 @keyframes pm-fade-up {
@@ -220,6 +279,7 @@ html[lang="gu"] h3 {
   select,
   summary,
   textarea,
+  label:has(input[type='checkbox']),
   input:not([type='checkbox']):not([type='radio']):not([type='file']),
   a.inline-flex,
   a.flex {

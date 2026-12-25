@@ -19,12 +19,34 @@
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="icon" type="image/svg+xml" href="/icons/icon.svg" />
     <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..500&family=Lora:ital,wght@0,400..700;1,400..600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Gujarati:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
+    <!-- Only the scripts in use are fetched, and never in the way of the first paint. -->
+    <script>
+      (function () {
+        var families = {
+          latin: 'family=DM+Sans:ital,wght@0,400..600;1,400&family=Lora:ital,wght@0,400..600;1,400',
+          gu: 'family=Noto+Sans+Gujarati:wght@400..600&family=Noto+Serif+Gujarati:wght@400..600',
+          hi: 'family=Noto+Sans+Devanagari:wght@400..600&family=Noto+Serif+Devanagari:wght@400..600',
+        };
+        window.pmFonts = function (script) {
+          if (!families[script] || document.querySelector('link[data-font="' + script + '"]')) return;
+          var link = document.createElement('link');
+          link.rel = 'stylesheet';
+          // Readable by the offline code, which re-reads this file to know which fonts to keep.
+          link.crossOrigin = 'anonymous';
+          link.href = 'https://fonts.googleapis.com/css2?' + families[script] + '&display=swap';
+          link.setAttribute('data-font', script);
+          // A failed download is forgotten, so the next switch or visit to the letter tries again.
+          link.onerror = function () { link.remove(); };
+          document.head.appendChild(link);
+        };
+        var saved;
+        try { saved = localStorage.getItem('pm_language_v1'); } catch (e) {}
+        window.pmFonts('latin');
+        window.pmFonts(saved);
+      })();
+    </script>
   </head>
   <body class="bg-[#faf9f6] text-[#2c362c] antialiased selection:bg-[#3a5a40]/15 selection:text-[#243b28]">
     <div id="root"></div>

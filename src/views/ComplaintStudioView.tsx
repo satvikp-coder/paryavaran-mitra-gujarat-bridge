@@ -532,6 +532,11 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
     document.getElementById('letter-preview-sheet')?.scrollIntoView({ behavior: 'smooth' });
   };
 
+  // The bilingual and Gujarati letters need Gujarati type even when the app is in another language.
+  useEffect(() => {
+    if (values.letterLanguage !== 'en') window.pmFonts?.('gu');
+  }, [values.letterLanguage]);
+
   // An empty description must never leave the device as a complaint.
   const missingDescription = !values.description.trim();
   const isSampleText = isUneditedSample(values.description);

@@ -32,7 +32,7 @@ test('dual-office districts never pre-select an office for an unmapped place', a
 test('Vatva PIN 382445 reaches GPCB East, and Vav-Tharad is the 34th district', async ({ page }) => {
   await start(page);
   await goTab(page, 'router');
-  expect(await page.locator('#router-district-select option').count()).toBe(34);
+  await expect(page.locator('#router-district-select option')).toHaveCount(34);
   await page.getByRole('button', { name: /PIN/ }).first().click();
   await page.locator('#router-pin-input').fill('382445');
   await expect(page.locator('main')).toContainText(/GPCB[^\n]*East/);

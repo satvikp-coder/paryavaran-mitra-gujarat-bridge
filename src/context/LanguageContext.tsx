@@ -31,6 +31,13 @@ function getInitialLanguage(): SupportedLanguage {
   return 'en';
 }
 
+declare global {
+  interface Window {
+    /** Defined in index.html: adds the stylesheet for one script, once. */
+    pmFonts?: (script: string) => void;
+  }
+}
+
 export function LanguageProvider({ children }: { children: ReactNode }) {
   const [language, setLanguageState] = useState<SupportedLanguage>(getInitialLanguage);
 
@@ -45,6 +52,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     document.documentElement.lang = language;
+    window.pmFonts?.(language);
   }, [language]);
 
   const value = useMemo<LanguageContextValue>(
