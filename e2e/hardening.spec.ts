@@ -187,7 +187,7 @@ test('switching 3D and tabs repeatedly leaves at most one animation loop', async
   expect(await page.evaluate(() => (window as any).__live.size)).toBe(0);
 });
 
-test('failures are never cached, old caches go, and a damaged entry recovers', async ({ page }) => {
+test('failures are never cached, old caches go, and a damaged entry recovers', async ({ page, errors }) => {
   await start(page);
   await page.evaluate(() => navigator.serviceWorker.ready);
   await page.reload();
@@ -196,6 +196,9 @@ test('failures are never cached, old caches go, and a damaged entry recovers', a
     return Boolean(await caches.match('/data/districts/gj-nowhere.json'));
   });
   expect(cachedMissing).toBe(false);
+  // The real host answers 404 for the file requested on purpose above, and the browser logs it.
+  await page.waitForTimeout(500);
+  for (let i = errors.length - 1; i >= 0; i--) if (errors[i].includes('gj-nowhere.json')) errors.splice(i, 1);
   await page.evaluate(async () => {
     const name = (await caches.keys()).find((n) => n.startsWith('pm-shell-'))!;
     const cache = await caches.open(name);
