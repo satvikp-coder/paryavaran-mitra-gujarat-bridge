@@ -25,14 +25,11 @@ Use a Google Sheet owned by the NGO's own dedicated Google account, with exactly
 * The sync cannot add new offices, villages or PINs. Send those to the maintainer.
 
 ## 4. Sync (maintainer)
-1. In the Sheet: **File → Share → Publish to web → CSV**. Anyone with that link can read the sheet, so keep
-   personal phone numbers and notes out of it.
-2. In GitHub: **Settings → Secrets and variables → Actions**, add `SHEET_CSV_URL` with that link.
-3. In **Settings → Actions → General**, allow GitHub Actions to create pull requests.
-4. **Actions → Sync verified data from Google Sheets → Run workflow**.
-5. Read the pull request line by line, then merge.
-
-Try it locally first: `npm run sync:sheets -- export.csv --dry-run`.
+The sync runs on your own computer; there is no automated GitHub job.
+1. In the Sheet: **File → Download → Comma-separated values**.
+2. Preview: `npm run sync:sheets -- export.csv --dry-run`.
+3. Apply: `npm run sync:sheets -- export.csv`, then `npm run validate:data` and `npm test`.
+4. Read `git diff` line by line before committing.
 
 **Before you sync**
 
