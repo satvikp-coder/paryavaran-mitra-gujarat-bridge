@@ -169,6 +169,13 @@ html[lang="gu"] h3 {
     print-color-adjust: exact;
   }
 
+  /* White paper even with "background graphics" switched on. */
+  body:has(.printable-complaint-sheet) #root,
+  body:has(.printable-complaint-sheet) #root * {
+    background-color: transparent !important;
+    background-image: none !important;
+  }
+
   header,
   footer,
   nav,
@@ -222,5 +229,19 @@ html[lang="gu"] h3 {
   button,
   a.inline-flex {
     min-width: 48px;
+  }
+
+  /* Phone numbers and emails are the point of the app: each one is a full thumb target. */
+  a[href^='tel:'],
+  a[href^='mailto:'] {
+    min-height: 48px;
+    min-width: 48px;
+  }
+
+  a[href^='tel:']:not([class*='flex']),
+  a[href^='mailto:']:not([class*='flex']) {
+    display: inline-flex;
+    align-items: center;
+    overflow-wrap: anywhere;
   }
 }

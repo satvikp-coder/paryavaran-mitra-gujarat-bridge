@@ -30,6 +30,11 @@ function localToday(): string {
   return `${now.getFullYear()}-${two(now.getMonth() + 1)}-${two(now.getDate())}`;
 }
 
+/** The RTI Act is a way to ask for records, not a law the incident breaks, so letters leave it out. */
+function citedActs(acts: string[]): string[] {
+  return acts.filter((act) => !/^RTI |^માહિતી અધિકાર/.test(act));
+}
+
 const SAMPLE_DESCRIPTIONS: Record<string, { en: string; gu: string; hi: string }> = {
   'industrial-pollution': {
     en: 'For the past several weeks, thick dark chemical smoke and untreated reddish effluent have been released from nearby industrial units during late evening and early morning hours, contaminating the village stream and causing breathing discomfort to nearby residents and schoolchildren.',
@@ -124,7 +129,7 @@ function buildEnglishSection(
     .join(', ');
 
   const dateLine = formatReadableDate(values.incidentDate);
-  const actsList = issue.acts.join('; ');
+  const actsList = citedActs(issue.acts).join('; ');
   const subject = `Formal Environmental & Civic Representation: ${issue.title.en} at ${values.villageOrLandmark.trim() || district.name.en}`;
 
   const toLines = [
@@ -235,7 +240,7 @@ function buildGujaratiSection(
     .join(', ');
 
   const dateLine = formatReadableDate(values.incidentDate);
-  const actsList = (issue.actsGu ?? issue.acts).join('; ');
+  const actsList = citedActs(issue.actsGu ?? issue.acts).join('; ');
   const subject = `પર્યાવરણ અને નાગરિક ફરિયાદ રજૂઆત: ${issue.title.gu} — ${values.villageOrLandmark.trim() || district.name.gu}`;
 
   const toLines = [
@@ -345,8 +350,8 @@ export function generateComplaintLetter(
   };
   const suggestedEscalationDays = getSuggestedEscalationDays(issue);
   const legalActsCited = values.includeEpaSec19Notice
-    ? [...issue.acts, 'EPA 1986 Section 19 (60-Day Notice)']
-    : [...issue.acts];
+    ? [...citedActs(issue.acts), 'EPA 1986 Section 19 (60-Day Notice)']
+    : citedActs(issue.acts);
 
   if (values.letterLanguage === 'gu') {
     const gu = buildGujaratiSection(values, district, authority, issue);

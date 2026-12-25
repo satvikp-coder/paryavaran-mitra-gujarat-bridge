@@ -576,9 +576,9 @@
             "cpgrams"
           ],
           "actionGuidance": {
-            "gu": "તાલુકા / જિલ્લા / રાજ્ય SWAGAT, પછી CPGRAMS, પછી RTI અરજી.",
-            "en": "Taluka / District / State SWAGAT, then CPGRAMS, then an RTI application.",
-            "hi": "तालुका / ज़िला / राज्य SWAGAT, फिर CPGRAMS, फिर RTI आवेदन।"
+            "gu": "તાલુકા / જિલ્લા / રાજ્ય SWAGAT, પછી CPGRAMS, પછી RTI અરજી (ગુજરાત: ₹20, કચેરી યાદીમાં હોય તો onlinerti.gujarat.gov.in પર, નહીં તો તેના જાહેર માહિતી અધિકારીને; માત્ર કેન્દ્રીય કચેરીઓ માટે: ₹10, rtionline.gov.in; BPL પુરાવા સાથે ફી માફ).",
+            "en": "Taluka / District / State SWAGAT, then CPGRAMS, then an RTI application (Gujarat: ₹20, at onlinerti.gujarat.gov.in if your office is listed, otherwise to its Public Information Officer; Central offices only: ₹10 at rtionline.gov.in; no fee for BPL applicants with proof).",
+            "hi": "तालुका / ज़िला / राज्य SWAGAT, फिर CPGRAMS, फिर RTI आवेदन (गुजरात: ₹20, कार्यालय सूची में हो तो onlinerti.gujarat.gov.in पर, नहीं तो उसके लोक सूचना अधिकारी को; केवल केंद्रीय कार्यालय: ₹10, rtionline.gov.in; BPL प्रमाण के साथ शुल्क नहीं)।"
           }
         }
       ],

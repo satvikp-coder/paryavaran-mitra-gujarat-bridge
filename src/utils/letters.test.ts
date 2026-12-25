@@ -2,7 +2,7 @@ import { canAddEpaSec19Notice } from './complaintGenerator';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { generateComplaintLetter, getSampleDescription } from './complaintGenerator';
-import { getDistrictById, getIssueCategories, resolveEscalationLadder } from './routingEngine';
+import { getDistrictById, getIssueById, getIssueCategories, resolveEscalationLadder } from './routingEngine';
 import { loadAllData } from './testData';
 import type { ComplaintFormValues } from '../types/app';
 
@@ -49,4 +49,18 @@ test('a Section 19 notice appears only on a named letter to GPCB', () => {
   assert.equal(canAddEpaSec19Notice('industrial-pollution', 'gpcb-ro', false), true);
   assert.equal(canAddEpaSec19Notice('industrial-pollution', 'gpcb-ro', true), false);
   assert.equal(canAddEpaSec19Notice('water-body-damage', 'gram-panchayat', false), false);
+});
+
+test('a village-works letter does not cite the RTI Act as a law that was broken', () => {
+  const district = getDistrictById('gj-panchmahal')!;
+  const issue = getIssueById('village-civic-infra')!;
+  const authority = resolveEscalationLadder(district.id, issue.id, 'ghoghamba')!.tiers[0].authorities[0];
+  const letter = generateComplaintLetter(
+    { applicantName: '', applicantContact: '', isAnonymous: false, districtId: district.id, talukaId: 'ghoghamba', villageOrLandmark: '',
+      surveyOrPlotNo: '', incidentDate: '', incidentTimeOrPattern: '', issueCategoryId: issue.id, authorityId: authority.id,
+      description: 'Drain broken for a month.', priorRefNo: '', selectedEvidence: [], includeEpaSec19Notice: false, letterLanguage: 'bilingual' },
+    district, authority, issue
+  );
+  assert.ok(letter.bodyText.includes('Gujarat Panchayats Act 1993'));
+  assert.ok(!/RTI Act|માહિતી અધિકાર/.test(letter.bodyText));
 });

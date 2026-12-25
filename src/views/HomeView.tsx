@@ -106,7 +106,7 @@ export function HomeView({
         <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28 lg:px-10">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-end">
             <div className="lg:col-span-7">
-              <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#a45643]">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#954d3c]">
                 {t.heroEyebrow}
               </p>
               <h2 className="font-editorial text-balance mt-3 text-[clamp(1.9rem,3.8vw,3.15rem)] font-medium leading-[1.1] text-[#18291c]">
@@ -147,7 +147,7 @@ export function HomeView({
         <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28 lg:px-10">
           <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
             <div className="max-w-2xl">
-              <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#a45643]">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#954d3c]">
                 {t.boardsSectionEyebrow}
               </p>
               <h2 className="font-editorial text-balance mt-3 text-[clamp(1.9rem,3.6vw,3rem)] font-medium leading-[1.1] text-[#18291c]">

@@ -327,7 +327,7 @@ function RouterWorkspace({
       >
         <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
           <div>
-            <p className="font-editorial text-sm font-medium tabular-nums text-[#c87965]">
+            <p className="font-editorial text-sm font-medium tabular-nums text-[#a45643]">
               {copy.step1Index}
             </p>
             <h2
@@ -552,7 +552,7 @@ function RouterWorkspace({
 
       {/* ── STEP 02: Choose Issue Category ─────────────────────────────── */}
       <section aria-labelledby="router-step2-heading" className="mt-12">
-        <p className="font-editorial text-sm font-medium tabular-nums text-[#c87965]">
+        <p className="font-editorial text-sm font-medium tabular-nums text-[#a45643]">
           {copy.step2Index}
         </p>
         <h2
@@ -629,7 +629,7 @@ function RouterWorkspace({
         <section aria-labelledby="router-step3-heading" className="mt-14 border-t border-[#e2e8dd] pt-11">
           <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
             <div className="max-w-2xl">
-              <p className="font-editorial text-sm font-medium tabular-nums text-[#c87965]">
+              <p className="font-editorial text-sm font-medium tabular-nums text-[#a45643]">
                 {copy.step3Index}
               </p>
               <h2

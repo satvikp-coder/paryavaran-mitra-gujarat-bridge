@@ -17,6 +17,18 @@ SHARED_DISTRICTS = 'A mobile number is left out: the source lists it for officer
 SHARED_TALUKAS = 'A phone number is left out: the source lists it for more than one taluka.'
 BAD_STD = 'A phone number is left out: its STD code is not the one the district publishes for this taluka.'
 # record id: (values to withhold, note)
+# Portal pages that have moved (checked live 2026-12-25).
+MOVED = {
+    "https://arvalli.nic.in/about-district/whos-who/": "https://arvalli.nic.in/whos-who/",
+    "https://dangs.nic.in/about-district/whos-who/": "https://dangs.nic.in/whos-who/",
+    "https://devbhumidwarka.nic.in/about-district/whos-who/": "https://devbhumidwarka.nic.in/whos-who/",
+    "https://jamnagar.nic.in/about-district/whos-who/": "https://jamnagar.nic.in/whos-who/",
+    "https://mahesana.nic.in/about-district/whos-who/": "https://mahesana.nic.in/whos-who/",
+    "https://navsari.nic.in/about-district/whos-who/": "https://navsari.nic.in/whos-who/",
+    "https://sabarkantha.nic.in/about-district/whos-who/": "https://sabarkantha.nic.in/whos-who/",
+    "https://gandhinagar.gujarat.gov.in/showpage.aspx?contentid=63": "https://gandhinagar.gujarat.gov.in/contacts",
+    "https://girsomnath.gujarat.gov.in/showpage.aspx?contentid=63": "https://girsomnath.gujarat.gov.in/contacts"
+}
 WITHHOLD = {
     'meh-tdo-becharaji': (['9408608316'], SHARED_DISTRICTS), 'snr-tdo-dasada': (['9408608316'], SHARED_DISTRICTS),
     'sab-tdo-poshina': (['8780058133'], SHARED_DISTRICTS), 'snr-tdo-dhrangadhra': (['8780058133'], SHARED_DISTRICTS),
@@ -43,6 +55,8 @@ for d in meta['districts']:
     before = json.dumps(f, ensure_ascii=False)
     owners = {}
     for a in f['authorities']:
+        if a.get('portalUrl') in MOVED:
+            a['portalUrl'] = MOVED[a['portalUrl']]
         values, note = WITHHOLD.get(a['id'], ([], None))
         if any(v in a['phones'] + a['emails'] for v in values):
             a['phones'] = [p for p in a['phones'] if p not in values]

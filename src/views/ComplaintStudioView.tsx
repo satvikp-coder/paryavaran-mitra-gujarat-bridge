@@ -110,7 +110,7 @@ const STUDIO_COPY = {
     priorRefLabel: 'Prior Complaint / Inward Ref No. (optional)',
     priorRefPh: 'e.g., AMC-155303-2026 or GPCB inward no.',
 
-    secEvidence: '04 · Evidence Annexures (બિડાણ)',
+    secEvidence: '04 · Evidence Annexures',
     evidenceSub: 'Checked items are automatically added to the letter annexures list.',
 
     secNotice: '05 · Statutory Notice Option',
@@ -329,7 +329,8 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
       talukaId: initialTalukaId,
       villageOrLandmark: draftContext?.villageName || '',
       surveyOrPlotNo: '',
-      incidentDate: new Date().toISOString().slice(0, 10),
+      // Left blank: the letter must not state a date the citizen never chose.
+      incidentDate: '',
       incidentTimeOrPattern: '',
       issueCategoryId: issue.id,
       authorityId: draftContext?.authorityId || '',
@@ -548,7 +549,7 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
   const pmDeskMailUrl =
     !sendBlocked && generatedLetter && activeAuthority
       ? buildMailtoUrl(activeAuthority, generatedLetter, PM_DESK_EMAIL)
-      : `mailto:${PM_DESK_EMAIL}`;
+      : null;
 
   return (
     <div className="bg-[#efe9dc]/55">
@@ -644,7 +645,7 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
               >
                 {orderedDistricts.map((d) => (
                   <option key={d.id} value={d.id}>
-                    {d.name[language]} ({d.code}){d.isPilot ? ' · Pilot' : ''}
+                    {d.name[language]} ({d.code}){d.isPilot ? ` · ${{ en: 'Pilot', gu: 'પાયલટ', hi: 'पायलट' }[language]}` : ''}
                   </option>
                 ))}
               </select>
@@ -1153,13 +1154,17 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
                 <Phone className="h-3.5 w-3.5 text-[#3a5a40]" aria-hidden="true" />
                 <span>{copy.escalateCall}</span>
               </a>
-              <a
-                href={pmDeskMailUrl}
-                className="inline-flex min-h-[42px] items-center gap-1.5 rounded-full border border-[#d6ddd0] bg-[#faf9f6] px-4 text-xs font-medium text-[#2c362c] transition-colors hover:bg-white whitespace-nowrap"
-              >
+              {pmDeskMailUrl ? (
+                <a href={pmDeskMailUrl} className="inline-flex min-h-[42px] items-center gap-1.5 rounded-full border border-[#d6ddd0] bg-[#faf9f6] px-4 text-xs font-medium text-[#2c362c] transition-colors hover:bg-white whitespace-nowrap">
                 <Mail className="h-3.5 w-3.5 text-[#3a5a40]" aria-hidden="true" />
                 <span>{copy.escalateEmail}</span>
-              </a>
+                </a>
+              ) : (
+                <button type="button" disabled title={blockedReason} className="inline-flex min-h-[42px] items-center gap-1.5 rounded-full border border-[#d6ddd0] bg-[#faf9f6] px-4 text-xs font-medium text-[#2c362c] transition-colors hover:bg-white whitespace-nowrap cursor-not-allowed opacity-50">
+                <Mail className="h-3.5 w-3.5 text-[#3a5a40]" aria-hidden="true" />
+                <span>{copy.escalateEmail}</span>
+                </button>
+              )}
             </div>
           </div>
         </section>

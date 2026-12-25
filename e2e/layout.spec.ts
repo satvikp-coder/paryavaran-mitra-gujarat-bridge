@@ -10,7 +10,7 @@ test('no horizontal overflow and, on phones, no control under 48px', async ({ pa
     expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth), tab).toBeLessThanOrEqual(0);
     if (info.project.name !== 'mobile') continue;
     const small = await page.evaluate(() =>
-      [...document.querySelectorAll('button, select, textarea, summary, input:not([type=checkbox]):not([type=radio]):not([type=file]), a.inline-flex, a.flex')]
+      [...document.querySelectorAll('button, select, textarea, summary, input:not([type=checkbox]):not([type=radio]):not([type=file]), a.inline-flex, a.flex, a[href^="tel:"], a[href^="mailto:"]')]
         .map((el) => ({ el, box: el.getBoundingClientRect() }))
         .filter(({ el, box }) => box.width > 0 && box.height > 0 && getComputedStyle(el).visibility !== 'hidden' && box.height < 47.5)
         .map(({ el, box }) => `${el.tagName} "${el.textContent?.trim().slice(0, 40)}" ${Math.round(box.height)}px`)

@@ -24,11 +24,13 @@ test('Ranjitnagar pollution complaint from location to tracker, flags and export
     for (const name of sheetButtons) await expect(page.getByRole('button', { name })).toBeDisabled();
     await expect(page.locator('main a[href^="mailto:"][href*="body="]')).toHaveCount(0);
     await expect(page.locator('main a[href*="wa.me"][href*="text="]')).toHaveCount(0);
+    await expect(page.locator('main a[href^="mailto:paryavaranmitra"]')).toHaveCount(0);
     // Ctrl+P: the sheet must be left off the printed page.
     await page.emulateMedia({ media: 'print' });
     await expect(page.getByTestId('printable-letter-preview')).toBeHidden();
     await page.emulateMedia({ media: 'screen' });
   };
+  await expect(page.locator('main input[type=date]')).toHaveValue('');
   await assertBlocked();
   await page.getByRole('button', { name: /Realistic Example/ }).click();
   await expect(studio).toContainText('Replace the example text');
@@ -71,4 +73,15 @@ test('Ranjitnagar pollution complaint from location to tracker, flags and export
   const csv = readFileSync(await gaps.path(), 'utf8');
   expect(csv).toContain('missing_sp_office');
   expect(csv).toContain('authority_needs_review');
+});
+
+test('printing the home page keeps its dark bands readable', async ({ page }) => {
+  await start(page);
+  await page.emulateMedia({ media: 'print' });
+  const invisible = await page.evaluate(() =>
+    [...document.querySelectorAll<HTMLElement>('main [class*="bg-[#"]')]
+      .filter((el) => el.getClientRects().length && getComputedStyle(el).backgroundColor === 'rgba(0, 0, 0, 0)' && /bg-\[#(111d14|18291c|243b28|3a5a40)\]( |$)/.test(el.className))
+      .length
+  );
+  expect(invisible).toBe(0);
 });
