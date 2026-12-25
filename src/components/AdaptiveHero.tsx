@@ -498,7 +498,7 @@ export function AdaptiveHero({
 
   return (
     <section
-      className="relative flex min-h-[calc(100svh-5.75rem)] flex-col justify-between overflow-hidden bg-[#111d14] text-[#faf8f3] md:min-h-[88vh]"
+      className="relative flex min-h-[calc(100svh-5.75rem)] flex-col justify-between overflow-hidden bg-[#111d14] text-[#faf8f3] md:min-h-[88svh]"
       data-hero-mode={mode}
       aria-labelledby="hero-headline"
     >

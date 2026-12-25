@@ -395,28 +395,50 @@ export function generateComplaintLetter(
   };
 }
 
+/** Longer links are dropped or cut by some phone mail apps. */
+export const MAILTO_LIMIT = 1900;
+
+const PASTE_NOTE =
+  // True whether or not the copy worked: the page itself reports a blocked clipboard.
+  'Please paste the full letter here.\n\nકૃપા કરીને પૂરી અરજી અહીં પેસ્ટ કરો.';
+
+/** Cuts text without leaving half an emoji behind, which would make encoding throw. */
+export function clipText(text: string, max: number): string {
+  return text.length <= max ? text : text.slice(0, max).replace(/[\uD800-\uDBFF]$/, '');
+}
+
+export function safeEncode(text: string): string {
+  return encodeURIComponent(
+    text.replace(/[\uD800-\uDBFF][\uDC00-\uDFFF]|[\uD800-\uDFFF]/g, (m) => (m.length === 2 ? m : '\uFFFD'))
+  );
+}
+
 /**
- * Safely encodes a mailto: URL, truncating body cleanly at ~1,600 chars so
- * mobile mail clients never silently drop long Gujarati/bilingual payloads.
+ * A mailto: link that stays within what phone mail apps accept. A letter that does not fit is
+ * never cut: `needsPaste` tells the caller to copy it, and the body asks the citizen to paste.
  */
+export function buildMailto(
+  authority: AuthorityRecord,
+  letter: GeneratedComplaintLetter,
+  overrideEmail?: string
+): { url: string; needsPaste: boolean } {
+  const email = (overrideEmail ?? authority.emails[0] ?? '').trim();
+  let subject = letter.subject;
+  // Gujarati takes nine characters a letter once encoded.
+  while (safeEncode(subject).length > 600) subject = clipText(subject, subject.length - 4);
+  const head = `mailto:${email}?subject=${safeEncode(subject)}&body=`;
+  const full = head + safeEncode(letter.fullPlainText);
+  return full.length <= MAILTO_LIMIT
+    ? { url: full, needsPaste: false }
+    : { url: head + safeEncode(PASTE_NOTE), needsPaste: true };
+}
+
 export function buildMailtoUrl(
   authority: AuthorityRecord,
   letter: GeneratedComplaintLetter,
   overrideEmail?: string
 ): string {
-  const email = (overrideEmail ?? authority.emails[0] ?? '').trim();
-  const maxBodyChars = 1600;
-  let safeBody = letter.fullPlainText;
-  if (safeBody.length > maxBodyChars) {
-    safeBody =
-      safeBody.slice(0, maxBodyChars).trimEnd() +
-      '\n\n[Letter shortened for email link — please paste full copied text from Paryavaran Mitra.]';
-  }
-  const params = new URLSearchParams({
-    subject: letter.subject.slice(0, 180),
-    body: safeBody,
-  });
-  return `mailto:${email}?${params.toString().replace(/\+/g, '%20')}`;
+  return buildMailto(authority, letter, overrideEmail).url;
 }
 
 /**
@@ -427,13 +449,13 @@ export function buildWhatsAppShareUrl(
   targetPhone?: string
 ): string {
   const summaryLines = [
-    `*${letter.subject.slice(0, 160)}*`,
+    `*${clipText(letter.subject, 160)}*`,
     '',
-    letter.bodyText.slice(0, 1100).trimEnd(),
+    clipText(letter.bodyText, 1100).trimEnd(),
     '',
     '— Prepared via Paryavaran Mitra · Gujarat Civic Bridge',
   ];
-  const encodedText = encodeURIComponent(summaryLines.join('\n'));
+  const encodedText = safeEncode(summaryLines.join('\n'));
   const cleanDigits = targetPhone?.replace(/[^\d]/g, '');
   if (cleanDigits) {
     return `https://wa.me/${cleanDigits}?text=${encodedText}`;

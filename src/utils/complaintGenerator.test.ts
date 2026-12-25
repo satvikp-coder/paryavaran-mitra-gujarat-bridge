@@ -145,7 +145,8 @@ test('buildMailtoUrl and buildWhatsAppShareUrl safely encode and cap length', ()
 
   const mailto = buildMailtoUrl(authority, longLetter);
   assert.ok(mailto.startsWith('mailto:ro-gpcb-godh@gujarat.gov.in?'));
-  assert.ok(decodeURIComponent(mailto).includes('Letter shortened for email link'));
+  assert.ok(mailto.length <= 1900);
+  assert.ok(decodeURIComponent(mailto).includes('Please paste the full letter here'));
 
   const wa = buildWhatsAppShareUrl(longLetter, '+91 83200 02000');
   assert.ok(wa.startsWith('https://wa.me/918320002000?text='));

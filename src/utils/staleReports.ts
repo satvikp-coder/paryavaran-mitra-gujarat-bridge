@@ -2,15 +2,25 @@ import type { StaleContactReport, StaleReportIssueType } from '../types/app';
 
 export const STALE_REPORTS_STORAGE_KEY = 'pm_stale_reports_v1';
 
-function persistStaleReports(reports: StaleContactReport[]): void {
+/** False when the browser refuses to store (full, or private browsing). */
+function persistStaleReports(reports: StaleContactReport[]): boolean {
   if (typeof window === 'undefined') {
-    return;
+    return false;
   }
   try {
     window.localStorage.setItem(STALE_REPORTS_STORAGE_KEY, JSON.stringify(reports));
+    return true;
   } catch {
-    // Ignore storage quota errors gracefully.
+    return false;
   }
+}
+
+function isStaleReport(value: unknown): value is StaleContactReport {
+  if (!value || typeof value !== 'object') return false;
+  const r = value as Record<string, unknown>;
+  return ['id', 'authorityId', 'authorityName', 'issueType', 'note', 'createdAt'].every(
+    (key) => typeof r[key] === 'string'
+  );
 }
 
 export function readStaleReports(): StaleContactReport[] {
@@ -21,7 +31,7 @@ export function readStaleReports(): StaleContactReport[] {
     const raw = window.localStorage.getItem(STALE_REPORTS_STORAGE_KEY);
     if (!raw) return [];
     const parsed = JSON.parse(raw);
-    return Array.isArray(parsed) ? parsed : [];
+    return Array.isArray(parsed) ? parsed.filter(isStaleReport) : [];
   } catch {
     return [];
   }
@@ -32,7 +42,7 @@ export function saveStaleReport(input: {
   authorityName: string;
   issueType: StaleReportIssueType;
   note: string;
-}): StaleContactReport {
+}): StaleContactReport | null {
   const report: StaleContactReport = {
     id: `sr-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
     authorityId: input.authorityId,
@@ -43,9 +53,7 @@ export function saveStaleReport(input: {
   };
 
   const existing = readStaleReports();
-  persistStaleReports([report, ...existing]);
-
-  return report;
+  return persistStaleReports([report, ...existing]) ? report : null;
 }
 
 export function deleteStaleReport(id: string): StaleContactReport[] {

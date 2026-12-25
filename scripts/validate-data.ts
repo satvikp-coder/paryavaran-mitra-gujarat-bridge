@@ -143,6 +143,11 @@ export function validateData(dataDir: string): string[] {
     if (!districtIds.has(file.replace(/\.json$/, ''))) fail(`districts/${file}: not listed in meta.json`);
   }
 
+  // Contacts taken out because they may reach a private person or the wrong desk.
+  const withheld = ['9825105886', 'acp-da-ahd@gujarat.gov.in', '01123386447', '01123401479'];
+  const everything = JSON.stringify(authorities).replace(/(?<=\d)[ ()-]+(?=\d)/g, '');
+  for (const value of withheld) if (everything.includes(value)) fail(`withheld contact is back in the data: ${value}`);
+
   const seen = new Set<string>();
   for (const a of authorities) {
     const at = `authority ${a.id}`;

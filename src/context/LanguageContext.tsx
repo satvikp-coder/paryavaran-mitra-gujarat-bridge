@@ -38,8 +38,8 @@ declare global {
   }
 }
 
-export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [language, setLanguageState] = useState<SupportedLanguage>(getInitialLanguage);
+export function LanguageProvider({ children, initialLanguage }: { children: ReactNode; initialLanguage?: SupportedLanguage }) {
+  const [language, setLanguageState] = useState<SupportedLanguage>(() => initialLanguage ?? getInitialLanguage());
 
   const setLanguage = (next: SupportedLanguage) => {
     setLanguageState(next);

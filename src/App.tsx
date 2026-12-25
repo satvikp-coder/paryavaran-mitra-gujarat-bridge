@@ -1,18 +1,39 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Footer } from './components/Footer';
 import { Header } from './components/Header';
 import { MobileBottomNav } from './components/MobileBottomNav';
 import { OfflinePill } from './components/OfflinePill';
 import { LanguageProvider } from './context/LanguageContext';
 import { useDeviceCapability } from './hooks/useDeviceCapability';
-import type { AppRoute, BoardsSubTab, CivicContextDraft, TrackedCaseRecord } from './types/app';
+import type { AppRoute, BoardsSubTab, CivicContextDraft, SupportedLanguage, TrackedCaseRecord } from './types/app';
 import { AuthorityRouterView } from './views/AuthorityRouterView';
 import { BoardsTrackerView } from './views/BoardsTrackerView';
 import { ComplaintStudioView } from './views/ComplaintStudioView';
 import { HomeView } from './views/HomeView';
 
+/** The tab lives in the address, so the phone's Back button steps through tabs instead of leaving. */
+function routeFromAddress(): AppRoute {
+  if (typeof window === 'undefined') return 'home';
+  const name = window.location.hash.slice(1);
+  return name === 'router' || name === 'draft' || name === 'boards' ? name : 'home';
+}
+
 function AppShell() {
-  const [activeRoute, setActiveRoute] = useState<AppRoute>('home');
+  const [activeRoute, setRoute] = useState<AppRoute>(routeFromAddress);
+
+  useEffect(() => {
+    const onPop = () => setRoute(routeFromAddress());
+    window.addEventListener('popstate', onPop);
+    return () => window.removeEventListener('popstate', onPop);
+  }, []);
+
+  const setActiveRoute = (route: AppRoute) => {
+    if (route !== activeRoute) {
+      const address = route === 'home' ? window.location.pathname + window.location.search : `#${route}`;
+      window.history.pushState(null, '', address);
+    }
+    setRoute(route);
+  };
   const [boardsSubTab, setBoardsSubTab] = useState<BoardsSubTab>('directory');
   const [civicContext, setCivicContext] = useState<CivicContextDraft>({});
 
@@ -44,11 +65,11 @@ function AppShell() {
   };
 
   return (
-    <div className="relative flex min-h-screen flex-col bg-[#faf8f3] text-[#1d261f]">
+    <div className="relative flex min-h-dvh flex-col bg-[#faf8f3] text-[#1d261f]">
       {/* Subtle tactile archival cotton paper grain overlay (never captures clicks) */}
       <div className="paper-grain pointer-events-none fixed inset-0 z-0" aria-hidden="true" />
 
-      <div className="relative z-10 flex min-h-screen flex-col">
+      <div className="relative z-10 flex min-h-dvh flex-col">
         <Header activeRoute={activeRoute} onNavigate={(route) => handleNavigate(route)} />
 
         <main className="flex-1">
@@ -94,9 +115,9 @@ function AppShell() {
   );
 }
 
-export default function App() {
+export default function App({ initialLanguage }: { initialLanguage?: SupportedLanguage }) {
   return (
-    <LanguageProvider>
+    <LanguageProvider initialLanguage={initialLanguage}>
       <AppShell />
     </LanguageProvider>
   );

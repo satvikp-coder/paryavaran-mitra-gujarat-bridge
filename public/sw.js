@@ -4,6 +4,8 @@ const PRECACHE = self.__PRECACHE_PLACEHOLDER__ || [];
 const SHELL = `pm-shell-${VERSION}`;
 const DATA = `pm-data-${VERSION}`;
 const FONTS = 'pm-fonts-v1';
+// Font file names change over the years; without a limit the old ones would pile up.
+const FONT_LIMIT = 60;
 const SCOPE = new URL('./', self.location.href).pathname;
 
 const isDistrict = (url) => url.pathname.startsWith(`${SCOPE}data/districts/`);
@@ -11,12 +13,18 @@ const isFont = (url) => url.hostname === 'fonts.googleapis.com' || url.hostname 
 // The app adds ?v=<sync time> to data files; one cached copy per file is enough.
 const keyFor = (url) => url.origin + url.pathname;
 
+async function trim(cache, limit) {
+  const keys = await cache.keys();
+  await Promise.all(keys.slice(0, Math.max(0, keys.length - limit)).map((key) => cache.delete(key)));
+}
+
 async function put(cacheName, key, response) {
   const html = response.headers.get('content-type')?.includes('text/html');
-  // A host's "not found" page must never be stored as a data file.
-  if (!(response.ok || response.type === 'opaque') || (html && key.endsWith('.json'))) return response;
+  // Failures are never stored, nor is a host's "not found" page in place of a data file or script.
+  if (!response.ok || (html && /\.(json|js|css)$/.test(key))) return response;
   const cache = await caches.open(cacheName);
   await cache.put(key, response.clone()).catch(() => {});
+  if (cacheName === FONTS) await trim(cache, FONT_LIMIT);
   return response;
 }
 

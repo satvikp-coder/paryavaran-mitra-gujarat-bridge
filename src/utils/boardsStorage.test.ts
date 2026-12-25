@@ -129,13 +129,13 @@ test('deleteStaleReport and formatStaleReportsForSheetsCsv handle CSV escaping p
       authorityName: 'GPCB Regional Office, Godhra',
       issueType: 'wrong_phone',
       note: 'Updated desk "extension" line\nCall mornings',
-    });
+    })!;
     const r2 = saveStaleReport({
       authorityId: 'ahm-collector',
       authorityName: 'District Collector Ahmedabad',
       issueType: 'transferred',
       note: 'New officer joined',
-    });
+    })!;
 
     assert.equal(readStaleReports().length, 2);
     const csv = formatStaleReportsForSheetsCsv([r1, r2]);

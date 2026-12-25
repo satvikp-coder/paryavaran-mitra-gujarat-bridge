@@ -3,7 +3,21 @@ import react from '@vitejs/plugin-react';
 import {createHash} from 'crypto';
 import fs from 'fs';
 import path from 'path';
-import {defineConfig} from 'vite';
+import {defineConfig, runnerImport} from 'vite';
+
+/** Writes the home screen into index.html, so it can be read before the script arrives. */
+async function prerender(file: string, base: string): Promise<void> {
+  const {module} = await runnerImport<typeof import('./src/prerender')>(
+    path.resolve(__dirname, 'src/prerender.tsx'),
+    {configFile: false, root: __dirname, base, logLevel: 'error'},
+  );
+  const shells = (['en', 'gu', 'hi'] as const)
+    .map((language) => `<template id="pm-shell-${language}">${module.render(language)}</template>`)
+    .join('');
+  const html = fs.readFileSync(file, 'utf8');
+  if (!html.includes('<!--pm-prerender-->')) throw new Error('index.html has lost its pre-render marker');
+  fs.writeFileSync(file, html.replace('<!--pm-prerender-->', () => shells));
+}
 
 export default defineConfig(() => {
   return {
@@ -14,9 +28,11 @@ export default defineConfig(() => {
       {
         name: 'service-worker-manifest',
         apply: 'build',
-        closeBundle(error?: Error): void {
+        async closeBundle(error?: Error): Promise<void> {
           if (error) return;
           const dist = path.resolve(__dirname, 'dist');
+          // First, so the worker's version and file list cover the finished index.html.
+          await prerender(path.join(dist, 'index.html'), process.env.VITE_BASE_PATH || '/');
           const worker = path.join(dist, 'sw.js');
           const files = (dir: string): string[] =>
             fs.readdirSync(path.join(dist, dir), {withFileTypes: true}).flatMap((e) => {

@@ -274,6 +274,54 @@ html[lang="gu"] h3 {
 }
 
 /* Phones: every control is at least 48px, for thumbs on small screens. Desktop is unchanged. */
+/* A long label must not squeeze its tick box. */
+input[type='checkbox'],
+input[type='radio'] {
+  flex-shrink: 0;
+}
+
+/* With very large text, a label wraps inside its button instead of being cut off. */
+@media screen and (max-width: 767px) {
+  main button,
+  main a.inline-flex {
+    max-width: 100%;
+    white-space: normal;
+  }
+
+  /* Long words and labels may break rather than widen the whole page. */
+  main,
+  header,
+  footer,
+  [role='status'],
+  nav {
+    overflow-wrap: anywhere;
+  }
+
+  /* Buttons, icons and tick boxes keep their size. :where keeps the tel: and mailto: rules stronger. */
+  main .grid > *,
+  main .flex > :not(:where(button, svg, input[type='checkbox'], input[type='radio'])) {
+    min-width: 0;
+  }
+
+  main span.inline-flex {
+    flex-shrink: 1;
+    min-width: 0;
+  }
+
+  main span.whitespace-nowrap {
+    white-space: normal;
+  }
+}
+
+/* Under 16px, iOS Safari zooms the page when a field is tapped. */
+@media screen and (max-width: 767px), screen and (pointer: coarse) {
+  input:not([type='checkbox']):not([type='radio']),
+  select,
+  textarea {
+    font-size: 16px;
+  }
+}
+
 @media screen and (max-width: 767px) {
   button,
   select,

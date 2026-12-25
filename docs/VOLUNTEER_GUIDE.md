@@ -8,7 +8,7 @@ It lists districts with no SP office, records marked "needs review", village lis
 unconfirmed, and pages still to be checked.
 
 ## 2. Verify
-Find the value on an official `.gov.in`, `.nic.in` or `.gipl.in` page, and phone the number if you can.
+Find the value on an official `.gov.in` or `.nic.in` page (`.gipl.in` pages are not accepted), and phone the number if you can.
 A phone call alone is not enough for a new value: record the official page as well.
 
 ## 3. Enter it in the Sheet

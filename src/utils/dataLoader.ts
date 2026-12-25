@@ -83,8 +83,25 @@ async function readJson(url: string, init: RequestInit): Promise<unknown> {
   try {
     return await response.json();
   } catch {
+    // A timeout is slowness, not damage: the saved copy must survive it.
+    if (init.signal?.aborted) throw new DataLoadError(`Network error for ${url}`, true);
     // Usually a download cut off on a weak connection.
     throw new DataLoadError(`Invalid JSON for ${url}`, true);
+  }
+}
+
+/** Drops a damaged saved copy so the next request reaches the network. */
+async function forgetCached(url: string): Promise<boolean> {
+  try {
+    if (typeof caches === 'undefined') return false;
+    let dropped = false;
+    for (const name of await caches.keys()) {
+      if (!name.startsWith('pm-')) continue;
+      dropped = (await (await caches.open(name)).delete(url, { ignoreSearch: true })) || dropped;
+    }
+    return dropped;
+  } catch {
+    return false;
   }
 }
 
@@ -93,6 +110,7 @@ async function fetchJson<T>(
   isValid: (body: any) => boolean,
   init?: RequestInit
 ): Promise<T> {
+  let purged = false;
   for (let attempt = 0; ; attempt += 1) {
     try {
       const body = await fetchOnce(url, init);
@@ -101,6 +119,12 @@ async function fetchJson<T>(
       }
       return body as T;
     } catch (error) {
+      const damaged = error instanceof DataLoadError && /^(Invalid JSON|Unexpected data)/.test(error.message);
+      if (damaged && !purged && (await forgetCached(url))) {
+        purged = true;
+        attempt -= 1;
+        continue;
+      }
       const delay = config.retryDelaysMs[attempt];
       if (!(error instanceof DataLoadError) || !error.retryable || delay === undefined) throw error;
       await new Promise((resolve) => setTimeout(resolve, delay));

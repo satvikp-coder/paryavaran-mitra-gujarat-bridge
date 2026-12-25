@@ -14,7 +14,8 @@ import { phoneShape } from './audit-data';
 const PHONE = /^[+0-9][0-9 ()+-]*$/;
 
 const FIELDS = ['phones', 'emails', 'address', 'verificationStatus'] as const;
-const OFFICIAL = /(\.gov\.in|\.nic\.in|\.gipl\.in)$/;
+// .gipl.in is a vendor's hosting domain, so it cannot confirm a contact on its own.
+const OFFICIAL = /\.(gov|nic)\.in$/;
 
 export interface SheetRow {
   record_id: string;

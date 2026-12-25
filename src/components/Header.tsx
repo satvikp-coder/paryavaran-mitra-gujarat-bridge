@@ -43,7 +43,7 @@ export function Header({ activeRoute, onNavigate }: HeaderProps) {
           : 'border-b border-[#3a5a40]/14 bg-[#faf8f3]/92 text-[#1d261f] shadow-[0_6px_28px_rgba(17,29,20,0.06)] backdrop-blur-xl'
       }`}
     >
-      <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-4 px-4 sm:px-8 md:h-[74px] lg:gap-8 lg:px-10">
+      <div className="mx-auto flex min-h-14 max-w-6xl flex-wrap items-center justify-between gap-x-4 gap-y-1 px-4 sm:px-8 md:min-h-[74px] lg:gap-8 lg:px-10">
         {/* Refined Lora brand wordmark */}
         <button
           type="button"

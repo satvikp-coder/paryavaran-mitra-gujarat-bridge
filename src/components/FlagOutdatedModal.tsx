@@ -18,6 +18,7 @@ const MODAL_COPY = {
     noteLabel: 'Helpful detail (optional)',
     notePlaceholder: 'e.g., New officer name, corrected landline, or moved office floor',
     cancel: 'Cancel',
+    failed: 'Not saved: this phone’s storage is full or blocked.',
     submit: 'Save Flag Locally',
     options: [
       { value: 'wrong_phone', label: 'Wrong or disconnected phone number' },
@@ -35,6 +36,7 @@ const MODAL_COPY = {
     noteLabel: 'વધારાની વિગત (વૈકલ્પિક)',
     notePlaceholder: 'દા.ત., નવો ફોન નંબર, અધિકારી બદલી અથવા નવું સરનામું',
     cancel: 'રદ કરો',
+    failed: 'સાચવાયું નથી: ફોનનો સ્ટોરેજ ભરેલો અથવા બંધ છે.',
     submit: 'સ્થાનિક રીતે નોંધો',
     options: [
       { value: 'wrong_phone', label: 'ખોટો અથવા બંધ ફોન નંબર' },
@@ -52,6 +54,7 @@ const MODAL_COPY = {
     noteLabel: 'सहायक विवरण (वैकल्पिक)',
     notePlaceholder: 'जैसे: नया फ़ोन नंबर, तबादला या बदला हुआ पता',
     cancel: 'रद्द करें',
+    failed: 'सहेजा नहीं गया: फ़ोन का स्टोरेज भरा या बंद है।',
     submit: 'यहाँ सहेजें',
     options: [
       { value: 'wrong_phone', label: 'ग़लत या बंद फ़ोन नंबर' },
@@ -73,6 +76,7 @@ export function FlagOutdatedModal({
   const copy = MODAL_COPY[language];
   const [issueType, setIssueType] = useState<StaleReportIssueType>('wrong_phone');
   const [note, setNote] = useState('');
+  const [failed, setFailed] = useState(false);
   const panel = useRef<HTMLDivElement>(null);
 
   // Take focus on opening, hold the page still, and hand both back on closing.
@@ -104,12 +108,17 @@ export function FlagOutdatedModal({
 
   const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
-    saveStaleReport({
+    const saved = saveStaleReport({
       authorityId: authority.id,
       authorityName: authority.officeName,
       issueType,
       note,
     });
+    // Never say "saved" when the phone refused to store it.
+    if (!saved) {
+      setFailed(true);
+      return;
+    }
     onSubmitted(authority.officeName);
     onClose();
   };
@@ -187,6 +196,11 @@ export function FlagOutdatedModal({
           </div>
 
           <p className="text-[11px] leading-relaxed text-[#4a5c4a]">{copy.privacyNote}</p>
+          {failed && (
+            <p role="alert" className="text-xs font-medium leading-relaxed text-[#8c4332]">
+              {copy.failed}
+            </p>
+          )}
 
           <div className="flex flex-col-reverse gap-2.5 pt-2 sm:flex-row sm:justify-end">
             <button

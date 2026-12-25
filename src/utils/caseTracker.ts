@@ -23,15 +23,43 @@ const VALID_LETTER_LANGUAGES: ReadonlySet<string> = new Set([
   'bilingual',
 ]);
 
-function persistTrackedCases(cases: TrackedCaseRecord[]): void {
+export const MAX_IMPORT_CASES = 500;
+export const STORAGE_FAILED_MESSAGE = 'This browser would not save the data: storage is full or blocked.';
+
+/** False when the browser refuses to store (full, or private browsing). */
+function persistTrackedCases(cases: TrackedCaseRecord[]): boolean {
   if (typeof window === 'undefined') {
-    return;
+    return false;
   }
   try {
     window.localStorage.setItem(TRACKED_CASES_STORAGE_KEY, JSON.stringify(cases));
+    return true;
   } catch {
-    // Ignore storage quota errors gracefully.
+    return false;
   }
+}
+
+/** Keeps the known fields only: a number or object where text belongs would break the screen. */
+function cleanCase(c: TrackedCaseRecord): TrackedCaseRecord {
+  const text = (v: unknown) => (typeof v === 'string' ? v : undefined);
+  return {
+    id: c.id,
+    referenceCode: c.referenceCode,
+    createdAt: c.createdAt,
+    nextEscalationDate: c.nextEscalationDate,
+    status: c.status,
+    districtId: c.districtId,
+    talukaId: text(c.talukaId),
+    villageOrLandmark: c.villageOrLandmark,
+    issueCategoryId: c.issueCategoryId,
+    authorityId: c.authorityId,
+    authorityName: c.authorityName,
+    subject: c.subject,
+    letterLanguage: c.letterLanguage,
+    letterText: c.letterText,
+    userInwardNo: text(c.userInwardNo),
+    notes: text(c.notes),
+  };
 }
 
 export function readTrackedCases(): TrackedCaseRecord[] {
@@ -42,7 +70,7 @@ export function readTrackedCases(): TrackedCaseRecord[] {
     const raw = window.localStorage.getItem(TRACKED_CASES_STORAGE_KEY);
     if (!raw) return [];
     const parsed = JSON.parse(raw);
-    return Array.isArray(parsed) ? parsed : [];
+    return Array.isArray(parsed) ? parsed.filter(isValidTrackedCase).map(cleanCase) : [];
   } catch {
     return [];
   }
@@ -51,7 +79,7 @@ export function readTrackedCases(): TrackedCaseRecord[] {
 export function saveTrackedCase(record: TrackedCaseRecord): TrackedCaseRecord[] {
   const existing = readTrackedCases();
   const next = [record, ...existing.filter((item) => item.id !== record.id)];
-  persistTrackedCases(next);
+  if (!persistTrackedCases(next)) throw new Error(STORAGE_FAILED_MESSAGE);
   return next;
 }
 
@@ -72,14 +100,14 @@ export function updateTrackedCase(
       notes: patch.notes !== undefined ? patch.notes.trim() || undefined : item.notes,
     };
   });
-  persistTrackedCases(next);
+  if (!persistTrackedCases(next)) throw new Error(STORAGE_FAILED_MESSAGE);
   return next;
 }
 
 export function deleteTrackedCase(id: string): TrackedCaseRecord[] {
   const existing = readTrackedCases();
   const next = existing.filter((item) => item.id !== id);
-  persistTrackedCases(next);
+  if (!persistTrackedCases(next)) throw new Error(STORAGE_FAILED_MESSAGE);
   return next;
 }
 
@@ -133,16 +161,23 @@ export function importTrackedCasesJson(rawJson: string): { added: number; total:
     throw new Error('Backup format not recognized. Expected a JSON object containing a "cases" array.');
   }
 
-  const validIncoming = (incomingList as unknown[]).filter(isValidTrackedCase);
+  if ((incomingList as unknown[]).length > MAX_IMPORT_CASES) {
+    throw new Error(`This file holds more than ${MAX_IMPORT_CASES} cases, so it was not imported.`);
+  }
+  const validIncoming = (incomingList as unknown[]).filter(isValidTrackedCase).map(cleanCase);
   if ((incomingList as unknown[]).length > 0 && validIncoming.length === 0) {
     throw new Error('No valid tracked case records were found in this backup file.');
   }
 
   const existing = readTrackedCases();
   const existingIds = new Set(existing.map((c) => c.id));
-  const newlyAdded = validIncoming.filter((c) => !existingIds.has(c.id));
+  const newlyAdded = validIncoming.filter((c) => {
+    const fresh = !existingIds.has(c.id);
+    existingIds.add(c.id);
+    return fresh;
+  });
   const merged = [...newlyAdded, ...existing];
-  persistTrackedCases(merged);
+  if (!persistTrackedCases(merged)) throw new Error(STORAGE_FAILED_MESSAGE);
 
   return {
     added: newlyAdded.length,

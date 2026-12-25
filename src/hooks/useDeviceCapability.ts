@@ -4,7 +4,7 @@ import type {
   HeroModePreference,
   HeroRenderMode,
 } from '../types/app';
-import { probeBrowserCapabilities } from '../utils/deviceCapability';
+import { evaluateDeviceCapability, probeBrowserCapabilities } from '../utils/deviceCapability';
 
 const OVERRIDE_KEY = 'pm_hero_mode_override_v1';
 
@@ -28,16 +28,16 @@ export interface UseDeviceCapabilityResult {
 }
 
 export function useDeviceCapability(): UseDeviceCapabilityResult {
+  // The first render must match the pre-rendered page, so the device is examined just after it.
   const [report, setReport] = useState<DeviceCapabilityReport>(() =>
-    probeBrowserCapabilities()
+    evaluateDeviceCapability({ webglAvailable: false })
   );
-  const [preference, setPreference] = useState<HeroModePreference>(() =>
-    readStoredPreference()
-  );
+  const [preference, setPreference] = useState<HeroModePreference>('auto');
   const [canvasFailed, setCanvasFailed] = useState(false);
 
   useEffect(() => {
     setReport(probeBrowserCapabilities());
+    setPreference(readStoredPreference());
   }, []);
 
   const setModeOverride = (mode: HeroRenderMode) => {

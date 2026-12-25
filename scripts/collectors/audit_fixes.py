@@ -32,10 +32,8 @@ MOVED = {
 # Contacts not confirmed verbatim on a live .gov.in / .nic.in page (checked 2026-12-25).
 UNCONFIRMED = {
     "gpcb-ho": "Only 079-23232152 and the chairman mailbox were found on an official .gov.in page.",
-    "cpgrams": "The official contact page lists these numbers for the PMO Helpdesk and a Deputy Secretary, not as a CPGRAMS helpline.",
     "pan-sp": "These contacts were not found on a .gov.in or .nic.in page.",
     "ahd-amc-ccrs": "155303 is on the official helpline page; the complaint mailbox was not found there.",
-    "ahd-noise-nodal": "These contacts were not found on any official page."
 }
 WITHHOLD = {
     'meh-tdo-becharaji': (['9408608316'], SHARED_DISTRICTS), 'snr-tdo-dasada': (['9408608316'], SHARED_DISTRICTS),
@@ -56,11 +54,30 @@ BROKEN_GUJARATI = re.compile(r'(^|[\s(\-/.,])[ા-્]|[ા-ૌ][ા-ૌ]|�')
 
 meta = load('meta.json')
 counts = {'verified': 0, 'needs_review': 0}
+# Removed outright: a mobile nobody official lists could be a private person, and the CPGRAMS numbers
+# belong to other desks. validate-data.ts refuses these values if anything puts them back.
+REMOVED = {
+    'ahd-noise-nodal': (['9825105886', 'acp-da-ahd@gujarat.gov.in'],
+                        'No confirmed phone or email for this officer. Dial 112, or deliver your letter to a police station.'),
+    'cpgrams': (['011-23386447', '011-23401479'],
+                'File on the official portal. No confirmed public helpline number.'),
+}
+
+
+def strip_removed(a):
+    values, note = REMOVED.get(a['id'], ([], None))
+    if note:
+        a['phones'] = [p for p in a['phones'] if p not in values]
+        a['emails'] = [m for m in a['emails'] if m not in values]
+        a['verificationStatus'], a['verificationNote'] = 'needs_review', note
+
+
 state = load('authorities-state.json')
 before = json.dumps(state, ensure_ascii=False)
 for a in state['authorities']:
     if a['id'] in UNCONFIRMED:
         a['verificationStatus'], a['verificationNote'] = 'needs_review', UNCONFIRMED[a['id']]
+    strip_removed(a)
     counts[a['verificationStatus']] += 1
 if json.dumps(state, ensure_ascii=False) != before:
     save('authorities-state.json', state)
@@ -74,6 +91,7 @@ for d in meta['districts']:
             a['portalUrl'] = MOVED[a['portalUrl']]
         if a['id'] in UNCONFIRMED:
             a['verificationStatus'], a['verificationNote'] = 'needs_review', UNCONFIRMED[a['id']]
+        strip_removed(a)
         values, note = WITHHOLD.get(a['id'], ([], None))
         if any(v in a['phones'] + a['emails'] for v in values):
             a['phones'] = [p for p in a['phones'] if p not in values]
@@ -87,7 +105,7 @@ for d in meta['districts']:
             for a in shared:
                 a['verificationStatus'] = 'needs_review'
                 a['verificationNote'] = SHARED_MAILBOX
-    f['authorities'] = [a for a in f['authorities'] if a['phones'] or a['emails']]
+    f['authorities'] = [a for a in f['authorities'] if a['phones'] or a['emails'] or a['id'] in REMOVED]
     for t in f['talukas']:
         for v in t['villagesOrWards']:
             if BROKEN_GUJARATI.search(v['name']['gu']):

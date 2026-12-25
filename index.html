@@ -50,6 +50,22 @@
   </head>
   <body class="bg-[#faf9f6] text-[#2c362c] antialiased selection:bg-[#3a5a40]/15 selection:text-[#243b28]">
     <div id="root"></div>
+    <!--pm-prerender-->
+    <script>
+      // Show the pre-rendered home screen in the saved language. Other tabs are drawn by React.
+      (function () {
+        if (/^#(router|draft|boards)$/.test(location.hash)) return;
+        var lang = 'en';
+        try {
+          var saved = localStorage.getItem('pm_language_v1');
+          if (saved === 'gu' || saved === 'hi') lang = saved;
+        } catch (e) {}
+        var shell = document.getElementById('pm-shell-' + lang);
+        if (!shell) return;
+        document.getElementById('root').appendChild(shell.content);
+        document.documentElement.lang = lang;
+      })();
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

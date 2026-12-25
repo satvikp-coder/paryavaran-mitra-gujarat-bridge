@@ -9,7 +9,7 @@ UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/130 Safari/537.36'
 
 
 # Links come from scraped pages, so only HTTPS on government hosts ever reaches curl.
-OFFICIAL_SUFFIXES = ('.gov.in', '.nic.in', '.gipl.in')
+OFFICIAL_SUFFIXES = ('.gov.in', '.nic.in')
 OFFICIAL_HOSTS = {'www.amccrs.com'}
 
 

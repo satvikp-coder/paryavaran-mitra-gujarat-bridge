@@ -165,7 +165,7 @@ export function HomeView({
             <button
               type="button"
               onClick={() => onNavigate('router')}
-              className={`group relative flex min-h-[300px] flex-col justify-between overflow-hidden rounded-3xl border border-[#243b28] bg-[#18291c] p-7 text-left text-[#faf8f3] transition-all duration-300 sm:p-9 lg:col-span-7 cursor-pointer ${
+              className={`group relative flex min-h-[300px] flex-col justify-between overflow-hidden rounded-3xl border border-[#243b28] bg-[#18291c] p-[min(1.75rem,8vw)] text-left text-[#faf8f3] transition-all duration-300 sm:p-9 lg:col-span-7 cursor-pointer ${
                 is3d
                   ? 'hover:-translate-y-1 hover:shadow-[0_22px_54px_rgba(17,29,20,0.28)]'
                   : 'hover:bg-[#1d3222]'
@@ -215,7 +215,7 @@ export function HomeView({
             <button
               type="button"
               onClick={() => onNavigate('draft')}
-              className={`group relative flex min-h-[300px] flex-col justify-between overflow-hidden rounded-3xl border border-[#3a5a40]/18 bg-[#faf8f3] p-7 text-left transition-all duration-300 sm:p-9 lg:col-span-5 cursor-pointer ${cardLiftClass}`}
+              className={`group relative flex min-h-[300px] flex-col justify-between overflow-hidden rounded-3xl border border-[#3a5a40]/18 bg-[#faf8f3] p-[min(1.75rem,8vw)] text-left transition-all duration-300 sm:p-9 lg:col-span-5 cursor-pointer ${cardLiftClass}`}
             >
               <span
                 aria-hidden="true"

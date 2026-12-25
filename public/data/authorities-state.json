@@ -111,10 +111,7 @@
         "hi": "CPGRAMS (केंद्रीय शिकायत निवारण पोर्टल)"
       },
       "officeName": "Dept. of Administrative Reforms & Public Grievances",
-      "phones": [
-        "011-23386447",
-        "011-23401479"
-      ],
+      "phones": [],
       "emails": [],
       "address": "DARPG, New Delhi",
       "portalUrl": "https://pgportal.gov.in/",
@@ -127,7 +124,7 @@
       "lastVerifiedDate": "2026-12-23",
       "verificationStatus": "needs_review",
       "sourceRef": "Blueprint p6",
-      "verificationNote": "The official contact page lists these numbers for the PMO Helpdesk and a Deputy Secretary, not as a CPGRAMS helpline."
+      "verificationNote": "File on the official portal. No confirmed public helpline number."
     },
     {
       "id": "ngt-wzb",

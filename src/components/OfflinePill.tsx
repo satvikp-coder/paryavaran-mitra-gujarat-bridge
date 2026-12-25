@@ -10,7 +10,7 @@ const COPY = {
 
 export function OfflinePill() {
   const { language } = useLanguage();
-  const [offline, setOffline] = useState(() => typeof navigator !== 'undefined' && !navigator.onLine);
+  const [offline, setOffline] = useState(false);
 
   useEffect(() => {
     const update = () => setOffline(!navigator.onLine);

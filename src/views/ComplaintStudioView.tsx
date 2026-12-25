@@ -32,7 +32,7 @@ import {
   saveTrackedCase,
 } from '../utils/caseTracker';
 import {
-  buildMailtoUrl,
+  buildMailto,
   buildWhatsAppShareUrl,
   generateComplaintLetter,
   getSampleDescription,
@@ -55,6 +55,21 @@ export interface ComplaintStudioViewProps {
   onNavigate: (route: AppRoute, options?: { boardsTab?: BoardsSubTab }) => void;
 }
 
+const PASTE_HINT = {
+  en: 'This letter is too long for an email link. Tapping Email copies it, so paste it into the message.',
+  gu: 'આ અરજી ઈમેલ લિંક માટે લાંબી છે. ઈમેલ દબાવતાં તે કૉપી થશે; સંદેશમાં પેસ્ટ કરો.',
+  hi: 'यह पत्र ईमेल लिंक के लिए लंबा है। ईमेल दबाने पर यह कॉपी हो जाएगा; संदेश में पेस्ट करें।',
+};
+const COPY_FAILED_HINT = {
+  en: 'Copying is blocked in this browser. Select the letter below and copy it by hand, or use Print.',
+  gu: 'આ બ્રાઉઝરમાં કૉપી બંધ છે. નીચેની અરજી પસંદ કરી જાતે કૉપી કરો, અથવા પ્રિન્ટ કરો.',
+  hi: 'इस ब्राउज़र में कॉपी बंद है। नीचे का पत्र चुनकर स्वयं कॉपी करें, या प्रिंट करें।',
+};
+const STORAGE_HINT = {
+  en: 'This phone would not save the case: storage is full or blocked. Copy or print the letter to keep it.',
+  gu: 'કેસ સાચવી શકાયો નથી: ફોનનો સ્ટોરેજ ભરેલો અથવા બંધ છે. અરજી કૉપી અથવા પ્રિન્ટ કરી રાખો.',
+  hi: 'केस सहेजा नहीं जा सका: फ़ोन का स्टोरेज भरा या बंद है। पत्र कॉपी या प्रिंट करके रखें।',
+};
 const PM_DESK_PHONE = '+919714839280'; // tel: only, never wa.me
 const PM_DESK_EMAIL = 'paryavaranmitra@yahoo.com';
 
@@ -299,7 +314,7 @@ export function ComplaintStudioView(props: ComplaintStudioViewProps) {
 
   if (!initial.ready) {
     return (
-      <div className="mx-auto min-h-[60vh] max-w-7xl px-5 py-8 sm:px-8 sm:py-12 lg:px-10">
+      <div className="mx-auto min-h-[60svh] max-w-7xl px-5 py-8 sm:px-8 sm:py-12 lg:px-10">
         <DataGate state={initial}>{null}</DataGate>
       </div>
     );
@@ -344,6 +359,8 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
 
   const [copied, setCopied] = useState(false);
   const [savedCase, setSavedCase] = useState<TrackedCaseRecord | null>(null);
+  const [saveError, setSaveError] = useState(false);
+  const [copyFailed, setCopyFailed] = useState(false);
 
   // An imported backup may carry an unknown id; the view then falls back to the first district.
   const known = getOrderedDistricts();
@@ -508,9 +525,19 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
       area.style.left = '-9999px';
       document.body.appendChild(area);
       area.select();
-      document.execCommand('copy');
+      let done = false;
+      try {
+        done = document.execCommand('copy');
+      } catch {
+        done = false;
+      }
       document.body.removeChild(area);
+      if (!done) {
+        setCopyFailed(true);
+        return;
+      }
     }
+    setCopyFailed(false);
     setCopied(true);
     window.setTimeout(() => setCopied(false), 1800);
   };
@@ -524,8 +551,13 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
       activeIssue,
       generatedLetter
     );
-    saveTrackedCase(record);
-    setSavedCase(record);
+    try {
+      saveTrackedCase(record);
+      setSavedCase(record);
+      setSaveError(false);
+    } catch {
+      setSaveError(true);
+    }
   };
 
   const handleJumpToPreview = () => {
@@ -537,24 +569,27 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
     if (values.letterLanguage !== 'en') window.pmFonts?.('gu');
   }, [values.letterLanguage]);
 
-  // An empty description must never leave the device as a complaint.
-  const missingDescription = !values.description.trim();
+  // An empty description must never leave the device as a complaint. Spaces, invisible
+  // characters and punctuation alone are still empty.
+  const missingDescription = !/[\p{L}\p{N}]/u.test(values.description);
   const isSampleText = isUneditedSample(values.description);
   const officeUnchosen = !activeAuthority && availableAuthorities.length > 0;
   const sendBlocked = missingDescription || isSampleText || !activeAuthority;
   const blockedReason = officeUnchosen ? copy.chooseOfficeNote : missingDescription ? copy.descMissing : copy.sampleWarning;
 
-  const mailtoUrl =
+  const mail =
     !sendBlocked && generatedLetter && activeAuthority && activeAuthority.emails.length > 0
-      ? buildMailtoUrl(activeAuthority, generatedLetter)
+      ? buildMailto(activeAuthority, generatedLetter)
       : null;
+  const mailtoUrl = mail?.url ?? null;
 
   const whatsappShareUrl =
     !sendBlocked && generatedLetter ? buildWhatsAppShareUrl(generatedLetter) : undefined;
-  const pmDeskMailUrl =
+  const pmDeskMail =
     !sendBlocked && generatedLetter && activeAuthority
-      ? buildMailtoUrl(activeAuthority, generatedLetter, PM_DESK_EMAIL)
+      ? buildMailto(activeAuthority, generatedLetter, PM_DESK_EMAIL)
       : null;
+  const pmDeskMailUrl = pmDeskMail?.url ?? null;
 
   return (
     <div className="bg-[#efe9dc]/55">
@@ -1058,6 +1093,7 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
               {mailtoUrl ? (
                 <a
                   href={mailtoUrl}
+                  onClick={mail?.needsPaste ? () => void handleCopy() : undefined}
                   className="inline-flex min-h-[42px] items-center gap-1.5 rounded-full border border-[#d6ddd0] bg-[#faf9f6] px-3.5 text-xs font-medium text-[#2c362c] transition-colors hover:bg-[#f0ebe1] whitespace-nowrap"
                 >
                   <Mail className="h-3.5 w-3.5 text-[#3a5a40]" aria-hidden="true" />
@@ -1091,6 +1127,22 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
           {sendBlocked && (
             <p role="status" className="no-print text-xs font-medium leading-relaxed text-[#8c4332]">
               {blockedReason}
+            </p>
+          )}
+
+          {(mail?.needsPaste || pmDeskMail?.needsPaste) && (
+            <p className="no-print text-xs leading-relaxed text-[#4a5c4a]">{PASTE_HINT[language]}</p>
+          )}
+
+          {copyFailed && (
+            <p role="alert" className="no-print text-xs font-medium leading-relaxed text-[#8c4332]">
+              {COPY_FAILED_HINT[language]}
+            </p>
+          )}
+
+          {saveError && (
+            <p role="alert" className="no-print text-xs font-medium leading-relaxed text-[#8c4332]">
+              {STORAGE_HINT[language]}
             </p>
           )}
 
@@ -1160,7 +1212,7 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
                 <span>{copy.escalateCall}</span>
               </a>
               {pmDeskMailUrl ? (
-                <a href={pmDeskMailUrl} className="inline-flex min-h-[42px] items-center gap-1.5 rounded-full border border-[#d6ddd0] bg-[#faf9f6] px-4 text-xs font-medium text-[#2c362c] transition-colors hover:bg-white whitespace-nowrap">
+                <a href={pmDeskMailUrl} onClick={pmDeskMail?.needsPaste ? () => void handleCopy() : undefined} className="inline-flex min-h-[42px] items-center gap-1.5 rounded-full border border-[#d6ddd0] bg-[#faf9f6] px-4 text-xs font-medium text-[#2c362c] transition-colors hover:bg-white whitespace-nowrap">
                 <Mail className="h-3.5 w-3.5 text-[#3a5a40]" aria-hidden="true" />
                 <span>{copy.escalateEmail}</span>
                 </a>

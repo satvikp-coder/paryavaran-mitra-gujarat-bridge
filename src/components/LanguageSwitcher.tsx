@@ -17,7 +17,7 @@ export function LanguageSwitcher({
     <div
       role="group"
       aria-label={t.langSwitcherAria}
-      className={`inline-flex items-center rounded-full border p-0.5 shrink-0 transition-colors duration-200 ${
+      className={`inline-flex max-w-full flex-wrap items-center rounded-full border p-0.5 shrink-0 transition-colors duration-200 ${
         isDark
           ? 'border-[#dde8d0]/22 bg-[#18291c]/70 backdrop-blur-md'
           : 'border-[#3a5a40]/16 bg-[#efe9dc]/80'

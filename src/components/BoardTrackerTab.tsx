@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState, type ChangeEvent } from 'react';
+import { useEffect, useMemo, useRef, useState, type ChangeEvent } from 'react';
 import {
   AlertTriangle,
   ArrowUpRight,
@@ -31,6 +31,7 @@ import {
   readTrackedCases,
   updateTrackedCase,
 } from '../utils/caseTracker';
+import { clipText, safeEncode } from '../utils/complaintGenerator';
 
 type StatusFilter = 'all' | TrackedCaseStatus;
 
@@ -44,6 +45,7 @@ const COPY = {
     importAdded: 'new added',
     importTotal: 'total',
     importErrorPrefix: 'Could not import backup:',
+    storageFailed: 'Not saved: this phone’s storage is full or blocked. Export a backup and free some space.',
 
     filters: {
       all: 'All',
@@ -91,6 +93,7 @@ const COPY = {
     importAdded: 'નવા ઉમેરાયા',
     importTotal: 'કુલ',
     importErrorPrefix: 'બેકઅપ આયાત કરી શકાયું નહીં:',
+    storageFailed: 'સાચવાયું નથી: ફોનનો સ્ટોરેજ ભરેલો અથવા બંધ છે. બેકઅપ નિકાસ કરો.',
 
     filters: {
       all: 'બધા',
@@ -138,6 +141,7 @@ const COPY = {
     importAdded: 'नए जोड़े गए',
     importTotal: 'कुल',
     importErrorPrefix: 'बैकअप आयात नहीं हो सका:',
+    storageFailed: 'सहेजा नहीं गया: फ़ोन का स्टोरेज भरा या बंद है। बैकअप निर्यात करें।',
 
     filters: {
       all: 'सभी',
@@ -213,6 +217,11 @@ export function BoardTrackerTab({
   const [savedFeedbackId, setSavedFeedbackId] = useState<string | null>(null);
   const [draftEdits, setDraftEdits] = useState<Record<string, { inward: string; notes: string }>>({});
   const [banner, setBanner] = useState<{ kind: 'ok' | 'err'; text: string } | null>(null);
+  const bannerRef = useRef<HTMLDivElement>(null);
+  // A failure can happen far down the list, so bring a new message into view once.
+  useEffect(() => {
+    if (banner?.kind === 'err') bannerRef.current?.scrollIntoView({ block: 'center' });
+  }, [banner]);
 
   const issueTitleMap = useMemo(() => {
     const map = new Map<string, string>();
@@ -259,10 +268,15 @@ export function BoardTrackerTab({
 
   const handleSaveDetails = (record: TrackedCaseRecord) => {
     const { inward, notes } = getFieldValue(record);
-    const updated = updateTrackedCase(record.id, {
-      userInwardNo: inward,
-      notes,
-    });
+    let updated: TrackedCaseRecord[];
+    try {
+      updated = updateTrackedCase(record.id, { userInwardNo: inward, notes });
+    } catch {
+      // The typed text stays in the form, so nothing the citizen wrote is lost.
+      setBanner({ kind: 'err', text: copy.storageFailed });
+      return;
+    }
+    setBanner(null);
     setCases(updated);
     onCasesChange?.(updated.length);
     setSavedFeedbackId(record.id);
@@ -272,13 +286,27 @@ export function BoardTrackerTab({
   };
 
   const handleStatusChange = (id: string, status: TrackedCaseStatus) => {
-    const updated = updateTrackedCase(id, { status });
+    let updated: TrackedCaseRecord[];
+    try {
+      updated = updateTrackedCase(id, { status });
+    } catch {
+      setBanner({ kind: 'err', text: copy.storageFailed });
+      return;
+    }
+    setBanner(null);
     setCases(updated);
     onCasesChange?.(updated.length);
   };
 
   const handleDeleteConfirmed = (id: string) => {
-    const updated = deleteTrackedCase(id);
+    let updated: TrackedCaseRecord[];
+    try {
+      updated = deleteTrackedCase(id);
+    } catch {
+      setBanner({ kind: 'err', text: copy.storageFailed });
+      return;
+    }
+    setBanner(null);
     setCases(updated);
     setConfirmDeleteId(null);
     onCasesChange?.(updated.length);
@@ -392,6 +420,7 @@ export function BoardTrackerTab({
 
       {banner && (
         <div
+          ref={bannerRef}
           role="status"
           className={`rounded-xl border px-4 py-3 text-xs font-medium sm:text-sm ${
             banner.kind === 'ok'
@@ -439,9 +468,7 @@ export function BoardTrackerTab({
             const isExpanded = expandedId === record.id;
             const fields = getFieldValue(record);
             const issueLabel = issueTitleMap.get(record.issueCategoryId) ?? record.issueCategoryId;
-            const whatsappUrl = `https://wa.me/?text=${encodeURIComponent(
-              record.letterText.slice(0, 1400)
-            )}`;
+            const whatsappUrl = `https://wa.me/?text=${safeEncode(clipText(record.letterText, 1400))}`;
 
             return (
               <li

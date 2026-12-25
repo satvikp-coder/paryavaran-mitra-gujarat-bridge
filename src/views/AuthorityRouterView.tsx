@@ -60,7 +60,7 @@ const ROUTER_COPY = {
     pinSamplesLabel: 'Pilot PINs:',
     pinFound: 'Matched location',
     pinNotFound: 'PIN not mapped yet in pilot districts. Try a sample pilot PIN or browse all 34 districts.',
-    newBadge: 'New 2025',
+    newBadge: 'Formed 2025',
     portalUnchecked: 'District portal: not yet checked (needs review)',
     otherRoutes: 'Other official routes',
     pilotBadge: 'Deep Pilot',
@@ -102,7 +102,7 @@ const ROUTER_COPY = {
     pinSamplesLabel: 'પાયલટ પિનકોડ:',
     pinFound: 'મળેલું સ્થળ',
     pinNotFound: 'આ પિનકોડ હજી પાયલટ યાદીમાં નથી. નમૂના પિનકોડ અજમાવો અથવા 34 જિલ્લામાંથી પસંદ કરો.',
-    newBadge: 'નવો 2025',
+    newBadge: '2025માં રચાયો',
     portalUnchecked: 'જિલ્લા પોર્ટલ: હજી ચકાસાયેલ નથી',
     otherRoutes: 'અન્ય સત્તાવાર માર્ગો',
     pilotBadge: 'પાયલટ',
@@ -144,7 +144,7 @@ const ROUTER_COPY = {
     pinSamplesLabel: 'पायलट पिन:',
     pinFound: 'मिला स्थान',
     pinNotFound: 'यह पिनकोड अभी पायलट सूची में नहीं है। कृपया नमूना पिन चुनें या 34 ज़िलों में से खोजें।',
-    newBadge: 'नया 2025',
+    newBadge: '2025 में गठित',
     portalUnchecked: 'ज़िला पोर्टल: अभी सत्यापित नहीं',
     otherRoutes: 'अन्य आधिकारिक रास्ते',
     pilotBadge: 'पायलट',
@@ -173,7 +173,7 @@ export function AuthorityRouterView(props: AuthorityRouterViewProps) {
   const core = useData();
   if (!core.ready) {
     return (
-      <div className="mx-auto min-h-[60vh] max-w-6xl px-5 py-8 sm:px-8 sm:py-12 lg:px-10">
+      <div className="mx-auto min-h-[60svh] max-w-6xl px-5 py-8 sm:px-8 sm:py-12 lg:px-10">
         <DataGate state={core}>{null}</DataGate>
       </div>
     );
