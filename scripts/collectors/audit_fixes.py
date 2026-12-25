@@ -64,7 +64,13 @@ REMOVED = {
 }
 
 
+# Sites that stopped answering; the button must not come back on the next run.
+DEAD_LINKS = {'https://sppanchmahal.gipl.in/address'}
+
+
 def strip_removed(a):
+    if a.get('portalUrl') in DEAD_LINKS:
+        del a['portalUrl']
     values, note = REMOVED.get(a['id'], ([], None))
     if note:
         a['phones'] = [p for p in a['phones'] if p not in values]

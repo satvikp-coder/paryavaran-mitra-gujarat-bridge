@@ -16,6 +16,7 @@ export interface BoardsTrackerViewProps {
   onChangeSubTab: (tab: BoardsSubTab) => void;
   onNavigate: (route: AppRoute) => void;
   onOpenCaseInDraft?: (trackedCase: TrackedCaseRecord) => void;
+  hasTypedDraft?: boolean;
 }
 
 export function BoardsTrackerView({
@@ -23,6 +24,7 @@ export function BoardsTrackerView({
   onChangeSubTab,
   onNavigate,
   onOpenCaseInDraft,
+  hasTypedDraft,
 }: BoardsTrackerViewProps) {
   const { t } = useLanguage();
   const isDirectory = activeSubTab === 'directory';
@@ -122,7 +124,7 @@ export function BoardsTrackerView({
             <h2 className="font-editorial text-2xl font-medium text-[#18291c] sm:text-3xl">
               {isDirectory ? t.directorySlotTitle : t.trackerSlotTitle}
             </h2>
-            <span aria-hidden="true" className="font-editorial text-3xl font-medium tabular-nums text-[#3a5a40]/24 sm:text-4xl">
+            <span aria-hidden="true" className="font-editorial shrink-0 whitespace-nowrap text-3xl font-medium tabular-nums text-[#3a5a40]/24 sm:text-4xl">
               {isDirectory ? '03' : '04'}
             </span>
           </div>
@@ -136,6 +138,7 @@ export function BoardsTrackerView({
             <BoardTrackerTab
               onNavigate={onNavigate}
               onOpenCaseInDraft={onOpenCaseInDraft}
+              hasTypedDraft={hasTypedDraft}
               onCasesChange={setCaseCount}
             />
           )}

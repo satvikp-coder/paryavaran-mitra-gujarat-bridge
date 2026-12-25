@@ -34,7 +34,7 @@ import { VillageCombobox } from '../components/VillageCombobox';
 export interface AuthorityRouterViewProps {
   /** Reserved & active handoff payload passed back to App and ComplaintStudioView. */
   initialContext?: CivicContextDraft;
-  onSelectContext?: (next: CivicContextDraft) => void;
+  onSelectContext?: (patch: CivicContextDraft) => void;
   onNavigate: (route: AppRoute) => void;
 }
 
@@ -169,6 +169,31 @@ const ROUTER_COPY = {
   },
 };
 
+const TWO_OFFICES = {
+  en: {
+    why: 'Two Pollution Board regional offices work in this district, so both are shown. We found no official list of which talukas each one covers.',
+    pickTaluka: 'Choose your taluka: some go to one office.',
+    write: 'Write to the office nearer your site and phone to confirm it covers you.',
+  },
+  gu: {
+    why: 'આ જિલ્લામાં પ્રદૂષણ બોર્ડની બે પ્રાદેશિક કચેરીઓ છે, તેથી બંને દર્શાવી છે. કઈ કચેરી કયા તાલુકા સંભાળે છે તેની સત્તાવાર યાદી અમને મળી નથી.',
+    pickTaluka: 'તમારો તાલુકો પસંદ કરો: કેટલાક તાલુકા એક જ કચેરીમાં જાય છે.',
+    write: 'તમારા સ્થળની નજીકની કચેરીને લખો અને ફોનથી ખાતરી કરો કે તે તમારો વિસ્તાર સંભાળે છે.',
+  },
+  hi: {
+    why: 'इस ज़िले में प्रदूषण बोर्ड के दो क्षेत्रीय कार्यालय हैं, इसलिए दोनों दिखाए गए हैं। कौन-सा कार्यालय किन तालुकों को देखता है इसकी आधिकारिक सूची हमें नहीं मिली।',
+    pickTaluka: 'अपना तालुका चुनें: कुछ तालुके एक ही कार्यालय में जाते हैं।',
+    write: 'अपने स्थल के नज़दीकी कार्यालय को लिखें और फ़ोन से पुष्टि करें कि वह आपका क्षेत्र देखता है।',
+  },
+};
+
+/** More than two means each office is tied to talukas, so choosing one settles it. */
+const SEVERAL_OFFICES = {
+  en: 'Several Pollution Board regional offices work in this district. Choose your taluka to see the one we list for it.',
+  gu: 'આ જિલ્લામાં પ્રદૂષણ બોર્ડની એકથી વધુ પ્રાદેશિક કચેરીઓ છે. તમારા તાલુકાની કચેરી જોવા તાલુકો પસંદ કરો.',
+  hi: 'इस ज़िले में प्रदूषण बोर्ड के कई क्षेत्रीय कार्यालय हैं। अपने तालुका का कार्यालय देखने के लिए तालुका चुनें।',
+};
+
 export function AuthorityRouterView(props: AuthorityRouterViewProps) {
   const core = useData();
   if (!core.ready) {
@@ -250,6 +275,32 @@ function RouterWorkspace({
     setCheckedEvidence({});
   }, [issueCategoryId]);
 
+  const cleanPin = pinInput.replace(/\D/g, '');
+  // Six digits that match no Gujarat office: nothing from an earlier search may stay on screen.
+  // Stays rejected while the citizen is still correcting the number, so old offices do not return.
+  const [hadBadPin, setHadBadPin] = useState(false);
+  const pinRejected = lookupMode === 'pin' && !pinEntry && (cleanPin.length === 6 || hadBadPin);
+  useEffect(() => {
+    if (lookupMode !== 'pin' || pinEntry) setHadBadPin(false);
+    else if (cleanPin.length === 6) setHadBadPin(true);
+  }, [lookupMode, pinEntry, cleanPin]);
+  useEffect(() => {
+    if (!pinRejected) return;
+    setTalukaId('');
+    setVillageName('');
+  }, [pinRejected]);
+
+  // The letter studio follows whatever is chosen here, however the citizen gets there.
+  useEffect(() => {
+    onSelectContext?.({
+      districtId,
+      talukaId,
+      villageName,
+      issueCategoryId,
+      pincode: cleanPin.length === 6 && !pinRejected ? cleanPin : '',
+    });
+  }, [districtId, talukaId, villageName, issueCategoryId, cleanPin, pinRejected, onSelectContext]);
+
   const resolution = useMemo(
     () => resolveEscalationLadder(districtId, issueCategoryId, talukaId || undefined),
     [districtId, issueCategoryId, talukaId, data.revision]
@@ -275,9 +326,9 @@ function RouterWorkspace({
   const handleDraftLetter = (authority: AuthorityRecord, escalationLevel: 1 | 2 | 3) => {
     const payload: CivicContextDraft = {
       districtId,
-      talukaId: talukaId || undefined,
-      villageName: villageName.trim() || undefined,
-      pincode: pinInput.replace(/\D/g, '').length === 6 ? pinInput.replace(/\D/g, '') : undefined,
+      talukaId,
+      villageName: villageName.trim(),
+      pincode: cleanPin.length === 6 ? cleanPin : '',
       issueCategoryId,
       authorityId: authority.id,
       escalationLevel,
@@ -294,8 +345,6 @@ function RouterWorkspace({
   const toggleEvidence = (key: string) => {
     setCheckedEvidence((prev) => ({ ...prev, [key]: !prev[key] }));
   };
-
-  const cleanPin = pinInput.replace(/\D/g, '');
 
   return (
     <div className="bg-[#faf8f3]">
@@ -398,7 +447,7 @@ function RouterWorkspace({
                   {otherDistricts.map((d) => (
                     <option key={d.id} value={d.id}>
                       {d.name[language]}
-                      {d.isNewlyFormed ? ` · ${copy.newBadge}` : ''}
+                      {d.isNewlyFormed ? ` · ${copy.newBadge}` : ''}
                     </option>
                   ))}
                 </optgroup>
@@ -505,7 +554,7 @@ function RouterWorkspace({
                 <MapPin className="h-4 w-4 text-[#3a5a40]" aria-hidden="true" />
                 <span className="text-xs text-[#4a5c4a]">{copy.pinFound}:</span>
                 <span className="font-medium">
-                  {pinLookupResult.district.name[language]} · {pinLookupResult.taluka.name[language]}
+                  {pinLookupResult.district.name[language]} · {pinLookupResult.taluka.name[language]}
                 </span>
               </div>
             )}
@@ -517,7 +566,7 @@ function RouterWorkspace({
         )}
 
         {/* District state badges */}
-        <div className="mt-5 flex flex-wrap items-center gap-2 text-xs text-[#4a5c4a]">
+        <div className={`mt-5 flex flex-wrap items-center gap-2 text-xs text-[#4a5c4a] ${pinRejected ? 'hidden' : ''}`}>
           <MapPin className="h-3.5 w-3.5 text-[#3a5a40]" aria-hidden="true" />
           <span className="font-medium text-[#243b28]">{activeDistrict.name[language]}</span>
           {activeDistrict.isPilot && (
@@ -625,7 +674,7 @@ function RouterWorkspace({
 
       {/* ── STEP 03: 3-Tier Escalation Ladder & Authority Cards ────────── */}
       {districtPending && <DataPending state={data} className="mt-14" />}
-      {resolution && (
+      {resolution && !pinRejected && (
         <section aria-labelledby="router-step3-heading" className="mt-14 border-t border-[#e2e8dd] pt-11">
           <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
             <div className="max-w-2xl">
@@ -644,8 +693,8 @@ function RouterWorkspace({
               {copy.selectedSummaryPrefix}{' '}
               <span className="font-medium text-[#243b28]">
                 {resolution.district.name[language]}
-                {resolution.taluka ? ` · ${resolution.taluka.name[language]}` : ''}
-                {villageName.trim() ? ` · ${villageName.trim()}` : ''}
+                {resolution.taluka ? ` · ${resolution.taluka.name[language]}` : ''}
+                {villageName.trim() ? ` · ${villageName.trim()}` : ''}
               </span>
             </p>
           </div>
@@ -710,6 +759,16 @@ function RouterWorkspace({
                 <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#4a5c4a]">
                   {tier.actionGuidance[language]}
                 </p>
+
+                {authorities.filter((a) => a.department === 'gpcb-ro').length > 1 && (
+                  <p role="note" className="mt-3 max-w-3xl rounded-xl border border-[#c87965]/40 bg-[#c87965]/10 px-4 py-3 text-sm leading-relaxed text-[#6b4036]">
+                    {authorities.filter((a) => a.department === 'gpcb-ro').length > 2
+                      ? SEVERAL_OFFICES[language]
+                      : [TWO_OFFICES[language].why, talukaId ? '' : TWO_OFFICES[language].pickTaluka, TWO_OFFICES[language].write]
+                          .filter(Boolean)
+                          .join(' ')}
+                  </p>
+                )}
 
                 <div className="mt-4 grid grid-cols-1 gap-4">
                   {authorities.map((authority) => (

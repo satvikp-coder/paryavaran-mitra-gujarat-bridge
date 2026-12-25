@@ -31,9 +31,12 @@ function localToday(): string {
 }
 
 /** The RTI Act is a way to ask for records, not a law the incident breaks, so letters leave it out. */
-function citedActs(acts: string[]): string[] {
-  return acts.filter((act) => !/^RTI |^માહિતી અધિકાર/.test(act));
+function citedActs(acts: string[], withNotice = false): string[] {
+  // The Section 19 notice is cited only when the citizen has chosen to give it.
+  return acts.filter((act) => !/^RTI |^માહિતી અધિકાર/.test(act) && (withNotice || !SECTION_19.test(act)));
 }
+
+const SECTION_19 = /S\.\s?19\b|Section 19\b|કલમ ૧૯|धारा 19/;
 
 const SAMPLE_DESCRIPTIONS: Record<string, { en: string; gu: string; hi: string }> = {
   'industrial-pollution': {
@@ -85,10 +88,35 @@ export function getSampleDescription(issueCategoryId: string, lang: LetterLangua
   return entry.en;
 }
 
+/** Letters and digits only, so punctuation, spacing and capitals never count as an edit. */
+const substance = (text: string) => text.normalize('NFC').toLocaleLowerCase().replace(/[^\p{L}\p{M}\p{N}]/gu, '');
+
+/** A real edit changes at least this many characters of the example. */
+const MIN_SAMPLE_EDIT = 10;
+
+/** Edit distance, given up as soon as it is certain to reach `limit`. */
+function isCloserThan(a: string, b: string, limit: number): boolean {
+  if (Math.abs(a.length - b.length) >= limit) return false;
+  let row = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    const next = [i];
+    let best = i;
+    for (let j = 1; j <= b.length; j++) {
+      next[j] = Math.min(row[j] + 1, next[j - 1] + 1, row[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (next[j] < best) best = next[j];
+    }
+    if (best >= limit) return false;
+    row = next;
+  }
+  return row[b.length] < limit;
+}
+
+const SAMPLE_SUBSTANCE = Object.values(SAMPLE_DESCRIPTIONS).flatMap((e) => [e.en, e.gu, e.hi].map(substance));
+
 /** True while the description is still a "Fill Realistic Example" text, whichever issue it came from. */
 export function isUneditedSample(description: string): boolean {
-  const text = description.trim();
-  return Object.values(SAMPLE_DESCRIPTIONS).some((entry) => text === entry.en || text === entry.gu || text === entry.hi);
+  const text = substance(description);
+  return SAMPLE_SUBSTANCE.some((sample) => isCloserThan(text, sample, MIN_SAMPLE_EDIT));
 }
 
 /** Evidence is ticked in the screen language; each letter section quotes it in its own. */
@@ -129,7 +157,7 @@ function buildEnglishSection(
     .join(', ');
 
   const dateLine = formatReadableDate(values.incidentDate);
-  const actsList = citedActs(issue.acts).join('; ');
+  const actsList = citedActs(issue.acts, values.includeEpaSec19Notice).join('; ');
   const subject = `Formal Environmental & Civic Representation: ${issue.title.en} at ${values.villageOrLandmark.trim() || district.name.en}`;
 
   const toLines = [
@@ -240,7 +268,7 @@ function buildGujaratiSection(
     .join(', ');
 
   const dateLine = formatReadableDate(values.incidentDate);
-  const actsList = citedActs(issue.actsGu ?? issue.acts).join('; ');
+  const actsList = citedActs(issue.actsGu ?? issue.acts, values.includeEpaSec19Notice).join('; ');
   const subject = `પર્યાવરણ અને નાગરિક ફરિયાદ રજૂઆત: ${issue.title.gu} — ${values.villageOrLandmark.trim() || district.name.gu}`;
 
   const toLines = [

@@ -14,7 +14,6 @@ export interface TranslationDictionary {
   navMobileRoute: string;
   navMobileDraft: string;
   navMobileBoards: string;
-  headerEmergencyLabel: string;
   primaryNavAria: string;
   mobileNavAria: string;
   langSwitcherAria: string;
@@ -159,18 +158,17 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationDictionary> = {
     navMobileRoute: 'Route',
     navMobileDraft: 'Draft',
     navMobileBoards: 'Boards',
-    headerEmergencyLabel: '112 / 1926',
     primaryNavAria: 'Primary navigation',
     mobileNavAria: 'Mobile navigation',
     langSwitcherAria: 'Choose language',
 
-    heroEyebrow: 'Paryavaran Mitra · Gujarat Civic Bridge · 34 Districts',
+    heroEyebrow: 'Paryavaran Mitra · Gujarat Civic Bridge · 34 Districts',
     heroTitle: 'A quiet, clear path from village concern to lawful action.',
     heroSubtitle:
       'Helping any Gujarat resident or student identify the exact government authority and draft a grounded, bilingual environmental complaint in minutes.',
     heroCtaPrimary: 'Find Who to Contact',
     heroCtaSecondary: 'Draft a Complaint',
-    heroHeritageLine: 'Rooted in Ahmedabad since 1997 · Born from Ranjitnagar, Panchmahal',
+    heroHeritageLine: 'Rooted in Ahmedabad since 1997 · Born from Ranjitnagar, Panchmahal',
 
     mode3dLabel: '3D Mode',
     modeStaticLabel: 'Lite Static',
@@ -184,7 +182,7 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationDictionary> = {
     emergencyForest: 'Gujarat Forest Helpline',
     emergencyForestSub: 'Wildlife & forest offences',
     emergencyHelpdesk: 'Paryavaran Mitra Desk',
-    emergencyHelpdeskSub: 'Civic guidance · Ahmedabad',
+    emergencyHelpdeskSub: 'Civic guidance · Ahmedabad',
 
     howTitle: 'How the Bridge Works',
     howSubtitle:
@@ -207,7 +205,7 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationDictionary> = {
 
     board1Index: 'Board 01',
     board1Title: 'Citizen Issue Router',
-    board1Meta: '34 Gujarat Districts · Pilot: Panchmahal & Ahmedabad',
+    board1Meta: '34 Gujarat Districts · Pilot: Panchmahal & Ahmedabad',
     board1Desc:
       'Guided lookup matching water, air, forest, mining, or waste concerns to the right local, district, and state authority.',
 
@@ -219,27 +217,27 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationDictionary> = {
 
     board3Index: 'Board 03',
     board3Title: 'Student & Volunteer Directory Board',
-    board3Meta: 'Field Verification · Taluka & Village Level',
+    board3Meta: 'Field Verification · Taluka & Village Level',
     board3Desc:
       'Collaborative board for student teams to verify local office phone numbers, flag officer transfers, and keep rural data accurate.',
 
     board4Index: 'Board 04',
     board4Title: 'Personal Case Tracker',
-    board4Meta: 'Private On-Device Log · Zero Login',
+    board4Meta: 'Private On-Device Log · Zero Login',
     board4Desc:
       'Quiet personal journal stored solely on your phone or browser to record dispatch dates, reference numbers, and reminder intervals.',
 
-    board1LiveLabel: '2 Deep Pilots · 34 Districts',
-    board2LiveLabel: '3 Languages · Print PDF',
+    board1LiveLabel: '2 Deep Pilots · 34 Districts',
+    board2LiveLabel: '3 Languages · Print PDF',
     board3VerifyLabel: 'to verify',
     board3FlagsLabel: 'flags',
     board4SavedLabel: 'saved cases',
     board4EmptyLabel: 'Private local log',
 
-    heritageEyebrow: 'Origins · Founded 1997',
+    heritageEyebrow: 'Origins · Founded 1997',
     heritageQuote:
       'When ordinary villagers understand which door holds the mandate, the environment gains its most durable guardian.',
-    heritageAttribution: 'Born from the Ranjitnagar, Panchmahal crisis · Ahmedabad HQ',
+    heritageAttribution: 'Born from the Ranjitnagar, Panchmahal crisis · Ahmedabad HQ',
     heritageBody:
       'For nearly three decades, Paryavaran Mitra has accompanied communities across Gujarat through environmental hearings, public interest advocacy, and grassroots legal literacy. This digital bridge carries that calm, methodical discipline into every smartphone.',
 
@@ -247,7 +245,7 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationDictionary> = {
     shellNextStepLabel: 'Ready for Step 1.1 / 1.2 data module',
     shellSlotTitle: 'Planned Modules',
 
-    routerShellEyebrow: 'Board 01 · Citizen Issue Router',
+    routerShellEyebrow: 'Board 01 · Citizen Issue Router',
     routerShellTitle: 'Find the Right Authority',
     routerShellSubtitle:
       'This workspace shell will connect to the 34-district Gujarat office directory and 3-tier escalation matrix in the next step.',
@@ -262,7 +260,7 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationDictionary> = {
       'One-tap calling, email, and statutory timelines moving from Taluka officer to District Collector to State Board.',
     routerJumpDraft: 'Preview Draft Studio',
 
-    draftShellEyebrow: 'Board 02 · Bilingual Complaint Studio',
+    draftShellEyebrow: 'Board 02 · Bilingual Complaint Studio',
     draftShellTitle: 'Draft a Legal Complaint',
     draftShellSubtitle:
       'This workspace shell is ready to mount the Gujarati and English complaint templates with auto-filled authority addresses.',
@@ -277,7 +275,7 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationDictionary> = {
       'Clean print stylesheet, WhatsApp/email copy actions, and RPAD postage checklist for permanent paper trails.',
     draftJumpRouter: 'Open Authority Router',
 
-    boardsShellEyebrow: 'Boards 03 & 04 · Community & Personal Logs',
+    boardsShellEyebrow: 'Boards 03 & 04 · Community & Personal Logs',
     boardsShellTitle: 'Boards & Case Tracker',
     boardsShellSubtitle:
       'Switch between the student verification directory and your private on-device follow-up log.',
@@ -296,13 +294,13 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationDictionary> = {
     trackerFeature2: 'Record dispatch dates, inward stamps, and replies',
     trackerFeature3: 'Quiet escalation reminders after 15 or 30 days',
 
-    footerOrgLine: 'Paryavaran Mitra · Environmental Research & Advocacy',
+    footerOrgLine: 'Paryavaran Mitra · Environmental Research & Advocacy',
     footerAddress: '502, Raj Avenue, Bhaikakanagar, Thaltej, Ahmedabad – 380059, Gujarat',
     footerContactHeading: 'Direct Contact',
     footerNavHeading: 'Navigation',
     footerDisplayHeading: 'Display Mode',
-    footerSinceNote: 'Independent civic initiative · Est. 1997',
-    footerCopyright: 'Paryavaran Mitra · Gujarat Civic & Environmental Bridge',
+    footerSinceNote: 'Independent civic initiative · Est. 1997',
+    footerCopyright: 'Paryavaran Mitra · Gujarat Civic & Environmental Bridge',
   },
 
   gu: {
@@ -318,18 +316,17 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationDictionary> = {
     navMobileRoute: 'અધિકારી',
     navMobileDraft: 'અરજી',
     navMobileBoards: 'બોર્ડ',
-    headerEmergencyLabel: '112 / 1926',
     primaryNavAria: 'મુખ્ય મેનુ',
     mobileNavAria: 'મોબાઇલ મેનુ',
     langSwitcherAria: 'ભાષા પસંદ કરો',
 
-    heroEyebrow: 'પર્યાવરણ મિત્ર · ગુજરાત નાગરિક સેતુ · ૩૪ જિલ્લા',
+    heroEyebrow: 'પર્યાવરણ મિત્ર · ગુજરાત નાગરિક સેતુ · ૩૪ જિલ્લા',
     heroTitle: 'ગામની સમસ્યાથી કાયદેસર કાર્યવાહી સુધીનો શાંત અને સ્પષ્ટ માર્ગ.',
     heroSubtitle:
       'ગુજરાતનો કોઈ પણ નાગરિક કે વિદ્યાર્થી થોડી જ મિનિટોમાં યોગ્ય સરકારી અધિકારીને શોધી શકે અને ગુજરાતી તથા અંગ્રેજીમાં અસરકારક અરજી તૈયાર કરી શકે.',
     heroCtaPrimary: 'કોનો સંપર્ક કરવો તે શોધો',
     heroCtaSecondary: 'ફરિયાદ અરજી તૈયાર કરો',
-    heroHeritageLine: 'અમદાવાદથી ૧૯૯૭થી કાર્યરત · રણજીતનગર, પંચમહાલની ચળવળમાંથી જન્મ',
+    heroHeritageLine: 'અમદાવાદથી ૧૯૯૭થી કાર્યરત · રણજીતનગર, પંચમહાલની ચળવળમાંથી જન્મ',
 
     mode3dLabel: '3D મોડ',
     modeStaticLabel: 'લાઇટ સ્થિર',
@@ -343,7 +340,7 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationDictionary> = {
     emergencyForest: 'ગુજરાત વન હેલ્પલાઇન',
     emergencyForestSub: 'વન અને વન્યજીવ સંરક્ષણ',
     emergencyHelpdesk: 'પર્યાવરણ મિત્ર હેલ્પડેસ્ક',
-    emergencyHelpdeskSub: 'નાગરિક માર્ગદર્શન · અમદાવાદ',
+    emergencyHelpdeskSub: 'નાગરિક માર્ગદર્શન · અમદાવાદ',
 
     howTitle: 'આ સેતુ કેવી રીતે કામ કરે છે',
     howSubtitle:
@@ -366,7 +363,7 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationDictionary> = {
 
     board1Index: 'બોર્ડ ૦૧',
     board1Title: 'નાગરિક સમસ્યા રાઉટર',
-    board1Meta: '૩૪ જિલ્લા · પાયલટ: પંચમહાલ અને અમદાવાદ',
+    board1Meta: '૩૪ જિલ્લા · પાયલટ: પંચમહાલ અને અમદાવાદ',
     board1Desc:
       'પાણી, હવા, જંગલ, ખનન અથવા કચરાની સમસ્યા માટે સાચા સ્થાનિક, જિલ્લા અને રાજ્ય અધિકારીની સીધી માહિતી.',
 
@@ -378,27 +375,27 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationDictionary> = {
 
     board3Index: 'બોર્ડ ૦૩',
     board3Title: 'વિદ્યાર્થી અને સ્વયંસેવક ડિરેક્ટરી બોર્ડ',
-    board3Meta: 'સ્થળ ચકાસણી · તાલુકા અને ગામ સ્તર',
+    board3Meta: 'સ્થળ ચકાસણી · તાલુકા અને ગામ સ્તર',
     board3Desc:
       'વિદ્યાર્થી જૂથો સ્થાનિક કચેરીના નંબરો ચકાસી શકે અને બદલી થયેલા અધિકારીઓની માહિતી અપડેટ કરી શકે.',
 
     board4Index: 'બોર્ડ ૦૪',
     board4Title: 'ખાનગી કેસ ટ્રેકર',
-    board4Meta: 'ફક્ત તમારા ફોનમાં સુરક્ષિત · લોગિન વિના',
+    board4Meta: 'ફક્ત તમારા ફોનમાં સુરક્ષિત · લોગિન વિના',
     board4Desc:
       'અરજી મોકલ્યાની તારીખ, આવક નંબર અને જવાબની રાહ જોવાની નોંધ ફક્ત તમારા ઉપકરણમાં ખાનગી રીતે સાચવો.',
 
-    board1LiveLabel: '૨ ઊંડા પાયલોટ · ૩૪ જિલ્લા',
-    board2LiveLabel: '૩ ભાષાઓ · પ્રિન્ટ PDF',
+    board1LiveLabel: '૨ ઊંડા પાયલોટ · ૩૪ જિલ્લા',
+    board2LiveLabel: '૩ ભાષાઓ · પ્રિન્ટ PDF',
     board3VerifyLabel: 'ચકાસણી બાકી',
     board3FlagsLabel: 'ફ્લેગ',
     board4SavedLabel: 'સાચવેલા કેસ',
     board4EmptyLabel: 'ખાનગી લોગ',
 
-    heritageEyebrow: 'મૂળ · સ્થાપના ૧૯૯૭',
+    heritageEyebrow: 'મૂળ · સ્થાપના ૧૯૯૭',
     heritageQuote:
       'જ્યારે સામાન્ય ગ્રામજન જાણી લે છે કે સાચી જવાબદારી કઈ કચેરીની છે, ત્યારે પર્યાવરણને સૌથી મજબૂત રક્ષક મળે છે.',
-    heritageAttribution: 'રણજીતનગર, પંચમહાલના સંઘર્ષમાંથી ઉદ્ભવ · અમદાવાદ મુખ્ય કચેરી',
+    heritageAttribution: 'રણજીતનગર, પંચમહાલના સંઘર્ષમાંથી ઉદ્ભવ · અમદાવાદ મુખ્ય કચેરી',
     heritageBody:
       'લગભગ ત્રણ દાયકાથી પર્યાવરણ મિત્ર લોકસુનાવણી, કાયદાકીય જાગૃતિ અને ગ્રામીણ સહયોગ દ્વારા ગુજરાતની સાથે રહ્યું છે. આ ડિજિટલ સેતુ એ જ શાંત અને શિસ્તબદ્ધ કાર્યપદ્ધતિને દરેક મોબાઇલ સુધી પહોંચાડે છે.',
 
@@ -406,7 +403,7 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationDictionary> = {
     shellNextStepLabel: 'આગલા પગલા (1.1 / 1.2) માટે તૈયાર',
     shellSlotTitle: 'આયોજિત સુવિધાઓ',
 
-    routerShellEyebrow: 'બોર્ડ ૦૧ · નાગરિક સમસ્યા રાઉટર',
+    routerShellEyebrow: 'બોર્ડ ૦૧ · નાગરિક સમસ્યા રાઉટર',
     routerShellTitle: 'યોગ્ય અધિકારી શોધો',
     routerShellSubtitle:
       'આ વિભાગ આગલા પગલામાં ગુજરાતના ૩૪ જિલ્લાઓની કચેરી ડિરેક્ટરી અને ૩-સ્તરીય સીડી સાથે જોડાશે.',
@@ -421,7 +418,7 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationDictionary> = {
       'તાલુકા અધિકારીથી કલેક્ટર અને રાજ્ય બોર્ડ સુધી ફોન, ઈમેલ અને સમયમર્યાદાની વિગતો.',
     routerJumpDraft: 'અરજી સ્ટુડિયો જુઓ',
 
-    draftShellEyebrow: 'બોર્ડ ૦૨ · દ્વિભાષી ફરિયાદ સ્ટુડિયો',
+    draftShellEyebrow: 'બોર્ડ ૦૨ · દ્વિભાષી ફરિયાદ સ્ટુડિયો',
     draftShellTitle: 'કાયદેસર અરજી તૈયાર કરો',
     draftShellSubtitle:
       'આ વિભાગ ગુજરાતી અને અંગ્રેજી અરજી નમૂનાઓ તથા સરનામાની આપમેળે ભરતી માટે તૈયાર છે.',
@@ -436,7 +433,7 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationDictionary> = {
       'સ્વચ્છ પ્રિન્ટ સ્વરૂપ, ઈમેલ/વોટ્સએપ કોપી અને રજિસ્ટર્ડ પોસ્ટ માટેની ચેકલિસ્ટ.',
     draftJumpRouter: 'અધિકારી રાઉટર ખોલો',
 
-    boardsShellEyebrow: 'બોર્ડ ૦૩ અને ૦૪ · સહિયારી અને ખાનગી નોંધ',
+    boardsShellEyebrow: 'બોર્ડ ૦૩ અને ૦૪ · સહિયારી અને ખાનગી નોંધ',
     boardsShellTitle: 'બોર્ડ અને કેસ ટ્રેકર',
     boardsShellSubtitle:
       'વિદ્યાર્થી ચકાસણી ડિરેક્ટરી અને તમારા ખાનગી ફોલો-અપ લોગ વચ્ચે સરળતાથી બદલો.',
@@ -455,13 +452,13 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationDictionary> = {
     trackerFeature2: 'ટપાલ તારીખ, આવક નંબર અને જવાબની નોંધ',
     trackerFeature3: '૧૫ કે ૩૦ દિવસ પછી ફોલો-અપની સરળ યાદ અપાવણી',
 
-    footerOrgLine: 'પર્યાવરણ મિત્ર · પર્યાવરણ સંશોધન અને લોકજાગૃતિ',
+    footerOrgLine: 'પર્યાવરણ મિત્ર · પર્યાવરણ સંશોધન અને લોકજાગૃતિ',
     footerAddress: '૫૦૨, રાજ એવન્યુ, ભાઈકાકાનગર, થલતેજ, અમદાવાદ – ૩૮૦૦૫૯, ગુજરાત',
     footerContactHeading: 'સીધો સંપર્ક',
     footerNavHeading: 'મેનુ',
     footerDisplayHeading: 'પ્રદર્શન મોડ',
-    footerSinceNote: 'સ્વતંત્ર નાગરિક પહેલ · સ્થાપના ૧૯૯૭',
-    footerCopyright: 'પર્યાવરણ મિત્ર · ગુજરાત નાગરિક અને પર્યાવરણ સેતુ',
+    footerSinceNote: 'સ્વતંત્ર નાગરિક પહેલ · સ્થાપના ૧૯૯૭',
+    footerCopyright: 'પર્યાવરણ મિત્ર · ગુજરાત નાગરિક અને પર્યાવરણ સેતુ',
   },
 
   hi: {
@@ -477,18 +474,17 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationDictionary> = {
     navMobileRoute: 'अधिकारी',
     navMobileDraft: 'आवेदन',
     navMobileBoards: 'बोर्ड',
-    headerEmergencyLabel: '112 / 1926',
     primaryNavAria: 'मुख्य नेविगेशन',
     mobileNavAria: 'मोबाइल नेविगेशन',
     langSwitcherAria: 'भाषा चुनें',
 
-    heroEyebrow: 'पर्यावरण मित्र · गुजरात नागरिक सेतु · 34 ज़िले',
+    heroEyebrow: 'पर्यावरण मित्र · गुजरात नागरिक सेतु · 34 ज़िले',
     heroTitle: 'गाँव की चिंता से कानूनी कार्रवाई तक एक शांत और स्पष्ट रास्ता।',
     heroSubtitle:
       'गुजरात का कोई भी नागरिक या विद्यार्थी कुछ ही मिनटों में सही सरकारी अधिकारी को ढूँढ सकता है और द्विभाषी पर्यावरणीय शिकायत तैयार कर सकता है।',
     heroCtaPrimary: 'संपर्क अधिकारी खोजें',
     heroCtaSecondary: 'शिकायत पत्र तैयार करें',
-    heroHeritageLine: '1997 से अहमदाबाद में कार्यरत · रंजीत नगर, पंचमहल से शुरुआत',
+    heroHeritageLine: '1997 से अहमदाबाद में कार्यरत · रंजीत नगर, पंचमहल से शुरुआत',
 
     mode3dLabel: '3D मोड',
     modeStaticLabel: 'लाइट स्थिर',
@@ -502,7 +498,7 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationDictionary> = {
     emergencyForest: 'गुजरात वन हेल्पलाइन',
     emergencyForestSub: 'वन एवं वन्यजीव सुरक्षा',
     emergencyHelpdesk: 'पर्यावरण मित्र हेल्पडेस्क',
-    emergencyHelpdeskSub: 'नागरिक मार्गदर्शन · अहमदाबाद',
+    emergencyHelpdeskSub: 'नागरिक मार्गदर्शन · अहमदाबाद',
 
     howTitle: 'यह सेतु कैसे काम करता है',
     howSubtitle:
@@ -525,7 +521,7 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationDictionary> = {
 
     board1Index: 'बोर्ड 01',
     board1Title: 'नागरिक समस्या राउटर',
-    board1Meta: '34 ज़िले · पायलट: पंचमहल और अहमदाबाद',
+    board1Meta: '34 ज़िले · पायलट: पंचमहल और अहमदाबाद',
     board1Desc:
       'जल, वायु, वन, खनन या कचरे के मुद्दों के लिए सही स्थानीय, ज़िला और राज्य अधिकारी की सीधी जानकारी।',
 
@@ -537,27 +533,27 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationDictionary> = {
 
     board3Index: 'बोर्ड 03',
     board3Title: 'विद्यार्थी और स्वयंसेवक डायरेक्टरी बोर्ड',
-    board3Meta: 'स्थानीय सत्यापन · तालुका और गाँव स्तर',
+    board3Meta: 'स्थानीय सत्यापन · तालुका और गाँव स्तर',
     board3Desc:
       'विद्यार्थी दल स्थानीय कार्यालय के नंबर सत्यापित कर सकते हैं और अधिकारी तबादले की सूचना दे सकते हैं।',
 
     board4Index: 'बोर्ड 04',
     board4Title: 'व्यक्तिगत केस ट्रैकर',
-    board4Meta: 'केवल आपके डिवाइस पर · बिना लॉगिन',
+    board4Meta: 'केवल आपके डिवाइस पर · बिना लॉगिन',
     board4Desc:
       'आवेदन की तिथि, संदर्भ संख्या और अनुवर्ती रिमाइंडर को पूरी तरह निजी रूप से अपने फ़ोन में सहेजें।',
 
-    board1LiveLabel: '2 गहन पायलट · 34 ज़िले',
-    board2LiveLabel: '3 भाषाएँ · प्रिंट PDF',
+    board1LiveLabel: '2 गहन पायलट · 34 ज़िले',
+    board2LiveLabel: '3 भाषाएँ · प्रिंट PDF',
     board3VerifyLabel: 'सत्यापन शेष',
     board3FlagsLabel: 'फ़्लैग',
     board4SavedLabel: 'सहेजे मामले',
     board4EmptyLabel: 'निजी लॉग',
 
-    heritageEyebrow: 'मूल · स्थापना 1997',
+    heritageEyebrow: 'मूल · स्थापना 1997',
     heritageQuote:
       'जब सामान्य ग्रामीण यह जान लेता है कि किस कार्यालय की ज़िम्मेदारी है, तब पर्यावरण को सबसे मज़बूत रक्षक मिलता है।',
-    heritageAttribution: 'रंजीत नगर, पंचमहल के संकट से जन्म · अहमदाबाद मुख्यालय',
+    heritageAttribution: 'रंजीत नगर, पंचमहल के संकट से जन्म · अहमदाबाद मुख्यालय',
     heritageBody:
       'लगभग तीन दशकों से पर्यावरण मित्र जन-सुनवाई, कानूनी जागरूकता और ग्रामीण साझेदारी के साथ गुजरात के समुदायों के साथ रहा है। यह डिजिटल सेतु उसी शांत और व्यवस्थित कार्यपद्धति को हर स्मार्टफ़ोन तक लाता है।',
 
@@ -565,7 +561,7 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationDictionary> = {
     shellNextStepLabel: 'चरण 1.1 / 1.2 डेटा मॉड्यूल के लिए तैयार',
     shellSlotTitle: 'योजनाबद्ध मॉड्यूल',
 
-    routerShellEyebrow: 'बोर्ड 01 · नागरिक समस्या राउटर',
+    routerShellEyebrow: 'बोर्ड 01 · नागरिक समस्या राउटर',
     routerShellTitle: 'सही अधिकारी खोजें',
     routerShellSubtitle:
       'यह कार्यक्षेत्र अगले चरण में 34 ज़िलों की कार्यालय निर्देशिका और 3-स्तरीय सीढ़ी से जुड़ेगा।',
@@ -580,7 +576,7 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationDictionary> = {
       'तालुका अधिकारी से कलेक्टर और राज्य बोर्ड तक कॉल, ईमेल और समय-सीमा की जानकारी।',
     routerJumpDraft: 'ड्राफ्ट स्टूडियो देखें',
 
-    draftShellEyebrow: 'बोर्ड 02 · द्विभाषी शिकायत स्टूडियो',
+    draftShellEyebrow: 'बोर्ड 02 · द्विभाषी शिकायत स्टूडियो',
     draftShellTitle: 'कानूनी शिकायत लिखें',
     draftShellSubtitle:
       'यह कार्यक्षेत्र गुजराती और अंग्रेज़ी शिकायत प्रारूपों तथा स्वचालित अधिकारी पतों के लिए तैयार है।',
@@ -595,7 +591,7 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationDictionary> = {
       'साफ़ प्रिंट लेआउट, ईमेल/व्हाट्सएप कॉपी और पंजीकृत डाक चेकलिस्ट।',
     draftJumpRouter: 'अधिकारी राउटर खोलें',
 
-    boardsShellEyebrow: 'बोर्ड 03 और 04 · सामुदायिक और निजी लॉग',
+    boardsShellEyebrow: 'बोर्ड 03 और 04 · सामुदायिक और निजी लॉग',
     boardsShellTitle: 'बोर्ड और केस ट्रैकर',
     boardsShellSubtitle:
       'विद्यार्थी सत्यापन निर्देशिका और अपने निजी फॉलो-अप लॉग के बीच आसानी से बदलें।',
@@ -614,13 +610,13 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationDictionary> = {
     trackerFeature2: 'प्रेषण तिथि, आवक संख्या और उत्तर का रिकॉर्ड',
     trackerFeature3: '15 या 30 दिन बाद शांत अनुवर्ती अनुस्मारक',
 
-    footerOrgLine: 'पर्यावरण मित्र · पर्यावरण शोध एवं जन-जागरूकता',
+    footerOrgLine: 'पर्यावरण मित्र · पर्यावरण शोध एवं जन-जागरूकता',
     footerAddress: '502, राज एवेन्यू, भाईकाकानगर, थलतेज, अहमदाबाद – 380059, गुजरात',
     footerContactHeading: 'सीधा संपर्क',
     footerNavHeading: 'नेविगेशन',
     footerDisplayHeading: 'डिस्प्ले मोड',
-    footerSinceNote: 'स्वतंत्र नागरिक पहल · स्थापना 1997',
-    footerCopyright: 'पर्यावरण मित्र · गुजरात नागरिक एवं पर्यावरण सेतु',
+    footerSinceNote: 'स्वतंत्र नागरिक पहल · स्थापना 1997',
+    footerCopyright: 'पर्यावरण मित्र · गुजरात नागरिक एवं पर्यावरण सेतु',
   },
 };
 

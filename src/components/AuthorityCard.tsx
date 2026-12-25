@@ -11,6 +11,7 @@ import {
   ShieldCheck,
   AlertCircle,
 } from 'lucide-react';
+import { verificationNoteText } from '../utils/verificationNotes';
 import type { AuthorityRecord, SupportedLanguage } from '../types/app';
 import { formatAuthorityForClipboard, resolveSubmissionGuide } from '../utils/routingEngine';
 import { SubmissionGuidePanel } from './SubmissionGuidePanel';
@@ -123,7 +124,7 @@ export function AuthorityCard({
         {/* Status & Anonymity pills */}
         <div className="flex flex-wrap items-center gap-1.5 shrink-0">
           <span
-            title={authority.verificationNote}
+            title={authority.verificationNote && verificationNoteText(authority.verificationNote, language)}
             className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-[11px] font-medium whitespace-nowrap ${
               isVerified
                 ? 'border-[#3a5a40]/25 bg-[#3a5a40]/8 text-[#243b28]'
@@ -151,13 +152,13 @@ export function AuthorityCard({
         {authority.phones.length > 0 && (
           <p className="tabular-nums">
             <span className="text-[#4a5c4a]">Tel: </span>
-            {authority.phones.join(' · ')}
+            {authority.phones.join(' · ')}
           </p>
         )}
         {authority.emails.length > 0 && (
           <p className="break-all">
             <span className="text-[#4a5c4a]">Email: </span>
-            {authority.emails.join(' · ')}
+            {authority.emails.join(' · ')}
           </p>
         )}
         {authority.phones.length === 0 && authority.emails.length === 0 && guide?.mode !== 'in_person' && authority.portalUrl && (
@@ -174,7 +175,7 @@ export function AuthorityCard({
         )}
         {authority.verificationNote && (
           <p className="mt-1.5 text-xs text-[#8c4332]">
-            {authority.verificationNote}
+            {verificationNoteText(authority.verificationNote, language)}
           </p>
         )}
       </div>

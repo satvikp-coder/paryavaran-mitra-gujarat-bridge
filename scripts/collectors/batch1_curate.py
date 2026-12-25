@@ -37,7 +37,7 @@ refresh('pan-gpcb-ro', address='Plot No 1403, Halol GIDC, Tal: Halol, Dist: Panc
         officeName=records['pan-gpcb-ro']['officeName'],
         verificationNote='GPCB lists this office at Halol GIDC, not Civil Lines Godhra. The phone printed there carries a Bhavnagar STD code, so no phone is shown.')
 refresh('ahd-gpcb-city', address='2nd Floor, old Building, Sector 10 A, Gujarat Pollution Control Board, Gandhinagar',
-        verificationNote='Phone is from the Blueprint; the Board\'s page shows none for this office.', verificationStatus='needs_review')
+        verificationNote='The Board’s office page shows no phone for this office, so this number is unconfirmed.', verificationStatus='needs_review')
 refresh('ahd-gpcb-east', address='Plot No. 3501, Phase-IV, GIDC Vatva, Ahmedabad - 382445', phones=['079-29295880'])
 refresh('ahd-gpcb-rural', address='1, Deffodills Avenue, Near Zydus Research Center, Sarkhej-Bavla Highway, NH No.8A, Moraiya - 382213, Ta. Sanand, Dist. Ahmedabad')
 refresh('gpcb-ro-vadodara', address='GERI Compound, Race Course Road, Vadodara - 390007', phones=['0265-2354850'], emails=['ro-gpcb-vado@gujarat.gov.in'])

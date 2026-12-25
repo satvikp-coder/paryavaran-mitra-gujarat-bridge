@@ -14,6 +14,8 @@ import {
   X,
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
+import { departmentLabel } from '../utils/departmentLabels';
+import { verificationNoteText } from '../utils/verificationNotes';
 import type {
   AuthorityRecord,
   StaleContactReport,
@@ -98,7 +100,7 @@ const COPY = {
     } as Record<StaleReportIssueType, string>,
 
     districtsHeading: '34-District Expansion Progress',
-    districtsSub: 'Deep Pilots (2) · Official Portal Linked (32)',
+    districtsSub: 'Deep Pilots (2) · Official Portal Linked (32)',
     showDistricts: 'View All 34 Districts',
     hideDistricts: 'Hide District List',
     deepPilotBadge: 'Deep Pilot',
@@ -161,7 +163,7 @@ const COPY = {
     } as Record<StaleReportIssueType, string>,
 
     districtsHeading: '૩૪ જિલ્લા વિસ્તરણ પ્રગતિ',
-    districtsSub: 'ઊંડા પાયલોટ (૨) · સત્તાવાર પોર્ટલ લિંક (૩૨)',
+    districtsSub: 'ઊંડા પાયલોટ (૨) · સત્તાવાર પોર્ટલ લિંક (૩૨)',
     showDistricts: 'બધા ૩૪ જિલ્લા જુઓ',
     hideDistricts: 'જિલ્લા યાદી છુપાવો',
     deepPilotBadge: 'ઊંડો પાયલોટ',
@@ -224,7 +226,7 @@ const COPY = {
     } as Record<StaleReportIssueType, string>,
 
     districtsHeading: '34-ज़िला विस्तार प्रगति',
-    districtsSub: 'गहन पायलट (2) · आधिकारिक पोर्टल लिंक (32)',
+    districtsSub: 'गहन पायलट (2) · आधिकारिक पोर्टल लिंक (32)',
     showDistricts: 'सभी 34 ज़िले देखें',
     hideDistricts: 'ज़िला सूची छिपाएँ',
     deepPilotBadge: 'गहन पायलट',
@@ -293,6 +295,7 @@ export function BoardDirectoryTab({ onFlagsChange }: BoardDirectoryTabProps) {
         a.designation.gu,
         a.designation.hi,
         a.department,
+        departmentLabel(a.department, language),
         a.address ?? '',
         distName,
         ...a.phones,
@@ -302,7 +305,7 @@ export function BoardDirectoryTab({ onFlagsChange }: BoardDirectoryTabProps) {
         .toLowerCase();
       return haystack.includes(q);
     });
-  }, [authorities, filter, query, districtNameMap]);
+  }, [authorities, filter, query, districtNameMap, language]);
 
   const showToast = (msg: string) => {
     setToastMsg(msg);
@@ -538,9 +541,6 @@ export function BoardDirectoryTab({ onFlagsChange }: BoardDirectoryTabProps) {
                         <span className="text-[11px] font-medium uppercase tracking-[0.08em] text-[#4a5c4a]">
                           {scopeLabel}
                         </span>
-                        <span className="text-[#c8d1c1]" aria-hidden="true">
-                          ·
-                        </span>
                         <span className="text-[11px] tabular-nums text-[#5b6c5b]">
                           {copy.lastVerifiedLabel} {authority.lastVerifiedDate}
                         </span>
@@ -551,7 +551,7 @@ export function BoardDirectoryTab({ onFlagsChange }: BoardDirectoryTabProps) {
                           {authority.officeName}
                         </h4>
                         <p className="text-xs text-[#4a5c4a]">
-                          {authority.designation[language]} · {authority.department}
+                          {authority.designation[language]} · {departmentLabel(authority.department, language)}
                         </p>
                       </div>
 
@@ -578,7 +578,7 @@ export function BoardDirectoryTab({ onFlagsChange }: BoardDirectoryTabProps) {
 
                       {authority.verificationNote && (
                         <p className="rounded-lg border border-[#c87965]/25 bg-[#fdf7f5] px-3 py-2 text-xs leading-relaxed text-[#6b4036]">
-                          {authority.verificationNote}
+                          {verificationNoteText(authority.verificationNote, language)}
                         </p>
                       )}
                     </div>

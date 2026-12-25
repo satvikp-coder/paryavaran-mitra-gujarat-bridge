@@ -45,6 +45,7 @@ const COPY = {
     importAdded: 'new added',
     importTotal: 'total',
     importErrorPrefix: 'Could not import backup:',
+    replaceDraftBtn: 'Tap again: this replaces the letter you are writing',
     storageFailed: 'Not saved: this phone’s storage is full or blocked. Export a backup and free some space.',
 
     filters: {
@@ -93,6 +94,7 @@ const COPY = {
     importAdded: 'નવા ઉમેરાયા',
     importTotal: 'કુલ',
     importErrorPrefix: 'બેકઅપ આયાત કરી શકાયું નહીં:',
+    replaceDraftBtn: 'ફરી દબાવો: લખાતી અરજી બદલાઈ જશે',
     storageFailed: 'સાચવાયું નથી: ફોનનો સ્ટોરેજ ભરેલો અથવા બંધ છે. બેકઅપ નિકાસ કરો.',
 
     filters: {
@@ -141,6 +143,7 @@ const COPY = {
     importAdded: 'नए जोड़े गए',
     importTotal: 'कुल',
     importErrorPrefix: 'बैकअप आयात नहीं हो सका:',
+    replaceDraftBtn: 'फिर दबाएँ: लिखा जा रहा पत्र बदल जाएगा',
     storageFailed: 'सहेजा नहीं गया: फ़ोन का स्टोरेज भरा या बंद है। बैकअप निर्यात करें।',
 
     filters: {
@@ -197,12 +200,15 @@ function downloadJsonFile(filename: string, jsonContent: string) {
 interface BoardTrackerTabProps {
   onNavigate: (route: AppRoute) => void;
   onOpenCaseInDraft?: (trackedCase: TrackedCaseRecord) => void;
+  /** True when opening a case would discard a letter the citizen has typed. */
+  hasTypedDraft?: boolean;
   onCasesChange?: (count: number) => void;
 }
 
 export function BoardTrackerTab({
   onNavigate,
   onOpenCaseInDraft,
+  hasTypedDraft,
   onCasesChange,
 }: BoardTrackerTabProps) {
   const { language } = useLanguage();
@@ -213,6 +219,7 @@ export function BoardTrackerTab({
   const [statusFilter, setStatusFilter] = useState<StatusFilter>('all');
   const [expandedId, setExpandedId] = useState<string | null>(null);
   const [confirmDeleteId, setConfirmDeleteId] = useState<string | null>(null);
+  const [confirmOpenId, setConfirmOpenId] = useState<string | null>(null);
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [savedFeedbackId, setSavedFeedbackId] = useState<string | null>(null);
   const [draftEdits, setDraftEdits] = useState<Record<string, { inward: string; notes: string }>>({});
@@ -490,7 +497,7 @@ export function BoardTrackerTab({
                       {record.authorityName}
                     </h3>
                     <p className="text-xs text-[#4a5c4a]">
-                      {record.villageOrLandmark} · {record.createdAt.slice(0, 10)}
+                      {record.villageOrLandmark} · {record.createdAt.slice(0, 10)}
                     </p>
                   </div>
 
@@ -633,11 +640,15 @@ export function BoardTrackerTab({
                       {onOpenCaseInDraft && (
                         <button
                           type="button"
-                          onClick={() => onOpenCaseInDraft(record)}
-                          className="inline-flex min-h-[40px] items-center gap-1.5 rounded-full border border-[#d6ddd0] bg-white px-3.5 text-xs font-medium text-[#243b28] transition-colors hover:bg-[#f0ebe1] whitespace-nowrap cursor-pointer"
+                          onClick={() => {
+                            if (hasTypedDraft && confirmOpenId !== record.id) setConfirmOpenId(record.id);
+                            else onOpenCaseInDraft(record);
+                          }}
+                          onBlur={() => setConfirmOpenId(null)}
+                          className="inline-flex min-h-[40px] items-center gap-1.5 rounded-full border border-[#d6ddd0] bg-white px-3.5 text-xs font-medium text-[#243b28] transition-colors hover:bg-[#f0ebe1] cursor-pointer"
                         >
                           <ArrowUpRight className="h-3.5 w-3.5 text-[#3a5a40]" aria-hidden="true" />
-                          <span>{copy.openStudioBtn}</span>
+                          <span>{confirmOpenId === record.id ? copy.replaceDraftBtn : copy.openStudioBtn}</span>
                         </button>
                       )}
                     </div>

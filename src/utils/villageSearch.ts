@@ -3,7 +3,7 @@ import type { VillageRecord } from '../types/app';
 const fold = (text: string) => text.normalize('NFC').toLocaleLowerCase().replace(/[\s\-.()]/g, '');
 
 /** Matches any of the English, Gujarati or Hindi names; names starting with the query come first. */
-export function filterVillages(villages: VillageRecord[], query: string, limit = 40): VillageRecord[] {
+export function filterVillages(villages: VillageRecord[], query: string, limit = Infinity): VillageRecord[] {
   const q = fold(query);
   if (!q) return villages.slice(0, limit);
   const starts: VillageRecord[] = [];

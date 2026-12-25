@@ -572,13 +572,7 @@ export function AdaptiveHero({
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-5 py-3 text-xs sm:gap-4 sm:px-8 sm:py-4 lg:px-10">
           <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-[#dde8d0]/82">
             <span className="font-medium tabular-nums">{copy.metaDistricts}</span>
-            <span className="text-[#d98a73]" aria-hidden="true">
-              ·
-            </span>
             <span className="tabular-nums">{copy.metaPilots}</span>
-            <span className="text-[#d98a73]" aria-hidden="true">
-              ·
-            </span>
             <span className="tabular-nums">{copy.metaOpen}</span>
           </div>
 

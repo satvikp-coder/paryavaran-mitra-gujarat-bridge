@@ -53,6 +53,10 @@ export interface ComplaintStudioViewProps {
   /** Active handoff payload populated by AuthorityRouterView. */
   draftContext?: CivicContextDraft;
   onNavigate: (route: AppRoute, options?: { boardsTab?: BoardsSubTab }) => void;
+  /** The letter as it was left, if this tab has one. */
+  savedDraft?: ComplaintFormValues | null;
+  onDraftChange?: (values: ComplaintFormValues) => void;
+  onSelectContext?: (patch: CivicContextDraft) => void;
 }
 
 const PASTE_HINT = {
@@ -64,6 +68,11 @@ const COPY_FAILED_HINT = {
   en: 'Copying is blocked in this browser. Select the letter below and copy it by hand, or use Print.',
   gu: 'આ બ્રાઉઝરમાં કૉપી બંધ છે. નીચેની અરજી પસંદ કરી જાતે કૉપી કરો, અથવા પ્રિન્ટ કરો.',
   hi: 'इस ब्राउज़र में कॉपी बंद है। नीचे का पत्र चुनकर स्वयं कॉपी करें, या प्रिंट करें।',
+};
+const CLEAR_COPY = {
+  en: { clear: 'Clear form', confirm: 'Tap again to clear what you typed' },
+  gu: { clear: 'ફોર્મ ખાલી કરો', confirm: 'લખેલું ભૂંસવા ફરી દબાવો' },
+  hi: { clear: 'फ़ॉर्म साफ़ करें', confirm: 'लिखा हुआ मिटाने के लिए फिर दबाएँ' },
 };
 const STORAGE_HINT = {
   en: 'This phone would not save the case: storage is full or blocked. Copy or print the letter to keep it.',
@@ -81,14 +90,14 @@ const STUDIO_COPY = {
     formHeading: 'Complaint Details',
     formSubheading: 'Complete the essentials below. Your formal legal letter updates live.',
 
-    secContext: '01 · District, Issue & Recipient',
+    secContext: '01 · District, Issue & Recipient',
     districtLabel: 'District (34 Gujarat Districts)',
     talukaLabel: 'Taluka / Zone',
     talukaAll: 'District-wide / All',
     issueLabel: 'Issue Category',
     authorityLabel: 'Recipient Authority',
 
-    secLanguage: '02 · Letter Language & Privacy',
+    secLanguage: '02 · Letter Language & Privacy',
     letterLangLabel: 'Output Letter Language',
     langGu: 'ગુજરાતી',
     langEn: 'English',
@@ -103,7 +112,7 @@ const STUDIO_COPY = {
     anonymousBlockedNote:
       'Formal filings to this office (e.g., SWAGAT / CPGRAMS / Revenue) require applicant identity. If you fear retaliation, consider routing via the Paryavaran Mitra Desk below.',
 
-    secApplicant: '03 · Applicant & Incident Details',
+    secApplicant: '03 · Applicant & Incident Details',
     applicantNameLabel: 'Applicant Name',
     applicantNamePh: 'e.g., Rameshbhai Patel',
     applicantContactLabel: 'Mobile or Email',
@@ -121,14 +130,14 @@ const STUDIO_COPY = {
     descMissing: 'Describe the incident first. Print, copy, email, share and save stay off until you do.',
     sampleWarning: 'Replace the example text with your real incident details before sending',
     chooseOffice: 'Choose your office',
-    chooseOfficeNote: 'This district has more than one such office and no published boundary. Pick the one that serves your area.',
+    chooseOfficeNote: 'This district has more than one such office, and we found no official list of which talukas each covers. Choose your taluka above, or pick the office for your area; phone it to confirm.',
     priorRefLabel: 'Prior Complaint / Inward Ref No. (optional)',
     priorRefPh: 'e.g., AMC-155303-2026 or GPCB inward no.',
 
-    secEvidence: '04 · Evidence Annexures',
+    secEvidence: '04 · Evidence Annexures',
     evidenceSub: 'Checked items are automatically added to the letter annexures list.',
 
-    secNotice: '05 · Statutory Notice Option',
+    secNotice: '05 · Statutory Notice Option',
     epaNoticeTitle: 'State intent to give a 60-Day EPA Section 19 notice',
     epaNoticeDesc:
       'Adds your intent to give notice. The notice itself must be in Form IV, sent by registered post A.D. to GPCB, the State Government and the Ministry of Environment.',
@@ -158,14 +167,14 @@ const STUDIO_COPY = {
     formHeading: 'ફરિયાદની વિગતો',
     formSubheading: 'નીચેની જરૂરી વિગતો ભરો — તમારી કાયદેસર અરજી તરત જ તૈયાર થશે.',
 
-    secContext: '01 · જિલ્લો, સમસ્યા અને કચેરી',
+    secContext: '01 · જિલ્લો, સમસ્યા અને કચેરી',
     districtLabel: 'જિલ્લો (ગુજરાતના 34 જિલ્લા)',
     talukaLabel: 'તાલુકો / ઝોન',
     talukaAll: 'જિલ્લા સ્તરે / બધા',
     issueLabel: 'સમસ્યાનો પ્રકાર',
     authorityLabel: 'અરજી મેળવનાર અધિકારી',
 
-    secLanguage: '02 · અરજીની ભાષા અને ગોપનીયતા',
+    secLanguage: '02 · અરજીની ભાષા અને ગોપનીયતા',
     letterLangLabel: 'પત્રની ભાષા',
     langGu: 'ગુજરાતી',
     langEn: 'English',
@@ -180,7 +189,7 @@ const STUDIO_COPY = {
     anonymousBlockedNote:
       'આ કચેરી (જેમ કે સ્વાગત / CPGRAMS / મહેસૂલ) માં અરજદારનું નામ જરૂરી છે. સલામતીની ચિંતા હોય તો નીચે પર્યાવરણ મિત્ર ડેસ્કનો સંપર્ક કરો.',
 
-    secApplicant: '03 · અરજદાર અને ઘટનાની વિગત',
+    secApplicant: '03 · અરજદાર અને ઘટનાની વિગત',
     applicantNameLabel: 'અરજદારનું નામ',
     applicantNamePh: 'દા.ત., રમેશભાઈ પટેલ',
     applicantContactLabel: 'મોબાઇલ અથવા ઈમેલ',
@@ -198,14 +207,14 @@ const STUDIO_COPY = {
     descMissing: 'પહેલાં ઘટનાની વિગત લખો. ત્યાં સુધી પ્રિન્ટ, કોપી, ઈમેલ, શેર અને સાચવવાનું બંધ રહેશે.',
     sampleWarning: 'મોકલતા પહેલાં ઉદાહરણના લખાણને બદલે તમારી ખરી ઘટનાની વિગત લખો',
     chooseOffice: 'તમારી કચેરી પસંદ કરો',
-    chooseOfficeNote: 'આ જિલ્લામાં આવી એકથી વધુ કચેરીઓ છે અને હદ પ્રકાશિત નથી. તમારા વિસ્તારની કચેરી પસંદ કરો.',
+    chooseOfficeNote: 'આ જિલ્લામાં આવી એકથી વધુ કચેરીઓ છે, અને કઈ કચેરી કયા તાલુકા સંભાળે છે તેની સત્તાવાર યાદી અમને મળી નથી. ઉપર તમારો તાલુકો પસંદ કરો, અથવા તમારા વિસ્તારની કચેરી પસંદ કરી ફોનથી ખાતરી કરો.',
     priorRefLabel: 'અગાઉની ફરિયાદ / ઇનવર્ડ નંબર (વૈકલ્પિક)',
     priorRefPh: 'દા.ત., AMC-155303 અથવા GPCB નંબર',
 
-    secEvidence: '04 · બિડાણ (પુરાવાની યાદી)',
+    secEvidence: '04 · બિડાણ (પુરાવાની યાદી)',
     evidenceSub: 'પસંદ કરેલ મુદ્દા આપમેળે પત્રના બિડાણ વિભાગમાં ઉમેરાશે.',
 
-    secNotice: '05 · કાયદાકીય નોટિસ વિકલ્પ',
+    secNotice: '05 · કાયદાકીય નોટિસ વિકલ્પ',
     epaNoticeTitle: 'EPA કલમ 19 હેઠળ 60 દિવસની નોટિસ આપવાનો ઇરાદો જણાવો',
     epaNoticeDesc:
       'આ માત્ર ઇરાદો ઉમેરે છે. ખરી નોટિસ ફોર્મ IV માં, રજિસ્ટર્ડ પોસ્ટ એ.ડી.થી GPCB, રાજ્ય સરકાર અને પર્યાવરણ મંત્રાલયને મોકલવી પડે છે.',
@@ -235,14 +244,14 @@ const STUDIO_COPY = {
     formHeading: 'शिकायत का विवरण',
     formSubheading: 'नीचे आवश्यक विवरण भरें — आपका औपचारिक कानूनी पत्र तुरंत अपडेट होगा।',
 
-    secContext: '01 · ज़िला, समस्या और प्राप्तकर्ता',
+    secContext: '01 · ज़िला, समस्या और प्राप्तकर्ता',
     districtLabel: 'ज़िला (गुजरात के 34 ज़िले)',
     talukaLabel: 'तालुका / ज़ोन',
     talukaAll: 'ज़िला स्तर / सभी',
     issueLabel: 'समस्या श्रेणी',
     authorityLabel: 'प्राप्तकर्ता अधिकारी',
 
-    secLanguage: '02 · पत्र की भाषा और गोपनीयता',
+    secLanguage: '02 · पत्र की भाषा और गोपनीयता',
     letterLangLabel: 'पत्र की आउटपुट भाषा',
     langGu: 'ગુજરાતી',
     langEn: 'English',
@@ -257,7 +266,7 @@ const STUDIO_COPY = {
     anonymousBlockedNote:
       'इस कार्यालय (स्वागत / CPGRAMS / राजस्व) हेतु आवेदक का नाम आवश्यक है। सुरक्षा संबंधी चिंता होने पर नीचे पर्यावरण मित्र डेस्क से संपर्क करें।',
 
-    secApplicant: '03 · आवेदक एवं घटना विवरण',
+    secApplicant: '03 · आवेदक एवं घटना विवरण',
     applicantNameLabel: 'आवेदक का नाम',
     applicantNamePh: 'जैसे: रमेशभाई पटेल',
     applicantContactLabel: 'मोबाइल या ईमेल',
@@ -275,14 +284,14 @@ const STUDIO_COPY = {
     descMissing: 'पहले घटना का विवरण लिखें। तब तक प्रिंट, कॉपी, ईमेल, साझा करना और सहेजना बंद रहेगा।',
     sampleWarning: 'भेजने से पहले उदाहरण पाठ की जगह अपनी असली घटना का विवरण लिखें',
     chooseOffice: 'अपना कार्यालय चुनें',
-    chooseOfficeNote: 'इस ज़िले में ऐसे एक से अधिक कार्यालय हैं और सीमा प्रकाशित नहीं है। अपने क्षेत्र वाला कार्यालय चुनें।',
+    chooseOfficeNote: 'इस ज़िले में ऐसे एक से अधिक कार्यालय हैं, और कौन-सा कार्यालय किन तालुकों को देखता है इसकी आधिकारिक सूची हमें नहीं मिली। ऊपर अपना तालुका चुनें, या अपने क्षेत्र का कार्यालय चुनकर फ़ोन से पुष्टि करें।',
     priorRefLabel: 'पूर्व शिकायत / आवक संदर्भ सं. (वैकल्पिक)',
     priorRefPh: 'जैसे: AMC-155303 या GPCB नंबर',
 
-    secEvidence: '04 · संलग्न प्रमाण (Annexures)',
+    secEvidence: '04 · संलग्न प्रमाण (Annexures)',
     evidenceSub: 'चुने गए बिंदु स्वतः पत्र के संलग्नक अनुभाग में जुड़ जाएंगे।',
 
-    secNotice: '05 · वैधानिक नोटिस विकल्प',
+    secNotice: '05 · वैधानिक नोटिस विकल्प',
     epaNoticeTitle: 'EPA धारा 19 के तहत 60-दिन की नोटिस देने का इरादा बताएं',
     epaNoticeDesc:
       'यह केवल इरादा जोड़ता है। असली नोटिस फ़ॉर्म IV में, रजिस्टर्ड डाक ए.डी. से GPCB, राज्य सरकार और पर्यावरण मंत्रालय को भेजनी होती है।',
@@ -309,7 +318,7 @@ const STUDIO_COPY = {
 
 export function ComplaintStudioView(props: ComplaintStudioViewProps) {
   // The form's initial state needs the starting district's talukas, so wait for that file.
-  const [initialId] = useState(() => props.draftContext?.districtId || 'gj-panchmahal');
+  const [initialId] = useState(() => props.draftContext?.districtId || props.savedDraft?.districtId || 'gj-panchmahal');
   const initial = useData([initialId]);
 
   if (!initial.ready) {
@@ -322,40 +331,63 @@ export function ComplaintStudioView(props: ComplaintStudioViewProps) {
   return <StudioWorkspace {...props} />;
 }
 
-function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps) {
+function StudioWorkspace({ draftContext, savedDraft, onDraftChange, onSelectContext, onNavigate }: ComplaintStudioViewProps) {
   const { language, t } = useLanguage();
   const copy = STUDIO_COPY[language];
   const ISSUE_CATEGORIES = getIssueCategories();
 
-  const initialDistrictId = draftContext?.districtId || 'gj-panchmahal';
-  const initialIssueId = draftContext?.issueCategoryId || 'industrial-pollution';
-  const initialTalukaId =
-    draftContext?.talukaId ??
-    defaultTalukaId(getOrderedDistricts().find((d) => d.id === initialDistrictId)) ??
-    '';
-
-  const [values, setValues] = useState<ComplaintFormValues>(() => {
-    const issue = ISSUE_CATEGORIES.find((i) => i.id === initialIssueId) ?? ISSUE_CATEGORIES[0];
+  const blankForm = (districtId: string, talukaId: string, issueId: string): ComplaintFormValues => {
+    const issue = ISSUE_CATEGORIES.find((i) => i.id === issueId) ?? ISSUE_CATEGORIES[0];
     return {
       applicantName: '',
       applicantContact: '',
       isAnonymous: false,
-      districtId: initialDistrictId,
-      talukaId: initialTalukaId,
-      villageOrLandmark: draftContext?.villageName || '',
+      districtId,
+      talukaId,
+      villageOrLandmark: '',
       surveyOrPlotNo: '',
       // Left blank: the letter must not state a date the citizen never chose.
       incidentDate: '',
       incidentTimeOrPattern: '',
       issueCategoryId: issue.id,
-      authorityId: draftContext?.authorityId || '',
+      authorityId: '',
       description: '',
       priorRefNo: '',
       selectedEvidence: issue.evidenceChecklist.slice(0, 2).map((item) => item[language]),
       includeEpaSec19Notice: false,
       letterLanguage: language === 'gu' ? 'gu' : 'bilingual',
     };
+  };
+
+  // What was typed comes back as it was; the place and issue follow the router's current choice.
+  const [values, setValues] = useState<ComplaintFormValues>(() => {
+    const base = savedDraft ?? blankForm('gj-panchmahal', '', 'industrial-pollution');
+    const context = draftContext ?? {};
+    const issueId = context.issueCategoryId || base.issueCategoryId;
+    const placed = context.districtId
+      ? { districtId: context.districtId, talukaId: context.talukaId ?? '', villageOrLandmark: context.villageName ?? '' }
+      : { districtId: base.districtId, talukaId: base.talukaId, villageOrLandmark: base.villageOrLandmark };
+    const samePlace =
+      placed.districtId === base.districtId && placed.talukaId === base.talukaId && issueId === base.issueCategoryId;
+    const next = {
+      ...base,
+      ...placed,
+      issueCategoryId: issueId,
+      authorityId: context.authorityId || (samePlace ? base.authorityId : ''),
+    };
+    return issueId === base.issueCategoryId ? next : { ...next, selectedEvidence: blankForm('', '', issueId).selectedEvidence };
   });
+  const [confirmClear, setConfirmClear] = useState(false);
+
+  useEffect(() => onDraftChange?.(values), [values, onDraftChange]);
+  useEffect(() => {
+    onSelectContext?.({
+      districtId: values.districtId,
+      talukaId: values.talukaId,
+      villageName: values.villageOrLandmark,
+      issueCategoryId: values.issueCategoryId,
+    });
+  }, [values.districtId, values.talukaId, values.villageOrLandmark, values.issueCategoryId, onSelectContext]);
 
   const [copied, setCopied] = useState(false);
   const [savedCase, setSavedCase] = useState<TrackedCaseRecord | null>(null);
@@ -441,28 +473,6 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
     }
   }, [canIncludeEpaNotice, values.includeEpaSec19Notice]);
 
-  // Sync incoming draftContext when navigating from AuthorityRouterView
-  useEffect(() => {
-    if (!draftContext?.districtId && !draftContext?.issueCategoryId && !draftContext?.authorityId) {
-      return;
-    }
-    setValues((prev) => {
-      const nextDistrictId = draftContext.districtId || prev.districtId;
-      const nextIssueId = draftContext.issueCategoryId || prev.issueCategoryId;
-      const nextIssue = ISSUE_CATEGORIES.find((i) => i.id === nextIssueId) ?? activeIssue;
-      return {
-        ...prev,
-        districtId: nextDistrictId,
-        talukaId: draftContext.talukaId ?? '',
-        villageOrLandmark: draftContext.villageName ?? prev.villageOrLandmark,
-        issueCategoryId: nextIssueId,
-        authorityId: draftContext.authorityId || prev.authorityId,
-        selectedEvidence: nextIssue.evidenceChecklist.slice(0, 2).map((item) => item[language]),
-      };
-    });
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [draftContext?.districtId, draftContext?.talukaId, draftContext?.issueCategoryId, draftContext?.authorityId, draftContext?.villageName]);
-
   const generatedLetter = useMemo(() => {
     if (!activeAuthority) return null;
     return generateComplaintLetter(values, activeDistrict, activeAuthority, activeIssue);
@@ -492,16 +502,21 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
     }));
   };
 
+  /** Ticks are stored as text; an item counts in whichever language it was ticked. */
+  const wordings = (text: string) => {
+    const item = activeIssue.evidenceChecklist.find((x) => x.en === text || x.gu === text || x.hi === text);
+    return item ? [item.en, item.gu, item.hi] : [text];
+  };
+  const isTicked = (text: string) => wordings(text).some((w) => values.selectedEvidence.includes(w));
+
   const handleToggleEvidence = (text: string) => {
-    setValues((prev) => {
-      const exists = prev.selectedEvidence.includes(text);
-      return {
-        ...prev,
-        selectedEvidence: exists
-          ? prev.selectedEvidence.filter((item) => item !== text)
-          : [...prev.selectedEvidence, text],
-      };
-    });
+    const all = wordings(text);
+    setValues((prev) => ({
+      ...prev,
+      selectedEvidence: all.some((w) => prev.selectedEvidence.includes(w))
+        ? prev.selectedEvidence.filter((item) => !all.includes(item))
+        : [...prev.selectedEvidence, text],
+    }));
   };
 
   const handleFillExample = () => {
@@ -667,6 +682,31 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
           aria-label={copy.formHeading}
           className="no-print space-y-6 rounded-2xl border border-[#e2e8dd] bg-[#f0ebe1]/45 p-5 sm:p-7 lg:col-span-5"
         >
+          {/* The only thing that empties what the citizen typed. */}
+          <div className="flex justify-end">
+            <button
+              type="button"
+              onClick={() => {
+                if (!confirmClear) {
+                  setConfirmClear(true);
+                  return;
+                }
+                setValues((p) => blankForm(p.districtId, p.talukaId, p.issueCategoryId));
+                onSelectContext?.({ authorityId: '', escalationLevel: undefined });
+                setConfirmClear(false);
+                setSavedCase(null);
+              }}
+              onBlur={() => setConfirmClear(false)}
+              className={`inline-flex min-h-[40px] items-center rounded-full border px-3.5 text-xs font-medium transition-colors cursor-pointer ${
+                confirmClear
+                  ? 'border-[#c87965] bg-[#c87965]/14 text-[#8c4332]'
+                  : 'border-[#d6ddd0] bg-[#faf9f6] text-[#4a5c4a] hover:bg-[#f0ebe1]'
+              }`}
+            >
+              {confirmClear ? CLEAR_COPY[language].confirm : CLEAR_COPY[language].clear}
+            </button>
+          </div>
+
           {/* Part 01: District, Issue & Recipient */}
           <div className="space-y-4">
             <h2 className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#4a5c4a]">
@@ -685,7 +725,7 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
               >
                 {orderedDistricts.map((d) => (
                   <option key={d.id} value={d.id}>
-                    {d.name[language]} ({d.code}){d.isPilot ? ` · ${{ en: 'Pilot', gu: 'પાયલટ', hi: 'पायलट' }[language]}` : ''}
+                    {d.name[language]} ({d.code}){d.isPilot ? ` · ${{ en: 'Pilot', gu: 'પાયલટ', hi: 'पायलट' }[language]}` : ''}
                   </option>
                 ))}
               </select>
@@ -737,7 +777,10 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
               <select
                 id="studio-authority"
                 value={activeAuthority?.id || ''}
-                onChange={(e) => setValues((p) => ({ ...p, authorityId: e.target.value }))}
+                onChange={(e) => {
+                  setValues((p) => ({ ...p, authorityId: e.target.value }));
+                  onSelectContext?.({ authorityId: e.target.value });
+                }}
                 className="mt-1.5 w-full min-h-[48px] rounded-xl border border-[#d6ddd0] bg-[#faf9f6] px-3.5 text-sm text-[#2c362c] focus:border-[#3a5a40] focus:outline-none"
               >
                 {officeUnchosen && (
@@ -974,7 +1017,7 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
             <div className="space-y-2">
               {activeIssue.evidenceChecklist.map((item, idx) => {
                 const label = item[language];
-                const checked = values.selectedEvidence.includes(label);
+                const checked = isTicked(label);
                 return (
                   <label
                     key={`${activeIssue.id}-ev-${idx}`}
@@ -1164,9 +1207,9 @@ function StudioWorkspace({ draftContext, onNavigate }: ComplaintStudioViewProps)
             >
               <div className="border-b-2 border-double border-[#243b28]/35 pb-4 text-xs text-[#4a5c4a]">
                 <p className="font-editorial text-base font-semibold text-[#18291c]">
-                  {t.brandName} · {t.brandSubtitle}
+                  {t.brandName} · {t.brandSubtitle}
                 </p>
-                <p className="mt-0.5">{t.epigraphGujarati} · {t.epigraphMeaning}</p>
+                <p className="mt-0.5">{t.epigraphGujarati} · {t.epigraphMeaning}</p>
               </div>
 
               <div className="mt-6 space-y-5 text-[13.5px] leading-[1.72] text-[#1f271f]">

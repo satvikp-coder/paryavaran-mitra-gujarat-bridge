@@ -1,11 +1,12 @@
-import { useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { Footer } from './components/Footer';
 import { Header } from './components/Header';
 import { MobileBottomNav } from './components/MobileBottomNav';
 import { OfflinePill } from './components/OfflinePill';
 import { LanguageProvider } from './context/LanguageContext';
 import { useDeviceCapability } from './hooks/useDeviceCapability';
-import type { AppRoute, BoardsSubTab, CivicContextDraft, SupportedLanguage, TrackedCaseRecord } from './types/app';
+import type { AppRoute, BoardsSubTab, CivicContextDraft, ComplaintFormValues, SupportedLanguage, TrackedCaseRecord } from './types/app';
+import { DRAFT_KEY, hasTypedText, mergeSelection, readDraft, readSelection, SELECTION_KEY, writeSession } from './utils/studioDraft';
 import { AuthorityRouterView } from './views/AuthorityRouterView';
 import { BoardsTrackerView } from './views/BoardsTrackerView';
 import { ComplaintStudioView } from './views/ComplaintStudioView';
@@ -35,7 +36,24 @@ function AppShell() {
     setRoute(route);
   };
   const [boardsSubTab, setBoardsSubTab] = useState<BoardsSubTab>('directory');
-  const [civicContext, setCivicContext] = useState<CivicContextDraft>({});
+  // One place and issue shared by the router and the letter studio; the letter itself survives
+  // section switches. Neither is read by the first (home) render, so hydration is unaffected.
+  const [civicContext, setCivicContext] = useState<CivicContextDraft>(() =>
+    typeof window === 'undefined' ? {} : readSelection()
+  );
+  const studioDraft = useRef<ComplaintFormValues | null | undefined>(undefined);
+  if (studioDraft.current === undefined) studioDraft.current = typeof window === 'undefined' ? null : readDraft();
+
+  useEffect(() => writeSession(SELECTION_KEY, civicContext), [civicContext]);
+  const updateContext = useCallback(
+    (patch: CivicContextDraft) => setCivicContext((prev) => mergeSelection(prev, patch)),
+    []
+  );
+  const keepDraft = useCallback((values: ComplaintFormValues) => {
+    studioDraft.current = values;
+    // An anonymous letter leaves no name or number behind in the browser's storage.
+    writeSession(DRAFT_KEY, values.isAnonymous ? { ...values, applicantName: '', applicantContact: '' } : values);
+  }, []);
 
   const {
     activeMode,
@@ -53,6 +71,10 @@ function AppShell() {
   };
 
   const handleOpenCaseInDraft = (trackedCase: TrackedCaseRecord) => {
+    // A saved case starts its own letter: another complaint's facts must never travel with it.
+    // The tracker asks before this discards typed text.
+    studioDraft.current = null;
+    writeSession(DRAFT_KEY, null);
     setCivicContext({
       districtId: trackedCase.districtId,
       talukaId: trackedCase.talukaId,
@@ -85,13 +107,16 @@ function AppShell() {
           {activeRoute === 'router' && (
             <AuthorityRouterView
               initialContext={civicContext}
-              onSelectContext={setCivicContext}
+              onSelectContext={updateContext}
               onNavigate={(route) => handleNavigate(route)}
             />
           )}
           {activeRoute === 'draft' && (
             <ComplaintStudioView
               draftContext={civicContext}
+              savedDraft={studioDraft.current}
+              onDraftChange={keepDraft}
+              onSelectContext={updateContext}
               onNavigate={handleNavigate}
             />
           )}
@@ -101,6 +126,7 @@ function AppShell() {
               onChangeSubTab={setBoardsSubTab}
               onNavigate={handleNavigate}
               onOpenCaseInDraft={handleOpenCaseInDraft}
+              hasTypedDraft={hasTypedText(studioDraft.current)}
             />
           )}
         </main>

@@ -4,9 +4,9 @@ import type { VillageRecord } from '../types/app';
 import { filterVillages } from '../utils/villageSearch';
 
 const COPY = {
-  en: { pending: 'Village list pending verification. Type your village name.', custom: 'Not listed? Your typed name is used as it is.' },
-  gu: { pending: 'ગામની યાદી ચકાસણી બાકી છે. તમારા ગામનું નામ લખો.', custom: 'યાદીમાં નથી? તમે લખેલું નામ જ વપરાશે.' },
-  hi: { pending: 'गाँव की सूची का सत्यापन बाकी है। अपने गाँव का नाम लिखें।', custom: 'सूची में नहीं? आपका लिखा नाम ही इस्तेमाल होगा।' },
+  en: { pending: 'Village list pending verification. Type your village name.', custom: 'Not listed? Your typed name is used as it is.', all: (n: number) => `Showing ${n} villages — type to filter`, some: (n: number, total: number) => `Showing ${n} of ${total} villages` },
+  gu: { pending: 'ગામની યાદી ચકાસણી બાકી છે. તમારા ગામનું નામ લખો.', custom: 'યાદીમાં નથી? તમે લખેલું નામ જ વપરાશે.', all: (n: number) => `${n} ગામ દર્શાવ્યાં છે — શોધવા માટે લખો`, some: (n: number, total: number) => `${total} માંથી ${n} ગામ` },
+  hi: { pending: 'गाँव की सूची का सत्यापन बाकी है। अपने गाँव का नाम लिखें।', custom: 'सूची में नहीं? आपका लिखा नाम ही इस्तेमाल होगा।', all: (n: number) => `${n} गाँव दिखाए गए — खोजने के लिए लिखें`, some: (n: number, total: number) => `${total} में से ${n} गाँव` },
 };
 
 interface VillageComboboxProps {
@@ -87,6 +87,9 @@ export const VillageCombobox: React.FC<VillageComboboxProps> = ({
           role="listbox"
           className="absolute left-0 right-0 z-30 mt-1 max-h-72 overflow-y-auto overscroll-contain rounded-xl border border-[#d6ddd0] bg-[#faf9f6] py-1 shadow-lg"
         >
+          <li role="presentation" className="sticky top-0 z-10 -mt-1 border-b border-[#e2e8dd] bg-[#f0ebe1] px-3.5 py-2 text-[11px] font-medium text-[#4a5c4a]">
+            {matches.length === villages.length ? copy.all(villages.length) : copy.some(matches.length, villages.length)}
+          </li>
           {matches.map((village, index) => (
             <li
               key={village.id}

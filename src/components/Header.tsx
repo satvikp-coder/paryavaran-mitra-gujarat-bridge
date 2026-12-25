@@ -111,18 +111,22 @@ export function Header({ activeRoute, onNavigate }: HeaderProps) {
           <div className="md:hidden">
             <LanguageSwitcher compact variant={isDarkSurface ? 'dark' : 'light'} />
           </div>
-          <a
-            href="tel:112"
-            aria-label={`${t.emergencyPolice} 112 / 1926`}
-            className={`hidden lg:inline-flex min-h-[38px] items-center gap-1.5 rounded-full border px-3.5 text-xs font-semibold tabular-nums transition-colors duration-150 whitespace-nowrap shrink-0 ${
-              isDarkSurface
-                ? 'border-[#d98a73]/45 bg-[#d98a73]/14 text-[#f5d5cb] hover:bg-[#d98a73]/25'
-                : 'border-[#c87965]/45 bg-[#c87965]/10 text-[#8c4332] hover:bg-[#c87965]/18'
-            }`}
-          >
-            <Phone className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>{t.headerEmergencyLabel}</span>
-          </a>
+          {([['112', t.emergencyPolice], ['1926', t.emergencyForest]] as const).map(([number, label]) => (
+            <a
+              key={number}
+              href={`tel:${number}`}
+              aria-label={`${label}: ${number}`}
+              title={label}
+              className={`hidden lg:inline-flex min-h-[38px] items-center gap-1.5 rounded-full border px-3 text-xs font-semibold tabular-nums transition-colors duration-150 whitespace-nowrap shrink-0 ${
+                isDarkSurface
+                  ? 'border-[#d98a73]/45 bg-[#d98a73]/14 text-[#f5d5cb] hover:bg-[#d98a73]/25'
+                  : 'border-[#c87965]/45 bg-[#c87965]/10 text-[#8c4332] hover:bg-[#c87965]/18'
+              }`}
+            >
+              <Phone className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>{number}</span>
+            </a>
+          ))}
         </div>
       </div>
     </header>

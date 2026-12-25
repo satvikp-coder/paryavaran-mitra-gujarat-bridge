@@ -11,8 +11,8 @@ export function EmergencyStrip() {
       className="border-b border-[#3a5a40]/14 bg-[#faf8f3]"
     >
       <div className="mx-auto max-w-6xl px-5 sm:px-8 lg:px-10">
-        <div className="grid grid-cols-1 divide-y divide-[#3a5a40]/14 md:grid-cols-4 md:divide-x md:divide-y-0">
-          <div className="flex items-center py-5 md:pr-6">
+        <div className="grid grid-cols-1 divide-y divide-[#3a5a40]/14 sm:grid-cols-3 sm:divide-x lg:grid-cols-4 lg:divide-y-0">
+          <div className="flex items-center py-5 sm:col-span-3 sm:border-r-0 sm:py-3 lg:col-span-1 lg:border-r lg:py-5 lg:pr-6">
             <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#a45643]">
               {t.emergencyStripTitle}
             </p>
@@ -22,7 +22,7 @@ export function EmergencyStrip() {
             <a
               key={contact.id}
               href={contact.href}
-              className="group flex min-h-[68px] items-center justify-between gap-3 py-5 transition-colors duration-200 hover:bg-[#efe9dc]/45 md:px-6"
+              className="group flex min-h-[68px] items-center justify-between gap-3 py-5 transition-colors duration-200 hover:bg-[#efe9dc]/45 sm:px-4 lg:px-6"
             >
               <div className="min-w-0">
                 <div className="flex items-center gap-2">
@@ -32,12 +32,12 @@ export function EmergencyStrip() {
                     }`}
                     aria-hidden="true"
                   />
-                  <span className="truncate text-xs font-medium text-[#4a5c4a]">
+                  <span className="text-xs font-medium leading-snug text-[#4a5c4a]">
                     {t[contact.labelKey]}
                   </span>
                 </div>
                 <p
-                  className={`font-editorial mt-1 text-lg font-medium tabular-nums sm:text-xl ${
+                  className={`font-editorial mt-1 whitespace-nowrap text-[min(1.125rem,6.5vw)] font-medium tabular-nums lg:text-xl ${
                     contact.urgent ? 'text-[#8c4332]' : 'text-[#18291c]'
                   }`}
                 >

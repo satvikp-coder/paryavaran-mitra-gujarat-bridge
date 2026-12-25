@@ -70,7 +70,7 @@ export function HomeView({
 
   const flagStatusLabel =
     staleFlagCount > 0
-      ? `${needsVerificationCount} ${t.board3VerifyLabel} · ${staleFlagCount} ${
+      ? `${needsVerificationCount} ${t.board3VerifyLabel} · ${staleFlagCount} ${
           staleFlagCount === 1 && t.board3FlagsLabel === 'flags' ? 'flag' : t.board3FlagsLabel
         }`
       : `${needsVerificationCount} ${t.board3VerifyLabel}`;
@@ -183,7 +183,6 @@ export function HomeView({
                     <span className="font-semibold uppercase tracking-[0.14em] text-[#d98a73]">
                       {t.board1Index}
                     </span>
-                    <span aria-hidden="true">·</span>
                     <span>{t.board1Meta}</span>
                   </div>
                   <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-[#dde8d0]/22 bg-[#243b28]/80 text-[#dde8d0]">
@@ -229,7 +228,6 @@ export function HomeView({
                     <span className="font-semibold uppercase tracking-[0.14em] text-[#a45643]">
                       {t.board2Index}
                     </span>
-                    <span aria-hidden="true">·</span>
                     <span>{t.board2Meta}</span>
                   </div>
                   <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-[#3a5a40]/18 bg-[#efe9dc] text-[#18291c] transition-colors group-hover:bg-[#18291c] group-hover:text-[#faf8f3]">
@@ -269,7 +267,6 @@ export function HomeView({
                     <span className="font-semibold uppercase tracking-[0.14em] text-[#a45643]">
                       {t.board3Index}
                     </span>
-                    <span aria-hidden="true">·</span>
                     <span>{t.board3Meta}</span>
                   </div>
                   <Users
@@ -311,7 +308,6 @@ export function HomeView({
                     <span className="font-semibold uppercase tracking-[0.14em] text-[#a45643]">
                       {t.board4Index}
                     </span>
-                    <span aria-hidden="true">·</span>
                     <span>{t.board4Meta}</span>
                   </div>
                   <NotebookPen
